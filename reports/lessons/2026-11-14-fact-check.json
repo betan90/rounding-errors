@@ -1,0 +1,169 @@
+{
+  "checked": "2026-11-14",
+  "method": "Docs fetched 2026-11-14 as markdown (code.claude.com/docs/en/<page>.md, platform.claude.com pricing.md); changelog from raw.githubusercontent.com CHANGELOG.md, sections 2.1.295 to 2.1.325 only. Quotes matched verbatim; where a match needed link markup stripped ([text](url) -> text) it is noted. American punctuation (period inside the closing quote where the page continues the sentence) is treated as verbatim. Repo claims checked against the working copy.",
+  "lessons": [
+    {
+      "lesson": "001",
+      "claims": [
+        {"claim": "CLAUDE.md is 129 lines on 14 November 2026", "kind": "repo", "verdict": "SUPPORTED", "evidence": "wc -l CLAUDE.md = 129 (working copy)"},
+        {"claim": "All 6 agent files in .claude/agents/ name CLAUDE.md", "kind": "repo", "verdict": "SUPPORTED", "evidence": "grep -c CLAUDE.md: auditor 3, committer 1, exhibit-drafter 4, exhibit-researcher 1, fact-checker 2, site-builder 1"},
+        {"claim": "4 places a CLAUDE.md can live: project ./CLAUDE.md or ./.claude/CLAUDE.md, ./CLAUDE.local.md (add to .gitignore), ~/.claude/CLAUDE.md, managed policy", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md table lines 59-62: Managed policy, User instructions, Project instructions \"`./CLAUDE.md` or `./.claude/CLAUDE.md`\", Local instructions \"`./CLAUDE.local.md` | Personal project-specific preferences; add to `.gitignore`\""},
+        {"claim": "Quote: \"Claude Code loads `CLAUDE.md` and `CLAUDE.local.md` from your current working directory and every directory above it\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md, verbatim"},
+        {"claim": "Quote: \"All discovered files are concatenated into context rather than overriding each other\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md, verbatim"},
+        {"claim": "Files in subfolders load on demand", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md:64 \"Files in subdirectories load on demand.\""},
+        {"claim": "Quotes: \"`@path/to/import` syntax\", \"maximum depth of four hops\", \"All `.md` files are discovered recursively\", paths: frontmatter, \"under 200 lines per CLAUDE.md file\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md, all verbatim; paths: frontmatter examples at memory.md:200, 234"},
+        {"claim": "Quote: \"Each project gets its own memory directory at `~/.claude/projects/<project>/memory/`.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md, verbatim"},
+        {"claim": "Quote: \"The first 200 lines of `MEMORY.md`, or the first 25KB, whichever comes first, are loaded at the start of every conversation.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md, verbatim"},
+        {"claim": "autoMemoryEnabled turns auto memory off", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "memory.md:495-504 (toggle saves autoMemoryEnabled; set it in a project's settings to turn it off)"},
+        {"claim": "Transcripts deleted after cleanupPeriodDays, default 30 days; quote \"the sweep doesn't delete the memory files in a project's auto memory directory.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "claude-directory.md:115 \"The default is 30 days\"; :147 \"the sweep doesn't delete the memory files in a project's [auto memory](...) directory\" (verbatim once link markup is stripped; page continues \", `projects/<project>/memory/`.\")"},
+        {"claim": "Subagent docs quotes: \"every level of the CLAUDE.md hierarchy the main conversation loads\" and \"the main conversation's auto memory isn't loaded\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "sub-agents.md:1123 and :1137 (verbatim with link markup stripped)"},
+        {"claim": "Changelog 2.1.311: \"Fixed Claude seeing stale MEMORY.md and CLAUDE.md content right after automatic compaction\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG 2.1.311: \"...right after automatic compaction when those files were edited earlier in the session\" (lesson truncates)"},
+        {"claim": "Memory lives at ~/.claude/projects/<this-project>/memory/: 1 file per fact plus MEMORY.md index", "kind": "repo", "verdict": "SUPPORTED", "evidence": "directory holds MEMORY.md plus 9 topic files (outside repo, as the lesson says)"},
+        {"claim": "methodology.mjs lists memory under offRepo: \"The public record of the same things is the git history, the corrections page, and reports/.\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:188"},
+        {"claim": "29 Oct: 11 drafter agents redrafted 017; README quote \"handed every one of them this folder's live CLAUDE.md and the index of its Claude Code memory, whatever checkout it was told to read\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:50, verbatim"},
+        {"claim": "Memory index line on 016/017 briefs, 2 caught errors, \"count on line-joined PDF text\"; Haiku at max cut a count giving reason \"counted on line-joined PDF text\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:50"},
+        {"claim": "Observed on Claude Code 2.1.309 (context.claudeCode in reports/comparisons/017-model-effort/results.json)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "results.json:63 \"claudeCode\": \"2.1.309\" (the context object is per run, under runs[])"},
+        {"claim": "Fix: benchmark drafts now run headless from a temp-folder copy where \"no CLAUDE.md or Claude Code memory of this project is loaded\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:17"},
+        {"claim": "Try it code block is copied from this repo's CLAUDE.md", "kind": "repo", "verdict": "SUPPORTED", "evidence": "CLAUDE.md:9, verbatim"},
+        {"claim": "feature string \"CLAUDE.md and memory\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "in the allowed list"}
+      ]
+    },
+    {
+      "lesson": "002",
+      "claims": [
+        {"claim": "Teaser: \"The slowest run took 39 minutes, because effort followed the session\"", "kind": "repo", "verdict": "NOT SUPPORTED", "evidence": "reports/model-log.jsonl line 1: exhibit-researcher, 2026-10-04, effort max, 2690 s (44.8 min); line 67 is 2345 s (39.1 min). Lines 92-95 (14 Nov) run 163 to 173 min. Note 003 itself lists the 44.8-minute 012 run.", "fix": "\"A research run took 39 minutes, because effort followed the session\" (or \"The 018 research run took 39 minutes\")"},
+        {"claim": "19 frontmatter fields; only name and description required", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "sub-agents.md:298-316, 19 rows; only name and description marked Yes"},
+        {"claim": "model quote \"`sonnet`, `opus`, `haiku`, `fable`, a full model ID such as `claude-opus-5-5`, or `inherit`\"; default \"a subagent you define runs on the same model as the conversation that starts it.\"; effort \"`low`, `medium`, `high`, `xhigh`, `max`\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "sub-agents.md, all verbatim"},
+        {"claim": "Quote \"Each subagent starts with a fresh, isolated context window. It doesn't see your conversation history.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "sub-agents.md:1117; the page sentence continues \", the skills you've already invoked, or the files Claude has already read\". Truncated at a comma, period inside quote."},
+        {"claim": "Loads CLAUDE.md hierarchy, not main conversation's auto memory; project defs in .claude/agents/, personal in ~/.claude/agents/", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "sub-agents.md:1123, 1137, 127, 174"},
+        {"claim": "Agent table: models and tool lists of the 6 agents", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/agents/*.md frontmatter, all 6 rows match"},
+        {"claim": "Code blocks: exhibit-researcher and committer headers", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/agents/exhibit-researcher.md:1-6, committer.md:1-6, verbatim"},
+        {"claim": "methodology.mjs era \"The agent kit\": \"A fact-checker that didn't write the draft has no reason to defend it.\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:220-222"},
+        {"claim": "methodology.mjs: \"the committer went from Haiku 4.5 to Haiku 5.5 between 5 and 10 October 2026, and git recorded nothing\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:264"},
+        {"claim": "29 Oct, 2.1.309, 11 drafter agents handed CLAUDE.md and memory index, memory line reached a draft (README, \"The 29 October grid\")", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:48-50"},
+        {"claim": "None of the 6 files sets effort", "kind": "repo", "verdict": "SUPPORTED", "evidence": "grep effort .claude/agents/*.md: no match"},
+        {"claim": "30 Oct session at max; researcher asked 9 questions for 018 ran 39 min, 166 tool calls: 59 searches, 106 fetches, 1 read (model-log line 67; note 003)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/model-log.jsonl:67 seconds 2345, effort [max], tools Read 1/WebSearch 59/WebFetch 106; note 003 teaser \"asked 9 questions at max effort\""},
+        {"claim": "\"The 6 research runs at medium after the fetching rules of 5 October took 1.8 to 5.0 minutes.\"", "kind": "repo", "verdict": "NOT SUPPORTED", "evidence": "Counted today in reports/model-log.jsonl there are 7 medium researcher runs from 5 Oct on: lines 4, 15, 21, 23, 41, 49 and 77 (019, 3 Nov, 2.8 min). Note 003 said 6 because it was written before the 019 run. Range 1.8 to 5.0 still holds.", "fix": "\"The 7 research runs at medium since the fetching rules of 5 October took 1.8 to 5.0 minutes\" (or \"The 6 before it\")"},
+        {"claim": "CLAUDE.md now says research prompts ask for 4 or 5 facts, researcher and drafter at medium, past ~10 min told to report", "kind": "repo", "verdict": "SUPPORTED", "evidence": "CLAUDE.md, \"Notes and the review pipeline\", agent-run-size bullet"},
+        {"claim": "Every description in this repo starts \"Use this agent\" and names a trigger phrase", "kind": "repo", "verdict": "SUPPORTED", "evidence": "all 6 descriptions start \"Use this agent\" and contain \"Trigger for\""},
+        {"claim": "Changelog 2.1.316 CLAUDE_CODE_SUBAGENT_EFFORT; 2.1.296 autoCompactWindow; 2.1.325 subagents cut off at output token limit", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG lines under 2.1.316, 2.1.296, 2.1.325; texts match (truncated)"}
+      ]
+    },
+    {
+      "lesson": "003",
+      "claims": [
+        {"claim": "The documentation lists 33 events", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md event summary table lines 31-65: 33 rows; also 33 ### headings under ## Hook events"},
+        {"claim": "Configured in 3 levels: event, matcher group, handlers", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:225 \"The configuration has three levels of nesting\""},
+        {"claim": "Matcher \"*\", \"\" or none means \"Match all\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:279"},
+        {"claim": "Handler types quote and \"Agent hooks are experimental and may change.\"; a command or 1 of 4 other types", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md, verbatim"},
+        {"claim": "Handler gets JSON on stdin: session_id, transcript_path, cwd, hook_event_name, plus fields for its event", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:746-760 common fields. Note: the page also lists prompt_id, scratchpad_dir, permission_mode and effort as common fields, so the lesson's list is a selection, not the full set."},
+        {"claim": "Quote \"**Blocking error**: your hook exits 2. On events that can block, Claude Code stops the action.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:803 (verbatim with link markup stripped)"},
+        {"claim": "Exit 1 without valid JSON is \"a non-blocking error\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:896 \"Exit code 1 without valid JSON output is a non-blocking error unless the hook is one whose failure blocks the action\""},
+        {"claim": "Quotes on decision/reason, additionalContext, and \"Claude Code adds a SessionStart hook's plain-text stdout to Claude's context.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md verbatim; SessionStart quote at :1363 with link markup stripped"},
+        {"claim": "settings.json holds only hooks: 5 handlers, all type command, all timeout 30, on 3 events (2 PostToolUse, 2 SubagentStop, 1 SessionStart)", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/settings.json"},
+        {"claim": "PostToolUse code block, trimmed", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/settings.json:3-13"},
+        {"claim": "check-house-rules.mjs reads tool_input.file_path; block -> decision block, warning -> additionalContext; code block", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/check-house-rules.mjs:288, 295-298, verbatim"},
+        {"claim": "\"This lesson was checked by it as it was written.\"", "kind": "repo", "verdict": "UNCHECKED", "evidence": "No file records the hook firing on this lesson. Plausible: CONTENT regex at scripts/check-house-rules.mjs:44 covers src/content/lessons/, and the hook runs on every Write|Edit.", "fix": "Cut, or name a record (e.g. the drafting transcript) if one is kept"},
+        {"claim": "The other 4 hooks: check-methodology --hook same matcher; log-models --hook on every SubagentStop reading transcript_path and agent_id, appending to model-log.jsonl; archive-drafts --hook matcher exhibit-drafter; audit-due on SessionStart", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/settings.json; scripts/log-models.mjs:121-123, 27"},
+        {"claim": "audit-due counts when source is startup or clear, keeps count in .claude/audit-state.json, at 4 with commits since last audit tells the session to launch the auditor; header quote", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/audit-due.mjs:4, 20, 24, 69, 73; .claude/audit-state.json gitignored (.gitignore:38)"},
+        {"claim": "methodology.mjs era \"Rules the harness enforces\": \"Rules written as requests kept getting broken.\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:250-252"},
+        {"claim": "Both limits written into check-house-rules.mjs in the commit that added it (d0602ca), quotes on block not undoing write and Windows process.exit()", "kind": "repo", "verdict": "SUPPORTED", "evidence": "git show d0602ca:scripts/check-house-rules.mjs:139-148; d0602ca is the earliest commit touching the file; both comments still at :285-294"},
+        {"claim": "prebuild runs the same check over every file and fails the build (CLAUDE.md Build conventions)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "package.json:7 prebuild --all; check-house-rules.mjs:266-267 --all covers exhibits, notes, lessons. Note CLAUDE.md Build conventions still says prebuild runs \"over every exhibit and note\", not lessons."},
+        {"claim": "\"The documentation's own example blocks `rm` commands\"", "kind": "claude-code", "verdict": "NOT SUPPORTED", "evidence": "hooks.md:73-112: the matcher/if fire on `rm *`, but the script denies only commands containing `rm -rf`, and does it by printing permissionDecision \"deny\" JSON and exiting 0, not by exit 2", "fix": "\"The documentation's own example blocks `rm -rf` commands\""},
+        {"claim": "Example code block (PreToolUse, matcher Bash, if Bash(rm *), command block-rm.sh)", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:76-92, trimmed (\"args\": [] dropped)"},
+        {"claim": "\"It gets the call as JSON on stdin, and to stop the call it exits 2.\" plus quote \"If your hook is meant to enforce a policy, use `exit 2`.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "hooks.md:803, 896 verbatim. Caveat: the doc's own block-rm.sh stops the call with permissionDecision deny JSON and exit 0; a reader copying that script will not see exit 2. Consider saying either works."},
+        {"claim": "Changelog 2.1.311 SubagentStop twice a minute; 2.1.295 onFailure block for command and HTTP hooks; 2.1.319 PostToolUse up to 10 seconds", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG under 2.1.311, 2.1.295, 2.1.319, texts match (2.1.295 truncated)"}
+      ]
+    },
+    {
+      "lesson": "004",
+      "claims": [
+        {"claim": "Quote \"Custom commands have been merged into skills. A file at ... keep working.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "skills.md:17 (page bolds the first sentence; text verbatim)"},
+        {"claim": "Project skills .claude/skills/<skill-name>/SKILL.md, personal ~/.claude/skills/<skill-name>/SKILL.md", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "skills.md:160-161"},
+        {"claim": "Fields include name, description, argument-hint, disable-model-invocation, allowed-tools, model, effort, context", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "skills.md:400-411"},
+        {"claim": "Quotes: $ARGUMENTS \"All arguments passed when invoking the skill.\"; \"Claude uses skills when relevant...\"; \"helps Claude decide when to load the skill automatically.\"; \"full skill content only loads when invoked.\"; \"Claude can't invoke the skill on its own.\"; \"run in a forked subagent context.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "skills.md, all verbatim"},
+        {"claim": "1 command, no skills, no .claude/skills/ folder", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/commands/benchmark.md only; .claude/skills does not exist"},
+        {"claim": "Code block: frontmatter and steps 2, 3, 8 of benchmark.md, trimmed", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/commands/benchmark.md:1-4, steps 2, 3 (verbatim), 8 (first sentence)"},
+        {"claim": "8 numbered steps; steps 1, 4, 5, 6, 7 run compare-drafts.mjs with history, setup, run, collect, history", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/commands/benchmark.md steps 1-8"},
+        {"claim": "With no arguments step 2 falls back to newest comparison's cells", "kind": "repo", "verdict": "SUPPORTED", "evidence": "benchmark.md step 2 \"Otherwise repeat the newest comparison's cells\""},
+        {"claim": "methodology.mjs era \"The agent kit\": /new-exhibit dropped quote; \"the work split into 5 agents...\" quote", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:221-222 (lesson lowercases \"The work\" to \"the work\" mid-quote)"},
+        {"claim": "A 6th agent, the auditor, came in commit 6246d93", "kind": "repo", "verdict": "SUPPORTED", "evidence": "git show --stat 6246d93 adds .claude/agents/auditor.md"},
+        {"claim": "Changelog 2.1.325: scheduled tasks and /loop ask before running a skill that declares allowed-tools or hooks", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG 2.1.325, verbatim"}
+      ]
+    },
+    {
+      "lesson": "005",
+      "claims": [
+        {"claim": "4 settings files: user, shared project (\"commit it so teammates get it\"), local project, managed", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "settings.md:23 \"Claude Code reads settings from four files\"; quote verbatim"},
+        {"claim": "Precedence quote \"highest first: managed settings, command line, project local, shared project, user.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "settings.md:212"},
+        {"claim": "Lists combine quote", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "settings.md:228 (sentence continues \", so each file can add entries...\")"},
+        {"claim": "Rule examples Bash(npm run build), Read(./.env), WebFetch(domain:example.com); ls spacing quote; deny/ask/allow order quote", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "permissions.md, all verbatim"},
+        {"claim": "Modes default (labeled Manual), acceptEdits, plan, auto, dontAsk, bypassPermissions; dontAsk \"Auto-denies every call that would otherwise prompt\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "permissions.md:74-81"},
+        {"claim": ".claude/settings.json in git, holds only hooks: 5 handlers, type command, on PostToolUse, SubagentStop, SessionStart", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/settings.json; git ls-files"},
+        {"claim": ".claude/settings.local.json not in git, holds only permissions.allow: Bash(npm run *), Bash(git add *), WebFetch(domain:nij.ojp.gov), many one-off curl lines", "kind": "repo", "verdict": "SUPPORTED", "evidence": "keys: permissions.allow only, 44 rules, 22 curl; nij at line 30. Ignored through the user's global git ignore (~/.config/git/ignore:1), not the repo's .gitignore."},
+        {"claim": "Rules were saved from \"always allow\" answers to permission prompts", "kind": "claude-code", "verdict": "NOT SUPPORTED", "evidence": "permissions.md:29: the option is \"Yes, and don't ask again\", which saves to .claude/settings.local.json. No \"always allow\" wording on the page.", "fix": "Replace \"always allow\" with \"Yes, and don't ask again\""},
+        {"claim": "methodology.mjs offRepo: \"Per-machine permission settings. Never committed, so never read for this page.\"", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:192"},
+        {"claim": "~/.claude/settings.json sets default model and effort and allows WebFetch and WebSearch", "kind": "repo", "verdict": "SUPPORTED", "evidence": "~/.claude/settings.json: model claude-fable-5-2, effortLevel xhigh, allow [WebFetch, WebSearch] (outside repo)"},
+        {"claim": "Try it block is this repo's file cut to 1 rule", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/settings.local.json contains \"Bash(npm run *)\""},
+        {"claim": "Since 2.1.323 a don't-ask-again answer that would be saved to a tracked settings.local.json lasts for the session only", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG 2.1.323 \"...lasts for the session only and isn't saved\""},
+        {"claim": "Changelog 2.1.319 denyInsteadOfPrompting; 2.1.314 blockWritesOutsideWorkingDirectories", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG under 2.1.319 and 2.1.314"}
+      ]
+    },
+    {
+      "lesson": "006",
+      "claims": [
+        {"claim": "--output-format takes text, json, stream-json", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "cli-reference.md:112"},
+        {"claim": "json result includes total_cost_usd and per-model breakdown; both \"client-side estimates\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "headless.md:136 \"Both figures are client-side estimates\"; cost-tracking.md:15"},
+        {"claim": "--effort \"doesn't persist\"; --max-budget-usd stops once estimated spend reaches amount; \"Spend can pass the cap.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "cli-reference.md:88, :105 (\"Spend can pass the cap, so leave headroom\")"},
+        {"claim": "Without --bare, -p \"discovers and loads them as an interactive session would\": hooks, skills, subagents, plugins, MCP servers, auto memory, CLAUDE.md", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "headless.md:37 (page also lists custom commands)"},
+        {"claim": "--strict-mcp-config skips MCP servers in .mcp.json; --restricted loads only managed settings and --settings", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "cli-reference.md:131, :125"},
+        {"claim": "Since v2.1.302 a -p run starts in Manual mode when nothing sets a permission mode", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "headless.md:324"},
+        {"claim": "--agents takes a JSON file with --print; --agent makes the drafter the session's agent", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "cli-reference.md:64-65"},
+        {"claim": "1 script uses headless mode", "kind": "repo", "verdict": "SUPPORTED", "evidence": "only scripts/compare-drafts.mjs:200 spawns claude"},
+        {"claim": "compare-drafts.mjs \"redrafts exhibit 017 from its archived brief\"", "kind": "repo", "verdict": "NOT SUPPORTED", "evidence": "The script takes --exhibit; reports/comparisons/2026-11-05-016-generations and 2026-11-05-016-corrected-brief redrafted 016 (plan.json base df00590)", "fix": "\"redrafts an exhibit (017, and since 5 November also 016) from its archived brief\""},
+        {"claim": "args code block", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/compare-drafts.mjs:194-200, verbatim"},
+        {"claim": "--session-id fresh UUID saved in plan.json; prompt on stdin", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/compare-drafts.mjs:236-237 randomUUID + save(); :213 child.stdin.end(prompt)"},
+        {"claim": "cwd is a plain copy of the repo at commit 642dcbe, no .git, in the system temp folder", "kind": "repo", "verdict": "NOT SUPPORTED", "evidence": "No .git and temp folder are right (compare-drafts.mjs:12, 63, 152). The base is per comparison: 642dcbe for the 017 plans, df00590 for both 016 plans (plan.json:4).", "fix": "\"a plain copy of the repo at the comparison's base commit (642dcbe for 017)\""},
+        {"claim": "29 Oct agents handed CLAUDE.md and memory index (README)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:50"},
+        {"claim": "4 sessions at a time, $20 cap each, results saved in runs/", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/compare-drafts.mjs:222-223, 241 (defaults)"},
+        {"claim": "README: headless writes 1-hour cache billed at 2 times input, agents wrote 5-minute cache", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:42"},
+        {"claim": "4 Nov, 14 runs hit usage limit, left transcript and no draft (comment in run)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/compare-drafts.mjs:226"},
+        {"claim": "r02.json code block, trimmed", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/2026-11-04-017-generations/runs/r02.json:87-94 (lines 90-92 omitted)"},
+        {"claim": "Script checks is_error before subtype and counts a cell done only when its draft exists; second run picks up cells with no draft", "kind": "repo", "verdict": "SUPPORTED", "evidence": "scripts/compare-drafts.mjs:225-230, 244"},
+        {"claim": "5 Nov, Sonnet 5 at max passed the 64,000-token output limit after 41 minutes, same shape (r27.json)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "runs/r27.json:87-94 is_error true, subtype success, duration_ms 2489570 (41.5 min); plan.json r27 model claude-sonnet-5 effort max; date from README:44"},
+        {"claim": "Changelog 2.1.323: claude -p silently using another model; progress heartbeat every 30 seconds", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG 2.1.323, both lines"}
+      ]
+    },
+    {
+      "lesson": "007",
+      "claims": [
+        {"claim": "Effort has 5 levels low, medium, high, xhigh, max", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "model-config.md:638-639"},
+        {"claim": "Aliases on Anthropic API: opus Opus 5.5, sonnet Sonnet 5.5, haiku Haiku 5.5; fable is Fable 5.2 except Claude apps gateway sessions (Fable 5)", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "model-config.md:46 table and :52 (unless ANTHROPIC_DEFAULT_FABLE_MODEL is set)"},
+        {"claim": "Quote \"Aliases point to the recommended version for your provider and update over time. To pin to a specific version, use the full model name.\"", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "model-config.md:59; the page sentence continues \", for example `claude-opus-5-5`, or set ...\""},
+        {"claim": "Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5 default to medium", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "model-config.md:650"},
+        {"claim": "/model saves your choice as the default; /effort saves a level per model under modelSettings, except max, session only", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "model-config.md:129, 661, 663 (max persists only through CLAUDE_CODE_EFFORT_LEVEL)"},
+        {"claim": "Prices per MTok in/out: Fable 5.2 $8/$40, Opus 5.5 $4/$20, Sonnet 5.5 $2/$10", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "pricing.md:17, 23, 31"},
+        {"claim": "Haiku 5.5 $0.10/$0.50 for prompts up to 100,000 tokens (qualifier Haiku-only?)", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "pricing.md:36 \"Claude Haiku 5.5 (for prompts up to 100,000 tokens) | $0.10 / MTok ... $0.50 / MTok\"; :37 over 100,000 is $0.50/$2.50. The qualifier is Haiku-only: :251 \"Claude 4.6 and later models (except Claude Haiku 5.5) ... include the full 1M token context window at standard pricing\". The lesson's placement attaches it to Haiku only, which is correct."},
+        {"claim": "(Requested ruling, not a lesson claim) Sonnet 5.5 cache-read price", "kind": "claude-code", "verdict": "NOT SUPPORTED", "evidence": "pricing.md:31 Sonnet 5.5 cache hits \"$0.10 / MTok<sup>2</sup>\"; footnote 2 (:42): \"Cache hits and refreshes on Claude Opus 5.5 and Claude Sonnet 5.5 are priced at 0.05x the base input price.\" (0.05 x $2 = $0.10); cache table :167 Sonnet 5.5 0.05x $0.10. scripts/compare-drafts.mjs:79 PRICES has cacheRead 0.2 for claude-sonnet-5-5, double the page. Opus 5.5 0.2 (:78) and Fable 5.2 0.2 (:76) match the page; Haiku 5.5 0.01 matches the up-to-100k row.", "fix": "Set claude-sonnet-5-5 cacheRead to 0.1 in scripts/compare-drafts.mjs PRICES and re-collect any Sonnet 5.5 cost figures (no lesson text changes)"},
+        {"claim": "6 agents name aliases: auditor, drafter, fact-checker opus; researcher, site-builder sonnet; committer haiku; none sets effort", "kind": "repo", "verdict": "SUPPORTED", "evidence": ".claude/agents/*.md"},
+        {"claim": "Aliases on purpose so upgrades arrive without a commit (CLAUDE.md)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "CLAUDE.md, Methodology page: \"Agent files name models by alias ... on purpose, so upgrades arrive without a commit\""},
+        {"claim": "Committer Haiku 4.5 to 5.5 between 5 and 10 Oct, git recorded nothing (methodology.mjs)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:264"},
+        {"claim": "Committer log line, 29 Oct", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/model-log.jsonl:59, verbatim"},
+        {"claim": "Switched from medium to max when the next message arrived (methodology.mjs)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/data/methodology.mjs:80"},
+        {"claim": "Note 002: Opus high 34,543 output tokens, Opus max 151,687; cost changed 172 times over, wording far less (methodology.mjs)", "kind": "repo", "verdict": "SUPPORTED", "evidence": "Token figures: src/content/notes/002-model-and-effort.md:25, 27 (and results.json :272, :1556). \"172 times over ... wording far less\": src/data/methodology.mjs:270. The parenthetical names only methodology.mjs, which has the 172 but not the token counts; the sentence opens with Note 002, so attribution holds."},
+        {"claim": "Note 004 includes the Fable 5.2 run of 14 November", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/content/notes/004-model-generations.md:178 \"## Fable 5.2, 14 November\". That section is an uncommitted working-copy change (git status M); it must ship with the lessons."},
+        {"claim": "Fable r01 log line; requested fable, models Opus 5.5", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/model-log.jsonl:64, verbatim"},
+        {"claim": "Note 002: both runs told in system prompt they were Fable 5.1, every request named claude-opus-5-5, \"The transcripts do not say why.\"; credited-Fable sentence; placed by the model that answered", "kind": "repo", "verdict": "SUPPORTED", "evidence": "src/content/notes/002-model-and-effort.md:32, 91"},
+        {"claim": "README: a full id still reaches the old model after its alias moved on, until Anthropic retires it", "kind": "repo", "verdict": "SUPPORTED", "evidence": "reports/comparisons/README.md:22"},
+        {"claim": "Changelog 2.1.321 Fable 5.2 added at $8/$40 (dash vs colon note); saved Fable 5.1 picks move to fable; 2.1.316 CLAUDE_CODE_SUBAGENT_EFFORT", "kind": "claude-code", "verdict": "SUPPORTED", "evidence": "CHANGELOG 2.1.321: \"Added Claude Fable 5.2 (`claude-fable-5-2`), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads\" (lesson drops the cache-read clause); 2.1.316 line verbatim"},
+        {"claim": "~/.claude/settings.json sets default model and effort", "kind": "repo", "verdict": "SUPPORTED", "evidence": "model claude-fable-5-2, effortLevel xhigh"}
+      ]
+    }
+  ],
+  "crossChecks": {
+    "featureStrings": "All 7 are in the allowed list.",
+    "crossReferences": "Lesson 002, 003; note 002, 003, 004 references all exist.",
+    "currentlyLatest": "No \"currently\" or \"latest\" in any lesson. \"now\" appears only in quoted changelog lines and in 001:63 and 002:80, both describing this repo after a dated fix.",
+    "unsourced": "003 \"This lesson was checked by it as it was written\" has no record (UNCHECKED above)."
+  }
+}

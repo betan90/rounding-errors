@@ -1,0 +1,90 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import BaseLayout from './BaseLayout.astro';
+import { REPO } from '../data/methodology.mjs';
+import { withBase } from '../lib/paths';
+
+interface Props {
+  entry: CollectionEntry<'lessons'>;
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await entry.render();
+
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+const fileUrl = (f: string) => `${REPO}/tree/main/${f}`;
+---
+
+<BaseLayout title={`Lesson ${data.lesson}: ${data.feature} · Rounding Errors`} description={data.teaser}>
+  <div class="filing">
+    <span>Lesson <b>{data.lesson}</b></span>
+    <span>Feature <b>{data.feature}</b></span>
+    <span class="cat">Status <b>{data.status}</b></span>
+    <span>Checked on Claude Code <b>{data.checkedOn.claudeCode}</b>, {fmt(data.checkedOn.date)}</span>
+  </div>
+
+  <h1>{data.title}</h1>
+  <div class="dek">{data.teaser}</div>
+
+  <div class="ledger">
+    <div class="ledger-title">Where it lives here</div>
+    <dl class="correction-body method-list">
+      {
+        data.livesIn.map((l) => (
+          <div class="correction-row">
+            <dt>
+              {l.path.startsWith('~') || l.tracked === false ? l.path : <a class="inline" href={fileUrl(l.path)}>{l.path}</a>}
+              {(l.path.startsWith('~') || l.tracked === false) && <span class="off"> · not in git</span>}
+            </dt>
+            <dd>{l.what}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <p class="undertable">
+      Every Claude Code file this project uses is on <a class="inline" href={withBase('/stack/')}>the stack page</a>.
+    </p>
+  </div>
+
+  <div class="exhibit-body">
+    <Content />
+  </div>
+
+  {
+    data.changed && data.changed.length > 0 && (
+      <div class="exhibit-body">
+        <h2>What changed lately</h2>
+        <dl class="correction-body method-list">
+          {data.changed.map((c) => (
+            <div class="correction-row">
+              <dt>{c.url ? <a class="inline" href={c.url}>{c.version}</a> : c.version}</dt>
+              <dd>{c.text}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    )
+  }
+
+  <div class="receipts">
+    <h3>Receipts: every claim about Claude Code was checked against one of these</h3>
+    <ol class="src">
+      {
+        data.sources.map((s) => (
+          <li>
+            {s.text} <a href={s.url}>{s.url.replace('https://', '')}</a>
+          </li>
+        ))
+      }
+    </ol>
+    <div class="disclosure">
+      <b>Disclosure.</b> {data.disclosure}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .off { color: var(--red); }
+  dt { overflow-wrap: anywhere; }
+</style>

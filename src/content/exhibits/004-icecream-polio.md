@@ -9,16 +9,16 @@ date: 2026-07-13
 teaser: "Public health · sugar intake vs polio incidence"
 ledgerTitle: "The numbers: 1948-49"
 ledger:
-  - label: "Polio cases, 1948 (NC State Health Department)"
+  - label: "Polio cases, 1948 (as attributed to the NC State Health Department)"
     value: "2,498"
-  - label: "Polio cases, 1949 (NC State Health Department)"
+  - label: "Polio cases, 1949 (as attributed to the NC State Health Department)"
     value: "229"
   - label: "The drop in cases"
     value: "91%"
     gap: true
   - label: "Sugar consumption drop (Sandler's self-report, no independent measurement)"
     value: "~90%"
-ledgerNote: "The case counts are official state health records. The sugar figure has exactly 1 source: Sandler himself. No independent measurement of statewide sugar consumption in 1949 has ever been produced."
+ledgerNote: "The case counts are the pair later accounts attribute to the North Carolina State Health Department. This site has not seen the department's own table, and other counts exist: a state history encyclopedia gives 2,516 for 1948, and Sandler's book gives 214 for 1949, 2,402 fewer than 1948, crediting the National Office of Vital Statistics. Each pair is a drop of 91% to 92%. The sugar figure has exactly 1 source: Sandler himself. No independent measurement of statewide sugar consumption in 1949 has ever been produced."
 verdict:
   - key: "Fraud detected"
     value: "none. A sincere doctor and a genuine correlation."
@@ -38,9 +38,12 @@ sources:
     url: "https://www.news-daily.com/news/vaccinations-and-the-ice-cream-scare---tina-dupuy/article_0d0d1ec1-0246-5a0c-b5df-e39f6c29bad8.html"
     urlLabel: "news-daily.com"
   - name: "Sandler"
-    text: "Diet Prevents Polio (Lee Foundation for Nutritional Research, 1951): the source of the diet campaign and the \"90% reduction\" claim, i.e. Sandler's own account."
-  - text: "North Carolina State Health Department case figures (2,498 in 1948; 229 in 1949), as cited in contemporary and later accounts."
-disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing, with 1 asymmetry worth stating outright rather than burying at the bottom: the 2,498-to-229 case figures are North Carolina State Health Department records, independently documented. The \"90% drop in sugar consumption\" has exactly 1 source, Sandler's own account, repeated since largely by anti-sugar and anti-vaccine advocates, and has never been independently audited. That the central \"proof\" was self-reported, with no control group, is not a footnote to this story. It is the story. Polio was ended by sanitation-era immunity dynamics and, decisively, the 1955 vaccine. It was not ended by dessert."
+    text: "Diet Prevents Polio (Lee Foundation for Nutritional Research, 1951), in the publisher's online transcription: the source of the diet campaign and the \"90% reduction\" claim, i.e. Sandler's own account. Its section on 1949 lists \"North Carolina: 214 (-2,402)\" under figures \"released by the National Office of Vital Statistics of the U. S. Public Health Service\"."
+    url: "https://www.seleneriverpress.com/historical/diet-prevents-polio/"
+    urlLabel: "seleneriverpress.com"
+  - text: "The case figures 2,498 (1948) and 229 (1949), as later accounts attribute them to the North Carolina State Health Department. Not traced to a department document: no link is given because this site has not found one. The fact-check of 2026-08-01 found a different 1948 count, 2,516 cases and 143 deaths, in the encyclopedia at northcarolinahistory.org (reports/004-icecream-polio/fact-check-output.json, claim 1)."
+correctionNote: "This exhibit was corrected on 2026-08-03 and 2026-11-14. Details on the corrections page."
+disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source where one is linked; the check ran on 2026-08-01, after publishing. 2 things are worth stating outright rather than burying at the bottom. The 2,498-to-229 case figures are attributed to the North Carolina State Health Department by later accounts and have not been traced to a department document; other sources give 2,516 for 1948 and 214 for 1949, and the drop is 91% to 92% on any of them. The \"90% drop in sugar consumption\" has exactly 1 source, Sandler's own account, repeated since largely by anti-sugar and anti-vaccine advocates, and has never been independently audited. That the central \"proof\" was self-reported, with no control group, is not a footnote to this story. It is the story. Polio was ended by sanitation-era immunity dynamics and, decisively, the 1955 vaccine. It was not ended by dessert."
 ---
 
 ## The incident

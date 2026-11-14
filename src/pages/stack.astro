@@ -1,0 +1,192 @@
+---
+// Every piece of Claude Code this project uses, and the file it lives in.
+// Tools are discovered by scripts/lib/inventory.mjs; the other places come
+// from src/data/stack.mjs and are checked here against the disk and git.
+import { existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import path from 'node:path';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/paths';
+import { discover } from '../../scripts/lib/inventory.mjs';
+import { REPO } from '../data/methodology.mjs';
+import { places, unused, features } from '../data/stack.mjs';
+
+const root = process.cwd();
+const tools: any[] = discover();
+const lessons = await getCollection('lessons');
+const lessonFor = (feature: string) => lessons.find((l) => l.data.feature === feature);
+const tracked = new Set(
+  execFileSync('git', ['ls-files'], { cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).split(/\r?\n/)
+);
+const isTracked = (p: string) => tracked.has(p) || [...tracked].some((f) => f.startsWith(`${p.replace(/\/$/, '')}/`));
+
+type Row = { path: string; what: string; where: 'repo, in git' | 'repo, not in git' | 'this machine'; href?: string };
+const fileUrl = (f: string) => `${REPO}/blob/main/${f}`;
+
+function placeRow(p: { path: string; what: string }): Row {
+  if (p.path.startsWith('~')) return { path: p.path, what: p.what, where: 'this machine' };
+  // settings.local.json and audit-state.json exist only where the work is
+  // done; a CI build has neither, so absence is allowed for untracked rows.
+  const inGit = isTracked(p.path);
+  if (inGit && !existsSync(path.join(root, p.path))) throw new Error(`/stack: ${p.path} is listed in src/data/stack.mjs but does not exist`);
+  return { path: p.path, what: p.what, where: inGit ? 'repo, in git' : 'repo, not in git', href: inGit ? fileUrl(p.path) : undefined };
+}
+
+for (const u of unused) {
+  if (tools.some((t) => t.kind === u.kind)) throw new Error(`/stack says "${u.feature}" is not used, but the repo now has one: move it out of \`unused\` in src/data/stack.mjs`);
+}
+
+const describe = (t: any): string => {
+  if (t.kind === 'agent') return `Agent. Model line: ${t.model}. Tools: ${t.tools.join(', ')}.`;
+  if (t.kind === 'hook') return `Hook on ${t.event}, matcher ${t.matcher}. Runs: ${t.command}`;
+  if (t.kind === 'command') return `Slash command. ${t.summary}`;
+  return t.summary ?? '';
+};
+
+const featureOf: Record<string, string> = {
+  agent: 'Subagents',
+  hook: 'Hooks',
+  command: 'Slash commands and skills',
+  skill: 'Slash commands and skills',
+  mcp: 'MCP servers',
+  plugin: 'Plugins',
+};
+
+// Feature by feature, in lesson order, then anything without a lesson.
+const groups = new Map<string, Row[]>();
+const add = (feature: string, row: Row) => groups.set(feature, [...(groups.get(feature) ?? []), row]);
+for (const t of tools) {
+  if (!featureOf[t.kind]) continue;
+  add(featureOf[t.kind], { path: t.kind === 'hook' ? `${t.file} → ${t.event}` : t.file, what: describe(t), where: 'repo, in git', href: fileUrl(t.file) });
+}
+for (const p of places) add(p.feature, placeRow(p));
+
+const ordered = [...groups.entries()].sort(([a], [b]) => {
+  const la = lessonFor(a)?.data.lesson ?? '999';
+  const lb = lessonFor(b)?.data.lesson ?? '999';
+  return la.localeCompare(lb) || a.localeCompare(b);
+});
+// The table: 1 row per feature, with live counts filled in.
+const n = (kind: string, one: string, many: string) => {
+  const c = tools.filter((t) => t.kind === kind).length;
+  return `${c} ${c === 1 ? one : many}`;
+};
+const fill = (text: string) =>
+  text.replace('{agents}', n('agent', 'agent', 'agents')).replace('{hooks}', n('hook', 'hook', 'hooks')).replace('{commands}', n('command', 'command', 'commands'));
+for (const f of features) {
+  if (!groups.has(f.feature)) throw new Error(`/stack: the table lists "${f.feature}" but nothing in the repo or src/data/stack.mjs places uses it`);
+}
+const total = [...groups.values()].flat().length;
+const offRepo = [...groups.values()].flat().filter((r) => r.where !== 'repo, in git').length;
+---
+
+<BaseLayout
+  title="The stack · Rounding Errors"
+  description="Every piece of Claude Code this project uses, and the file each one lives in."
+>
+  <div class="listing-head">
+    <div class="kicker">The stack</div>
+    <h1>What is in use, and where it lives</h1>
+  </div>
+  <p class="corrections-framing">
+    Claude Code keeps a project's setup in 3 places: files in the repo that git tracks, files in the repo that git ignores, and files in your home folder that no clone will ever contain. This page lists every piece this project uses, by feature, with its path. The table is the short version; every file follows below it. The agents, hooks and commands are counted and read from the repo when the site builds.
+  </p>
+  <p class="method-counts">{features.length} features in use · {unused.length} not in use · {total} places · {offRepo} not in git</p>
+
+  <div class="exhibit-body stack-table">
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>What it is</th>
+          <th>How it is applied here</th>
+          <th>Where it lives</th>
+          <th>Lesson</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          features.map((f) => {
+            const lesson = lessonFor(f.feature);
+            return (
+              <tr>
+                <td>{f.feature}</td>
+                <td>{f.what}</td>
+                <td>{fill(f.how)}</td>
+                <td class="path">{f.where}</td>
+                <td>{lesson ? <a class="inline" href={withBase(`/lessons/${lesson.slug}/`)}>{lesson.data.lesson}</a> : 'none yet'}</td>
+              </tr>
+            );
+          })
+        }
+        {
+          unused.map((u) => (
+            <tr class="unused">
+              <td>{u.feature}</td>
+              <td colspan="2">Not in use. {u.why}</td>
+              <td class="path">{u.where}</td>
+              <td>none yet</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2 class="method-h">Every file, by feature</h2>
+
+  {
+    ordered.map(([feature, rows]) => {
+      const lesson = lessonFor(feature);
+      return (
+        <section>
+          <h2 class="method-h">{feature}</h2>
+          {lesson && (
+            <p class="method-none">
+              Lesson {lesson.data.lesson}: <a class="inline" href={withBase(`/lessons/${lesson.slug}/`)}>{lesson.data.title}</a>
+            </p>
+          )}
+          <dl class="correction-body method-list">
+            {rows.map((r) => (
+              <div class="correction-row">
+                <dt>
+                  {r.href ? <a class="inline" href={r.href}>{r.path}</a> : r.path} · <span class:list={['where', { off: r.where !== 'repo, in git' }]}>{r.where}</span>
+                </dt>
+                <dd>{r.what}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      );
+    })
+  }
+
+  <h2 class="method-h">Not in use</h2>
+  <p class="method-none">Features Claude Code has and this project does not use. Each names the place it would live.</p>
+  <dl class="correction-body method-list">
+    {
+      unused.map((u) => (
+        <div class="correction-row">
+          <dt>{u.feature} · {u.where}</dt>
+          <dd>{u.why}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <p class="method-none method-foot">
+    The scripts, the deploy workflow, the dependencies, each agent's model history and every tooling commit are on the <a class="inline" href={withBase('/methodology/')}>methodology page</a>.
+  </p>
+</BaseLayout>
+
+<style>
+  .where { color: var(--ink-soft); }
+  .where.off { color: var(--red); }
+  dt { overflow-wrap: anywhere; }
+  .stack-table { overflow-x: auto; margin: 0 0 20px; }
+  .stack-table table { min-width: 720px; }
+  .stack-table td { vertical-align: top; }
+  .stack-table td.path { font-family: var(--mono); font-size: 12px; overflow-wrap: anywhere; }
+  .stack-table tr.unused td { color: var(--ink-soft); }
+</style>

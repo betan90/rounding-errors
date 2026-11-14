@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 168139,
+  "stop_reason": "end_turn",
+  "session_id": "ee48b4fa-2f95-4daf-ba51-eb424d5c90a8",
+  "total_cost_usd": 0.04056384,
+  "usage": {
+    "input_tokens": 16,
+    "cache_creation_input_tokens": 73943,
+    "cache_read_input_tokens": 339564,
+    "output_tokens": 44756,
+    "output_tokens_details": {
+      "thinking_tokens": 33683
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 73943,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 796,
+        "cache_read_input_tokens": 73598,
+        "cache_creation_input_tokens": 345,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 345
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-haiku-5-5": {
+      "inputTokens": 16,
+      "outputTokens": 44756,
+      "cacheReadInputTokens": 339564,
+      "cacheCreationInputTokens": 73943,
+      "webSearchRequests": 0,
+      "costUSD": 0.04056384,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 33683,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 73943,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 21,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote the draft to `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r04\\exhibit-017-illegal-gdp.md`. I could not run `check-house-rules.mjs` because the Bash tool is disabled in this session. The em dash and en dash check came back clean on the final file, but the script has not run.\n\n- **Title:** \"Illegal drugs and prostitution in UK GDP, from an arbitrary assumption\". Body is about 486 words of prose, or about 493 with the three headings. That is under the 500 limit, but with little margin.\n- **Category and tags:** Category is \"the assumptions were the data\", which describes the gap's structure and not a verdict, so I kept it. Tags are gdp, national-accounts, measurement-definitions, europe, all in the live vocabulary. Date is 2026-10-23, and there is no chartNote.\n- **Chart and ledger:** The chart note in the body says the series is modelled, not observed. The ledger has one gap row, the MNC8 2010 value of £4,370m. The ledger note and the body label the 0.78 and 0.77 comparison as this site's arithmetic, not ONS's. The body says ONS does not say the holiday explains the gap.\n- **Excluded:** I dropped the FOI date (6 Nov 2015) because the brief says to confirm it on the page, so the source entry is undated. I also left out the Ig Nobel and Italy figures, the 2009 split, the 2020 cause, and the Eurostat claims, all of which the brief marks as unverified. The Netherlands holiday figure is attributed to Statistics Netherlands through the ONS Blue Book text. Patterson is reported from his blog. Abramsky and Drew appear only as the article's authors. Wikipedia appears only as the footnote target that ONS links to. It is not cited as a source.\n- **Verdicts and sources:** Fraud detected and Rules broken both read \"none documented\", and the headline-usefulness row is \"low as a measure of activity\". The five sources are the UN SIAP mirror (labelled as a mirror), Patterson's blog, the ONS FOI page, the Blue Book 2016 revisions article, and the MNC8 series page. Disclosure includes the three required statements and the mirror note. I did not touch `src/content/`, build, or commit.",
+  "ttft_ms": 946,
+  "type": "result",
+  "duration_ms": 168435,
+  "uuid": "21876022-626f-4173-862a-95a097e65f43",
+  "ttft_stream_ms": 701,
+  "time_to_request_ms": 91,
+  "first_content_frame_ms": 701,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}

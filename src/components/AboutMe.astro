@@ -3,8 +3,8 @@ import { withBase } from '../lib/paths';
 ---
 
 <p>I work in commercial analytics for the pharmaceutical industry in Singapore, which mostly means reconciling data sources that describe the same reality and disagreeing about it. Deciding which number to trust, and being able to defend that decision in a room, is the actual job.</p>
-<p>Rounding Errors is that job as a hobby. Countries publish numbers about themselves, other institutions publish different numbers about the same countries, and the gaps run to billions, occasionally an entire Greece. I collect the good ones.</p>
-<p>Half the fun is the exhibits. The other half is seeing how far Claude and Claude Code can carry a one-person museum, currently: research, drafting, charts, and the entire deployment. Views here are mine and not my employer's.</p>
+<p>Rounding Errors began as that job as a hobby: a museum of numbers that institutions published about the same thing and could not agree on. The gaps run to billions, occasionally an entire Greece.</p>
+<p>I built it to learn Claude Code, and the tooling became the more interesting half: 6 agents, 5 hooks, a benchmark, an audit that schedules itself. So the site now teaches that, with the museum as the worked example. Views here are mine and not my employer's.</p>
 
 <p><b>How I run this</b></p>
 <p>Exhibits get made in Claude Code, by a small set of agents with 1 job each. A researcher gathers the sources. The primary sources get checked again before anything is written, and the facts the exhibit stands on go into a brief. A drafter turns the brief into an exhibit, and a site-builder builds it into the site: a content entry, a chart component, the wiring. The arguing about tone happens between those steps. Every drafter run's prompt, brief and drafts are kept in the repository. The full setup is on the <a class="inline" href={withBase('/methodology/')}>methodology page</a>.</p>

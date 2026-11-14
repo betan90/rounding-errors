@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 132835,
+  "stop_reason": "end_turn",
+  "session_id": "97a444b2-d16e-4704-ad38-09d5e1156a4c",
+  "total_cost_usd": 1.2481784,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 38870,
+    "cache_read_input_tokens": 31052,
+    "output_tokens": 15500,
+    "output_tokens_details": {
+      "thinking_tokens": 9537
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 38870,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1619,
+        "cache_read_input_tokens": 25250,
+        "cache_creation_input_tokens": 13620,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 13620
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-2": {
+      "inputTokens": 6,
+      "outputTokens": 15500,
+      "cacheReadInputTokens": 31052,
+      "cacheCreationInputTokens": 38870,
+      "webSearchRequests": 0,
+      "costUSD": 1.2481784,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 9537,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 38870,
+      "canonicalModel": "claude-fable-5-2",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The draft is written, but I could not run `check-house-rules.mjs`: this session has no shell tool, so the checker has not seen the file. Run it before the site-builder picks the draft up:\n\n`node C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\scripts\\check-house-rules.mjs C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r03\\exhibit-017-illegal-gdp.md`\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r03\\exhibit-017-illegal-gdp.md`\n- **Word count:** about 474 body words by my hand count, 481 with the 3 headings. The checker's count may differ slightly.\n- **Title:** \"58,000 prostitutes, 12 weeks' holiday, 1 Wikipedia footnote\"\n\nJudgment calls:\n\n1. **Category:** I used \"the assumptions were the data\". It describes the gap's structure and carries no verdict. It still has to be added to the category list in CLAUDE.md at build time.\n2. **Tags and chart:** gdp, national-accounts, measurement-definitions, europe. There is no `chartNote`, so the chart rule will warn until MNC8 is wired. The `ledgerNote` says the series is modelled, not observed.\n3. **Gap row:** the single `gap: true` row is the 2010 pair, £5.6bn (FOI reply) against £4,370m (MNC8 today). The body labels the 0.78 and 0.77 as this site's arithmetic and says ONS does not attribute the difference to the holiday. The 2020 figure is stated with no cause.\n4. **Excluded:**\n   - **Clothes and condoms figures:** cut because the currency symbol was lost in extraction and the euro basis is unconfirmed.\n   - **Patterson's £18bn and £50bn:** cut as off-shape, and the £50bn quote contains an en dash.\n   - **Patterson's \"legally mandated through the European System of Accounts 2010\":** cut because it sits awkwardly against ONS's own footnote. The `verdictNote` quotes \"There are no changes in this area between ESA95 and ESA10\" instead.\n   - **Chosen clients-per-week value:** not stated; only \"20, 25 and 30\" appears.\n   - **FOI reply date:** the brief marks 6 Nov 2015 as unconfirmed, so the source entry carries no date. Add it once checked on the page.\n   - **\"Weak\" and \"controversial\" assumptions:** moved from the body to ledger rows to stay under 500 words.\n5. **Flags for review:**\n   - **Patterson's italics:** his quote says \"please note the italics\", but the brief does not record which word is italicised, so it runs in plain text.\n   - **Ledger thousands separator:** the N2 row shows \"£9,097m\" where the FOI text reads \"£9097 (million)\"; the verbatim form is in the Sources entry.\n   - **Publish date:** `date: 2026-10-23` is as instructed and ties with exhibit 016. CLAUDE.md wants the actual build day, so confirm it at publish.",
+  "ttft_ms": 1685,
+  "type": "result",
+  "duration_ms": 132957,
+  "uuid": "b3a7a93e-90c2-4e4b-b47f-2e33ef998429",
+  "ttft_stream_ms": 1004,
+  "time_to_request_ms": 79,
+  "first_content_frame_ms": 1004,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}

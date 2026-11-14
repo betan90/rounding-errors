@@ -1,0 +1,24 @@
+---
+interface Props {
+  lesson: string;
+  feature: string;
+  status: string;
+  title: string;
+  teaser: string;
+  claudeCode: string;
+  href: string;
+}
+
+const { lesson, feature, status, title, teaser, claudeCode, href } = Astro.props;
+---
+
+<a class="card" href={href}>
+  <div class="card-filing">
+    <span>Lesson <b>{lesson}</b></span>
+    <span>Feature <b>{feature}</b></span>
+    <span class="cat">Status <b>{status}</b></span>
+  </div>
+  <h2 class="card-title">{title}</h2>
+  <p class="card-teaser">{teaser}</p>
+  <div class="card-date">Checked on Claude Code {claudeCode}</div>
+</a>

@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LessonCard from '../../components/LessonCard.astro';
+import { withBase } from '../../lib/paths';
+
+// Lessons read in order, 001 first. They are a course, not a feed.
+const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
+---
+
+<BaseLayout
+  title="Lessons · Rounding Errors"
+  description="Claude Code, 1 feature per lesson, each taught through the files in this repo that use it."
+>
+  <div class="listing-head">
+    <div class="kicker">Lessons</div>
+    <h1>Claude Code, 1 feature at a time</h1>
+  </div>
+  <p class="corrections-framing">
+    Each lesson takes 1 Claude Code feature, says what the documentation says it does, names the files in this repo that use it, and reports what happened when they ran. Each is checked against a stated Claude Code version, because the tool changes weekly.
+  </p>
+
+  <div class="feed">
+    {
+      lessons.map((entry) => (
+        <LessonCard
+          lesson={entry.data.lesson}
+          feature={entry.data.feature}
+          status={entry.data.status}
+          title={entry.data.title}
+          teaser={entry.data.teaser}
+          claudeCode={entry.data.checkedOn.claudeCode}
+          href={withBase(`/lessons/${entry.slug}/`)}
+        />
+      ))
+    }
+  </div>
+</BaseLayout>

@@ -6,9 +6,10 @@ import { withBase, slugify } from '../lib/paths';
 interface Props {
   countries: string[];
   tags: string[];
+  exhibitCount: number;
 }
 
-const { countries, tags } = Astro.props;
+const { countries, tags, exhibitCount } = Astro.props;
 ---
 
 <div class="sidebar-section">
@@ -24,7 +25,37 @@ const { countries, tags } = Astro.props;
 </div>
 
 <div class="sidebar-section">
-  <h3>Filter by country</h3>
+  <h3>Learn</h3>
+  <ul class="filter-list">
+    <li>
+      <a href={withBase('/lessons/')}>Lessons</a>
+    </li>
+    <li>
+      <a href={withBase('/stack/')}>The stack: what lives where</a>
+    </li>
+    <li>
+      <a href={withBase('/methodology/')}>How this is made</a>
+    </li>
+    <li>
+      <a href={withBase('/notes/')}>Notes: experiments and results</a>
+    </li>
+    <li>
+      <a href={withBase('/corrections/')}>Corrections</a>
+    </li>
+  </ul>
+</div>
+
+<div class="sidebar-section">
+  <h3>The museum</h3>
+  <ul class="filter-list">
+    <li>
+      <a href={withBase('/exhibits/')}>All {exhibitCount} exhibits</a>
+    </li>
+  </ul>
+</div>
+
+<div class="sidebar-section">
+  <h3>Exhibits by country</h3>
   <ul class="filter-list">
     {
       countries.map((country) => (
@@ -37,7 +68,7 @@ const { countries, tags } = Astro.props;
 </div>
 
 <div class="sidebar-section">
-  <h3>Filter by tag</h3>
+  <h3>Exhibits by tag</h3>
   <ul class="filter-list">
     {
       tags.map((tag) => (
@@ -46,32 +77,5 @@ const { countries, tags } = Astro.props;
         </li>
       ))
     }
-  </ul>
-</div>
-
-<div class="sidebar-section">
-  <h3>Corrections</h3>
-  <ul class="filter-list">
-    <li>
-      <a href={withBase('/corrections/')}>The record</a>
-    </li>
-  </ul>
-</div>
-
-<div class="sidebar-section">
-  <h3>Notes</h3>
-  <ul class="filter-list">
-    <li>
-      <a href={withBase('/notes/')}>Behind the scenes</a>
-    </li>
-  </ul>
-</div>
-
-<div class="sidebar-section">
-  <h3>Methodology</h3>
-  <ul class="filter-list">
-    <li>
-      <a href={withBase('/methodology/')}>How this is made</a>
-    </li>
   </ul>
 </div>

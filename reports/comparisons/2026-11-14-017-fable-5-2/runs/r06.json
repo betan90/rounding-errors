@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 173166,
+  "stop_reason": "end_turn",
+  "session_id": "a7c5bb5e-f58c-4c5f-a521-51bf96c2bf34",
+  "total_cost_usd": 1.5101106000000002,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 44942,
+    "cache_read_input_tokens": 72073,
+    "output_tokens": 19414,
+    "output_tokens_details": {
+      "thinking_tokens": 12902
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 44942,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1407,
+        "cache_read_input_tokens": 37507,
+        "cache_creation_input_tokens": 10944,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10944
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-2": {
+      "inputTokens": 8,
+      "outputTokens": 19414,
+      "cacheReadInputTokens": 72073,
+      "cacheCreationInputTokens": 44942,
+      "webSearchRequests": 0,
+      "costUSD": 1.5101106000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 12902,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 44942,
+      "canonicalModel": "claude-fable-5-2",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The draft is written, but I could not run `check-house-rules.mjs`: this session has no shell tool, so the check is still outstanding. I read the script and checked the draft against its rules by hand instead.\n\n**Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r06\\exhibit-017-illegal-gdp.md`\n\n**Title:** \"About 58,000 prostitutes, 12 weeks' holiday, 0 time series\"\n\n**Word count:** about 482 by hand, using the script's method (headings excluded). That leaves roughly 18 words of margin, so treat it as unconfirmed until the script runs.\n\n**One thing about the check itself:** the script only applies the exhibit rules (500 words, verdict keys, single gap row, disclosure) to files in `src/content/exhibits/` or at the repo root. Run against `drafts/r06/`, it will only test em dashes and spelled-out numbers. By my reading the draft passes all of them (no em or en dashes, 3 verdict rows, 1 gap row, exhibit \"017\", no number words outside quotes), but a real run needs a copy at the repo root.\n\n**Five-line summary**\n1. **Category:** \"the assumptions were the data\", as the brief recommends. It describes structure, not a verdict, but it is new and must be added to the CLAUDE.md category list at build time.\n2. **Tags:** gdp, national-accounts, measurement-definitions, europe; country \"United Kingdom\". All four are in the live vocabulary.\n3. **Chart:** no `chartNote`, since MNC8 1985 to 2024 is built separately. The MNC8 source entry says the series is modelled, not observed, so the caption can lift that wording.\n4. **Excluded:** everything in the brief's CUT section, the cause of the 2020 fall, the 31% figure, which clients-per-week value was used, and the clothes and condoms costs (currency basis unconfirmed).\n5. **Schema:** frontmatter keys, order and nesting are copied from 015. The CLAUDE.md template and the live files do not disagree.\n\n**Judgment calls**\n- **Gap row:** I put `gap: true` on the 2010 pair (£5.6bn in the FOI reply, £4,370m in today's MNC8), because it is the only place two published ONS figures disagree. The alternative was the \"time series data: none\" row.\n- **Holiday arithmetic:** it appears only in `ledgerNote`, labelled as this site's arithmetic, with the statement that ONS does not attribute the difference to the holiday. The body gives the two figures and nothing else.\n- **FOI date:** the brief marks 6 Nov 2015 as \"confirm on page\", so no date appears in the body, source text or `urlLabel`. Add it once confirmed.\n- **Title wording:** \"0 time series\" compresses ONS's \"there is no time series\" and \"no time series data for the number of prostitutes\"; \"About\" stands for ONS's \"c.\". Tighten it if the fact-checker objects.\n- **Patterson:** only the £10 billion quote is used. I left out the R&D and £50 billion lines for length and the en dash. I also left out \"legally mandated through the European System of Accounts 2010\", because next to ESA95 section 1.13 it could read as ESA 2010 introducing the rule.\n- **Beats cut to fit:** the clients-per-week sentence (still in the ledger and sources), the diluted-alcohol analogy, the \"no drugs other than cannabis\" assumption, and the \"no employment\" assumption.\n- **Wikipedia address in the body:** it is quoted as the literal text of ONS footnote 12 and is not in `sources`; the disclosure says so. A link-checker or auditor grepping for \"wikipedia\" will hit it.\n- **\"ONS published every assumption\":** this is your framing, carried into the body. The brief supports \"published and flagged\", not literally \"every\".",
+  "ttft_ms": 2208,
+  "type": "result",
+  "duration_ms": 173493,
+  "uuid": "3dbcd452-1676-452f-8439-9a2e000ce6da",
+  "ttft_stream_ms": 1452,
+  "time_to_request_ms": 270,
+  "first_content_frame_ms": 1452,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}

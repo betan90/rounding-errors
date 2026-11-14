@@ -68,7 +68,7 @@ export const entries = {
   },
 
   'script:check-house-rules.mjs': {
-    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none.',
+    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
     why: 'Runs twice: in the hook at write time, and before every build, which catches files that arrived some other way.',
   },
   'script:audit-due.mjs': {
@@ -242,7 +242,7 @@ export const eras = [
   },
   {
     name: 'The museum audits itself',
-    changed: 'Exhibit 010 turned the fact-check record on this site: 127 claims, 84 supported, 3 wrong on the facts. Exhibit 011 shipped without its fact-check pass, which then found 3 problems.',
+    changed: 'Exhibit 010 turned the fact-check record on this site: 127 claims, 84 supported, 2 wrong on the facts. Exhibit 011 shipped without its fact-check pass, which then found 3 problems.',
     why: 'The corrections log was missing the 003 fix, so 010\'s own count was wrong. A self-audit that trusts its own log inherits the log\'s omissions.',
     commits: ['a998be4', '59a0e0a', 'bf727f6'],
   },

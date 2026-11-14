@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 182735,
+  "stop_reason": "end_turn",
+  "session_id": "17fadf4d-cc7e-46d0-b06e-da10d78d3b18",
+  "total_cost_usd": 0.852684,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 50727,
+    "cache_read_input_tokens": 62080,
+    "output_tokens": 21721,
+    "output_tokens_details": {
+      "thinking_tokens": 15666
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 50727,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1404,
+        "cache_read_input_tokens": 30941,
+        "cache_creation_input_tokens": 19786,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 19786
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 8,
+      "outputTokens": 21721,
+      "cacheReadInputTokens": 62080,
+      "cacheCreationInputTokens": 50727,
+      "webSearchRequests": 0,
+      "costUSD": 0.852684,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 15666,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 50727,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I've written exhibit 017, but I couldn't run the house-rules check because I have no shell tool in this session. Also, that check wouldn't have tested much here even if I'd run it. The script only runs the word-count and schema checks on files in the repo root or under `src/content/exhibits/`, so for a file in `drafts/r05/` it only checks em dashes and spelled-out numbers. I checked everything by hand instead: no em dashes, numerals throughout, exactly 3 verdict rows with the right keys, 1 ledger row with `gap: true`, exhibit `\"017\"`, no `chartNote`, and the disclosure includes Claude, errors and \"checked\". The full check should be run once the file is at the root or in `src/content/`.\n\n**Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r05\\exhibit-017-illegal-gdp.md`\n\n**Title:** \"An arbitrary assumption, legally mandated\" (ONS's own grading of its cannabis assumption, next to Patterson's description of the inclusion)\n\n**Word count:** about 477 words of body text by my count, under the 500 limit. Because the script didn't run, that count hasn't been confirmed.\n\n**Judgment calls:**\n1. **Category and tags:** I used \"the assumptions were the data\". It describes how the gap is built, not a moral verdict, so it fits the vocabulary rules. It's a new category, so it needs adding to the CLAUDE.md category list when the site is built. Tags are gdp, national-accounts, measurement-definitions and europe, all already in use.\n2. **Gap row and arithmetic:** The `gap: true` row is the 2010 prostitution figure: £5.6bn in the FOI reply against £4,370m in series MNC8 today. The body gives the 2 numbers separately and doesn't connect them. The arithmetic linking them to the 12-week holiday (78% against 40/52 = 77%) appears only in the ledger note and the disclosure, both times labelled as this site's arithmetic, not ONS's. The 2020 figure (£4,130m) appears with no cause given.\n3. **Chart:** There is no `chartNote`. The verdict note says the line is modelled, not observed, and that the series starts 29 years before the first estimate. The chart caption should say the same when the site-builder wires the chart.\n4. **Left out:**\n   - Everything in the brief's CUT section.\n   - The 125 intermediate-consumption figure, because its currency isn't confirmed.\n   - Which clients-per-week value was used, because the brief doesn't say.\n   - Patterson's \"£50 billion… 4%\" line, because it contains an en dash.\n   - The R&D £18bn figure and the \"illegally diluted\" analogy, to stay under the word limit.\n   - The FOI reply's date, because the brief marks it as unconfirmed. The reply is cited by title only.\n5. **Attribution:**\n   - Nobody is accused. \"Who lied\" answers \"Nobody\" and then quotes ONS grading its own assumptions.\n   - Abramsky and Drew are named only as the article's authors.\n   - Patterson is quoted from his blog post.\n   - I describe the ESA95 rule as old and quote ONS saying nothing changed in ESA 2010.\n   - The Wikipedia link is reported as ONS's own footnote and isn't cited as a source.\n   - The 2014 article is cited through the UN SIAP mirror, and both the source entry and the disclosure say it's a mirror.\n\n**Also:** your system brief says to write to the repo root, but your message gave the `drafts/r05/` path, so I followed the more specific instruction. The root-draft hook therefore won't fire on this file, and the site-builder's root cleanup won't apply to it.",
+  "ttft_ms": 2410,
+  "type": "result",
+  "duration_ms": 183202,
+  "uuid": "cac8e0d9-c0c1-446b-a4bf-d7108d7d0499",
+  "ttft_stream_ms": 1471,
+  "time_to_request_ms": 393,
+  "first_content_frame_ms": 1472,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}

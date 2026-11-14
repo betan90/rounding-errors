@@ -17,6 +17,13 @@
 //      site-builder writes the exhibit before it wires the chart)
 //  10. tags come from the CLAUDE.md vocabulary (WARNING: new tags are allowed,
 //      near-duplicates are not, and only a human can tell which this is)
+// And the lesson-template rules (src/content/lessons/), all BLOCKING:
+//  11. lesson is 3 digits and matches the file name
+//  12. every livesIn path exists in the repo, or starts with ~ and is marked
+//      tracked: false
+//  13. every source has an https link, and there is at least 1
+//  14. the disclosure's 3 statements, as for an exhibit
+//  15. body sections come from the template, in order, 700 words max
 //
 // Three ways to run it:
 //   node scripts/check-house-rules.mjs src/content/exhibits/*.md   (manual audit)
@@ -34,8 +41,9 @@ import yaml from 'js-yaml';
 
 // Published content, plus the drafter's repo-root drafts (exhibit-NNN-slug.md),
 // so a draft gets checked when it is written, not first at build time.
-const CONTENT = /[\\/]src[\\/]content[\\/](exhibits|notes)[\\/][^\\/]+\.md$/;
+const CONTENT = /[\\/]src[\\/]content[\\/](exhibits|notes|lessons)[\\/][^\\/]+\.md$/;
 const MAX_BODY_WORDS = 500;
+const MAX_LESSON_WORDS = 700;
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
 const LAYOUT = path.join(ROOT, 'src', 'layouts', 'ExhibitLayout.astro');
 const isDraft = (file) =>
@@ -102,6 +110,48 @@ function checkSchema(data, file, { strictChart }) {
   }
 
   return { blocking, warnings };
+}
+
+// Lessons (CLAUDE.md, "Lesson template"). A lesson exists to say where a
+// feature lives, so every repo path it names must exist, every path outside
+// the repo must say so, and every source must be a link. All blocking.
+const LESSON_SECTIONS = ['What it is', 'What it does here', 'What went wrong', 'Try it'];
+function checkLesson(data, file, body) {
+  const blocking = [];
+  const num = path.basename(file).match(/^(\d{3})-/)?.[1];
+  if (typeof data.lesson !== 'string' || !/^\d{3}$/.test(data.lesson)) blocking.push(`lesson is ${JSON.stringify(data.lesson)}; need a 3-digit string like "001"`);
+  else if (num && num !== data.lesson) blocking.push(`lesson "${data.lesson}" does not match the file name's "${num}"`);
+
+  const lives = data.livesIn ?? [];
+  if (!lives.length && data.status === 'in use') blocking.push('status is "in use" but livesIn is empty: name the files');
+  for (const l of lives) {
+    const p = String(l.path ?? '');
+    if (p.startsWith('~')) {
+      if (l.tracked !== false) blocking.push(`livesIn ${p}: a path outside the repo needs tracked: false`);
+    } else if (!existsSync(path.join(ROOT, p))) {
+      blocking.push(`livesIn ${p}: no such file or folder in the repo`);
+    }
+  }
+
+  if (!(data.sources ?? []).length) blocking.push('a lesson needs at least 1 source');
+  for (const s of data.sources ?? []) {
+    if (!/^https:\/\//.test(s.url ?? '')) blocking.push(`source "${String(s.text).slice(0, 50)}" has no https link`);
+  }
+
+  const d = data.disclosure ?? '';
+  if (!/Claude/.test(d) || !/errors/i.test(d) || !/checked/i.test(d)) {
+    blocking.push('disclosure must state: drafted with AI (Claude), errors are the author\'s, every claim checked against the linked documentation and the named files');
+  }
+
+  const heads = [...body.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim());
+  const stray = heads.filter((h) => !LESSON_SECTIONS.includes(h));
+  if (stray.length) blocking.push(`body sections [${stray.join(' | ')}] are not in the lesson template: ${LESSON_SECTIONS.join(' · ')}`);
+  for (const need of ['What it is', 'What it does here', 'Try it']) if (!heads.includes(need)) blocking.push(`body is missing "## ${need}"`);
+  if (!stray.length && heads.join('|') !== LESSON_SECTIONS.filter((h) => heads.includes(h)).join('|')) blocking.push('body sections are out of order or repeated');
+
+  const words = bodyWordCount(body);
+  if (words > MAX_LESSON_WORDS) blocking.push(`body is ${words} words; the lesson limit is ${MAX_LESSON_WORDS}`);
+  return blocking;
 }
 
 // Cardinal number words. "one" is left out on purpose: "this one", "one per
@@ -181,6 +231,12 @@ export function checkFile(file, { strictChart = true } = {}) {
     }
   }
 
+  if (/[\\/]lessons[\\/]/.test(file)) {
+    let data = null;
+    try { data = yaml.load(fm); } catch (e) { blocking.push(`frontmatter is not valid YAML: ${e.message.split('\n')[0]}`); }
+    if (data && typeof data === 'object') blocking.push(...checkLesson(data, file, body));
+  }
+
   const spots = [
     ...frontmatterStrings(fm).filter(({ path }) => !/url$/i.test(path)).map(({ path, text: t }) => ({ where: `frontmatter ${path}`, text: t })),
     ...body.split(/\r?\n/).map((line, i) => ({ where: `body line ${i + 1}`, text: line })),
@@ -208,7 +264,7 @@ async function readStdin() {
 
 let args = process.argv.slice(2);
 if (args[0] === '--all') {
-  args = ['exhibits', 'notes'].flatMap((dir) => {
+  args = ['exhibits', 'notes', 'lessons'].flatMap((dir) => {
     const d = path.join(ROOT, 'src', 'content', dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f)) : [];
   });
