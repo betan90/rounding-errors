@@ -19,8 +19,9 @@
 //      near-duplicates are not, and only a human can tell which this is)
 // And the lesson-template rules (src/content/lessons/), all BLOCKING:
 //  11. lesson is 3 digits and matches the file name
-//  12. every livesIn path exists in the repo, or starts with ~ and is marked
-//      tracked: false
+//  12. every livesIn path exists in the repo, or is marked tracked: false: a
+//      path starting with ~, or a repo file git ignores (which then must
+//      not be tracked; it need not exist, because a CI checkout has none)
 //  13. every source has an https link, and there is at least 1
 //  14. the disclosure's 3 statements, as for an exhibit
 //  15. body sections come from the template, in order, 700 words max
@@ -37,6 +38,7 @@
 
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 import yaml from 'js-yaml';
 
 // Published content, plus the drafter's repo-root drafts (exhibit-NNN-slug.md),
@@ -115,6 +117,8 @@ function checkSchema(data, file, { strictChart }) {
 // Lessons (CLAUDE.md, "Lesson template"). A lesson exists to say where a
 // feature lives, so every repo path it names must exist, every path outside
 // the repo must say so, and every source must be a link. All blocking.
+let trackedFiles = null;
+const TRACKED = () => (trackedFiles ??= new Set(execFileSync('git', ['ls-files'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).split(/\r?\n/)));
 const LESSON_SECTIONS = ['What it is', 'What it does here', 'What went wrong', 'Try it'];
 function checkLesson(data, file, body) {
   const blocking = [];
@@ -128,6 +132,11 @@ function checkLesson(data, file, body) {
     const p = String(l.path ?? '');
     if (p.startsWith('~')) {
       if (l.tracked !== false) blocking.push(`livesIn ${p}: a path outside the repo needs tracked: false`);
+    } else if (l.tracked === false) {
+      // A repo file git ignores (settings.local.json, audit-state.json) exists
+      // only on the machine that made it. A CI checkout has none, so it can't
+      // be required to exist; it must at least not be tracked.
+      if (TRACKED().has(p)) blocking.push(`livesIn ${p}: marked tracked: false, but git tracks it`);
     } else if (!existsSync(path.join(ROOT, p))) {
       blocking.push(`livesIn ${p}: no such file or folder in the repo`);
     }
