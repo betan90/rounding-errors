@@ -17,6 +17,52 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '004',
+    dateCorrected: new Date('2026-11-14'),
+    whatItSaid:
+      "The ledger labelled both case counts '(NC State Health Department)', and its note said 'The case counts are official state health records.' The source entry read 'North Carolina State Health Department case figures (2,498 in 1948; 229 in 1949), as cited in contemporary and later accounts', with no link. The disclosure said the figures 'are North Carolina State Health Department records, independently documented', and that every figure was checked 'before publishing'.",
+    whatWasWrong:
+      "No department document was ever cited or seen. The figures reach the exhibit through later accounts that attribute them to the department. The fact-check of 2026-08-01 found a different 1948 count in the encyclopedia at northcarolinahistory.org, 2,516 cases, and Sandler's own book lists 'North Carolina: 214 (-2,402)' for 1949, crediting the National Office of Vital Statistics. 'Independently documented' described a check that had found a disagreement. The check itself ran on 2026-08-01, after the exhibit went live on 2026-07-13.",
+    howItGotHere:
+      "The exhibit was drafted before the fact-checker existed. Its check marked the 1948 count partially supported and noted that the listed source had no URL to verify. The finding was not acted on, and the fact-check of exhibit 010 on 2026-11-05 raised the same row again.",
+    whatItSaysNow:
+      "The counts stay, labelled 'as attributed to the NC State Health Department'. The ledger note, the source entry and the disclosure say the department's own table has not been seen, give the 2 other counts, and say the drop is 91% to 92% on any of them. Sandler's book is linked. The disclosure dates the check to after publishing.",
+    caughtBy:
+      'The fact-checker on 2026-08-01, claim 1 of reports/004-icecream-polio/fact-check-output.json; raised again by the repo-wide consistency audit of 2026-11-14 (finding 13, reports/audits/2026-11-14.md). Sandler\'s figure was read from the linked transcription on 2026-11-14. The department\'s own figure is still not found.',
+  },
+  {
+    exhibit: '010',
+    dateCorrected: new Date('2026-11-14'),
+    whatItSaid: "The closing note: '16 citations could not be retrieved by its own fact-checker and 8 led nowhere at all.'",
+    whatWasWrong:
+      "The correction of 2026-11-05 changed the verdict row to 'at least 8 did not', after the fact-check found 2 more claims with no source behind them, and left the closing note at 8.",
+    howItGotHere: 'The fix was made in 1 of the 2 places that state the count.',
+    whatItSaysNow: "'16 citations could not be retrieved by its own fact-checker and at least 8 led nowhere at all.'",
+    caughtBy:
+      "The repo-wide consistency audit of 2026-11-14 (finding 14). The same finding lists 3 points from 010's fact-check that are still not ruled on: the ledger label 'Fully supported by the exhibit's own cited sources: 84', the phrase 'none of them in an amount', and a ledger note that accounts for 25 of the remaining 41.",
+  },
+  {
+    exhibit: '001',
+    dateCorrected: new Date('2026-11-14'),
+    whatItSaid: "The disclosures of exhibits 001 and 011: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran hours later; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
+    howItGotHere:
+      'The sentence was the standard disclosure, written as a rule and published as a fact. Exhibit 010 was corrected on 2026-11-05 for the same claim about exhibits 001 to 006; the disclosures themselves were not changed then.',
+    whatItSaysNow:
+      "Both disclosures say the figures were checked against the linked primary sources, give when the check ran, and point here. The About page states the rule without the word 'before'. This page's opening now says the logging rule has been broken and where.",
+    caughtBy: 'The repo-wide consistency audit of 2026-11-14 (finding 16).',
+  },
+  {
+    exhibit: '004',
+    dateCorrected: new Date('2026-08-03'),
+    whatItSaid: "'The University of Michigan had already tried to reproduce Sandler's rabbit results in 1941 and failed.' The source entry was Wikipedia's article on Benjamin P. Sandler.",
+    whatWasWrong: 'The claim had no source but a Wikipedia sentence, and no primary source for the 1941 replication was found.',
+    howItGotHere: 'It came from a Wikipedia article used as a source, before the rule that Wikipedia is never cited. Commit f0c49f4 cut the sentence and the source entry on 2026-08-03, with no entry on this page.',
+    whatItSaysNow: 'The sentence and the Wikipedia entry are gone. The paragraph opens with the Buncombe County Medical Society statement of 8 August 1948.',
+    caughtBy: 'The fact-checker on 2026-08-01. The missing entry was caught by the repo-wide consistency audit of 2026-11-14 (finding 16).',
+  },
+  {
     exhibit: '007',
     dateCorrected: new Date('2026-11-05'),
     whatItSaid:

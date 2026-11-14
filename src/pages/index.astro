@@ -3,9 +3,12 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ExhibitCard from '../components/ExhibitCard.astro';
 import NoteCard from '../components/NoteCard.astro';
+import LessonCard from '../components/LessonCard.astro';
 import { withBase } from '../lib/paths';
 import { sortExhibits } from '../lib/sortExhibits';
 
+// Lessons lead, in course order. The feed below them is everything else.
+const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
 const exhibits = sortExhibits(await getCollection('exhibits'));
 // Same-day notes: higher number first, as same-day exhibits are.
 const notes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || b.slug.localeCompare(a.slug));
@@ -22,7 +25,29 @@ for (let i = 0, j = 0; i < exhibits.length || j < notes.length; ) {
 }
 ---
 
-<BaseLayout title="Rounding Errors · A museum of statistical discrepancies">
+<BaseLayout title="Rounding Errors · Claude Code, taught by the repo that uses it">
+  <p class="corrections-framing">
+    This site started as a museum of statistical discrepancies, built by 1 person with Claude Code. The tooling outgrew the museum. The site now teaches the tooling: 1 Claude Code feature per lesson, each with the files that use it here and what happened when they ran. The museum stays, as the worked example.
+  </p>
+
+  <h2 class="method-h">Lessons</h2>
+  <div class="feed">
+    {
+      lessons.map((entry) => (
+        <LessonCard
+          lesson={entry.data.lesson}
+          feature={entry.data.feature}
+          status={entry.data.status}
+          title={entry.data.title}
+          teaser={entry.data.teaser}
+          claudeCode={entry.data.checkedOn.claudeCode}
+          href={withBase(`/lessons/${entry.slug}/`)}
+        />
+      ))
+    }
+  </div>
+
+  <h2 class="method-h">From the workshop: notes and exhibits, newest first</h2>
   <div class="feed">
     {
       feed.map((item) =>

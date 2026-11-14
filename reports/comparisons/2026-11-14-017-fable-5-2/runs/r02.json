@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 174983,
+  "stop_reason": "end_turn",
+  "session_id": "de286e38-07dd-4387-bf37-1c159f4b691c",
+  "total_cost_usd": 1.69315475,
+  "usage": {
+    "input_tokens": 130,
+    "cache_creation_input_tokens": 41187,
+    "cache_read_input_tokens": 100659,
+    "output_tokens": 16859,
+    "output_tokens_details": {
+      "thinking_tokens": 6249
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 41187,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 32,
+        "output_tokens": 962,
+        "cache_read_input_tokens": 34958,
+        "cache_creation_input_tokens": 6229,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6229
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-fable-5-1": {
+      "inputTokens": 130,
+      "outputTokens": 16859,
+      "cacheReadInputTokens": 100659,
+      "cacheCreationInputTokens": 41187,
+      "webSearchRequests": 0,
+      "costUSD": 1.69315475,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 6249,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 41187,
+      "canonicalModel": "claude-fable-5-1",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 8,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "**Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r02\\exhibit-017-illegal-gdp.md`\n\n**Title:** \"Up to £10 billion a year, assumptions included\"\n\n**Word count:** approximately 460 body words (hand count, headings included). I could not run `check-house-rules.mjs`: the Bash tool is disabled in this session, so the script needs to be run by whoever picks this up. I checked the mechanical rules by hand: 0 em dashes, 3 verdict rows with the required keys, 1 `gap: true` ledger row, exhibit `\"017\"` matching the file name, no `chartNote`, the 3 disclosure statements present, all 4 tags in the live vocabulary.\n\n**Judgment calls:**\n\n1. **Category:** used the brief's new line \"the assumptions were the data\". It describes the gap's structure (the published inputs are the series), not a verdict, so it passes the vocabulary rule. It is new, so the site-builder must add it to the CLAUDE.md category list at build time.\n2. **Tags / country / chart:** gdp, national-accounts, measurement-definitions, europe; United Kingdom; no `chartNote` because the MNC8 chart is built separately. The MNC8 source entry says the series is modelled, not observed, and the verdictNote carries that caption point.\n3. **Ledger gap:** the gap row is the 2010 MNC8 value (£4,370m) against the 2010 FOI value (£5.6bn), presented as 2 publications. The 0.78 vs 0.77 arithmetic lives only in `ledgerNote` and the disclosure, labelled as this site's, with ONS's silence on whether the holiday is the whole difference stated.\n4. **Excluded:** the intermediate consumption figures (125 per year on clothes, 0.50 per client on condoms) because the currency symbol was lost in extraction; Patterson's £18bn R&D and \"£50 billion ... some 4%\" lines (en dash, and length); Assumption 3b from the body (kept only in the Fraud row and source text); the Abramsky/Drew \"significant limitations\" quote, cut from the body for length and kept in the source entry; everything in CUT. ESA 2010 is described only as unchanged from ESA95. No cause is given for the 2020 fall.\n5. **Flags for the fact-checker:** the FOI date is given as November 2015 in the ledger, body and source, on the researcher's \"6 Nov 2015\" which the brief says to confirm on the page; the day is omitted deliberately. The counts \"probably false\" 3 times and \"arbitrary\" twice are the brief's grep counts and should be re-verified against the mirror PDF. Frontmatter shape matches 015 exactly (keys, nesting, types); no template/file mismatch found.",
+  "ttft_ms": 3408,
+  "type": "result",
+  "duration_ms": 175199,
+  "uuid": "fc0e6c0d-2eb8-41ea-9078-7dd741ca4e01",
+  "ttft_stream_ms": 2623,
+  "time_to_request_ms": 127,
+  "first_content_frame_ms": 2624,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}

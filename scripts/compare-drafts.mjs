@@ -72,9 +72,13 @@ const MODELS = ['fable', 'opus', 'sonnet', 'haiku'];
 // line here before its drafts can be priced. An estimate: it prices tokens,
 // not a bill.
 const PRICES = {
+  // Fable 5.2: pricing page as fetched 14 November 2026.
+  'claude-fable-5-2': { in: 8, out: 40, cacheRead: 0.2 },
   'claude-fable-5-1': { in: 10, out: 50, cacheRead: 0.25 },
   'claude-opus-5-5': { in: 4, out: 20, cacheRead: 0.2 },
-  'claude-sonnet-5-5': { in: 2, out: 10, cacheRead: 0.2 },
+  // Sonnet 5.5 cache reads: 0.05x input on the pricing page as fetched
+  // 14 November 2026. This line said 0.2 until then.
+  'claude-sonnet-5-5': { in: 2, out: 10, cacheRead: 0.1 },
   'claude-haiku-5-5': { in: 0.1, out: 0.5, cacheRead: 0.01 },
 };
 

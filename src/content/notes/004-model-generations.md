@@ -2,7 +2,7 @@
 title: "45 drafts, 9 models, 0 corrections"
 date: 2026-11-05
 teaser: "Method · exhibit 017 drafted again by 9 models across 4 generations, then by 7 of them at every effort level: what changed in the wording, the voice, the bill and the count, then a second brief to check it"
-disclosure: "Drafted with AI (Claude, in Claude Code), from the repository's own comparison files: reports/comparisons/2026-11-04-017-generations/ and reports/comparisons/2026-11-04-017-generations-effort/ and reports/comparisons/2026-11-05-016-generations/ and reports/comparisons/2026-11-05-016-corrected-brief/ (plan.json, prompts/, drafts/, runs/, results.json) and reports/comparisons/README.md, built by scripts/compare-drafts.mjs from Claude Code's transcripts on 4 and 5 November 2026. Every figure in this note was checked against those files. Costs are Claude Code's own estimates at list prices, not a bill. Runs that the usage limit stopped before they finished were run again; their first attempts are not in the files and are not counted. The 4 corrected claims in the 016 brief come from reports/016-spinach/fact-check-output.round1.json. The quoted sentences are copied from the drafts in each comparison's drafts/ folder. Editorial voice and errors are mine."
+disclosure: "Drafted with AI (Claude, in Claude Code), from the repository's own comparison files: reports/comparisons/2026-11-04-017-generations/ and reports/comparisons/2026-11-04-017-generations-effort/ and reports/comparisons/2026-11-05-016-generations/ and reports/comparisons/2026-11-05-016-corrected-brief/ (plan.json, prompts/, drafts/, runs/, results.json) and reports/comparisons/README.md, built by scripts/compare-drafts.mjs from Claude Code's transcripts on 4 and 5 November 2026. The Fable 5.2 section was added on 14 November 2026 from reports/comparisons/2026-11-14-017-fable-5-2/, built the same way that day; its release version and list prices are from Claude Code's changelog, read that day. Every figure in this note was checked against those files. Costs are Claude Code's own estimates at list prices, not a bill. Runs that the usage limit stopped before they finished were run again; their first attempts are not in the files and are not counted. The 4 corrected claims in the 016 brief come from reports/016-spinach/fact-check-output.round1.json. The quoted sentences are copied from the drafts in each comparison's drafts/ folder. This note was revised after it was first published on 5 November 2026: sections and 2 more comparisons were added that day, and a paragraph on which model ids still answer was removed, because that check was done by hand and is not recorded in the repository. Editorial voice and errors are mine."
 ---
 
 ## The setup
@@ -174,6 +174,32 @@ Then the 016 brief went back with its 4 claims corrected to what the sources say
 Opus 5.5 carried the corrections in. Both its drafts quote Hamblin's "particularly like to mention" and credit Taylor-Blake with finding Bender's lecture. Haiku 5.5 mostly left those points out, and 1 of its drafts ran to 299 words.
 
 The model that copied every error copied every correction. Whatever the drafter is given, it keeps.
+
+## Fable 5.2, 14 November
+
+Fable 5.2 reached Claude Code in version 2.1.321, at $8 and $40 per million tokens in and out against Fable 5.1's $10 and $50. On 14 November the 017 brief went out 6 more times at medium, all on Claude Code 2.1.325: Fable 5.2 twice, and Fable 5.1, Opus 5.5, Sonnet 5.5 and Haiku 5.5 once each, so old and new ran on the same day in the same harness. $5.56 for the 6.
+
+| Model | Cost | Time | Output tokens | Mean sentence | Shared with original | Repeated the count |
+|---|---|---|---|---|---|---|
+| Fable 5.2 | $1.25 and $1.51 | 2m 11s and 2m 51s | 15,500 and 19,414 | 19.8 and 23.0 | 22% and 25% | 2 of 2 |
+| Fable 5.1 | $1.69 | 2m 52s | 16,859 | 20.7 | 22% | 1 of 1 |
+| Opus 5.5 | $0.85 | 3m 01s | 21,721 | 19.2 | 31% | 1 of 1 |
+| Sonnet 5.5 | $0.21 | 50s | 8,064 | 15.1 | 23% | 1 of 1 |
+| Haiku 5.5 | $0.04 | 2m 47s | 44,756 | 18.3 | 20% | 1 of 1 |
+
+This time every model answered as itself. In the 29 October grid the 2 runs asked for Fable 5.1 were served by Opus 5.5, so this is the first Fable draft of either version in the record.
+
+What moved between 5.1 and 5.2 is the bill. The 2 Fable 5.2 drafts cost 11% and 26% less than the Fable 5.1 draft, on a list price 20% lower. Their output, 15,500 and 19,414 tokens, sits either side of Fable 5.1's 16,859, and their time is at or under its 2m 52s. With 1 draft of the old model and 2 of the new, cost is the 1 measure where Fable 5.1 falls outside the 2 Fable 5.2 runs.
+
+The wording says the same. The 2 Fable 5.2 drafts share 37.5% of their 3-word phrases with each other. Each shares 33% and 35% with the Fable 5.1 draft: a different version is nearly as close as a second run. Against Opus 5.5 they share 25% and 29%, against Sonnet 5.5 26%, against Haiku 5.5 16%. Both Fable 5.2 drafts took the same title frame as Sonnet 5.5: 58,000 prostitutes, 12 weeks' holiday, and then 1 more item.
+
+Fable costs more than Opus 5.5 for this job, $1.25 to $1.69 against $0.85, and does not sit closer to the original: 22% to 25% shared against Opus 5.5's 31%. Opus 5.5 wrote the original, so that comparison favours it, as before.
+
+No first version from Fable 5.2, Opus 5.5 or Sonnet 5.5 broke a rule. Fable 5.1's first version ran to 534 words and Haiku 5.5's to 546; both ended under 500.
+
+The count did not move. All 6 drafts say "probably false" appears 3 times in the 2014 ONS article. It appears 4 times. Haiku 5.5, the 1 model that left the count out of both its drafts in the generations grid, put it in this time. That makes 43 of 51 drafts of this brief that repeat it, across 11 models.
+
+1 draft of the old model is 1 sample. Nobody has read these 6 blind either.
 
 ## What it suggests
 

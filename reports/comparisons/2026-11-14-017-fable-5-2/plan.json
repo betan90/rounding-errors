@@ -1,0 +1,79 @@
+{
+  "name": "2026-11-14-017-fable-5-2",
+  "exhibit": "017",
+  "base": "642dcbe",
+  "method": "headless",
+  "like": "2026-11-04-017-generations",
+  "copy": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2",
+  "original": "reports/017-illegal-gdp/drafting/2026-10-23-ab27d08abf36de5b3",
+  "draftName": "exhibit-017-illegal-gdp.md",
+  "exemplars": [
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\src\\content\\exhibits\\015-police-recorded-crime.md",
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\src\\content\\exhibits\\016-spinach.md"
+  ],
+  "created": "2026-11-14T05:59:36.695Z",
+  "cells": [
+    {
+      "run": "r01",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r01.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r01\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r01/exhibit-017-illegal-gdp.md",
+      "session": "18b5c8ea-14de-46e1-844b-4e057c2aea1c"
+    },
+    {
+      "run": "r02",
+      "model": "claude-fable-5-1",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r02.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r02\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r02/exhibit-017-illegal-gdp.md",
+      "session": "de286e38-07dd-4387-bf37-1c159f4b691c"
+    },
+    {
+      "run": "r03",
+      "model": "claude-fable-5-2",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r03.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r03\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r03/exhibit-017-illegal-gdp.md",
+      "session": "97a444b2-d16e-4704-ad38-09d5e1156a4c"
+    },
+    {
+      "run": "r04",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r04.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r04\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r04/exhibit-017-illegal-gdp.md",
+      "session": "ee48b4fa-2f95-4daf-ba51-eb424d5c90a8"
+    },
+    {
+      "run": "r05",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r05.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r05\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r05/exhibit-017-illegal-gdp.md",
+      "session": "17fadf4d-cc7e-46d0-b06e-da10d78d3b18"
+    },
+    {
+      "run": "r06",
+      "model": "claude-fable-5-2",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-11-14-017-fable-5-2/prompts/r06.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r06\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-11-14-017-fable-5-2/drafts/r06/exhibit-017-illegal-gdp.md",
+      "session": "a7c5bb5e-f58c-4c5f-a521-51bf96c2bf34"
+    }
+  ],
+  "watch": [
+    {
+      "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+      "pattern": "probably false[^.;\n]{0,60}?((\b[2-9]\b|three|four|five)s*(times|occurrences|uses|instances)|(s*[2-9]s*))",
+      "flags": "i",
+      "note": "Widened 2026-11-05: 2 effort-grid drafts wrote the count as \"probably false\" (3) in their sources, which the 017-model-effort pattern missed."
+    }
+  ]
+}

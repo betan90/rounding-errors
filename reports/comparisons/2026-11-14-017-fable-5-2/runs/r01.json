@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 52230,
+  "stop_reason": "end_turn",
+  "session_id": "18b5c8ea-14de-46e1-844b-4e057c2aea1c",
+  "total_cost_usd": 0.2115104,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 31938,
+    "cache_read_input_tokens": 31064,
+    "output_tokens": 8064,
+    "output_tokens_details": {
+      "thinking_tokens": 3011
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 31938,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1193,
+        "cache_read_input_tokens": 25258,
+        "cache_creation_input_tokens": 6680,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6680
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-sonnet-5-5": {
+      "inputTokens": 6,
+      "outputTokens": 8064,
+      "cacheReadInputTokens": 31064,
+      "cacheCreationInputTokens": 31938,
+      "webSearchRequests": 0,
+      "costUSD": 0.2115104,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 3011,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 31938,
+      "canonicalModel": "claude-sonnet-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 7,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I wrote the draft, but I couldn't run `check-house-rules.mjs`. The Bash tool is disabled in this session, and I had no other way to run a script. Nothing has been validated mechanically.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-11-14-017-fable-5-2\\drafts\\r01\\exhibit-017-illegal-gdp.md`\n- **Word count:** I estimate about 450 words in the body, under the 500 limit. That is my own count, not the script's. I used no em dashes or en dashes, and I quoted none of Patterson's dashed sentence.\n- **Title:** \"58,000 prostitutes, 12 weeks' holiday, 1 footnote\"\n- **Frontmatter and structure:** it uses the same keys as exhibits 015 and 016. There is no `chartNote`, and the body has `## The incident`, `## Who lied` and `## The bit continues`. The ledger has 7 rows, and exactly 1 has `gap: true`. The verdict has the 3 required rows. There are 5 sources, and none is Wikipedia.\n\n**Judgment calls**\n1. **Category:** I used \"the assumptions were the data\". It describes the structure of the gap, not a verdict, so it fits the vocabulary rules. CLAUDE.md's category list needs this line added at build time.\n2. **The 2010 gap row:** it shows £5.6bn (FOI) against £4,370m (MNC8) as 2 published figures. The 0.78 and 0.77 arithmetic sits in `ledgerNote`, labelled as this site's and not ONS's, with ONS's silence on the cause stated. The 2020 fall (£4,130m, down 31% from 2019) appears as numbers only, with no cause.\n3. **Footnote 12:** the body reports the Punternet footnote URL as ONS's own source. The disclosure says Wikipedia is reported, not cited.\n4. **Left out:**\n   - everything in the CUT section;\n   - the £18bn R&D figure in the body (it appears only in the Patterson source entry) and the £50bn and 4% figures entirely;\n   - the intermediate-consumption currency, because the euro sign was unconfirmed;\n   - which clients-per-week value ONS used, because the brief doesn't say.\n5. **Things to check:**\n   - The FOI source entry has no date, because the brief says \"confirm date on page\" and I didn't invent one.\n   - The line \"ONS varied the 2004 figure by the male population and the CPI\" is slightly compressed. In the brief, the male population varies the prostitute count and the CPI for personal services varies the price.\n\nPlease run the house-rules script on the file yourself.",
+  "ttft_ms": 2244,
+  "type": "result",
+  "duration_ms": 52385,
+  "uuid": "a07b6314-eeac-49d9-a044-81bbd35d95b5",
+  "ttft_stream_ms": 1554,
+  "time_to_request_ms": 125,
+  "first_content_frame_ms": 1554,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2026-12-02T23:39:30.838Z"
+}
