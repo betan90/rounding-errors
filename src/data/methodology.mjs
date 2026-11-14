@@ -285,6 +285,12 @@ export const eras = [
     commits: ['de2237d'],
     note: '003-research-time',
   },
+  {
+    name: 'The tooling becomes the subject',
+    changed: 'The site stopped leading with the museum and started teaching Claude Code: a lessons collection, 1 feature per lesson, each naming the files here that use it, and a /stack page listing every Claude Code file in use and where it lives. The hook and the build now check a lesson the way they check an exhibit: every file it names must exist, and every source must be a link. The museum stays as the worked example.',
+    why: 'The site was built to learn the tooling, and by exhibit 019 the tooling was the larger half of the work. The first 7 lessons were researched from the documentation, drafted and fact-checked by general-purpose agents on Opus 5.5 with no lesson agents of their own; the fact-check, 122 claims against the live documentation and the repo, found 6 wrong in the lessons and 1 wrong price in a script, and every quoted string was on its page.',
+    commits: ['75d32a6'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
