@@ -17,6 +17,20 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '010',
+    dateCorrected: new Date('2026-11-15'),
+    whatItSaid:
+      "The ledger row 'Fully supported by the exhibit's own cited sources: 84'. The ledger note accounted for 25 of the 41 claims that were neither supported nor wrong: '16 were cited sources the fact-checker could not retrieve, ... 8 had no support in the exhibit's own source list, and 1 was a published URL that returned 404.'",
+    whatWasWrong:
+      "1 of the 84, exhibit 004's claim 6, was marked supported with the fact-checker's note that its citation was Wikipedia, which the house rules do not allow as a source. The other 16 of the 41 were not described at all.",
+    howItGotHere:
+      'The row label described what the verdict was supposed to mean rather than what the fact-checker marked, and the note listed the categories the body discusses and stopped there.',
+    whatItSaysNow:
+      "The row reads 'Marked fully supported: 84'. The note ends: 'The other 16: 5 had no listed source behind them, 6 were backed only in part or approximately, 2 did not label a figure's provenance, 1 was an editorial line, and 2 were checks on text 009 had already cut.' Counted from the notes in reports/001-ireland to reports/009-nigeria fact-check-output.json on 2026-11-15.",
+    caughtBy:
+      'The fact-check of exhibit 010 on 2026-11-05, claim 3, and the repo-wide consistency audit of 2026-11-14 (finding 14, reports/audits/2026-11-14.md).',
+  },
+  {
     exhibit: '004',
     dateCorrected: new Date('2026-11-14'),
     whatItSaid:

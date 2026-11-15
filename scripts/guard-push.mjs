@@ -11,6 +11,10 @@
 // What it denies:
 //   - any force push, from anyone (--force, -f, --force-with-lease)
 //   - a push that reaches main, from the main session or any other agent
+//   - a deploy dispatch (`gh workflow run deploy...`, or `gh api` on the
+//     workflow's dispatches endpoint) from anyone but the committer. Added
+//     15 November 2026: on 14 November the main session also dispatched the
+//     deploy itself, and dispatching is what publishes the site.
 // What it lets through:
 //   - a push by the committer agent (`agent_type` in the hook input)
 //   - a push of any other branch, e.g. the claude/ branches a cloud scheduled
@@ -51,6 +55,19 @@ export function pushSegments(command) {
     .filter((s) => /(^|\s)git(\s+-[cC]\s+\S+)*\s+push(\s|$)/.test(s));
 }
 
+// The parts of a command line that dispatch the deploy workflow.
+export function deploySegments(command) {
+  return String(command ?? '')
+    .split(/&&|\|\||;|\||\r?\n/)
+    .map((s) => s.trim())
+    .filter((s) => /(^|\s)gh\s+workflow\s+run\s+\S*deploy/.test(s) || /(^|\s)gh\s+api\b.*workflows\/\S*deploy\S*\/dispatches/.test(s));
+}
+
+export function judgeDeploy({ agentType }) {
+  if (agentType === ALLOWED_AGENT) return null;
+  return `the deploy is dispatched by the committer agent, after a human says "commit and push" (CLAUDE.md, Build conventions). This call came from ${agentType ? `the ${agentType} agent` : 'the main session'}. Launch the committer; do not deploy another way`;
+}
+
 export function judge(segment, { agentType, branch }) {
   const args = segment.replace(/^.*?\bpush\b/, '').trim().split(/\s+/).filter(Boolean);
   const flags = args.filter((a) => a.startsWith('-'));
@@ -68,10 +85,16 @@ export function judge(segment, { agentType, branch }) {
 }
 
 const input = JSON.parse((await readStdin()) || '{}');
-const segments = pushSegments(input.tool_input?.command);
-if (segments.length) {
-  const branch = currentBranch(input.cwd || process.cwd());
-  const reasons = segments.map((s) => judge(s, { agentType: input.agent_type ?? '', branch })).filter(Boolean);
+const command = input.tool_input?.command;
+const segments = pushSegments(command);
+const deploys = deploySegments(command);
+if (segments.length || deploys.length) {
+  const agentType = input.agent_type ?? '';
+  const branch = segments.length ? currentBranch(input.cwd || process.cwd()) : '';
+  const reasons = [
+    ...segments.map((s) => judge(s, { agentType, branch })),
+    ...deploys.map(() => judgeDeploy({ agentType })),
+  ].filter(Boolean);
   if (reasons.length) {
     // No process.exit(): on Windows it can cut off stdout before the pipe drains.
     process.stdout.write(

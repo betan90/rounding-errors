@@ -6,19 +6,19 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 1 — scoping, copy, design, page build (in claude.ai chat + artifacts)
+## Session 1: scoping, copy, design, page build (in claude.ai chat + artifacts)
 
 **Features used:** web search (verification), the analysis/file tools (built the page), artifact rendering (previewed the HTML).
 
-**What happened:** Used Claude to sweep for well-documented statistical discrepancies and pressure-test which had the best story-to-effort ratio; Ireland's GDP-vs-GNI\* gap won. Web search did real work here — the CSO's 2025 annual accounts had dropped days earlier, so the entry opens with week-old figures no evergreen listicle can claim. Verified every number against primary sources (CSO releases, EU Commission forecast, central-bank commentary) before writing. Iterated the copy hard on voice: cut it from ~1,100 words to a ~2-minute read, killed em dashes and dramatic-pause fragments, and settled a house rule that the narrator never accuses anyone of lying — institutions on the record (the IMF, Krugman, the FAO) carry every verdict instead. Built the page as one self-contained `index.html` with a hand-coded SVG chart in a ledger/errata visual identity (monospace display, red vs. ink lines, shaded gap).
+**What happened:** Used Claude to sweep for well-documented statistical discrepancies and pressure-test which had the best story-to-effort ratio; Ireland's GDP-vs-GNI\* gap won. Web search did real work here: the CSO's 2025 annual accounts had dropped days earlier, so the entry opens with week-old figures no evergreen listicle can claim. Verified every number against primary sources (CSO releases, EU Commission forecast, central-bank commentary) before writing. Iterated the copy hard on voice: cut it from ~1,100 words to a ~2-minute read, killed em dashes and dramatic-pause fragments, and settled a house rule that the narrator never accuses anyone of lying: institutions on the record (the IMF, Krugman, the FAO) carry every verdict instead. Built the page as one self-contained `index.html` with a hand-coded SVG chart in a ledger/errata visual identity (monospace display, red vs. ink lines, shaded gap).
 
-**What worked:** search-for-freshness was the standout. The tone rules only got right through several rejection rounds — worth capturing them in a CLAUDE.md so they don't have to be relearned per exhibit.
+**What worked:** search-for-freshness was the standout. The tone rules only got right through several rejection rounds, worth capturing them in a CLAUDE.md so they don't have to be relearned per exhibit.
 
 **What I'd change / open:** the 2013–2019 chart values are approximate placeholders; the real single-vintage GNI\* back-series lives only in a CSO spreadsheet and needs a local pull (session 2). *[Resolved 2026-07-25, during a full repo audit: the chart now uses the single-vintage CSO PxStat NA001 series, all 13 years, pulled via the ws.cso.ie API.]*
 
 ---
 
-## Session 2 (11 to 14 July) — repo, Astro, deploy (Claude Code)
+## Session 2 (11 to 14 July): repo, Astro, deploy (Claude Code)
 
 **Features used:** Claude Code in the terminal, git handled by Claude, GitHub Actions.
 
@@ -30,7 +30,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 3 (17 July) — the agent kit
+## Session 3 (17 July): the agent kit
 
 **Features used:** CLAUDE.md, custom subagents in `.claude/agents/` (researcher, drafter, fact-checker, site-builder, committer).
 
@@ -42,7 +42,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 4 (25 July) — the first real failure, and the audit
+## Session 4 (25 July): the first real failure, and the audit
 
 **Features used:** fact-checker agent, GitHub Actions `workflow_dispatch`.
 
@@ -54,7 +54,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 5 (1 to 3 August) — a second opinion from a different model
+## Session 5 (1 to 3 August): a second opinion from a different model
 
 **Features used:** the Anthropic fact-checker plus a DeepSeek reviewer via API (`scripts/second-opinion.mjs`), Notes collection.
 
@@ -66,7 +66,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 6 (12 to 16 August) — 2 exhibits and a second audit
+## Session 6 (12 to 16 August): 2 exhibits and a second audit
 
 **Features used:** committer agent with deploy dispatch, `gh run watch`, Explore agent.
 
@@ -76,11 +76,11 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 7 (4 to 5 October) — the museum audits itself
+## Session 7 (4 to 5 October): the museum audits itself
 
 **Features used:** fact-checker, DeepSeek second opinion, corrections log, PDF extraction.
 
-**What happened:** Exhibit 010 is about this site: 127 claims checked, 84 supported, 3 wrong on the facts. All exhibits were retro-fitted to a numerals-not-words rule. Exhibit 011 (Greece) was published without its fact-check pass, which then found 3 problems, all logged as a correction. That log turned out to be missing the 003 fix from August, so 010's own count of corrections was wrong and got corrected too. Exhibit 012 (Reinhart-Rogoff) took 3 fact-check rounds: the brief quoted an intermediate panel of the erratum's table instead of the final one, and the draft then read another table backwards.
+**What happened:** Exhibit 010 is about this site: 127 claims checked, 84 supported, 3 wrong on the facts (2 after the correction of 5 November 2026). All exhibits were retro-fitted to a numerals-not-words rule. Exhibit 011 (Greece) was published without its fact-check pass, which then found 3 problems, all logged as a correction. That log turned out to be missing the 003 fix from August, so 010's own count of corrections was wrong and got corrected too. Exhibit 012 (Reinhart-Rogoff) took 3 fact-check rounds: the brief quoted an intermediate panel of the erratum's table instead of the final one, and the draft then read another table backwards.
 
 **What worked:** the corrections log catching its own gap. A self-audit that trusts its own log inherits the log's omissions.
 
@@ -88,7 +88,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ---
 
-## Session 8 (9 to 10 October) — rules the harness enforces
+## Session 8 (9 to 10 October): rules the harness enforces
 
 **Features used:** Claude Code hooks (`PostToolUse`), npm `prebuild`, Node scripts.
 
@@ -96,7 +96,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 **What worked:** the 2-layer setup. The hook catches a problem the moment it's written; the build catches anything that arrived another way.
 
-**What I'd change / open:** 5 source URLs redirect to new addresses and still need a same-document check before updating.
+**What I'd change / open:** 5 source URLs redirect to new addresses and still need a same-document check before updating. (Done 5 November 2026: each was checked and swapped, and the link check finds 0 moved.)
 
 ---
 

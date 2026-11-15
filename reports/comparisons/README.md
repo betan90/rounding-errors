@@ -43,7 +43,7 @@ Commit the comparison folder (`plan.json`, `inputs/`, `prompts/`, `drafts/`, `ru
 - Voice counts (added 4 November 2026): `voice` in each run gives sentence count and length, sentences over 25 words, distinct words over all words, aside beats, parentheticals, and hedges, intensifiers and accusation words per 1,000 words, each with the words it matched. Quoted source text is left out of the last 3. `distinctive` lists the words each model uses more than the rest of the grid, in every one of its drafts. They are counts, not a verdict: "Nobody lied" scores as an accusation word.
 - The usage limit. A headless run that hits it ends with `subtype: "success"` and `is_error: true`, often with no draft. `run` prints the error, and a second `run` picks up only the cells with no draft. A run cut off mid-draft can leave a draft that is one revision short: delete it and redo it with `--only rNN`. `--only` is also how to leave out a cell whose failure is the result (on 5 November 2026, Sonnet 5 at max passed Claude Code's 64,000-token output limit after 41 minutes).
 - Effort is not always applied. Sonnet 4.5 and Haiku 4.5 ran with no effort recorded; Opus 4.5 asked for xhigh or max ran at high. `served.efforts` says what each turn ran at.
-- Nothing here says which draft reads best. That needs a blind read.
+- Nothing here says which draft reads best: no blind read has been done.
 
 ## The 29 October grid
 

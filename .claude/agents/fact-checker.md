@@ -17,13 +17,13 @@ Check the given exhibit against each criterion and return a verdict per line, PA
 
 Read cannot render PDFs on this machine (pdftoppm is not installed) and WebFetch returns them as binary. When the main session has supplied local text extractions of PDF sources, read those and quote them verbatim; otherwise record a PDF-only source as not retrieved. If a source fails, returns binary, or hangs after 2 attempts, record it as not retrieved and move on; never fill the gap from a summary or from memory.
 
-Before your verdict, include a "Checked against:" section. This is required, not optional: one line per source URL you actually fetched, each paired with the specific figure or claim it was used to verify. Format: `<url> — <what it confirmed or contradicted>`. If you fetched zero URLs, the line must say so explicitly and your FIGURES verdict cannot be PASS.
+Before your verdict, include a "Checked against:" section. This is required, not optional: one line per source URL you actually fetched, each paired with the specific figure or claim it was used to verify. Format: `<url>: <what it confirmed or contradicted>`. If you fetched zero URLs, the line must say so explicitly and your FIGURES verdict cannot be PASS.
 
 End with one line: SHIP or DO NOT SHIP, and if DO NOT SHIP, the single most important reason. You cannot fix anything; you can only report.
 
 ## Structured output
 
-After the narrative above, write `fact-check-output.json` at the repo root (overwrite if it exists) using the Write tool. One entry per checkable claim — every number, quote, or attributed statement you evaluated under FIGURES and ATTRIBUTION, at the same granularity as those checks. Shape:
+After the narrative above, write `fact-check-output.json` at the repo root (overwrite if it exists) using the Write tool. One entry per checkable claim: every number, quote, or attributed statement you evaluated under FIGURES and ATTRIBUTION, at the same granularity as those checks. Shape:
 
 ```json
 {
@@ -34,7 +34,7 @@ After the narrative above, write `fact-check-output.json` at the repo root (over
       "id": 1,
       "claim": "the exact sentence or figure being checked, from the body, the frontmatter, or the chart DATA block",
       "source": "the name or url from the exhibit's sources list that backs it",
-      "passage": "verbatim text copied from the fetched source that supports (or fails to support) the claim — never a paraphrase",
+      "passage": "verbatim text copied from the fetched source that supports (or fails to support) the claim, never a paraphrase",
       "verdict": "SUPPORTED | NOT SUPPORTED | PARTIALLY SUPPORTED",
       "notes": "one sentence: your own reasoning for that verdict"
     }

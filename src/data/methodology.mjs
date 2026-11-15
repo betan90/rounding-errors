@@ -34,7 +34,7 @@ export const entries = {
     why: 'Exhibit prose is never altered here. A schema mismatch gets flagged back, not quietly fixed.',
   },
   'agent:committer': {
-    role: 'Checks every source link, commits, pushes, then starts the deploy and waits for it to go green.',
+    role: 'Checks the source links in the content files it commits, commits, pushes, then starts the deploy and waits for it to go green.',
     why: 'Runs only when a human says "commit and push". The job is git, not judgment, so it runs on the smallest model.',
   },
 
@@ -60,7 +60,7 @@ export const entries = {
   },
   'hook:PreToolUse:guard-push.mjs': {
     role: 'Runs guard-push.mjs before every Bash or PowerShell call.',
-    why: 'The other hooks report after the fact. This is the 1 that can stop a call before it runs.',
+    why: 'The other hooks report after the fact. This is the 1 that can stop a call before it runs. It denies a push to main and, since 15 November 2026, a deploy dispatch, from anyone but the committer.',
   },
   'hook:Stop:stop-check.mjs': {
     role: 'Runs stop-check.mjs each time Claude is about to end its turn.',
@@ -73,6 +73,10 @@ export const entries = {
   'hook:SubagentStop:log-models.mjs': {
     role: 'Runs log-models.mjs each time an agent finishes.',
     why: 'The record is made when the run ends, not rebuilt later from transcripts that may be gone.',
+  },
+  'hook:SessionStart:log-models.mjs': {
+    role: 'Runs log-models.mjs --backfill in the background at the start of every session.',
+    why: 'A run that ends on an API error never fires SubagentStop. The 5 lesson-drafter runs of 14 November 2026 all ended on a rate limit, and the log had none of them until a backfill by hand the next day.',
   },
   'hook:SubagentStop:archive-drafts.mjs': {
     role: 'Runs archive-drafts.mjs each time the drafter finishes.',
