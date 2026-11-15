@@ -319,6 +319,12 @@ export const eras = [
     why: 'The site was built to learn the tooling, and by exhibit 019 the tooling was the larger half of the work. The first 7 lessons were researched from the documentation, drafted and fact-checked by general-purpose agents on Opus 5.5 with no lesson agents of their own; the fact-check, 122 claims against the live documentation and the repo, found 6 wrong in the lessons and 1 wrong price in a script, and every quoted string was on its page.',
     commits: ['75d32a6'],
   },
+  {
+    name: 'Lessons get their own pipeline',
+    changed: 'Lessons got agents of their own, a lesson-drafter and a lesson-checker, and a /new-lesson skill listing the steps. The researcher and the drafters carry medium effort in their agent files instead of a sentence asking the main session to pass it. A PreToolUse hook denies a push to main from anyone but the committer, a Stop hook holds a turn open while the build checks fail, and the exhibit and lesson templates moved out of CLAUDE.md into path-scoped files in .claude/rules/.',
+    why: 'Each was added to write the lesson that teaches it. The push guard also answers a lapse: on 14 November the main session pushed 8eaf5c5 and dispatched the deploy itself. The lesson-checker\'s first runs failed 27 of 212 claims in lessons 008 to 012, most of them traced to the brief the main session wrote.',
+    commits: ['c642c9c'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
