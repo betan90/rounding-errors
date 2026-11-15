@@ -3,6 +3,8 @@ title: "Hooks: the rules that run themselves"
 lesson: "003"
 feature: "Hooks"
 status: "in use"
+verdict: "earns its keep"
+simpler: "The rule check has run on every content file Claude has written since 10 October 2026, so a broken rule costs 1 edit instead of a review round. Before it, the same rules sat in CLAUDE.md as requests and kept getting broken."
 date: 2026-11-14
 teaser: "A hook is a command Claude Code runs at a fixed moment, whether or not Claude remembers to. This repo has 5, on 3 events. A block does not undo the write"
 checkedOn: { claudeCode: "2.1.325", date: 2026-11-14 }
@@ -22,6 +24,10 @@ livesIn:
   - path: ".claude/audit-state.json"
     what: "The session counter audit-due.mjs keeps; gitignored"
     tracked: false
+updates:
+  - date: 2026-11-14
+    text: "The repo has 7 hooks on 5 events: a PreToolUse hook that can deny a push, and a Stop hook that can hold a turn open, were added."
+    lesson: "011"
 changed:
   - version: "2.1.311"
     text: "Fixed `SubagentStop` hooks running about twice a minute for each running subagent instead of once when it finishes"

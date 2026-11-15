@@ -209,7 +209,7 @@ function facts(t: any): Array<[string, string]> {
 
   <h2 class="method-h">Models that actually ran</h2>
   <p class="method-none">
-    An agent file names a model family and no effort level. The family follows its newest model without a commit, and the effort follows whatever the session running the agents is set to, even partway through a run. This is the model the API served and the effort each turn ran at, copied from Claude Code's transcripts each time an agent finishes, into <a class="inline" href={fileUrl('reports/model-log.jsonl')}>reports/model-log.jsonl</a>. {runs.length} runs since {servedFirst}; transcripts from before then had already been deleted.{comparisons > 0 && ` ${comparisons} comparison runs, which drafted nothing that shipped, are logged too and left out here.`}
+    An agent file names a model family, and the family follows its newest model without a commit. Until 14 November 2026 no agent file named an effort level, so every run below followed whatever the session was set to, even partway through a run; 3 agent files set one now. This is the model the API served and the effort each turn ran at, copied from Claude Code's transcripts each time an agent finishes, into <a class="inline" href={fileUrl('reports/model-log.jsonl')}>reports/model-log.jsonl</a>. {runs.length} runs since {servedFirst}; transcripts from before then had already been deleted.{comparisons > 0 && ` ${comparisons} comparison runs, which drafted nothing that shipped, are logged too and left out here.`}
   </p>
   <dl class="correction-body method-list">
     {

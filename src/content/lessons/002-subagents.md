@@ -3,6 +3,8 @@ title: "Subagents: 6 workers, 6 tool lists"
 lesson: "002"
 feature: "Subagents"
 status: "in use"
+verdict: "works, but simpler would do"
+simpler: "6 agents is a lot for 19 exhibits. The split that has paid is the fact-checker, which did not write the draft and has caught published errors; the researcher, drafter and builder could be 1 session with a checklist, and the committer could be 3 git commands."
 date: 2026-11-14
 teaser: "A subagent is a second Claude with its own instructions, tools and model. This repo has 6. 1 research run took 39 minutes, because effort followed the session"
 checkedOn: { claudeCode: "2.1.325", date: 2026-11-14 }
@@ -15,6 +17,13 @@ livesIn:
     what: "1 line per agent run: the model served, the effort per turn, minutes and tool calls"
   - path: "src/content/notes/003-research-time.md"
     what: "Note 003: the 39-minute research run"
+updates:
+  - date: 2026-11-14
+    text: "3 agent files now set effort: medium, so the researcher and the drafter no longer follow the session."
+    lesson: "008"
+  - date: 2026-11-14
+    text: "The repo has 8 agents: a lesson-drafter and a lesson-checker were added."
+    lesson: "010"
 changed:
   - version: "2.1.316"
     text: "Added `CLAUDE_CODE_SUBAGENT_EFFORT` to set the effort level subagents run at when nothing else names one"

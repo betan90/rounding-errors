@@ -3,6 +3,8 @@ title: "Settings and permissions"
 lesson: "005"
 feature: "Settings and permissions"
 status: "in use"
+verdict: "earns its keep"
+simpler: "There is no simpler way: the hooks have to be configured somewhere, and the permission rules are what stop a prompt on every npm and git command."
 date: 2026-11-14
 teaser: "3 JSON files decide what Claude Code may do without asking. Here, the 1 in git has no permission rules in it."
 checkedOn:

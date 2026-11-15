@@ -1,0 +1,296 @@
+{
+  "lesson": "008",
+  "checkedOn": "2026-11-15",
+  "claims": [
+    {
+      "claim": "feature: \"Subagents\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/stack.mjs:68 feature: 'Subagents'"
+    },
+    {
+      "claim": "Teaser: this repo set 1 of those settings (effort), on 3 agents, 15 days after a research run went 39 minutes at max",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:67 date 2026-10-30, \"effort\":[\"max\"], \"seconds\":2345 (39.1 min); 30 October to 14 November is 15 days; effort: medium in exhibit-researcher.md, exhibit-drafter.md, lesson-drafter.md"
+    },
+    {
+      "claim": "simpler: the CLAUDE.md sentence did the same job from 30 October, \"whenever it was remembered\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "Every exhibit-researcher and exhibit-drafter run after de2237d carries \"requestedEffort\":\"medium\": reports/model-log.jsonl:71 (018 draft), :77 (019 research), :78 (019 draft). No run in the log shows the sentence forgotten; the only researcher/drafter runs with requestedEffort null after 30 October are none. (The tracked log has dates only; the untracked transcript puts the 018 draft's first turn at 2026-10-30T09:00:20Z, after de2237d at 08:52:29Z.) The phrase implies lapses the log does not record. Also, every one of those runs also had the 4-or-5-facts prompt rule from the same commit, so the log cannot credit the effort sentence alone.",
+      "fix": "\"The 1 sentence in CLAUDE.md that told the main session to launch these agents at medium did the same job from 30 October: all 3 researcher and drafter runs since were launched at medium. The setting in the file removes the need to remember.\" Then fix the second sentence per the next claim."
+    },
+    {
+      "claim": "simpler: the file setting \"is too new to have a run to its name\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "reports/model-log.jsonl:100 {\"date\":\"2026-11-15\",\"agent\":\"lesson-drafter\",\"task\":\"Draft lesson 008 agent settings\",\"effort\":[\"medium\"],\"requestedEffort\":null,\"claudeCode\":\"2.1.325\",\"seconds\":105}. True on 14 November; on the check day the log holds 1 finished run under the file setting, the drafting of this lesson.",
+      "fix": "\"... and has 1 run so far, the draft of this lesson, at medium with none named at launch; the session's own level is not logged, so that run does not show the file did the work.\""
+    },
+    {
+      "claim": "livesIn paths exist; lesson-drafter.md written 14 November with effort: medium; exhibit-researcher.md and exhibit-drafter.md had it added 14 November",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "All 8 paths exist. git diff .claude/agents/exhibit-researcher.md and exhibit-drafter.md each add '+effort: medium'; git status shows ?? .claude/agents/lesson-drafter.md and ?? .claude/agents/lesson-checker.md (uncommitted, as everything from 14 November is)"
+    },
+    {
+      "claim": "changed 2.1.317: \"Changed subagents and teammates on a different model from the main conversation to use that model's saved effort level or its default, instead of the session's effort level\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md line 869, under '## 2.1.317' (line 803), verbatim. code.claude.com/docs/en/changelog loaded but its first 100,000 characters stop at 2.1.319, so the raw copy was used."
+    },
+    {
+      "claim": "changed 2.1.316: \"Added `CLAUDE_CODE_SUBAGENT_EFFORT` to set the effort level subagents run at when nothing else names one, instead of inheriting the session's\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md line 898, under '## 2.1.316' (line 893), verbatim"
+    },
+    {
+      "claim": "changed 2.1.295: \"Changed subagents to preload at most 32 skills from the `skills` field, each once; a subagent with the Skill tool can still invoke the rest\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md line 2100, under '## 2.1.295' (line 1986; next heading 2.1.294 at 2132), verbatim"
+    },
+    {
+      "claim": "A subagent is defined in a markdown file: a header of settings, then its instructions",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"Subagent files use YAML frontmatter for configuration, followed by the system prompt in Markdown\""
+    },
+    {
+      "claim": "effort is the \"Effort level when this subagent is active\", 1 of low, medium, high, xhigh or max",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents frontmatter table: \"Effort level when this subagent is active. Overrides the session effort level, but not the CLAUDE_CODE_EFFORT_LEVEL environment variable. Options: low, medium, high, xhigh, max; available levels depend on the model.\""
+    },
+    {
+      "claim": "\"4 places can set it\"",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The sub-agents page names 4 (env var, launch parameter, field, session). The lesson's own changed entries add more: 2.1.316 CLAUDE_CODE_SUBAGENT_EFFORT sets the level \"when nothing else names one\", and 2.1.317 makes a subagent on another model use \"that model's saved effort level or its default\". CLAUDE_CODE_SUBAGENT_EFFORT does not appear in the sub-agents page text read.",
+      "fix": "\"The documentation names 4 places that set it.\" and add that the changelog adds a fifth, CLAUDE_CODE_SUBAGENT_EFFORT (2.1.316), whose rank no documentation page fetched gives."
+    },
+    {
+      "claim": "Precedence, highest first: CLAUDE_CODE_EFFORT_LEVEL; effort at launch; the effort field; the session's level",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: field \"Overrides the session effort level, but not the CLAUDE_CODE_EFFORT_LEVEL environment variable\"; \"The parameter overrides the effort field ... The CLAUDE_CODE_EFFORT_LEVEL environment variable takes precedence over both.\""
+    },
+    {
+      "claim": "Launch effort \"overrides the `effort` field and stays in effect when the subagent is resumed\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"The parameter overrides the `effort` field and stays in effect when the subagent is resumed.\" (link formatting on 'resumed')"
+    },
+    {
+      "claim": "The session's level reaches a subagent only on the main conversation's model; on another model \"To choose its level, set the `effort` field.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"On the main conversation's model, the subagent runs at the level you pick in the session ... On another model, that level doesn't apply. To choose its level, set the `effort` field.\""
+    },
+    {
+      "claim": "memory takes user, project or local and \"Enables cross-session learning\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents frontmatter table: \"Persistent memory scope: `user`, `project`, or `local`. Enables cross-session learning\""
+    },
+    {
+      "claim": "With project, files in .claude/agent-memory/<name-of-agent>/ and the system prompt includes \"the first 200 lines or 25KB of `MEMORY.md`\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents scope table: project | .claude/agent-memory/<name-of-agent>/; \"The subagent's system prompt also includes the first 200 lines or 25KB of `MEMORY.md` in the memory directory, whichever comes first\""
+    },
+    {
+      "claim": "\"Read, Write, and Edit tools are automatically enabled so the subagent can manage its memory files.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents, verbatim"
+    },
+    {
+      "claim": "maxTurns: \"Maximum number of agentic turns before the subagent stops.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents frontmatter table, verbatim"
+    },
+    {
+      "claim": "isolation: worktree runs the agent in \"a temporary git worktree, giving it an isolated copy of the repository\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"Set to `worktree` to run the subagent in a temporary git worktree, giving it an isolated copy of the repository branched by default from your default branch\""
+    },
+    {
+      "claim": "3 of the 8 agent files got effort: medium; the other 5 (auditor, committer, fact-checker, lesson-checker, site-builder) set none",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/ has 8 files; effort: medium only in exhibit-drafter.md, exhibit-researcher.md, lesson-drafter.md frontmatter"
+    },
+    {
+      "claim": "The researcher and the drafter no longer follow the session",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: the effort field \"Overrides the session effort level\""
+    },
+    {
+      "claim": "Commit de2237d, 30 October, added to CLAUDE.md: \"Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show de2237d -- CLAUDE.md (2026-10-30 16:52:29 +0800): '+... Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more; the other agents follow the session.'"
+    },
+    {
+      "claim": "The 3 researcher and drafter runs after it, 018's draft and 019's research and draft, each carry \"requestedEffort\":\"medium\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:71, :77, :78 each \"requestedEffort\":\"medium\"; no other exhibit-researcher or exhibit-drafter line after 30 October. The tracked log gives only the date for :71; the order against de2237d comes from the untracked subagent transcript (first turn 2026-10-30T09:00:20Z vs commit 08:52:29Z)."
+    },
+    {
+      "claim": "019's research took 170 seconds",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:77 \"task\":\"Research 019 Japan wage survey\",\"seconds\":170"
+    },
+    {
+      "claim": "CLAUDE.md now says the 3 files carry the setting, and an effort at launch is only for when the human asks for more",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "CLAUDE.md:31 \"The exhibit-researcher, the exhibit-drafter and the lesson-drafter carry `effort: medium` in their agent files since 14 November 2026 ...; pass an `effort` at launch only when the human asks for more, which overrides the file.\""
+    },
+    {
+      "claim": "\"The log holds no finished run under the new line yet.\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "reports/model-log.jsonl:100, 2026-11-15, lesson-drafter, \"Draft lesson 008 agent settings\", effort medium, requestedEffort null, 2.1.325. True on checkedOn (14 November), false on the check day.",
+      "fix": "\"The log's first run under the new line is the draft of this lesson, on 15 November: medium, none named at launch (line 100). The session's level is not logged, so it does not prove the file did it.\" Or keep the sentence and set checkedOn to before that run, which the check day does not allow."
+    },
+    {
+      "claim": "memory is set on no agent",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "no 'memory:' key in any .claude/agents/*.md frontmatter"
+    },
+    {
+      "claim": "memory is set on no agent \"on purpose\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "No tracked file records a decision about the memory field (grep of .claude, CLAUDE.md, src/data, scripts, LEARNING.md). The source is the brief (reports/lessons/2026-11-14-brief-008-012.md:119, untracked), which is not proof. The reasoning that follows is the lesson's own inference from the 2 agents' descriptions.",
+      "fix": "Drop \"on purpose\": \"`memory` is set on no agent, and it would not suit the 2 checkers, which are built not to edit what they check.\""
+    },
+    {
+      "claim": "fact-checker.md calls itself \"Read-only on the exhibit itself\"; lesson-checker.md says \"you never edit a lesson\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/fact-checker.md:3; .claude/agents/lesson-checker.md:7 \"You report; you never edit a lesson.\""
+    },
+    {
+      "claim": "Neither checker's tool list has Edit; memory would hand both of them one",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "fact-checker.md tools: Read, Grep, Glob, WebFetch, WebSearch, Write; lesson-checker.md tools: Read, Grep, Glob, WebFetch, Bash, Write; sub-agents: \"Read, Write, and Edit tools are automatically enabled\""
+    },
+    {
+      "claim": "maxTurns and isolation are set on no agent",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "no 'maxTurns:' or 'isolation:' in .claude/agents/*.md"
+    },
+    {
+      "claim": "\"1 log line touches the precedence\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "Other lines touch it too: reports/model-log.jsonl:71, the 018 draft on 30 October, launched at medium (\"requestedEffort\":\"medium\") ran at medium while the agents launched without one that day ran at max (:69, :73, :74, :75), which shows a launch effort beating the session; the Compare: runs :52 to :64 ran at the effort named at launch. Line 99 is the only one on the other-model rule.",
+      "fix": "\"1 log line touches the other-model rule.\""
+    },
+    {
+      "claim": "On 2.1.318 a test agent launched on Haiku ran at \"effort\":[\"medium\"] with no effort named at launch (task \"Test path-scoped rule loading\")",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:99 \"models\":[\"claude-haiku-5-5\"],\"effort\":[\"medium\"],\"requested\":\"haiku\",\"requestedEffort\":null,\"claudeCode\":\"2.1.318\""
+    },
+    {
+      "claim": "The Haiku test agent was launched \"from a session on another model\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "Attribution fails: the cited line, reports/model-log.jsonl:99, records only the subagent's model and that haiku was named at launch; the log has no field for the main session's model. No tracked file records it. It is true on the untracked record: the parent session transcript (3b9df3ed-...jsonl in ~/.claude/projects) has 380 assistant turns on claude-fable-5-2. The only repo text saying so is the untracked brief.",
+      "fix": "Either drop \"from a session on another model\" (\"a test agent launched with haiku named at launch ...\"), or say it is this session's own observation with no tracked record, since the session's model is not logged and transcripts are deleted after 30 days."
+    },
+    {
+      "claim": "The line exists because of lesson 002's failure",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/002-subagents.md:85-89 (What went wrong: the 018 research at max); de2237d message: 'add note 003 on the 39-minute research run ... the researcher and the drafter launch at medium effort'"
+    },
+    {
+      "claim": "On 30 October no agent file set an effort and the session was at max",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/notes/003-research-time.md:37 \"No agent file names an effort ... and this session was set to max.\""
+    },
+    {
+      "claim": "The 018 research ran 2,345 seconds and 166 tool calls, every turn at \"effort\":[\"max\"] (line 67)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:67 \"effort\":[\"max\"],\"seconds\":2345,\"tools\":{\"Read\":1,\"WebSearch\":59,\"WebFetch\":106} (166)"
+    },
+    {
+      "claim": "Note 003: the prompt also asked 9 questions, and \"The log can't say which of the 2 mattered more.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/notes/003-research-time.md:4 teaser \"asked 9 questions at max effort ... The log can't say which of the 2 mattered more\"; :33, :35"
+    },
+    {
+      "claim": "\"The fix was the CLAUDE.md sentence.\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "de2237d changed 1 CLAUDE.md paragraph with 4 rules: research prompts ask for 4 or 5 facts, medium effort at launch, a run past about 10 minutes gets checked, walled pages fetched by the main session. Note 003:43-51 'What changes' lists all 4; lesson 002:89 says \"CLAUDE.md now says research prompts ask for 4 or 5 facts, and the researcher and drafter are launched at medium effort ... A research run past about 10 minutes gets told to report what it has.\" Since note 003 says the log can't separate prompt size from effort, naming the effort sentence alone as the fix contradicts the caveat the lesson just quoted. The same applies to 'What it does here', which sets 019's 170 seconds beside the effort sentence; that run also had the 4-or-5-facts rule.",
+      "fix": "\"The fix was a CLAUDE.md paragraph: 4 or 5 facts per research prompt, the researcher and drafter at medium, and a check on any run past 10 minutes.\""
+    },
+    {
+      "claim": "The file setting arrived 15 days later",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "30 October (log :67) to 14 November (git diff of the agent files, uncommitted; CLAUDE.md:31 'since 14 November 2026')"
+    },
+    {
+      "claim": "Code block is the header of .claude/agents/exhibit-researcher.md",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/exhibit-researcher.md frontmatter: name, description, tools: WebSearch, WebFetch, Read, Grep, Glob, model: sonnet, effort: medium, matches line for line"
+    },
+    {
+      "claim": "Use 1 of the 5 documented values",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"Options: low, medium, high, xhigh, max; available levels depend on the model\" (the lesson omits the model caveat)"
+    },
+    {
+      "claim": "Asking the session to launch it at another level beats the file for that run",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"When you ask Claude to run a non-fork subagent at a specific effort level, it can also pass an effort parameter for that invocation. The parameter overrides the effort field\""
+    },
+    {
+      "claim": "CLAUDE_CODE_EFFORT_LEVEL beats both the launch effort and the file",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents: \"The CLAUDE_CODE_EFFORT_LEVEL environment variable takes precedence over both.\""
+    },
+    {
+      "claim": "Lesson 002 updates entry naming 008: \"3 agent files now set effort: medium, so the researcher and the drafter no longer follow the session.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/002-subagents.md:21-23 matches 008:58 (\"3 of the 8 agent files got effort: medium ... The researcher and the drafter no longer follow the session.\")"
+    },
+    {
+      "claim": "Lesson 007 updates entry naming 008: \"3 agent files now set effort: medium. The rest still name no effort.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/007-models-and-effort.md:28-30 matches 008:58 (\"The other 5 ... set no effort\")"
+    },
+    {
+      "claim": "House rules: template, sections, 700-word cap, no 'currently' or 'latest'; cross-references to lesson 002 and note 003 exist",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "node scripts/check-house-rules.mjs src/content/lessons/008-agent-settings.md -> ok; body 657 words; src/content/lessons/002-subagents.md and src/content/notes/003-research-time.md exist"
+    }
+  ]
+}

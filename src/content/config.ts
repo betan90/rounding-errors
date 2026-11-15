@@ -63,6 +63,11 @@ const lessons = defineCollection({
     lesson: z.string(),
     feature: z.string(),
     status: z.enum(['in use', 'not used yet']),
+    // How much the feature is worth here, said plainly. This setup was built
+    // to learn each feature, so most of it is more than the job needs.
+    verdict: z.enum(['earns its keep', 'works, but simpler would do', 'learning only']),
+    // 1 or 2 sentences: what it saves here, or what the simpler way would be.
+    simpler: z.string(),
     date: z.date(),
     teaser: z.string(),
     checkedOn: z.object({ claudeCode: z.string(), date: z.date() }),
@@ -73,6 +78,9 @@ const lessons = defineCollection({
         tracked: z.boolean().optional(),
       })
     ),
+    // What a later lesson changed in this repo after this one was written.
+    // The body stays as it was checked; this says what no longer holds.
+    updates: z.array(z.object({ date: z.date(), text: z.string(), lesson: z.string().optional() })).optional(),
     changed: z
       .array(z.object({ version: z.string(), text: z.string(), url: z.string().optional() }))
       .optional(),

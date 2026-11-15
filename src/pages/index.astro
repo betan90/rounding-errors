@@ -29,6 +29,9 @@ for (let i = 0, j = 0; i < exhibits.length || j < notes.length; ) {
   <p class="corrections-framing">
     This site started as a museum of statistical discrepancies, built by 1 person with Claude Code. The tooling outgrew the museum. The site now teaches the tooling: 1 Claude Code feature per lesson, each with the files that use it here and what happened when they ran. The museum stays, as the worked example.
   </p>
+  <p class="corrections-framing">
+    A warning before you copy any of it: this setup is deliberately more than the job needs. Agents, hooks and a benchmark stand behind a hobby site of {exhibits.length} exhibits. Each piece was built to learn the feature, and each lesson says whether it earns its keep, whether something simpler would do, or whether it is there for the learning alone.
+  </p>
 
   <h2 class="method-h">Lessons</h2>
   <div class="feed">
@@ -38,6 +41,7 @@ for (let i = 0, j = 0; i < exhibits.length || j < notes.length; ) {
           lesson={entry.data.lesson}
           feature={entry.data.feature}
           status={entry.data.status}
+          verdict={entry.data.verdict}
           title={entry.data.title}
           teaser={entry.data.teaser}
           claudeCode={entry.data.checkedOn.claudeCode}

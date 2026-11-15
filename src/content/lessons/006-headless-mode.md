@@ -3,6 +3,8 @@ title: "Headless mode"
 lesson: "006"
 feature: "Headless mode"
 status: "in use"
+verdict: "learning only"
+simpler: "Headless mode exists here only to run the drafting benchmark, and the benchmark exists to learn what model and effort settings change. A site this size could pick a model and never measure it."
 date: 2026-11-14
 teaser: "Claude Code as a command a script can call. This repo calls it once per benchmark draft, and learned to read the error flag rather than the word success."
 checkedOn:
@@ -11,8 +13,8 @@ checkedOn:
 livesIn:
   - path: "scripts/compare-drafts.mjs"
     what: "The benchmark script. Its run step spawns 1 headless Claude Code session per draft."
-  - path: ".claude/commands/benchmark.md"
-    what: "The /benchmark command, which walks a session through the script and waits for a human yes before anything spends money."
+  - path: ".claude/skills/benchmark/SKILL.md"
+    what: "/benchmark (a command at .claude/commands/benchmark.md when this lesson was checked, a skill since), which walks a session through the script and waits for a human yes before anything spends money."
   - path: "reports/comparisons/README.md"
     what: "How the benchmark runs and how to read it, including the usage-limit result."
   - path: "reports/comparisons/2026-11-04-017-generations/runs/r02.json"

@@ -1,0 +1,201 @@
+{
+  "lesson": "010",
+  "checkedOn": "2026-11-15",
+  "claims": [
+    {
+      "claim": "feature: \"Subagents\" is a string /stack groups by",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/rules/lessons.md:17 lists `Subagents`; lesson 002 uses the same feature string; node scripts/check-house-rules.mjs src/content/lessons/010-writing-an-agent.md prints ok"
+    },
+    {
+      "claim": "Source text \"Claude Code docs: Subagents (required fields, fresh context)\" at https://code.claude.com/docs/en/sub-agents",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "Fetched https://code.claude.com/docs/en/sub-agents.md on 2026-11-15 (HTTP 200): required fields at line 289, fresh context at line 1117"
+    },
+    {
+      "claim": "An agent file is a markdown file that defines a subagent; header of settings between --- lines, then the instructions",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:94 \"Subagents are Markdown files with YAML frontmatter.\"; :289 \"Configure a subagent with YAML frontmatter between `---` markers at the top of its file, and write its system prompt as Markdown after the closing `---`.\""
+    },
+    {
+      "claim": "Only 2 header fields are required: name and description",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:289 \"Only `name` and `description` are required.\""
+    },
+    {
+      "claim": "Lesson 002 covers the rest (of the header fields)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/002-subagents.md:51 \"The documentation lists 19 frontmatter fields. Only `name` and `description` are required. `tools` ... `model` ... `effort` ...\""
+    },
+    {
+      "claim": "Quote: \"Each subagent starts with a fresh, isolated context window. It doesn't see your conversation history.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:1117 \"Each subagent starts with a fresh, isolated context window. It doesn't see your conversation history, the skills you've already invoked, or the files Claude has already read.\" The lesson closes the quote mid-sentence with a period; words verbatim. Same page also states a fork is the exception, which the lesson does not mention (not wrong for agent files)."
+    },
+    {
+      "claim": "Whatever the agent must know has to be in its file or in the message that launches it",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:1117 \"Claude composes a delegation message that summarizes the task, and the subagent works from there.\""
+    },
+    {
+      "claim": "On 14 November 2026 the repo added .claude/agents/lesson-drafter.md and .claude/agents/lesson-checker.md, bringing it to 8 agent files",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "ls .claude/agents: auditor, committer, exhibit-drafter, exhibit-researcher, fact-checker, lesson-checker, lesson-drafter, site-builder = 8. git status: both lesson files `??` (untracked), mtime 2026-11-14 22:12. Note: they must be committed with the lesson, since livesIn names them."
+    },
+    {
+      "claim": "Both are on opus; the drafter also sets effort: medium (lesson 008)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-drafter.md:5-6 `model: opus`, `effort: medium`; .claude/agents/lesson-checker.md:5 `model: opus`, no effort line. Lesson 008 exists in the working tree (being drafted)."
+    },
+    {
+      "claim": "Tools table: lesson-drafter Read, Write, Edit, Glob, Grep, Bash; lesson-checker Read, Grep, Glob, WebFetch, Bash, Write",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-drafter.md:4; .claude/agents/lesson-checker.md:4"
+    },
+    {
+      "claim": "The description is written for the session that launches the agent",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:25 \"Claude uses each subagent's description to decide when to delegate tasks.\""
+    },
+    {
+      "claim": "Drafter description quote: \"Trigger for \"draft lesson 009 from the brief\". Writes one markdown file in src/content/lessons/; never builds or publishes.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-drafter.md:3, verbatim"
+    },
+    {
+      "claim": "Drafter quote: \"Check every repo claim in the brief against the file before you write it. The brief is the input most likely to be wrong. Report each brief fact that the files do not support.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-drafter.md:12, verbatim"
+    },
+    {
+      "claim": "Checker quotes: \"Do not accept the brief in reports/lessons/ as proof\"; \"UNCHECKED, never SUPPORTED\"; opens with \"You did not write the lesson and have no reason to defend it\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-checker.md:11 (first 2 quotes), :7 (first body sentence)"
+    },
+    {
+      "claim": "The checker's tool list has no Edit; its only write is a JSON report",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-checker.md:4 tools without Edit; :3 \"its only write is a JSON report in reports/lessons/\"; :17 output format"
+    },
+    {
+      "claim": "The drafter has Bash for 1 command, `node scripts/check-house-rules.mjs <your file>`, which its file calls \"the only command you run\"; the tools line grants Bash whole",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-drafter.md:20 \"run `node scripts/check-house-rules.mjs <your file>` (the only command you run)\"; :4 `Bash` unrestricted"
+    },
+    {
+      "claim": "src/data/methodology.mjs, era \"The agent kit\": \"A fact-checker that didn't write the draft has no reason to defend it.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/methodology.mjs:248 name 'The agent kit'; :250 why: 'A fact-checker that didn\\'t write the draft has no reason to defend it. ...'. Lesson 002:79 quotes the same line."
+    },
+    {
+      "claim": "Both agents could be launched in the running session as soon as the files were written, with no restart; observed on 2.1.318; reports/lessons/2026-11-14-brief-008-012.md is the record",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "brief-008-012.md:139 \"Both agents became available to the running session without a restart, once the files were written (observed on 2.1.318; this brief is the record).\" Attribution holds. Caveat: the brief says \"became available\", not launched; reports/model-log.jsonl has no lesson-drafter or lesson-checker run on 2.1.318 (the first, line 100, is 2026-11-15 on 2.1.325). The documentation says the same thing: sub-agents.md:246 \"Claude Code detects the change within a few seconds and the next delegation uses the updated definition, with no restart needed.\" Consider \"became available\" to match the record."
+    },
+    {
+      "claim": "Their first job is drafting and checking lessons 008 to 012, this one included",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "src/content/lessons/010-writing-an-agent.md was last written 2026-11-14 22:47; reports/model-log.jsonl has no lesson-drafter run that day and only 1 at all (line 100: 2026-11-15, \"Draft lesson 008 agent settings\"). No logged lesson-drafter run for 009, 010, 011 or 012. Lesson 010 was not drafted by the lesson-drafter as far as any file records. The checking half is true for this check. The brief (B3:140) asserted it in advance; the log does not bear it out.",
+      "fix": "\"Their first jobs were drafting lesson 008 and checking lessons 008 to 012 (reports/model-log.jsonl).\" Or name only what the log records once the checks have run; do not say this lesson was drafted by the agent."
+    },
+    {
+      "claim": "Lessons 001 to 007 were drafted and checked by general-purpose agents handed the rules in a prompt; reports/model-log.jsonl logs those runs as \"agent\":\"general-purpose\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:92 \"Draft lessons 001 and 005\", :93 \"Draft lessons 002, 003, 004\", :94 \"Draft lessons 006 and 007\", :96 \"Fact-check lessons 001 to 007\", all \"agent\":\"general-purpose\""
+    },
+    {
+      "claim": "General-purpose agents are Claude Code's built-in kind with no file of its own",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:373 \"The built-in Explore, Plan, and general-purpose subagents\"; :61 General-purpose tab under \"## Built-in subagents\" (:29)"
+    },
+    {
+      "claim": "The drafter rules sit at the top of reports/lessons/2026-11-14-brief.md (also livesIn: \"The brief for lessons 001 to 007, with the drafter rules at its top\")",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/lessons/2026-11-14-brief.md:5 \"Rules for the drafter:\" before Part A; tracked (git ls-files)"
+    },
+    {
+      "claim": "The check in reports/lessons/2026-11-14-fact-check.json covered 122 claims (also livesIn)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Counted with node over lessons[].claims: 122 total (114 SUPPORTED, 7 NOT SUPPORTED, 1 UNCHECKED)"
+    },
+    {
+      "claim": "6 in the lessons were NOT SUPPORTED: 4 about this repo, 2 about what the documentation says; a 7th was a wrong price in scripts/compare-drafts.mjs",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "fact-check.json NOT SUPPORTED: repo 002 x2, 006 x2 (4); claude-code 003 rm example, 005 \"always allow\" (2); 7th 007 \"(Requested ruling, not a lesson claim) Sonnet 5.5 cache-read price\", evidence \"scripts/compare-drafts.mjs:79 PRICES has cacheRead 0.2 for claude-sonnet-5-5, double the page\". The script now reads 0.1 (compare-drafts.mjs:81), consistent with \"was\"."
+    },
+    {
+      "claim": "simpler: \"its check found 6 wrong claims\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "6 NOT SUPPORTED lesson claims in fact-check.json (the 7th was a script price, 1 more was UNCHECKED). Consistent with the body."
+    },
+    {
+      "claim": "\"The repo ran 4 to 1 against the documentation.\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The lesson's own figures, confirmed in fact-check.json, are 4 repo claims to 2 documentation claims: 2 to 1. Counting the script price as a repo error gives 5 to 2. No count gives 4 to 1.",
+      "fix": "\"The repo ran 4 to 2 against the documentation.\" (or \"2 to 1\")"
+    },
+    {
+      "claim": "So the drafter's file now says the brief, which is where the repo facts arrive from, is the input most likely to be wrong (the line was written because of that ratio)",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The drafter file says it (.claude/agents/lesson-drafter.md:12), but no file records that the line was written because of the 001 to 007 check, and fact-check.json does not trace the 4 repo errors to the brief (002's 2 errors were counts carried from note 003; 006's 2 were about compare-drafts.mjs). Brief B3 gives no such reason. Causal link unsourced.",
+      "fix": "Drop \"So\" and the causal link: \"The drafter's file now says the brief is the input most likely to be wrong.\" Or cite a record of why the line was written."
+    },
+    {
+      "claim": "Try it code block is the header of .claude/agents/lesson-checker.md",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/lesson-checker.md:1-6, verbatim"
+    },
+    {
+      "claim": "Verdict \"works, but simpler would do\": the agent files have not yet done anything the prompts did not",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Only 1 lesson-agent run logged (model-log.jsonl:100); no result recorded. Verdict matches the evidence and the brief (B3:142); not upgraded."
+    },
+    {
+      "claim": "Disclosure: the feature was added to the repo that day to write the lesson; changelog read 2.1.295 to 2.1.325",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "brief-008-012.md:7 and :9; lesson body \"On 14 November 2026, to write this lesson, the repo added 2 agent files\". The lesson has no changelog claims or `changed` entries, so the changelog line is boilerplate."
+    },
+    {
+      "claim": "No \"currently\" or \"latest\"; house rules pass",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "grep -i currently|latest: no match; node scripts/check-house-rules.mjs: ok"
+    },
+    {
+      "claim": "livesIn paths exist: lesson-drafter.md, lesson-checker.md, 2026-11-14-brief.md, 2026-11-14-fact-check.json, 2026-11-14-brief-008-012.md",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "All 5 exist in the working tree. The 2 agent files and brief-008-012.md are untracked (git status `??`); they must be committed with the lesson or a CI checkout fails the livesIn check."
+    }
+  ]
+}

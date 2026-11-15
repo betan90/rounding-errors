@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Mechanical checks for the CLAUDE.md voice rules that a script can judge:
+// Mechanical checks for the house rules a script can judge (CLAUDE.md for
+// voice, .claude/rules/ for the exhibit and lesson templates):
 //   1. no em dashes, anywhere in the file (BLOCKING)
 //   2. exhibit body 500 words max across its prose sections (BLOCKING)
 //   3. counts written as numerals, not words (WARNING: the rule has exceptions
@@ -15,7 +16,7 @@
 //   9. a chart wired in ExhibitLayout.astro or a chartNote, exactly one
 //      (BLOCKING in --all/prebuild; a WARNING in hook mode, because the
 //      site-builder writes the exhibit before it wires the chart)
-//  10. tags come from the CLAUDE.md vocabulary (WARNING: new tags are allowed,
+//  10. tags come from the vocabulary in .claude/rules/exhibits.md (WARNING: new tags are allowed,
 //      near-duplicates are not, and only a human can tell which this is)
 // And the lesson-template rules (src/content/lessons/), all BLOCKING:
 //  11. lesson is 3 digits and matches the file name
@@ -25,6 +26,8 @@
 //  13. every source has an https link, and there is at least 1
 //  14. the disclosure's 3 statements, as for an exhibit
 //  15. body sections come from the template, in order, 700 words max
+//  17. an `updates` entry that names a lesson names one that exists
+//  16. a verdict from the 3 allowed, and a `simpler` line that backs it
 //
 // Three ways to run it:
 //   node scripts/check-house-rules.mjs src/content/exhibits/*.md   (manual audit)
@@ -52,7 +55,7 @@ const isDraft = (file) =>
   path.resolve(path.dirname(file)).toLowerCase() === ROOT.toLowerCase() &&
   /^exhibit-\d{3}-.+\.md$/.test(path.basename(file));
 
-// Live vocabulary from CLAUDE.md's Tags section. Update both together.
+// Live vocabulary from the Tags section of .claude/rules/exhibits.md. Update both together.
 const TAGS = new Set([
   'correlation-someone-believed', 'outlived-the-evidence', 'measurement-definitions',
   'healthcare', 'crime', 'education', 'epidemiology', 'gdp', 'national-accounts',
@@ -108,23 +111,31 @@ function checkSchema(data, file, { strictChart }) {
   }
 
   for (const t of data.tags ?? []) {
-    if (!TAGS.has(t)) warnings.push(`tag "${t}" is not in the CLAUDE.md vocabulary; add it there if it is genuinely new, or use the existing tag it duplicates`);
+    if (!TAGS.has(t)) warnings.push(`tag "${t}" is not in the tag vocabulary in .claude/rules/exhibits.md; add it there if it is genuinely new, or use the existing tag it duplicates`);
   }
 
   return { blocking, warnings };
 }
 
-// Lessons (CLAUDE.md, "Lesson template"). A lesson exists to say where a
+// Lessons (.claude/rules/lessons.md, "Lesson template"). A lesson exists to say where a
 // feature lives, so every repo path it names must exist, every path outside
 // the repo must say so, and every source must be a link. All blocking.
 let trackedFiles = null;
 const TRACKED = () => (trackedFiles ??= new Set(execFileSync('git', ['ls-files'], { cwd: ROOT, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).split(/\r?\n/)));
+const LESSON_VERDICTS = ['earns its keep', 'works, but simpler would do', 'learning only'];
 const LESSON_SECTIONS = ['What it is', 'What it does here', 'What went wrong', 'Try it'];
 function checkLesson(data, file, body) {
   const blocking = [];
   const num = path.basename(file).match(/^(\d{3})-/)?.[1];
   if (typeof data.lesson !== 'string' || !/^\d{3}$/.test(data.lesson)) blocking.push(`lesson is ${JSON.stringify(data.lesson)}; need a 3-digit string like "001"`);
   else if (num && num !== data.lesson) blocking.push(`lesson "${data.lesson}" does not match the file name's "${num}"`);
+
+  if (!LESSON_VERDICTS.includes(data.verdict)) blocking.push(`verdict is ${JSON.stringify(data.verdict)}; need 1 of: ${LESSON_VERDICTS.join(' | ')}`);
+  if (typeof data.simpler !== 'string' || data.simpler.trim().length < 20) blocking.push('simpler is missing: 1 or 2 sentences on what the feature saves here, or what the simpler way would be');
+
+  for (const u of data.updates ?? []) {
+    if (u.lesson != null && !readdirSync(path.join(ROOT, 'src', 'content', 'lessons')).some((f) => f.startsWith(`${u.lesson}-`))) blocking.push(`updates names lesson ${u.lesson}, which does not exist`);
+  }
 
   const lives = data.livesIn ?? [];
   if (!lives.length && data.status === 'in use') blocking.push('status is "in use" but livesIn is empty: name the files');
@@ -260,7 +271,7 @@ export function checkFile(file, { strictChart = true } = {}) {
 
 function format({ file, blocking, warnings }) {
   const lines = [];
-  if (blocking.length) lines.push(`House-rule violations in ${file} (CLAUDE.md):`, ...blocking.map((b) => `  BLOCKING ${b}`));
+  if (blocking.length) lines.push(`House-rule violations in ${file} (CLAUDE.md and .claude/rules/):`, ...blocking.map((b) => `  BLOCKING ${b}`));
   if (warnings.length) lines.push(`${blocking.length ? '' : `House-rule warnings in ${file}:\n`}${warnings.map((w) => `  CHECK ${w}`).join('\n')}`);
   return lines.join('\n');
 }

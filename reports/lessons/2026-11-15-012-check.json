@@ -1,0 +1,275 @@
+{
+  "lesson": "012",
+  "checkedOn": "2026-11-15",
+  "claims": [
+    {
+      "claim": "feature: \"CLAUDE.md and memory\" is a feature string /stack groups by",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/stack.mjs:13,18,23,28 feature: 'CLAUDE.md and memory' (rows for CLAUDE.md, .claude/rules/exhibits.md, .claude/rules/lessons.md)"
+    },
+    {
+      "claim": "verdict 'works, but simpler would do' is backed by the lesson's own evidence (129 lines was under the 200-line target; split too new to have saved anything)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show 8eaf5c5:CLAUDE.md | wc -l = 129; memory doc: \"target under 200 lines per CLAUDE.md file\""
+    },
+    {
+      "claim": "simpler: CLAUDE.md was 129 lines, under the documentation's 200-line target",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show 8eaf5c5:CLAUDE.md | wc -l prints 129; https://code.claude.com/docs/en/memory: \"target under 200 lines per CLAUDE.md file\""
+    },
+    {
+      "claim": "simpler: the split saves about 65 lines of context in a session that never opens an exhibit or a lesson",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "129 - 62 = 67 lines (wc -l CLAUDE.md = 62); 72 lines of section text moved (old CLAUDE.md lines 15-68 and 76-93). 'About 65' is a fair rounding."
+    },
+    {
+      "claim": "simpler: the split cost edits to 6 agent files and 3 scripts that named CLAUDE.md as where a rule lived",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "git diff 8eaf5c5: 4 tracked agent files (auditor, exhibit-drafter, fact-checker, site-builder) had CLAUDE.md replaced or joined by .claude/rules/; lesson-drafter.md and lesson-checker.md are new untracked files with no earlier version naming CLAUDE.md. Of the 'scripts': scripts/check-house-rules.mjs named CLAUDE.md for the tags (diff: '-// Live vocabulary from CLAUDE.md's Tags section'); src/data/methodology.mjs is a data file, not a script, though its receipt did name CLAUDE.md; scripts/lib/inventory.mjs only gained '.claude/rules' in TOOLING_PATHS and named no rule's home. grep for .claude/rules under scripts/ finds 2 files.",
+      "fix": "\"...and cost edits to 6 agent files (2 of them written that day), 2 scripts and the methodology data file.\" Or count only what named CLAUDE.md: 4 existing agent files, check-house-rules.mjs and methodology.mjs."
+    },
+    {
+      "claim": "teaser: this repo split its rules into 2 rule files the day this lesson was written",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/rules/exhibits.md and .claude/rules/lessons.md exist, untracked (git status '?? .claude/rules/'), both say 'Until 14 November 2026 they were...CLAUDE.md'; lesson date 2026-11-14"
+    },
+    {
+      "claim": "checkedOn: claudeCode 2.1.325",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "Task statement: claude --version prints 2.1.325; brief line 5 says the same"
+    },
+    {
+      "claim": "livesIn: CLAUDE.md's second paragraph says which rules live where",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "CLAUDE.md:5 \"Which rules apply to what, and where they live: ... The rules for 1 kind of content are in `.claude/rules/`...\""
+    },
+    {
+      "claim": "livesIn: .claude/rules/exhibits.md has 5 paths: patterns; .claude/rules/lessons.md has 3",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/rules/exhibits.md:2-7 (5 patterns); .claude/rules/lessons.md:2-5 (3 patterns)"
+    },
+    {
+      "claim": "livesIn and body: 6 agent files (exhibit-drafter, fact-checker, site-builder, auditor, lesson-drafter, lesson-checker) name the rules file they need",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "grep -rl '.claude/rules' .claude/agents returns exactly those 6: auditor.md:7, exhibit-drafter.md:8, fact-checker.md:7, lesson-checker.md:7, lesson-drafter.md:8, site-builder.md:7"
+    },
+    {
+      "claim": "scripts/check-house-rules.mjs points its comments and messages at .claude/rules/",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/check-house-rules.mjs:3, 19, 58, 114, 120, 274"
+    },
+    {
+      "claim": "In src/data/methodology.mjs, the receipt for Claude Code (Anthropic) requires 'drafted with AI (Claude)' in .claude/rules/exhibits.md, where that line now lives",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/methodology.mjs:190 receipt: { file: '.claude/rules/exhibits.md', contains: 'drafted with AI (Claude)' }; diff shows it was file: 'CLAUDE.md'"
+    },
+    {
+      "claim": "TOOLING_PATHS in scripts/lib/inventory.mjs gained .claude/rules",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/lib/inventory.mjs:169 '.claude/rules', (added in working tree vs 8eaf5c5)"
+    },
+    {
+      "claim": "A rule is a markdown file in .claude/rules/, loaded the way CLAUDE.md is; with a paths: list it loads only when Claude works on a matching file",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"Place markdown files in your project's `.claude/rules/` directory\"; \"These conditional rules only apply when Claude is working with files matching the specified patterns.\""
+    },
+    {
+      "claim": "Quote: \"All `.md` files are discovered recursively\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"All `.md` files are discovered recursively, so you can organize rules into subdirectories\""
+    },
+    {
+      "claim": "Quote: \"Rules without `paths` frontmatter are loaded at launch with the same priority as `.claude/CLAUDE.md`.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc, verbatim (paths frontmatter is a link)"
+    },
+    {
+      "claim": "Quote: \"A path-scoped rule loads when Claude uses the Read, Write, or Edit tool on a matching file\" ... \"such as `cat` or `head` on a single file.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc, Path-specific rules: both strings verbatim"
+    },
+    {
+      "claim": "Quote: patterns are relative to \"the directory that contains the rule's `.claude` folder\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"Each pattern is relative to the rule's base directory: Project rules: the directory that contains the rule's `.claude` folder\""
+    },
+    {
+      "claim": "Quote: \"`paths` is the only field Claude Code reads from a rule\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"`paths` is the only field Claude Code reads from a rule; any other field is ignored without an error.\""
+    },
+    {
+      "claim": "Quote: \"If the YAML between the markers doesn't parse, Claude Code ignores the frontmatter and loads the rule as if it had no `paths`.\" and 'That failure is silent: the rule loads everywhere'",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc, verbatim, followed by \"Run `claude --debug` to see the parse error.\" 'Silent' is a fair reading: the error shows only under --debug."
+    },
+    {
+      "claim": "Quote: \"Personal rules in `~/.claude/rules/` apply to every project on your machine\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc, verbatim"
+    },
+    {
+      "claim": "Quote: a subagent starts with \"every level of the CLAUDE.md hierarchy the main conversation loads, including `~/.claude/CLAUDE.md`, project rules, `CLAUDE.local.md`\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents doc, What loads at startup: \"CLAUDE.md files: every level of the CLAUDE.md hierarchy the main conversation loads, including `~/.claude/CLAUDE.md`, project rules, `CLAUDE.local.md`, managed policy files...\""
+    },
+    {
+      "claim": "Imports use \"`@path/to/import` syntax\" but \"don't reduce its context cost\"; path-scoped rules can",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"CLAUDE.md files can import additional files using `@path/to/import` syntax\"; \"Move instructions that matter for only part of the codebase into path-scoped rules, which load only when Claude works with matching files. Imports help you organize a long file but don't reduce its context cost\""
+    },
+    {
+      "claim": "Quote: size target \"under 200 lines per CLAUDE.md file.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"Size: target under 200 lines per CLAUDE.md file.\""
+    },
+    {
+      "claim": "The split was made on 14 November 2026, in order to write this lesson",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git status: .claude/rules/ untracked, CLAUDE.md modified since 8eaf5c5 (2026-11-14 21:48); .claude/rules/exhibits.md:12 and lessons.md:10 \"Until 14 November 2026\""
+    },
+    {
+      "claim": "5 sections of CLAUDE.md moved out with their text unchanged",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "5 sections is right (Attribution rule, Exhibit template, Category vocabulary, Tags, Lesson template at 8eaf5c5:CLAUDE.md lines 15, 21, 76, 86, 47). The 4 exhibit sections diff clean against .claude/rules/exhibits.md:14-62 (1 blank line). The Lesson template does not: against 8eaf5c5 the rules file adds `Scheduled tasks` to the feature list, the whole `verdict`/`simpler` bullet, the whole `updates` bullet, and the sentence \"A lesson may be about a feature added to this repo in order to write the lesson...\". No tracked record shows those were in CLAUDE.md before the move.",
+      "fix": "\"4 sections moved out with their text unchanged ... and the lesson template, with the verdict, updates and new-feature rules added the same day, to .claude/rules/lessons.md\", or cite where the pre-move text is recorded."
+    },
+    {
+      "claim": "CLAUDE.md was 129 lines that morning (lesson 001)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show 8eaf5c5:CLAUDE.md | wc -l = 129; src/content/lessons/001-claude-md-and-memory.md:57 \"129 lines on 14 November 2026\""
+    },
+    {
+      "claim": "CLAUDE.md is 63 lines after the split",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "wc -l CLAUDE.md = 62, awk NR = 62 (file ends in a newline, so no uncounted last line). The brief B5 says 62.",
+      "fix": "\"and is 62 after\". Lesson 001's new updates entry (line 27) says 63 too and needs the same fix."
+    },
+    {
+      "claim": "Code block: the lessons rule file's frontmatter",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/rules/lessons.md:1-6 matches exactly"
+    },
+    {
+      "claim": "Agents name the file because a path-scoped rule arrives only after a matching file is opened; CLAUDE.md quote \"An agent file names the rules file it needs, so the agent does not depend on having opened a matching file first.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "CLAUDE.md:10, verbatim"
+    },
+    {
+      "claim": "Same day, on 2.1.318, a Haiku agent ran the test: 8 seconds, 1 Read (reports/model-log.jsonl)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl:99 \"task\":\"Test path-scoped rule loading\",\"models\":[\"claude-haiku-5-5\"],\"claudeCode\":\"2.1.318\",\"seconds\":8,\"tools\":{\"Read\":1}"
+    },
+    {
+      "claim": "Test result: before the Read no exhibit or lesson rules; after, the exhibit rules arrived \"as a system reminder in the user turn after the Read result, not inside the Read output\" naming .claude/rules/exhibits.md; lesson rules did not; the file read was the first 5 lines of src/content/exhibits/019-japan-wage-survey.md",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The only record is reports/lessons/2026-11-14-brief-008-012.md:163 (untracked today). reports/model-log.jsonl, the only file the paragraph names, records the run's model, version, time and tool count, not what the agent saw, what it read or the quoted sentence.",
+      "fix": "Name the record for the result and the quote: \"(the run: reports/model-log.jsonl; what it reported: the brief, reports/lessons/2026-11-14-brief-008-012.md)\", and commit the brief with the lesson."
+    },
+    {
+      "claim": "That result matches the documentation",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"A path-scoped rule loads when Claude uses the Read, Write, or Edit tool on a matching file.\" src/content/exhibits/** is in exhibits.md paths; it is not in lessons.md paths"
+    },
+    {
+      "claim": "The split is too new to have saved anything else",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Rules files untracked, created 14 November; no later run in reports/model-log.jsonl cites them. No result is claimed."
+    },
+    {
+      "claim": "Both What went wrong observations are on 2.1.318 and recorded in the brief",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/lessons/2026-11-14-brief-008-012.md:164 'Report both as observations on 2.1.318, with this brief as the record'. The brief is untracked today; it must be committed with the lesson for the citation to hold."
+    },
+    {
+      "claim": "The agent's CLAUDE.md opened with \"This is a museum of statistical discrepancies\", text rewritten earlier that day",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show 75d32a6^:CLAUDE.md line 3 \"This is a museum of statistical discrepancies: cases where...\"; 75d32a6 (2026-11-14 17:12) rewrote it; 8eaf5c5:CLAUDE.md line 3 \"This site teaches Claude Code...\". That the agent saw the old text: brief line 164 only."
+    },
+    {
+      "claim": "An agent that needs the current rules has to read the file, which every agent file here tells it to do",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "7 of 8 agent files tell the agent to read CLAUDE.md. .claude/agents/committer.md names CLAUDE.md only at line 13 (\"the human gate CLAUDE.md's 'publishing is always gated by a human' requires\") and never tells the agent to read it.",
+      "fix": "\"which 7 of the 8 agent files here tell it to do (the committer's does not)\", or \"which every agent file that drafts, checks or builds tells it to do\"."
+    },
+    {
+      "claim": "The agent reported a memory index line \"- [Docs-vs-schema drift lesson](rounding-errors-docs-vs-schema-drift.md)\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Attributed to the brief: reports/lessons/2026-11-14-brief-008-012.md:164 quotes the same line"
+    },
+    {
+      "claim": "Quote: the documentation says of subagents that \"the main conversation's auto memory isn't loaded\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents doc: \"Auto memory: the main conversation's auto memory isn't loaded.\" (memory doc has it capitalised at sentence start)"
+    },
+    {
+      "claim": "Lesson 001 quotes that line and records the same disagreement on 2.1.309",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/001-claude-md-and-memory.md:67 \"That was observed on Claude Code 2.1.309 ... \"the main conversation's auto memory isn't loaded\". The repo's observation and the documentation disagree on memory.\""
+    },
+    {
+      "claim": "Try it code block is the documentation's example",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc, Path-specific rules: same block, trimmed of its last 2 bullets (\"Use the standard error response format\", \"Include OpenAPI documentation comments\")"
+    },
+    {
+      "claim": "Try it: if the rule shows up before the read, check the YAML: a block that doesn't parse loads everywhere",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "memory doc: \"If the YAML between the markers doesn't parse, Claude Code ignores the frontmatter and loads the rule as if it had no `paths`.\""
+    },
+    {
+      "claim": "sources: both pages fetched and support the claims attributed to them",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "https://code.claude.com/docs/en/memory.md and https://code.claude.com/docs/en/sub-agents.md fetched 2026-11-15; every quote found. No 'currently' or 'latest' in the lesson; no changed entries."
+    },
+    {
+      "claim": "House-rules check passes",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "node scripts/check-house-rules.mjs src/content/lessons/012-rules.md: 'ok'"
+    }
+  ]
+}

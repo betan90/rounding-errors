@@ -20,6 +20,21 @@ export const places = [
     what: 'Claude Code memory: 1 file per fact, plus MEMORY.md, the index loaded into each session. Written by Claude, on 1 machine.',
   },
   {
+    feature: 'CLAUDE.md and memory',
+    path: '.claude/rules/exhibits.md',
+    what: 'The attribution rule, the exhibit template, the category vocabulary and the tags. Loads only when Claude opens an exhibit, a draft, a chart component or the corrections log.',
+  },
+  {
+    feature: 'CLAUDE.md and memory',
+    path: '.claude/rules/lessons.md',
+    what: 'The lesson template and the lesson evidence rules. Loads only when Claude opens a lesson, a lesson brief or the new-lesson skill.',
+  },
+  {
+    feature: 'Slash commands and skills',
+    path: '.claude/skills/new-lesson/brief-template.md',
+    what: 'A supporting file: the shape of a lesson brief, which the new-lesson skill points to and Claude reads when it gets to that step.',
+  },
+  {
     feature: 'Settings and permissions',
     path: '.claude/settings.json',
     what: 'Project settings, shared through git. Here it holds the hooks and nothing else.',
@@ -75,7 +90,6 @@ export const places = [
 // from the page is not read as an oversight. A discovered tool of the same
 // kind makes the row untrue, and stack.astro fails the build.
 export const unused = [
-  { kind: 'skill', feature: 'Project skills', where: '.claude/skills/', why: 'The 1 packaged procedure here, /benchmark, is a slash command in .claude/commands/.' },
   { kind: 'mcp', feature: 'MCP servers', where: '.mcp.json', why: 'Every outside service is reached by a script or by Claude Code\'s own fetch tools.' },
   { kind: 'plugin', feature: 'Plugins', where: 'enabledPlugins in .claude/settings.json', why: 'Nothing here is packaged for another repo to install.' },
 ];
@@ -88,26 +102,26 @@ export const features = [
   {
     feature: 'CLAUDE.md and memory',
     what: 'Instructions Claude Code loads into every session, and notes Claude keeps between sessions.',
-    how: 'CLAUDE.md holds the house rules: voice, templates, evidence rules, the pipeline. Memory holds lessons from past mistakes and open items, on 1 machine.',
-    where: 'CLAUDE.md · ~/.claude/projects/<this-project>/memory/',
+    how: 'CLAUDE.md holds the rules every session needs: voice, evidence, the pipeline, the build. The exhibit and lesson templates sit in 2 rule files that load only when a matching file is opened. Memory holds lessons from past mistakes and open items, on 1 machine.',
+    where: 'CLAUDE.md · .claude/rules/ · ~/.claude/projects/<this-project>/memory/',
   },
   {
     feature: 'Subagents',
     what: 'A second Claude with its own instructions, tools and model, started by the main session for 1 job.',
-    how: '{agents}: research, drafting, fact-checking, building, committing and auditing each get their own agent with only the tools the job needs. The fact-checker did not write the draft; the committer only gets git.',
+    how: '{agents}: research, drafting, fact-checking, building, committing and auditing each get their own agent with only the tools the job needs, and lessons have their own drafter and checker. The checker did not write the draft; the committer only gets git.',
     where: '.claude/agents/',
   },
   {
     feature: 'Hooks',
     what: 'Commands Claude Code runs by itself at fixed moments, whether or not Claude remembers to.',
-    how: '{hooks}: check the house rules after every file Claude writes, warn when a tool has no write-up, log which model ran each agent, archive each drafter brief, and count sessions until an audit is due.',
+    how: '{hooks}: stop a push to main that does not come from the committer, check the house rules after every file Claude writes, warn when a tool has no write-up, log which model ran each agent, archive each drafter brief, count sessions until an audit is due, and hold a turn open when the build would fail.',
     where: '.claude/settings.json → scripts/',
   },
   {
     feature: 'Slash commands and skills',
     what: 'A saved procedure you start by typing /name.',
-    how: '{commands}: /benchmark reruns the drafting benchmark when a model changes, and stops for a yes before it spends money.',
-    where: '.claude/commands/',
+    how: '{skills}: /benchmark reruns the drafting benchmark when a model changes and stops for a yes before it spends money; /new-lesson walks a session through making a lesson. Only a human can start either.',
+    where: '.claude/skills/',
   },
   {
     feature: 'Settings and permissions',

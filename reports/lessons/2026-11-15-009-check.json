@@ -1,0 +1,271 @@
+{
+  "lesson": "009",
+  "checkedOn": "2026-11-15",
+  "claims": [
+    {
+      "claim": "feature: \"Slash commands and skills\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/stack.mjs:33 and :121 feature: 'Slash commands and skills'; src/pages/stack.astro:52-53"
+    },
+    {
+      "claim": "checkedOn: { claudeCode: \"2.1.325\", date: 2026-11-14 }",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "reports/model-log.jsonl: all 9 runs dated 2026-11-14 record claudeCode 2.1.318; the first 2.1.325 run is dated 2026-11-15 (line 100). The caller states claude --version prints 2.1.325 today, 2026-11-15. Nothing records 2.1.325 being installed on 14 November.",
+      "fix": "Set checkedOn to { claudeCode: \"2.1.325\", date: 2026-11-15 } (the day the pages were fetched on 2.1.325, by this check), and make the disclosure's fetch date match. The same pairing is on lessons 002, 003, 004, 008, 010, 011, 012."
+    },
+    {
+      "claim": "changed: 2.1.325 \"Changed scheduled tasks and `/loop` to ask before running a skill that declares `allowed-tools` or hooks; add `Skill(name)` to `permissions.allow` to run it unattended\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "CHANGELOG.md line 103, under ## 2.1.325 (line 3); also on code.claude.com/docs/en/changelog"
+    },
+    {
+      "claim": "changed: 2.1.321 \"Fixed project skills, commands and agents staying missing after their folder was removed and came back mid-session, such as with `git stash`, including after entering a worktree\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "CHANGELOG.md line 466, under ## 2.1.321 (line 446)"
+    },
+    {
+      "claim": "changed: 2.1.299 \"Improved `/reload-skills` to say it re-sends the full skill list to Claude, which is how to get skills back after compaction\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "CHANGELOG.md line 1857, under ## 2.1.299 (line 1711)"
+    },
+    {
+      "claim": "sources: Skills page and changelog URLs, both fetched",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "https://code.claude.com/docs/en/skills.md and https://code.claude.com/docs/en/changelog both load (200); changelog page contains all 3 quoted lines"
+    },
+    {
+      "claim": "simpler: \"Moving /benchmark from a command to a skill changed nothing about how it runs\" (and body: \"/benchmark runs as before\")",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "git diff -M HEAD: the move added `disable-model-invocation: true`. skills.md line 17: of command files, \"Claude can invoke them without you typing the command\"; line 408: the field prevents Claude from automatically loading the skill. So the move changed who can start it. The lesson itself says so at line 81. No file records /benchmark being run since the move (no compare-drafts results or model-log line after 14 November).",
+      "fix": "\"Moving /benchmark to a skill changed nothing about what it does when typed; the 1 change, the line that stops Claude starting it unasked, also works in a command file (skills.md line 19). It has not been run since the move.\""
+    },
+    {
+      "claim": "simpler: \"the documentation says both work the same way\"",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "No such sentence on code.claude.com/docs/en/skills. The page says (line 17): \"Custom commands have been merged into skills. Your existing `.claude/commands/` files keep working.\" It also says a command that needs more than 1 file must be converted to a skill, so they do not work identically.",
+      "fix": "\"the documentation says commands have been merged into skills and existing command files keep working\""
+    },
+    {
+      "claim": "simpler/teaser/body: /new-lesson has never been run; 1 of the 2 skills has never been run",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/lessons/2026-11-14-brief-008-012.md:129 \"/new-lesson has never been run\"; reports/model-log.jsonl has no lesson-checker run and no lesson-drafter run before 2026-11-15. A skill invocation is not itself logged, so this rests on the brief."
+    },
+    {
+      "claim": "simpler: \"the 5 lessons written the day it was added were made by hand\"; body: \"Lessons 008 to 012 were made by the main session doing the same steps by hand while it wrote the skill\"",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "Lesson 008 was not written on 14 November and not by the main session: reports/model-log.jsonl line 100, {\"date\":\"2026-11-15\",\"agent\":\"lesson-drafter\",\"task\":\"Draft lesson 008 agent settings\",\"claudeCode\":\"2.1.325\"}; src/content/lessons/008-agent-settings.md modified 15 Nov 08:06; the caller says 008 is being drafted now. The brief (line 129) states the 008-012 claim before the lessons were written, as an instruction (\"Say so\"), so it is a plan, not a record.",
+      "fix": "\"Lessons 009 to 012 were written by the main session on 14 November doing the same steps by hand; 008 was drafted on 15 November by the lesson-drafter agent, launched by hand\" (confirm it was not launched through /new-lesson before saying so), and change the simpler line's \"the 5 lessons written the day it was added\" to \"the 4 lessons written the day it was added\". Fix brief line 129 too."
+    },
+    {
+      "claim": "teaser: \"This repo has 2, both made skills on 14 November 2026\"; body: \"2 skills, no command\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/ holds benchmark/ and new-lesson/ (mtime Nov 14 22:10); .claude/commands/ does not exist; git status: RM .claude/commands/benchmark.md -> .claude/skills/benchmark/SKILL.md, ?? .claude/skills/new-lesson/"
+    },
+    {
+      "claim": "Both became skills on 14 November 2026, \"in order to write this lesson\" (disclosure: \"The feature was added to the repo that day to write the lesson\")",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The date holds (file mtimes, git status). No file records the motive. The brief (B2) gives none, and src/data/methodology.mjs:55 gives a different reason for /new-lesson: \"The first 7 lessons were made from a procedure that existed only in 1 session.\"",
+      "fix": "Either cite a file that records the purpose, or say what methodology.mjs says: /new-lesson was written because the procedure for lessons 001 to 007 existed only in 1 session, and /benchmark moved the same day."
+    },
+    {
+      "claim": "livesIn benchmark: \"Moved here from .claude/commands/benchmark.md on 14 November 2026\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git status: RM .claude/commands/benchmark.md -> .claude/skills/benchmark/SKILL.md; file mtime Nov 14 22:10"
+    },
+    {
+      "claim": "The move added 2 frontmatter lines, `name: benchmark` and `disable-model-invocation: true`",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git diff -M HEAD: similarity 97%, 2 insertions: +name: benchmark, +disable-model-invocation: true. (Side note, not this lesson's claim: src/data/methodology.mjs:59 says \"with a line added\".)"
+    },
+    {
+      "claim": "Steps 2, 3 and 8 read word for word as lesson 004 quoted them from the old file",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/004-commands-and-skills.md:56-59 against .claude/skills/benchmark/SKILL.md:11,12,17; steps 2 and 8 are trimmed in 004, step 3 is whole; the body is unchanged by the move (git diff)"
+    },
+    {
+      "claim": "lesson 004 describes the old .claude/commands/benchmark.md",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/content/lessons/004-commands-and-skills.md:48 \"`.claude/commands/benchmark.md` creates `/benchmark`\""
+    },
+    {
+      "claim": "new-lesson SKILL.md: the lesson pipeline as 9 numbered steps, from research to build, with 3 lines of dynamic context",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/new-lesson/SKILL.md:17-25 (9 steps; step 2 research, step 8 build; step 1 is a decision and step 9 a report), lines 11-13 the 3 !` lines"
+    },
+    {
+      "claim": "Code block: head of .claude/skills/new-lesson/SKILL.md",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/new-lesson/SKILL.md:1-13, identical"
+    },
+    {
+      "claim": "Typed as /new-lesson output styles, the first line ends in \"output styles\"; the 3 ! lines arrive as their output",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "SKILL.md:8 \"Make a lesson about this Claude Code feature: $ARGUMENTS\"; skills.md line 657 \"The `$ARGUMENTS` placeholder gets replaced with whatever follows the skill name\"; line 713 the !` syntax quote"
+    },
+    {
+      "claim": "the newest lesson file sets the next number; the skill says the version is the lesson's checkedOn.claudeCode",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/new-lesson/SKILL.md:15 \"The new lesson takes the next number after the newest file. The version above is the lesson's `checkedOn.claudeCode`.\""
+    },
+    {
+      "claim": "The skill links its supporting file as [brief-template.md](brief-template.md), and step 3 writes the brief from it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "SKILL.md:15 \"[brief-template.md](brief-template.md)\"; SKILL.md:19 \"Write the brief ... from brief-template.md\"; .claude/skills/new-lesson/brief-template.md exists"
+    },
+    {
+      "claim": "Both set disable-model-invocation: true, so Claude never starts either unasked",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/benchmark/SKILL.md:5, .claude/skills/new-lesson/SKILL.md:5; skills.md line 408 \"prevent Claude from automatically loading this skill\""
+    },
+    {
+      "claim": "/benchmark's step 3: \"Every cell spends money.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/benchmark/SKILL.md:12"
+    },
+    {
+      "claim": "/new-lesson, in src/data/methodology.mjs: \"Only a human can start it: it launches agents and ends in a build.\"; livesIn: entries skill:benchmark and skill:new-lesson say why only a human can start either",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/methodology.mjs:53-60, line 55 verbatim; line 59 \"so that only a human can start it, because every cell spends money\""
+    },
+    {
+      "claim": "scripts/check-methodology.mjs runs as a hook when a tooling file is written, and reported `'command:benchmark' is described in src/data/methodology.mjs but no longer exists in the repo` until the entries were added; that brief is the record",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/settings.json PostToolUse Write|Edit runs check-methodology.mjs --hook; scripts/check-methodology.mjs:33 TOOLING regex, :98-106 hook mode, :46 message text (the script continues \": remove or rename the entry\", a trim); reports/lessons/2026-11-14-brief-008-012.md:130 records the report"
+    },
+    {
+      "claim": "A skill is a markdown file Claude Code runs when you type / and its name, or that Claude loads by itself when relevant; it sits in its own folder as SKILL.md with other files",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 106 \"Claude loads the skill automatically when you ask about your changes, or you can invoke it directly with `/summarize-changes`\"; lines 540-548 supporting files"
+    },
+    {
+      "claim": "Quote: \"Every skill needs a `SKILL.md` file with two parts: YAML frontmatter between `---` markers that tells Claude when to use the skill, and markdown content with the instructions Claude follows when the skill runs.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 118, verbatim"
+    },
+    {
+      "claim": "Quote: \"A file at `.claude/commands/deploy.md` and a skill at `.claude/skills/deploy/SKILL.md` both create `/deploy` and work the same way.\"",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "Not on code.claude.com/docs/en/skills (full .md downloaded, 119798 bytes, grep for \"same way\" and \"both create\" finds nothing). Nearest text, line 17-20: \"Custom commands have been merged into skills. Your existing `.claude/commands/` files keep working.\" and \"move `.claude/commands/deploy.md` to `.claude/skills/deploy/SKILL.md`. The folder name becomes the command, so you still type `/deploy`.\" The quote came from the brief (A2, line 28), which has it wrong too.",
+      "fix": "Replace with the verbatim: \"Custom commands have been merged into skills. Your existing `.claude/commands/` files keep working.\" and, if wanted, \"For example, move `.claude/commands/deploy.md` to `.claude/skills/deploy/SKILL.md`. The folder name becomes the command, so you still type `/deploy`.\" Fix brief line 28."
+    },
+    {
+      "claim": "A slash command (lesson 004) is the older form of the same thing",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 17 \"Custom commands have been merged into skills.\""
+    },
+    {
+      "claim": "If both exist under 1 name, the skill wins",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 218 \"| A skill and a file in `.claude/commands/` | The skill |\""
+    },
+    {
+      "claim": "disable-model-invocation quote: \"Set to `true` to prevent Claude from automatically loading this skill. Use for workflows you want to trigger manually with `/name`.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 408, verbatim (trimmed)"
+    },
+    {
+      "claim": "argument-hint quote: \"Hint shown during autocomplete to indicate expected arguments.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 406"
+    },
+    {
+      "claim": "Quote: \"Arguments are available via the `$ARGUMENTS` placeholder.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 655"
+    },
+    {
+      "claim": "Quote: \"The `` !`<command>` `` syntax runs shell commands before the skill content is sent to Claude. The command output replaces the placeholder, so Claude receives actual data, not the command itself.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 713, verbatim"
+    },
+    {
+      "claim": "Supporting files are named from SKILL.md \"so Claude knows what each file contains and when to load it\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 548 \"Reference supporting files from `SKILL.md` so Claude knows what each file contains and when to load it:\""
+    },
+    {
+      "claim": "Quote: \"Keep `SKILL.md` under 500 lines.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 559"
+    },
+    {
+      "claim": "Quotes: \"Claude Code watches skill directories for file changes\" and \"picks up the change within the current session, without a restart.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 322 (the sentence continues \", except in bare mode\")"
+    },
+    {
+      "claim": "Exception: a top-level skills folder that did not exist when the session started needs /reload-skills (body and Try it)",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 324 \"If you create a top-level skills directory that didn't exist when the session started, run `/reload-skills` to pick up the skills you put there.\""
+    },
+    {
+      "claim": "Try it: \"The documentation's smallest skill\", code block of fix-issue",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "skills.md lines 659-673: the frontmatter and first body line match, but the page's block continues with 5 numbered steps (\"1. Read the issue description\" ... \"5. Create a commit\"); trimming is allowed, but the page does not call it the smallest skill. The brief (A2, line 38) wrongly calls the trimmed block \"verbatim\".",
+      "fix": "\"Trimmed from the documentation's fix-issue example\" in place of \"The documentation's smallest skill\"; fix brief line 38."
+    },
+    {
+      "claim": "Type /fix-issue and an issue number; the number replaces $ARGUMENTS",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "skills.md line 675 \"When you run `/fix-issue 123`, Claude receives \"Fix GitHub issue 123 following our coding standards...\"\""
+    },
+    {
+      "claim": "Try it: add a line in this repo's form, such as !`git status --short | wc -l`",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/skills/new-lesson/SKILL.md:13"
+    },
+    {
+      "claim": "verdict: works, but simpler would do",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Lesson's own evidence: 1 skill never run, the other unchanged in function; nothing recorded that the skills saved. The verdict stands once the simpler line is fixed as above."
+    },
+    {
+      "claim": "House rules (template, words, numerals, em dashes)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "node scripts/check-house-rules.mjs src/content/lessons/009-skills.md: \"ok\", exit 0"
+    }
+  ]
+}

@@ -3,18 +3,24 @@ title: "Slash commands and skills: 1 command, 0 skills"
 lesson: "004"
 feature: "Slash commands and skills"
 status: "in use"
+verdict: "works, but simpler would do"
+simpler: "The repo has 1 command, for a job that has been done 6 times. The steps it holds are also written out in reports/comparisons/README.md; reading that file does the same job."
 date: 2026-11-14
 teaser: "A slash command is a saved prompt you run by typing its name. This repo has 1, /benchmark, and it stops at step 3 to ask before spending money. A 2nd was planned and dropped"
 checkedOn: { claudeCode: "2.1.325", date: 2026-11-14 }
 livesIn:
-  - path: ".claude/commands/benchmark.md"
-    what: "The 1 slash command: /benchmark, 8 steps to rerun the drafting benchmark"
+  - path: ".claude/skills/benchmark/SKILL.md"
+    what: "/benchmark, 8 steps to rerun the drafting benchmark. When this lesson was checked it was the 1 slash command, at .claude/commands/benchmark.md"
   - path: "scripts/compare-drafts.mjs"
     what: "The script /benchmark runs at each step"
   - path: "reports/comparisons/README.md"
     what: "What the benchmark holds fixed, which /benchmark reads first"
   - path: "src/data/methodology.mjs"
     what: "Era \"The agent kit\": why a /new-exhibit command was dropped"
+updates:
+  - date: 2026-11-14
+    text: "/benchmark is now a skill: the file moved unchanged from .claude/commands/benchmark.md to .claude/skills/benchmark/SKILL.md, with 2 frontmatter lines added. There is a second skill, and no command."
+    lesson: "009"
 changed:
   - version: "2.1.325"
     text: "Changed scheduled tasks and `/loop` to ask before running a skill that declares `allowed-tools` or hooks; add `Skill(name)` to `permissions.allow` to run it unattended"

@@ -15,7 +15,8 @@ import { places, unused, features } from '../data/stack.mjs';
 const root = process.cwd();
 const tools: any[] = discover();
 const lessons = await getCollection('lessons');
-const lessonFor = (feature: string) => lessons.find((l) => l.data.feature === feature);
+const lessonsFor = (feature: string) => lessons.filter((l) => l.data.feature === feature).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
+const lessonFor = (feature: string) => lessonsFor(feature)[0];
 const tracked = new Set(
   execFileSync('git', ['ls-files'], { cwd: root, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).split(/\r?\n/)
 );
@@ -41,6 +42,7 @@ const describe = (t: any): string => {
   if (t.kind === 'agent') return `Agent. Model line: ${t.model}. Tools: ${t.tools.join(', ')}.`;
   if (t.kind === 'hook') return `Hook on ${t.event}, matcher ${t.matcher}. Runs: ${t.command}`;
   if (t.kind === 'command') return `Slash command. ${t.summary}`;
+  if (t.kind === 'skill') return `Skill, started with /${t.name}. ${t.summary}`;
   return t.summary ?? '';
 };
 
@@ -73,7 +75,7 @@ const n = (kind: string, one: string, many: string) => {
   return `${c} ${c === 1 ? one : many}`;
 };
 const fill = (text: string) =>
-  text.replace('{agents}', n('agent', 'agent', 'agents')).replace('{hooks}', n('hook', 'hook', 'hooks')).replace('{commands}', n('command', 'command', 'commands'));
+  text.replace('{agents}', n('agent', 'agent', 'agents')).replace('{hooks}', n('hook', 'hook', 'hooks')).replace('{commands}', n('command', 'command', 'commands')).replace('{skills}', n('skill', 'skill', 'skills'));
 for (const f of features) {
   if (!groups.has(f.feature)) throw new Error(`/stack: the table lists "${f.feature}" but nothing in the repo or src/data/stack.mjs places uses it`);
 }
@@ -90,7 +92,7 @@ const offRepo = [...groups.values()].flat().filter((r) => r.where !== 'repo, in 
     <h1>What is in use, and where it lives</h1>
   </div>
   <p class="corrections-framing">
-    Claude Code keeps a project's setup in 3 places: files in the repo that git tracks, files in the repo that git ignores, and files in your home folder that no clone will ever contain. This page lists every piece this project uses, by feature, with its path. The table is the short version; every file follows below it. The agents, hooks and commands are counted and read from the repo when the site builds.
+    Claude Code keeps a project's setup in 3 places: files in the repo that git tracks, files in the repo that git ignores, and files in your home folder that no clone will ever contain. This page lists every piece this project uses, by feature, with its path. It is more tooling than a site this size needs, on purpose: each piece was built to learn the feature, and the last column says which ones pay for themselves. The table is the short version; every file follows below it. The agents, hooks and commands are counted and read from the repo when the site builds.
   </p>
   <p class="method-counts">{features.length} features in use · {unused.length} not in use · {total} places · {offRepo} not in git</p>
 
@@ -102,7 +104,7 @@ const offRepo = [...groups.values()].flat().filter((r) => r.where !== 'repo, in 
           <th>What it is</th>
           <th>How it is applied here</th>
           <th>Where it lives</th>
-          <th>Lesson</th>
+          <th>Lessons, and is it worth it</th>
         </tr>
       </thead>
       <tbody>
@@ -115,7 +117,15 @@ const offRepo = [...groups.values()].flat().filter((r) => r.where !== 'repo, in 
                 <td>{f.what}</td>
                 <td>{fill(f.how)}</td>
                 <td class="path">{f.where}</td>
-                <td>{lesson ? <a class="inline" href={withBase(`/lessons/${lesson.slug}/`)}>{lesson.data.lesson}</a> : 'none yet'}</td>
+                <td>
+                  {lesson
+                    ? lessonsFor(f.feature).map((l) => (
+                        <div>
+                          <a class="inline" href={withBase(`/lessons/${l.slug}/`)}>{l.data.lesson}</a>: {l.data.verdict}
+                        </div>
+                      ))
+                    : 'none yet'}
+                </td>
               </tr>
             );
           })
@@ -142,11 +152,11 @@ const offRepo = [...groups.values()].flat().filter((r) => r.where !== 'repo, in 
       return (
         <section>
           <h2 class="method-h">{feature}</h2>
-          {lesson && (
+          {lessonsFor(feature).map((l) => (
             <p class="method-none">
-              Lesson {lesson.data.lesson}: <a class="inline" href={withBase(`/lessons/${lesson.slug}/`)}>{lesson.data.title}</a>
+              Lesson {l.data.lesson}: <a class="inline" href={withBase(`/lessons/${l.slug}/`)}>{l.data.title}</a> · {l.data.verdict}
             </p>
-          )}
+          ))}
           <dl class="correction-body method-list">
             {rows.map((r) => (
               <div class="correction-row">

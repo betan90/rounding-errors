@@ -1,6 +1,8 @@
 ---
+name: benchmark
 description: Rerun the drafting benchmark when a new model arrives, and compare it with every earlier run
 argument-hint: "[cells, e.g. opus:medium,claude-opus-5-5:medium]"
+disable-model-invocation: true
 ---
 
 Rerun the drafting benchmark and compare the result with every earlier run. Read reports/comparisons/README.md first: it says what is held fixed, what is recorded instead, and how to read the numbers.
