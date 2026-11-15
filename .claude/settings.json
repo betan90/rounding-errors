@@ -75,6 +75,11 @@
             "command": "node \"$CLAUDE_PROJECT_DIR/scripts/audit-due.mjs\"",
             "timeout": 30,
             "statusMessage": "Checking whether an audit is due"
+          },
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/scripts/log-models.mjs\" --backfill --quiet",
+            "async": true
           }
         ]
       }

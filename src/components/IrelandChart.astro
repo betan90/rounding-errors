@@ -11,7 +11,7 @@
       id="chart"
       viewBox="0 0 760 470"
       role="img"
-      aria-label="Two-line chart of Ireland's GDP and GNI* at current prices, 2013 to 2025. GDP diverges sharply upward after 2015 while GNI* rises gently, opening a large gap."
+      aria-label="2-line chart of Ireland's GDP and GNI* at current prices, 2013 to 2025. GDP diverges sharply upward after 2015 while GNI* rises gently, opening a large gap."
     ></svg>
     <figcaption class="cap">Both lines are published by the same statistics office. Neither is wrong. One is useful.</figcaption>
   </figure>
@@ -96,11 +96,11 @@
   // 2025 Ozempic on GDP
   note(12, gdp[12], -12, 26, ['the Ozempic','quarter'], 'end', '#C22B24');
 
-  // ---- gap bracket + label "≈ one Greece" (at 2024) ----
+  // ---- gap bracket + label "≈ 1 Greece" (at 2024) ----
   var gi=11; var gx=X(gi);
   svg.appendChild(el('line',{x1:gx,y1:Y(gdp[gi]),x2:gx,y2:Y(gnis[gi]),stroke:'#B0201F','stroke-width':1,'stroke-dasharray':'3 3',class:'fade'}));
   var midY=(Y(gdp[gi])+Y(gnis[gi]))/2;
   var gl=el('text',{x:gx-8,y:midY,'text-anchor':'end','font-family':"'IBM Plex Mono',monospace",'font-size':11.5,fill:'#B0201F','font-weight':600,class:'fade'});
-  gl.textContent='≈ one Greece'; svg.appendChild(gl);
+  gl.textContent='≈ 1 Greece'; svg.appendChild(gl);
 })();
 </script>

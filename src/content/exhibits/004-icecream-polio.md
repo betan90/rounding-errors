@@ -4,7 +4,7 @@ exhibit: "004"
 country: "United States"
 status: "closed (the vaccine arrived in 1955 and settled it)"
 category: "the summer did it"
-tags: ["correlation-someone-believed", "healthcare", "epidemiology"]
+tags: ["correlation-someone-believed", "healthcare", "epidemiology", "north-america"]
 date: 2026-07-13
 teaser: "Public health · sugar intake vs polio incidence"
 ledgerTitle: "The numbers: 1948-49"

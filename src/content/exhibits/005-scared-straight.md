@@ -4,7 +4,7 @@ exhibit: "005"
 country: "United States"
 status: "the evidence closed in 2013; the franchise did not"
 category: "the evidence was a highlight reel"
-tags: ["outlived-the-evidence", "crime"]
+tags: ["outlived-the-evidence", "crime", "north-america"]
 date: 2026-07-17
 teaser: "Juvenile justice · the claimed success rate vs the trial that checked"
 ledgerTitle: "The numbers: Finckenauer 1982"

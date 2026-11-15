@@ -60,7 +60,7 @@ const TAGS = new Set([
   'correlation-someone-believed', 'outlived-the-evidence', 'measurement-definitions',
   'healthcare', 'crime', 'education', 'epidemiology', 'gdp', 'national-accounts',
   'inflation', 'imf', 'provincial-data', 'environment',
-  'europe', 'asia', 'latin-america', 'africa',
+  'europe', 'asia', 'latin-america', 'africa', 'north-america',
   'self-audit',
 ]);
 
@@ -251,6 +251,12 @@ export function checkFile(file, { strictChart = true } = {}) {
     }
   }
 
+  // A note has no template rules, but its frontmatter must still parse, or the
+  // hook passes a file the build then rejects (note 004, 15 November 2026).
+  if (/[\\/]notes[\\/]/.test(file)) {
+    try { yaml.load(fm); } catch (e) { blocking.push(`frontmatter is not valid YAML: ${e.message.split('\n')[0]}`); }
+  }
+
   if (/[\\/]lessons[\\/]/.test(file)) {
     let data = null;
     try { data = yaml.load(fm); } catch (e) { blocking.push(`frontmatter is not valid YAML: ${e.message.split('\n')[0]}`); }
@@ -288,6 +294,16 @@ if (args[0] === '--all') {
     const d = path.join(ROOT, 'src', 'content', dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f)) : [];
   });
+  // A root draft whose exhibit is already published is a second copy to edit
+  // by mistake (the 2026-11-14 audit found 019's, 11 days stale). A warning:
+  // it is gitignored, so it can't ship, and only a human or the main session
+  // should decide it holds nothing the live copy lacks.
+  const published = new Set(args.map((f) => path.basename(f)));
+  for (const f of readdirSync(ROOT).filter((f) => /^exhibit-\d{3}-.+\.md$/.test(f))) {
+    if (published.has(f.replace(/^exhibit-/, ''))) {
+      console.log(`House-rule warnings in ${f}:\n  CHECK root draft of a published exhibit: settle any difference with src/content/exhibits/${f.replace(/^exhibit-/, '')}, then delete it`);
+    }
+  }
 }
 
 if (args.length) {

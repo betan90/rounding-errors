@@ -16,7 +16,12 @@
 //     It never blocks the subagent; a run it can't read yet (the transcript is
 //     written asynchronously) is picked up by the next backfill.
 //   node scripts/log-models.mjs --backfill: logs every run still on disk that
-//     isn't in the log yet. Safe to repeat; runs are keyed by agent id.
+//     isn't in the log yet. Safe to repeat; runs are keyed by agent id. It also
+//     runs as a background SessionStart hook (--backfill --quiet), because a
+//     run that ends on an API error never fires SubagentStop: the 5
+//     lesson-drafter runs of 14 November 2026 all ended on a rate limit and
+//     were missing from the log until a backfill found them the next day.
+//     Such a run gets `ended`, the error its transcript recorded.
 
 import { readFileSync, writeFileSync, appendFileSync, existsSync, readdirSync } from 'node:fs';
 import os from 'node:os';
@@ -67,6 +72,9 @@ function row(sessionDir, file) {
   const lines = jsonl(path.join(sessionDir, 'subagents', file));
   const turns = lines.filter((x) => x.type === 'assistant' && x.message?.model && x.message.model !== '<synthetic>');
   if (!turns.length) return null;
+  // A run that ended on an API error (a rate limit, say) has it on its last line.
+  const last = lines[lines.length - 1];
+  const ended = last?.isApiErrorMessage ? last.error ?? 'unknown' : null;
   const task = info.description ?? '';
   const asked = launched(`${sessionDir}.jsonl`, info.toolUseId);
   // How long the run took, launch to its last model response, and what it spent
@@ -99,6 +107,7 @@ function row(sessionDir, file) {
     seconds: Math.round((lastResponse - launch) / 1000),
     tools,
     run: turns[0].agentId ?? file.replace(/^agent-|\.jsonl$/g, ''),
+    ...(ended ? { ended } : {}),
   };
 }
 
@@ -145,8 +154,9 @@ if (process.argv.includes('--hook')) {
     }
   }
   const all = [...byRun.values()].sort((a, b) => a.date.localeCompare(b.date) || a.run.localeCompare(b.run));
-  writeFileSync(LOG, all.map((x) => JSON.stringify(x)).join('\n') + (all.length ? '\n' : ''));
-  console.log(`${added} new run(s), ${updated} updated, ${all.length} in reports/model-log.jsonl (read from ${PROJECT})`);
+  // Rewrite only on a change, so a session that adds nothing leaves the file alone.
+  if (added || updated) writeFileSync(LOG, all.map((x) => JSON.stringify(x)).join('\n') + (all.length ? '\n' : ''));
+  if (!process.argv.includes('--quiet')) console.log(`${added} new run(s), ${updated} updated, ${all.length} in reports/model-log.jsonl (read from ${PROJECT})`);
 } else {
   console.log('usage: node scripts/log-models.mjs --backfill | --hook (stdin: SubagentStop hook input)');
 }

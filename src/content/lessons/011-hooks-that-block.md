@@ -17,6 +17,9 @@ livesIn:
     what: "Stop: runs the build's 2 checks when content or tooling is uncommitted, and holds the turn open if either fails"
   - path: ".claude/agents/committer.md"
     what: "The 1 agent the push guard lets through"
+updates:
+  - date: 2026-11-15
+    text: "scripts/guard-push.mjs now also denies a deploy dispatch (gh workflow run deploy, or gh api on its dispatches endpoint) from anyone but the committer."
 changed:
   - version: "2.1.310"
     text: "Windows: Fixed PreToolUse and PermissionRequest hooks letting a tool call through when Git Bash is missing and the hook's command is only quoted strings, such as a quoted path"

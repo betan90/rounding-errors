@@ -34,7 +34,5 @@ npm run preview   # preview the production build
 
 ## Open
 
-- Lessons for features the repo does not use yet: MCP servers, plugins, project skills.
-- Exhibit 020, the meta-analysis: every tenth exhibit turns the method on the collection.
-- Parked for 021: Everest (Nepal's 8,848 m snow height, China's 8,844.43 m rock height, the joint 8,848.86 m of 2020).
-- A blind read of the benchmark drafts.
+- Lessons for features the repo does not use yet: MCP servers, plugins.
+- A lesson on the review pipeline (the fact-checker, the second opinion, the corrections log), in place of exhibit 020, the meta-analysis that every tenth exhibit was to be. Exhibit 010 was the first.

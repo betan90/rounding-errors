@@ -11,14 +11,14 @@ ledgerTitle: "The numbers: 127 claim checks across exhibits 001 to 009"
 ledger:
   - label: "Claims checked"
     value: "127"
-  - label: "Fully supported by the exhibit's own cited sources"
+  - label: "Marked fully supported"
     value: "84"
   - label: "Not fully supported"
     value: "43"
     gap: true
   - label: "Wrong on the facts"
     value: "2"
-ledgerNote: "The 2 were 2 dates in exhibit 003, both since fixed. Of the remaining 41, 16 were cited sources the fact-checker could not retrieve, most of them 403 responses that turn away scripts rather than readers, 8 had no support in the exhibit's own source list, and 1 was a published URL that returned 404."
+ledgerNote: "The 2 were 2 dates in exhibit 003, both since fixed. Of the remaining 41, 16 were cited sources the fact-checker could not retrieve, most of them 403 responses that turn away scripts rather than readers, 8 had no support in the exhibit's own source list, and 1 was a published URL that returned 404. The other 16: 5 had no listed source behind them, 6 were backed only in part or approximately, 2 did not label a figure's provenance, 1 was an editorial line, and 2 were checks on text 009 had already cut."
 verdict:
   - key: "Fraud detected"
     value: "none."
@@ -42,7 +42,7 @@ sources:
     text: "\"Fix fact-checker findings across exhibits 001, 003, 004, 007.\" The fixes were applied after the archived reports were written, which is why 43 describes the text as it stood in August and not the current text."
   - name: "Rounding Errors repository, src/content/exhibits/001-ireland.md through 009-nigeria.md"
     text: "The 9 verdict blocks. \"Fraud detected\" records a finding in 002 (Argentina, no longer disputed by Argentina's own later government) and 003 (Liaoning, confessed on the provincial record and punished by China's party disciplinary body), and records none in the other 7."
-correctionNote: "This exhibit was corrected on 2026-10-05, 2026-10-10, 2026-11-05 and 2026-11-14. Details on the corrections page."
+correctionNote: "This exhibit was corrected on 2026-10-05, 2026-10-10, 2026-11-05, 2026-11-14 and 2026-11-15. Details on the corrections page."
 disclosure: "This entry was drafted with AI (Claude did the counting and the first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the primary source, which in this exhibit means the repository's own tracked files rather than an outside institution: the counts come from parsing reports/*/fact-check-output.json and reports/*/second-opinion.json directly, not from recollection of what they said. 1 limitation is load-bearing and is stated in the body. Those reports are dated 2026-08-01 and 2026-08-12, several findings were fixed afterwards, so 43 is a count of the text as it stood in August and this exhibit makes no claim about the error rate of the text currently on the site."
 ---
 

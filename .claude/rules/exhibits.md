@@ -27,21 +27,18 @@ Frontmatter fields (all required unless marked optional):
 - `tags`: array of strings, from the vocabulary below.
 - `date`: YAML date. Must be the exhibit's actual publish day (the day it's built into the site), not a draft or research date. The homepage and tag/country pages sort newest-first by this field (ties broken by exhibit number, descending), so a stale draft date pushes a newer exhibit below an older one.
 - `ledgerTitle`: string, e.g. `"The numbers: West and O'Neal 2004"`.
-- `ledger`: array of `{ label, value, gap? }` rows — this is "The numbers" table. Set `gap: true` on the one row that is the discrepancy.
+- `ledger`: array of `{ label, value, gap? }` rows: this is "The numbers" table. Set `gap: true` on the one row that is the discrepancy.
 - `ledgerNote` (optional): one line under the table.
-- `verdict`: array of `{ key, value, long? }` — the scoreboard. Always exactly three rows: `Fraud detected`, `Rules broken`, and a `Usefulness of ...` row. The usual third key is `Usefulness of the headline figure`; live variants are `...of headline figure` (001, 002, 003), `...of the claimed figure` (005), and `...of headline metric` (006). Match the exhibit's phrasing; prefer `Usefulness of the headline figure` for new exhibits. Set `long: true` on any row whose value runs past a few words.
+- `verdict`: array of `{ key, value, long? }` : the scoreboard. Always exactly 3 rows: `Fraud detected`, `Rules broken`, and a `Usefulness of ...` row. The usual third key is `Usefulness of the headline figure`; live variants are `...of headline figure` (001, 002, 003), `...of the claimed figure` (005), and `...of headline metric` (006). Match the exhibit's phrasing; prefer `Usefulness of the headline figure` for new exhibits. Set `long: true` on any row whose value runs past a few words.
 - `verdictNote`: string, the closing paragraph that follows the scoreboard.
 - `chartNote` (optional): use only when there is deliberately no chart (see exhibit 003); any exhibit with a `chartNote` renders a `ChartPending` note in place of a chart component, automatically. The note must state the reason there is no chart, never a TODO ("pending" is a marker the audit greps for).
 - `correctionNote` (optional): one line describing a published correction; renders a "Corrected." notice linking to `/corrections/` (see exhibit 006).
 - `sources`: array of `{ name?, text, url?, urlLabel? }`. Only set `url`/`urlLabel` for a source you have an actual link for; never fabricate one to fill the field.
-- `disclosure`: string. Must state the file was drafted with AI (Claude), that editorial voice and errors are the author's, and that every figure was checked against the linked primary source.
+- `disclosure`: string. Must state the file was drafted with AI (Claude), that editorial voice and errors are the author's, and that every figure was checked against the primary source, linked where it is online. A source with no link (a print record, a repo file) is named in `sources` and the disclosure says the figure was checked against it.
 
-Body (markdown, rendered between the ledger and the verdict), sections in order: `## The incident` · `## Who lied` (recurring; the answer varies per exhibit) · `## The fix` (when one exists) · `## The bit continues` (when the story is live, use instead of The fix). Nothing else goes in the body — no numbers table, no verdict, no chart spec, no sources, no disclosure. Those all live in frontmatter above and render through `Ledger.astro` / `Verdict.astro` / `Receipts.astro`. Body length: 500 words maximum across these sections.
+Body (markdown, rendered between the ledger and the verdict), sections in order: `## The incident` · `## Who lied` (recurring; the answer varies per exhibit) · `## The fix` (when one exists) · `## The bit continues` (when the story is live; it may follow The fix, as in 001, 002, 007 and 013). A heading may carry a suffix after a colon or comma ("## The fix, eventually"). Nothing else goes in the body: no numbers table, no verdict, no chart spec, no sources, no disclosure. Those all live in frontmatter above and render through `Ledger.astro` / `Verdict.astro` / `Receipts.astro`. Body length: 500 words maximum across these sections, a 2-minute read ending at the verdict.
 
 Chart wiring is not a frontmatter field. Each exhibit's chart component (e.g. `src/components/DareChart.astro`) is built separately and switched in by exhibit number inside `src/layouts/ExhibitLayout.astro` (`{data.exhibit === '006' && <DareChart />}`). Adding a new exhibit with a chart means both writing the component and adding that line.
-
-- Body length: 500 words maximum, a two-minute read ending at the verdict.
-- Disclosure always includes: drafted with AI (Claude), editorial voice and errors mine, every figure checked against the linked primary source.
 
 ## Category vocabulary (do not blur)
 
@@ -57,6 +54,6 @@ Evidence-failure taxonomy. Diagnostic: go looking for the source and see what yo
 
 Cross-cutting threads: correlation-someone-believed, outlived-the-evidence, measurement-definitions.
 Domain tags: healthcare, crime, education, epidemiology, gdp, national-accounts, inflation, imf, provincial-data, environment.
-Region tags: europe, asia, latin-america, africa.
+Region tags: europe, asia, latin-america, africa, north-america.
 Meta tags: self-audit (010, the only exhibit whose subject is this site).
 Country is its own frontmatter field and is never a tag. This list is the live vocabulary as of exhibit 019 (mirrored in the `TAGS` set in `scripts/check-house-rules.mjs`); before inventing a tag, check what the existing exhibits actually use (`grep "^tags:" src/content/exhibits/*.md`), because a near-duplicate of a live tag (eu next to europe) is worse than no tag.
