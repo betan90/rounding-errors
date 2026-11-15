@@ -166,6 +166,7 @@ export function discover(root = process.cwd()) {
 // (.claude/skills, .mcp.json) are listed so their first commit shows up.
 export const TOOLING_PATHS = [
   'CLAUDE.md',
+  '.claude/rules',
   '.claude/agents',
   '.claude/skills',
   '.claude/commands',

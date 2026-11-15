@@ -3,6 +3,8 @@ title: "CLAUDE.md and memory"
 lesson: "001"
 feature: "CLAUDE.md and memory"
 status: "in use"
+verdict: "earns its keep"
+simpler: "Every agent and every session reads CLAUDE.md, and the voice rules in it were learned through several rejected drafts. The simpler way is to repeat the rules in every prompt, which is how exhibit 001 was made."
 date: 2026-11-14
 teaser: "The file Claude Code reads before it reads anything else, and the notes it keeps where git can't see them."
 checkedOn:
@@ -20,6 +22,10 @@ livesIn:
     what: "The offRepo list, which says what the public record of the memory's contents is."
   - path: "reports/comparisons/README.md"
     what: "Records the 29 October grid, where a memory line reached a benchmark draft."
+updates:
+  - date: 2026-11-14
+    text: "CLAUDE.md was split the same day: the exhibit and lesson templates moved to 2 path-scoped files in .claude/rules/, and CLAUDE.md went from 129 lines to 62."
+    lesson: "012"
 changed:
   - version: "2.1.311"
     text: "Fixed Claude seeing stale MEMORY.md and CLAUDE.md content right after automatic compaction"

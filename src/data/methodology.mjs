@@ -42,9 +42,29 @@ export const entries = {
     role: 'Checks that the repo still agrees with itself: the house rules against the code, each exhibit against its own sources and the corrections log, the About copy against the agents, the deploy against HEAD. Writes a dated report to reports/audits/ and fixes nothing.',
     why: 'The fact-checker checks 1 exhibit before it ships. Drift happens after: a fix that updates the body but not the source line, a doc that describes code since rewritten.',
   },
-  'command:benchmark': {
+  'agent:lesson-drafter': {
+    role: 'Turns a brief of documentation quotes and repo facts into 1 lesson file. Checks each repo fact in the brief against the file before using it, and reports the ones that do not hold. Cannot build or commit.',
+    why: 'The first 7 lessons were drafted by general-purpose agents handed the rules in a prompt. An agent file keeps the rules in 1 place and sets its own effort level, so a lesson is not drafted at whatever the session happens to be set to.',
+  },
+  'agent:lesson-checker': {
+    role: 'Checks every claim in a drafted lesson against the live documentation page and the repo file it names, and writes a JSON report to reports/lessons/. Told not to trust the brief.',
+    why: 'A lesson is about a tool that changes weekly, so its sources are web pages that move. The first check of 7 lessons found 6 wrong claims: 4 about this repo, 2 about what the documentation says, and none in a quoted string.',
+  },
+  'skill:new-lesson': {
+    role: 'The lesson pipeline as 1 typed command: build the feature if the repo lacks it, research the documentation, write the brief from a template kept beside the skill, launch the lesson-drafter, then the lesson-checker, fix what it finds, and build.',
+    why: 'The first 7 lessons were made from a procedure that existed only in 1 session. Only a human can start it: it launches agents and ends in a build.',
+  },
+  'skill:benchmark': {
     role: 'Reruns the drafting benchmark: exhibit 017\'s brief, drafted again at chosen models and efforts, set beside every earlier run, after a cost estimate the human approves.',
-    why: 'An alias moves to a new model with no commit. A brief held fixed turns "the new model is better" into numbers next to the old model\'s, and the old model can run the same day by its full id.',
+    why: 'An alias moves to a new model with no commit. A brief held fixed turns "the new model is better" into numbers next to the old model\'s, and the old model can run the same day by its full id. It was a slash command in .claude/commands/ until 14 November 2026; the file moved to a skill folder unchanged, with a line added so that only a human can start it, because every cell spends money.',
+  },
+  'hook:PreToolUse:guard-push.mjs': {
+    role: 'Runs guard-push.mjs before every Bash or PowerShell call.',
+    why: 'The other hooks report after the fact. This is the 1 that can stop a call before it runs.',
+  },
+  'hook:Stop:stop-check.mjs': {
+    role: 'Runs stop-check.mjs each time Claude is about to end its turn.',
+    why: 'A failing check found while the session is still open costs 1 more pass. Found at the next build, it costs a new session that has to work out what changed.',
   },
   'hook:SessionStart:audit-due.mjs': {
     role: 'Runs audit-due.mjs at the start of every session.',
@@ -70,6 +90,14 @@ export const entries = {
   'script:check-house-rules.mjs': {
     role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
     why: 'Runs twice: in the hook at write time, and before every build, which catches files that arrived some other way.',
+  },
+  'script:guard-push.mjs': {
+    role: 'Denies a git push that would reach main unless the committer agent is the one pushing, and denies any force push. Pushes of other branches pass.',
+    why: 'The rule that publishing goes through the committer was a sentence in CLAUDE.md, and on 14 November 2026 the main session pushed commit 8eaf5c5 itself to fix a failed deploy. It reads the text of the command, so it is a guard rail and not a lock: the deploy workflow starting only by hand is what gates the site.',
+  },
+  'script:stop-check.mjs': {
+    role: 'When Claude is about to stop and a content or tooling file is uncommitted, runs the house-rule check and the methodology check. If either fails, it holds the turn open once, with the failing lines as the reason.',
+    why: 'Both checks already run before every build, so this catches nothing the build would miss. It moves the catch to the moment the session that made the change can still fix it.',
   },
   'script:audit-due.mjs': {
     role: 'Counts new sessions since the last audit report. At 4, if anything was committed since, it tells Claude to launch the auditor in the background.',
@@ -159,7 +187,7 @@ export const external = [
   {
     name: 'Claude Code (Anthropic)',
     role: 'Runs every agent above. Every exhibit\'s disclosure says it was drafted with Claude.',
-    receipt: { file: 'CLAUDE.md', contains: 'drafted with AI (Claude)' },
+    receipt: { file: '.claude/rules/exhibits.md', contains: 'drafted with AI (Claude)' },
   },
   {
     name: 'DeepSeek API',
@@ -296,8 +324,8 @@ export const eras = [
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
 // arrives, it is discovered automatically and needs an entry above.
 export const noneYet = {
-  skill: 'None. Project instructions live in CLAUDE.md and the agent files.',
-  command: 'None.',
+  skill: 'None.',
+  command: 'None. The 1 command, /benchmark, became a skill on 14 November 2026; a skill and a command of the same name make the same slash command.',
   mcp: 'None.',
   plugin: 'None.',
 };

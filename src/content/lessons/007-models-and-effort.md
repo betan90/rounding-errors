@@ -3,6 +3,8 @@ title: "Models and effort"
 lesson: "007"
 feature: "Models and effort"
 status: "in use"
+verdict: "works, but simpler would do"
+simpler: "The log has recorded 2 surprises: an alias that moved to a new model with no commit, and a request for 1 model that another model served. A site this size could pin each agent to a full model id, upgrade by hand, and keep no log."
 date: 2026-11-14
 teaser: "2 settings decide which Claude answers and how hard it works. This repo names neither exactly, so it writes down what actually ran."
 checkedOn:
@@ -22,6 +24,10 @@ livesIn:
   - path: "~/.claude/settings.json"
     what: "User settings outside the repo. Here it sets the default model and effort."
     tracked: false
+updates:
+  - date: 2026-11-14
+    text: "3 agent files now set effort: medium. The rest still name no effort."
+    lesson: "008"
 changed:
   - version: "2.1.321"
     text: "Added Claude Fable 5.2 (`claude-fable-5-2`), now the default Fable model: 1M context, $8/$40 per Mtok (the changelog has a dash where this has a colon)"

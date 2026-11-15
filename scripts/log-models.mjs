@@ -58,8 +58,8 @@ function launched(parentTranscript, toolUseId) {
 }
 
 // 1 row for 1 subagent run, or null if its transcript has no served turn yet.
-// No agent file sets an effort, so a run follows the session's effort, turn by
-// turn; `effort` lists every level its turns ran at, in order of first use.
+// An agent file may set an effort; one that sets none follows the session's
+// effort, turn by turn (all of them did until 14 November 2026); `effort` lists every level its turns ran at, in order of first use.
 // Models without an effort setting (Haiku 4.5) record none.
 function row(sessionDir, file) {
   const meta = path.join(sessionDir, 'subagents', file.replace(/\.jsonl$/, '.meta.json'));

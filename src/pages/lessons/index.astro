@@ -27,6 +27,7 @@ const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.lo
           lesson={entry.data.lesson}
           feature={entry.data.feature}
           status={entry.data.status}
+          verdict={entry.data.verdict}
           title={entry.data.title}
           teaser={entry.data.teaser}
           claudeCode={entry.data.checkedOn.claudeCode}
