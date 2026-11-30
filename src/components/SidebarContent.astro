@@ -25,10 +25,22 @@ const { countries, tags, exhibitCount } = Astro.props;
 </div>
 
 <div class="sidebar-section">
-  <h3>Learn</h3>
+  <h3>The museum</h3>
   <ul class="filter-list">
     <li>
-      <a href={withBase('/lessons/')}>Lessons</a>
+      <a href={withBase('/exhibits/')}>All {exhibitCount} exhibits</a>
+    </li>
+    <li>
+      <a href={withBase('/corrections/')}>Corrections</a>
+    </li>
+  </ul>
+</div>
+
+<div class="sidebar-section">
+  <h3>The tooling</h3>
+  <ul class="filter-list">
+    <li>
+      <a href={withBase('/lessons/')}>Lessons: 1 feature each</a>
     </li>
     <li>
       <a href={withBase('/stack/')}>The stack: what lives where</a>
@@ -38,18 +50,6 @@ const { countries, tags, exhibitCount } = Astro.props;
     </li>
     <li>
       <a href={withBase('/notes/')}>Notes: experiments and results</a>
-    </li>
-    <li>
-      <a href={withBase('/corrections/')}>Corrections</a>
-    </li>
-  </ul>
-</div>
-
-<div class="sidebar-section">
-  <h3>The museum</h3>
-  <ul class="filter-list">
-    <li>
-      <a href={withBase('/exhibits/')}>All {exhibitCount} exhibits</a>
     </li>
   </ul>
 </div>

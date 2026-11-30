@@ -21,6 +21,7 @@ import IllegalGdpChart from '../components/IllegalGdpChart.astro';
 import PeleGoalsChart from '../components/PeleGoalsChart.astro';
 import WageGapChart from '../components/WageGapChart.astro';
 import ChartPending from '../components/ChartPending.astro';
+import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
 
 interface Props {
@@ -78,4 +79,6 @@ const { Content } = await entry.render();
       </div>
     )
   }
+
+  <MadeWith entry={entry} />
 </BaseLayout>

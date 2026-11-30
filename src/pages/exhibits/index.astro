@@ -10,14 +10,14 @@ const exhibits = sortExhibits(await getCollection('exhibits'));
 
 <BaseLayout
   title="The museum · Rounding Errors"
-  description="The worked example: a museum of statistical discrepancies, built with the tooling the lessons teach."
+  description="A museum of statistical discrepancies: every exhibit, newest first."
 >
   <div class="listing-head">
-    <div class="kicker">The worked example</div>
+    <div class="kicker">Exhibits</div>
     <h1>The museum</h1>
   </div>
   <p class="corrections-framing">
-    {exhibits.length} exhibits about institutions that published numbers that disagree. Every agent, hook and script in the lessons was built to research, draft, check or publish one of these.
+    {exhibits.length} exhibits about institutions that published numbers that disagree. Each one ends with how it was made: the agents, hooks and scripts that worked on it, and what each one did there.
   </p>
 
   <div class="feed">
