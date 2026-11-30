@@ -329,6 +329,12 @@ export const eras = [
     why: 'Each was added to write the lesson that teaches it. The push guard also answers a lapse: on 14 November the main session pushed 8eaf5c5 and dispatched the deploy itself. The lesson-checker\'s first runs failed 27 of 212 claims in lessons 008 to 012, most of them traced to the brief the main session wrote. The next day the guard took in the deploy dispatch too, the step that had actually published, and the model log began backfilling at every session start, because the 5 lesson-drafter runs of 14 November ended on a rate limit and never fired the hook that logs a run.',
     commits: ['c642c9c', '858bec6'],
   },
+  {
+    name: 'The museum leads again',
+    changed: 'The exhibits lead the site again, and each exhibit page ends with how it was made: every agent run the model log ties to it, with model, effort, minutes and tool calls; each fact-check round and its verdict counts; the sources fetched and each DeepSeek review; the hooks in place; and the corrections, audit findings and benchmark redrafts that came after. It is read from the repo\'s records at build time, and each tool links to the lesson that teaches it. The lessons stay, linked from the homepage instead of listed on it. The model log no longer tags a task about a note or a lesson as an exhibit.',
+    why: 'Leading with the lessons took the focus off the exhibits, which are the content. What the human wanted was each exhibit with the tools used on it and where. Building the record found 24 log rows tagged with the wrong exhibit: "Check lesson 011" had counted as exhibit 011, and this page\'s per-exhibit list showed lesson and note runs under exhibits 001 to 016. A run reaches an exhibit\'s page only through that tag, so a task description now names the exhibit by number.',
+    commits: ['deefe3d'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
