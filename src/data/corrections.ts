@@ -3,10 +3,12 @@
 // getCollection('exhibits') on the homepage feed, country pages, or
 // tag pages. Rendered only by src/pages/corrections.astro.
 
-// Each entry names either an exhibit or a note (its 3-digit number), never both.
+// Each entry names exactly 1 of: an exhibit or a note (its 3-digit number),
+// or another page of the site (its path, such as '/methodology/').
 export interface Correction {
   exhibit?: string;
   note?: string;
+  page?: string;
   dateCorrected: Date;
   whatItSaid: string;
   whatWasWrong: string;
@@ -16,6 +18,20 @@ export interface Correction {
 }
 
 export const corrections: Correction[] = [
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-11-30'),
+    whatItSaid:
+      "Under 'Models that actually ran', the list of agent runs per exhibit credited 11 exhibits with runs that worked on notes and lessons: 001, 002, 003, 004, 006, 008, 009, 010, 011, 012 and 016. At its last deploy before the fix, 2c7ddb3, it read, among others, 'Exhibit 004: committer on claude-haiku-5-5 at medium ×4' and 'Exhibit 011: lesson-drafter on claude-opus-5-5 at medium · lesson-checker on claude-opus-5-5 at medium'.",
+    whatWasWrong:
+      'None of those 24 runs researched, drafted, checked, built or published an exhibit. 7 were committer runs that published notes 002, 003 and 004; 17 researched, drafted, checked or committed lessons. Exhibits 001 to 009 and 011 have no logged runs at all.',
+    howItGotHere:
+      "scripts/log-models.mjs tagged each run with the first 3-digit number in its task description, so 'Check lesson 011' became exhibit 011 and 'Push and deploy note 003' became exhibit 003. The first such row reached the page in commit 8c48ad5, deployed on 30 October 2026; the lesson runs of 14 and 15 November added the rest.",
+    whatItSaysNow:
+      "The tag comes from 'exhibit NNN' in the task when it is there; otherwise a task that mentions a note or a lesson tags no exhibit. The 24 rows were retagged by that rule, and the list shows runs for exhibits 010 and 012 to 019 only. Exhibit 013's research run, whose task named the exhibit by its subject, is now counted under 013.",
+    caughtBy:
+      "Building each exhibit's 'How this exhibit was made' section on 2026-11-30, which reads the same tags (commit deefe3d).",
+  },
   {
     exhibit: '010',
     dateCorrected: new Date('2026-11-15'),
