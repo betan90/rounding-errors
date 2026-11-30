@@ -95,10 +95,13 @@ function row(sessionDir, file) {
     date: turns[0].timestamp.slice(0, 10),
     agent: info.agentType ?? 'unknown',
     task,
-    // The exhibit the run worked on, from the number in its task. A task about
-    // a note or a lesson carries that number instead ("Push and deploy note
-    // 003", "Check lesson 011"), so it names no exhibit.
-    exhibit: /\b(?:notes?|lessons?)\b/i.test(task) ? null : task.match(/\b(0\d\d)\b/)?.[1] ?? null,
+    // The exhibit the run worked on, from the number in its task. "exhibit
+    // NNN" wins outright ("Draft exhibit 020 from the research notes").
+    // Otherwise a task about a note or a lesson carries that number instead
+    // ("Push and deploy note 003", "Check lesson 011"), so it names no exhibit.
+    exhibit:
+      task.match(/\bexhibits?\s+(0\d\d)\b/i)?.[1] ??
+      (/\b(?:notes?|lessons?)\b/i.test(task) ? null : task.match(/\b(0\d\d)\b/)?.[1] ?? null),
     // A model-and-effort comparison run (scripts/compare-drafts.mjs), not part
     // of making the exhibit; /methodology leaves these out.
     comparison: task.startsWith('Compare:'),

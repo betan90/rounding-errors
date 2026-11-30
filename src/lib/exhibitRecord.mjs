@@ -115,7 +115,11 @@ export function exhibitRecord({ exhibit, slug, file }) {
     .sort((a, b) => roundOf(a) - roundOf(b))
     .map((f) => {
       const j = readJson(`${dir}/${f}`);
-      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims) };
+      // A NOT SUPPORTED with an empty passage: the checker found nothing to
+      // quote in the exhibit's own sources (fact-checker.md: no fetch, no
+      // passage). The claim may still be true; the claim's notes say which.
+      const unquoted = j.claims.filter((c) => c.verdict === 'NOT SUPPORTED' && !(c.passage ?? '').trim()).length;
+      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims), unquoted };
     });
 
   const reviews = list(dir)

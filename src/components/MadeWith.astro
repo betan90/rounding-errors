@@ -71,9 +71,12 @@ const tallyLine = (t: Record<string, number>) =>
 const checkLines = r.factChecks.map((f: any, i: number) => ({
   label: f.round === Infinity ? (r.factChecks.length > 1 ? 'Final' : 'Report') : `Round ${f.round}`,
   file: f.file,
-  text: `${f.date}: ${plural(f.claims, 'claim')}, ${tallyLine(f.tally)}`,
+  text: `${f.date}: ${plural(f.claims, 'claim')}, ${tallyLine(f.tally)}${
+    f.unquoted ? `, ${f.unquoted === f.tally['NOT SUPPORTED'] ? (f.unquoted === 1 ? 'that 1' : `all ${f.unquoted}`) : `${f.unquoted} of them`} with nothing quoted from the listed sources` : ''
+  }`,
   after: i === 0 && f.date > (entry.data.date.toISOString().slice(0, 10)),
 }));
+const anyUnquoted = r.factChecks.some((f: any) => f.unquoted);
 
 const STATUS: Record<string, string> = { fetched: 'fetched in full', manual: 'saved by hand from a browser', failed: 'could not be fetched', 'no-url': 'have no link' };
 const sourcesLine = r.sources
@@ -243,6 +246,11 @@ const summary = [
                   <a class="inline" href={fileUrl(c.file)}>{c.label}</a> {c.text}.{c.after && ' Checked after the exhibit was published.'}
                 </li>
               ))}
+              {anyUnquoted && (
+                <li>
+                  "Not supported" with nothing quoted means the checker found no passage for the claim in the sources the exhibit lists: a source it could not open, or a figure none of them carried, true or not. Each claim's note in the report says which.
+                </li>
+              )}
             </ul>
           </dd>
         </div>

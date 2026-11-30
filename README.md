@@ -35,4 +35,4 @@ npm run preview   # preview the production build
 ## Open
 
 - Lessons for features the repo does not use yet: MCP servers, plugins.
-- A lesson on the review pipeline (the fact-checker, the second opinion, the corrections log), in place of exhibit 020, the meta-analysis that every tenth exhibit was to be. Exhibit 010 was the first.
+- Exhibit 020: the meta-analysis. Every tenth exhibit turns the method on the collection; exhibit 010 was the first. Decided on 14 November to become a lesson on the review pipeline instead, and on 30 November, with the exhibits leading again, put back to an exhibit.
