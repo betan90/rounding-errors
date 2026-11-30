@@ -1,0 +1,186 @@
+// What the repo records about how 1 exhibit was made, read at build time.
+// Rendered by src/components/MadeWith.astro at the foot of every exhibit page.
+//
+// Nothing here is written by hand. Every fact comes from a tracked file:
+//   reports/model-log.jsonl          each agent run, its model, effort and task
+//                                    (scripts/log-models.mjs, a SubagentStop hook)
+//   reports/NNN-slug/                the fact-check reports, the DeepSeek
+//                                    reviews, the sources manifest, the
+//                                    drafting archive
+//   reports/comparisons/*/           benchmark runs drafted from the brief
+//   reports/audits/*.md              audit findings that name the exhibit
+//   .claude/settings.json, git       when each hook arrived, against the
+//                                    commit that published the exhibit
+// A tool that left no record is not shown as having run.
+
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import path from 'node:path';
+
+const ROOT = process.cwd();
+const abs = (rel) => path.join(ROOT, rel);
+const readJson = (rel) => JSON.parse(readFileSync(abs(rel), 'utf8'));
+const list = (rel) => (existsSync(abs(rel)) ? readdirSync(abs(rel)) : []);
+const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 }).trim();
+
+// The log tags a run with the exhibit number in its task. This run's task
+// named the exhibit by its subject instead, the same day 013 was drafted.
+const RETAG = { a960a03fda1e7a171: '013' };
+
+let cache;
+function shared() {
+  if (cache) return cache;
+  // History is linear (no merges), so position in rev-list is ancestry.
+  const order = git(['rev-list', '--reverse', 'HEAD']).split(/\r?\n/);
+  const position = new Map(order.map((h, i) => [h, i]));
+  const runs = existsSync(abs('reports/model-log.jsonl'))
+    ? readFileSync(abs('reports/model-log.jsonl'), 'utf8')
+        .split(/\r?\n/)
+        .filter(Boolean)
+        .map((l) => JSON.parse(l))
+        .filter((r) => !r.comparison)
+        .map((r) => ({ ...r, exhibit: RETAG[r.run] ?? r.exhibit }))
+    : [];
+  // The commit that first put each hook script into .claude/settings.json.
+  const hookSince = (script) => {
+    const settings = readFileSync(abs('.claude/settings.json'), 'utf8');
+    if (!settings.includes(`scripts/${script}`)) return null;
+    const first = git(['log', '--reverse', '--format=%H%x09%ad', '--date=short', '-S', script, '--', '.claude/settings.json']).split(/\r?\n/)[0];
+    const [hash, date] = first.split('\t');
+    return { hash, date };
+  };
+  const comparisons = list('reports/comparisons')
+    .filter((d) => existsSync(abs(`reports/comparisons/${d}/plan.json`)))
+    .map((d) => {
+      const plan = readJson(`reports/comparisons/${d}/plan.json`);
+      const results = existsSync(abs(`reports/comparisons/${d}/results.json`)) ? readJson(`reports/comparisons/${d}/results.json`) : { runs: [] };
+      return { name: d, exhibit: plan.exhibit, drafts: (results.runs ?? []).filter((r) => r.status === 'done').length };
+    });
+  const audits = list('reports/audits')
+    .filter((f) => /^\d{4}-\d{2}-\d{2}.*\.md$/.test(f))
+    .sort()
+    .map((f) => {
+      const text = readFileSync(abs(`reports/audits/${f}`), 'utf8');
+      // A finding is a numbered paragraph: "12. **Heading.** Text". Only the
+      // heading is kept: a body that mentions an exhibit in passing ("as of
+      // exhibit 015") is not a finding about it.
+      const findings = [...text.matchAll(/^(\d+)\. \*\*(.+?)\*\*/gm)].map((m) => ({ n: m[1], heading: m[2] }));
+      return { file: `reports/audits/${f}`, date: f.slice(0, 10), byAgent: /^Run by the auditor agent/m.test(text), byHand: /^Run by hand/m.test(text), findings };
+    });
+  cache = {
+    position,
+    runs,
+    comparisons,
+    audits,
+    hooks: {
+      houseRules: hookSince('check-house-rules.mjs'),
+      archive: hookSince('archive-drafts.mjs'),
+      log: hookSince('log-models.mjs'),
+    },
+  };
+  return cache;
+}
+
+// Every agent run the log ties to an exhibit, for /methodology's summary.
+export function taggedRuns() {
+  return shared().runs.filter((r) => r.exhibit);
+}
+
+const tally = (claims) =>
+  claims.reduce((acc, c) => {
+    acc[c.verdict] = (acc[c.verdict] ?? 0) + 1;
+    return acc;
+  }, {});
+
+// "fact-check-output.round2.json" -> 2; the file without a round is the final.
+const roundOf = (f) => Number(f.match(/round(\d+)/)?.[1] ?? Infinity);
+const reviewRank = (f) => (/\.fulltext\.json$/.test(f) ? 1e6 : Number(f.match(/round(\d+)/)?.[1] ?? 1e5));
+
+export function exhibitRecord({ exhibit, slug, file }) {
+  const s = shared();
+  const dir = `reports/${slug}`;
+  const published = (() => {
+    const out = git(['log', '--diff-filter=A', '--format=%H%x09%ad', '--date=short', '--', `src/content/exhibits/${file}`]);
+    if (!out) return null;
+    const [hash, date] = out.split(/\r?\n/).at(-1).split('\t');
+    return { hash, date, at: s.position.get(hash) ?? Infinity };
+  })();
+  // True when the hook's first commit is an ancestor of the publishing commit.
+  const before = (hook) => Boolean(hook && (!published || (s.position.get(hook.hash) ?? Infinity) < published.at));
+
+  const runs = s.runs.filter((r) => r.exhibit === exhibit);
+
+  const factChecks = list(dir)
+    .filter((f) => /^fact-check-output(\.round\d+)?\.json$/.test(f))
+    .sort((a, b) => roundOf(a) - roundOf(b))
+    .map((f) => {
+      const j = readJson(`${dir}/${f}`);
+      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims) };
+    });
+
+  const reviews = list(dir)
+    .filter((f) => /^second-opinion(\.[\w-]+)?\.json$/.test(f))
+    .map((f) => {
+      const j = readJson(`${dir}/${f}`);
+      // Reviews from before the full-text change (59f09ad) carry no mode:
+      // each claim was read against the fact-checker's chosen passage.
+      const fullText = j.claims.filter((c) => c.mode === 'full-text').length;
+      return {
+        file: `${dir}/${f}`,
+        date: j.reviewedAt?.slice(0, 10),
+        model: j.model,
+        servedBy: j.servedBy ?? [],
+        claims: j.claims.length,
+        fullText,
+        passage: j.claims.length - fullText,
+        tally: tally(j.claims),
+      };
+    })
+    // Same-day files run in the order they were made: rounds, the final
+    // review, then the full-text rerun.
+    .sort((a, b) => a.date.localeCompare(b.date) || reviewRank(a.file) - reviewRank(b.file));
+
+  const sources = existsSync(abs(`${dir}/sources/manifest.json`))
+    ? (() => {
+        const m = readJson(`${dir}/sources/manifest.json`);
+        const by = tally(m.sources.map((x) => ({ verdict: x.status })));
+        return { file: `${dir}/sources/manifest.json`, date: m.fetchedAt?.slice(0, 10), total: m.sources.length, by };
+      })()
+    : null;
+
+  const drafting = list(`${dir}/drafting`).map((run) => {
+    const files = list(`${dir}/drafting/${run}`);
+    return { run, brief: files.includes('brief.md'), drafts: files.filter((f) => /^draft-\d+\.md$/.test(f)).length };
+  });
+
+  const research = list(`${dir}/research`);
+
+  const comparisons = s.comparisons.filter((c) => c.exhibit === exhibit);
+
+  // A finding is about this exhibit when its heading opens with it:
+  // "Exhibit 013's date was ..." or "004's headline case count ...".
+  const about = new RegExp(`^(?:Exhibit )?${exhibit}\\b`);
+  const audits = s.audits
+    .map((a) => ({ ...a, findings: a.findings.filter((f) => about.test(f.heading)).map((f) => f.n) }))
+    .filter((a) => a.findings.length);
+
+  return {
+    published,
+    runs,
+    factChecks,
+    reviews,
+    sources,
+    drafting: drafting.length ? { dir: `${dir}/drafting`, runs: drafting, recovered: !before(s.hooks.archive) } : null,
+    research: research.length ? { dir: `${dir}/research`, runs: research.length } : null,
+    comparisons,
+    audits,
+    houseRules: s.hooks.houseRules ? { ...s.hooks.houseRules, inPlace: before(s.hooks.houseRules) } : null,
+    logSince: s.runs[0]?.date ?? null,
+  };
+}
+
+// "claude-opus-5-5" -> "Opus 5.5"; "claude-haiku-4-5-20251001" -> "Haiku 4.5".
+export function modelName(id) {
+  const m = id.match(/^claude-([a-z]+)-(\d+)-(\d+)/);
+  return m ? `${m[1][0].toUpperCase()}${m[1].slice(1)} ${m[2]}.${m[3]}` : id;
+}

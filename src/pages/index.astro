@@ -3,13 +3,13 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ExhibitCard from '../components/ExhibitCard.astro';
 import NoteCard from '../components/NoteCard.astro';
-import LessonCard from '../components/LessonCard.astro';
 import { withBase } from '../lib/paths';
 import { sortExhibits } from '../lib/sortExhibits';
 
-// Lessons lead, in course order. The feed below them is everything else.
-const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
+// The exhibits lead. Each exhibit page ends with the tools that made it
+// (src/components/MadeWith.astro); the lessons are linked, not listed.
 const exhibits = sortExhibits(await getCollection('exhibits'));
+const lessonCount = (await getCollection('lessons')).length;
 // Same-day notes: higher number first, as same-day exhibits are.
 const notes = (await getCollection('notes')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || b.slug.localeCompare(a.slug));
 const noteNumber = (slug: string) => slug.split('-')[0];
@@ -25,33 +25,16 @@ for (let i = 0, j = 0; i < exhibits.length || j < notes.length; ) {
 }
 ---
 
-<BaseLayout title="Rounding Errors · Claude Code, taught by the repo that uses it">
+<BaseLayout title="Rounding Errors · A museum of statistical discrepancies">
   <p class="corrections-framing">
-    This site started as a museum of statistical discrepancies, built by 1 person with Claude Code. The tooling outgrew the museum. The site now teaches the tooling: 1 Claude Code feature per lesson, each with the files that use it here and what happened when they ran. The museum stays, as the worked example.
+    A museum of numbers that institutions published about the same thing and could not agree on. {exhibits.length} exhibits so far, built by 1 person with Claude Code.
   </p>
   <p class="corrections-framing">
-    A warning before you copy any of it: this setup is deliberately more than the job needs. Agents, hooks and a benchmark stand behind a hobby site of {exhibits.length} exhibits. Each piece was built to learn the feature, and each lesson says whether it earns its keep, whether something simpler would do, or whether it is there for the learning alone.
+    Each exhibit ends with how it was made: the agents, hooks and scripts that worked on it, and what each one did there, read from the repo's own records. The {lessonCount}{' '}
+    <a class="inline" href={withBase('/lessons/')}>lessons</a> take those tools 1 at a time.
   </p>
 
-  <h2 class="method-h">Lessons</h2>
-  <div class="feed">
-    {
-      lessons.map((entry) => (
-        <LessonCard
-          lesson={entry.data.lesson}
-          feature={entry.data.feature}
-          status={entry.data.status}
-          verdict={entry.data.verdict}
-          title={entry.data.title}
-          teaser={entry.data.teaser}
-          claudeCode={entry.data.checkedOn.claudeCode}
-          href={withBase(`/lessons/${entry.slug}/`)}
-        />
-      ))
-    }
-  </div>
-
-  <h2 class="method-h">From the workshop: notes and exhibits, newest first</h2>
+  <h2 class="method-h">Exhibits and notes, newest first</h2>
   <div class="feed">
     {
       feed.map((item) =>

@@ -5,6 +5,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../lib/paths';
 import { discover, modelHistory, servedModels, toolingTimeline, assertFullHistory } from '../../scripts/lib/inventory.mjs';
+import { taggedRuns } from '../lib/exhibitRecord.mjs';
 import { REPO, entries, pipeline, external, offRepo, eras, noneYet } from '../data/methodology.mjs';
 
 assertFullHistory();
@@ -40,8 +41,10 @@ const served = Object.values(
   }, {}),
 ).sort((a: any, b: any) => a.agent.localeCompare(b.agent) || a.from.localeCompare(b.from));
 const latestServed = (agent: string) => runs.filter((r) => r.agent === agent).at(-1);
+// Read through exhibitRecord.mjs, which applies its 1 retag, so this list
+// and each exhibit page's "How this exhibit was made" agree.
 const byExhibit = Object.entries(
-  runs.reduce((acc: Record<string, Record<string, number>>, r: any) => {
+  (taggedRuns() as any[]).reduce((acc: Record<string, Record<string, number>>, r: any) => {
     if (!r.exhibit) return acc;
     for (const model of r.models) {
       const k = `${r.agent} on ${model} ${at(r)}`;

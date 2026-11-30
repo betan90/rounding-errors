@@ -2,8 +2,9 @@
 import { withBase } from '../lib/paths';
 ---
 
-<p>This site teaches Claude Code by showing 1 repo that uses it. Each <a class="inline" href={withBase('/lessons/')}>lesson</a> takes 1 feature, says what the documentation says, names the files here that use it, and reports what happened when they ran.</p>
-<p>The setup is deliberately more than a site this size needs. It was built to learn each feature, not to be the efficient way to run a small site, and each lesson carries a verdict: earns its keep, works but simpler would do, or learning only.</p>
-<p>Every claim about Claude Code is checked against the official documentation or changelog on a stated version, and the links sit at the bottom of each lesson. Every claim about this repo names a file you can open. <a class="inline" href={withBase('/stack/')}>The stack page</a> lists all of them.</p>
-<p>The worked example is a <a class="inline" href={withBase('/exhibits/')}>museum of statistical discrepancies</a>. Its rules still hold. The narrator never calls anyone a liar: an accusation belongs to an institution with a paper trail. Every figure is checked against a primary source. Where the data is too dirty to chart honestly, the exhibit says so.</p>
+<p>Every exhibit follows the same rules.</p>
+<p>The narrator never calls anyone a liar. When an accusation appears, it belongs to an institution with a paper trail: an IMF censure, a party disciplinary ruling, a statistics office correcting itself. I just do the arithmetic.</p>
+<p>Every figure is checked against a primary source, and the receipts sit at the bottom of each exhibit. Where the data is too dirty to chart honestly, the exhibit says so instead of drawing a line anyway. Sometimes the missing chart is the point.</p>
+<p>Below the receipts, each exhibit says how it was made: which agents ran on it and on which model, how many rounds of fact-checking it took, what the second opinion said, and what was corrected after. It is read from the repo's own records when the site is built, not written by hand. Exhibits made before the records began say that instead.</p>
+<p>The tools get their own <a class="inline" href={withBase('/lessons/')}>lessons</a>, 1 Claude Code feature each, with the files here that use it. The setup is deliberately more than a site this size needs, and each lesson says whether its feature earns its keep. <a class="inline" href={withBase('/stack/')}>The stack page</a> lists every file.</p>
 <p>Built openly with AI: Claude does the research sweeps, data pulls and first drafts. The editorial voice, the opinions, and any surviving errors are mine.</p>

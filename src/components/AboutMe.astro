@@ -1,14 +1,20 @@
 ---
 import { withBase } from '../lib/paths';
+import { discover } from '../../scripts/lib/inventory.mjs';
+
+// Counted from the repo at build time, so the copy can't fall behind it.
+const tools = discover();
+const agents = tools.filter((t: any) => t.kind === 'agent').length;
+const hooks = tools.filter((t: any) => t.kind === 'hook').length;
 ---
 
 <p>I work in commercial analytics for the pharmaceutical industry in Singapore, which mostly means reconciling data sources that describe the same reality and disagreeing about it. Deciding which number to trust, and being able to defend that decision in a room, is the actual job.</p>
-<p>Rounding Errors began as that job as a hobby: a museum of numbers that institutions published about the same thing and could not agree on. The gaps run to billions, occasionally an entire Greece.</p>
-<p>I built it to learn Claude Code, and the tooling became the more interesting half: 6 agents, 5 hooks, a benchmark, an audit that schedules itself. So the site now teaches that, with the museum as the worked example. Views here are mine and not my employer's.</p>
+<p>Rounding Errors is that job as a hobby. Countries publish numbers about themselves, other institutions publish different numbers about the same countries, and the gaps run to billions, occasionally an entire Greece. I collect the good ones.</p>
+<p>I also built it to learn Claude Code. The tooling grew to {agents} agents and {hooks} hooks, and on 14 November it became the headline. It is now a footnote: each exhibit ends with the agents, hooks and scripts that made it, and what each one did there. The <a class="inline" href={withBase('/lessons/')}>lessons</a> take those tools 1 at a time. Views here are mine and not my employer's.</p>
 
 <p><b>How I run this</b></p>
 <p>Exhibits get made in Claude Code, by a small set of agents with 1 job each. A researcher gathers the sources. The primary sources get checked again before anything is written, and the facts the exhibit stands on go into a brief. A drafter turns the brief into an exhibit, and a site-builder builds it into the site: a content entry, a chart component, the wiring. The arguing about tone happens between those steps. Every drafter run's prompt, brief and drafts are kept in the repository. The full setup is on the <a class="inline" href={withBase('/methodology/')}>methodology page</a>.</p>
 <p>Then it gets checked. A fact-checker subagent runs in an isolated context on Opus, with no memory of writing the exhibit, and checks every figure, date and quote against the sources the exhibit lists. It is read-only: it can flag, never fix. It returns a verdict and a list of what it actually checked against.</p>
 <p>It has already caught a published error. Exhibit 006 claimed a finding that the cited GAO report does not contain. The fact-checker flagged it, the claim was traced to its real source, and the exhibit was corrected about 4.5 hours after it went live. That is on the <a class="inline" href={withBase('/corrections/')}>corrections page</a>.</p>
 <p>Since August, every fact-checker verdict also goes to DeepSeek for an independent second opinion, a different model with no memory of the first pass. Since October it reads the full text of each cited source, not the fact-checker's chosen passage, and has to quote what it relied on; a script checks that the quote is really in the source. The 2 don't always agree, and diffing exactly where they don't is its own small audit, written up in <a class="inline" href={withBase('/notes/')}>notes</a>.</p>
-<p>Nothing deploys automatically. Every push is a decision I make.</p>
+<p>Nothing deploys automatically. The deploy starts only when I say "commit and push", and a hook refuses a push to main from anything but the committer agent.</p>

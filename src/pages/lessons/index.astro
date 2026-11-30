@@ -6,6 +6,7 @@ import { withBase } from '../../lib/paths';
 
 // Lessons read in order, 001 first. They are a course, not a feed.
 const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
+const exhibitCount = (await getCollection('exhibits')).length;
 ---
 
 <BaseLayout
@@ -17,7 +18,10 @@ const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.lo
     <h1>Claude Code, 1 feature at a time</h1>
   </div>
   <p class="corrections-framing">
-    Each lesson takes 1 Claude Code feature, says what the documentation says it does, names the files in this repo that use it, and reports what happened when they ran. Each is checked against a stated Claude Code version, because the tool changes weekly.
+    Each lesson takes 1 Claude Code feature, says what the documentation says it does, names the files in this repo that use it, and reports what happened when they ran. Each is checked against a stated Claude Code version, because the tool changes weekly. To see the same tools at work on 1 exhibit, open any <a class="inline" href={withBase('/exhibits/')}>exhibit</a> and read its last section.
+  </p>
+  <p class="corrections-framing">
+    A warning before you copy any of it: this setup is deliberately more than the job needs. Agents, hooks and a benchmark stand behind a hobby site of {exhibitCount} exhibits. Each piece was built to learn the feature, and each lesson says whether it earns its keep, whether something simpler would do, or whether it is there for the learning alone.
   </p>
 
   <div class="feed">

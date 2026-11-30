@@ -1,0 +1,377 @@
+---
+// The foot of every exhibit page: which tools made it and what each one did
+// here. Every line is read from a tracked file at build time by
+// src/lib/exhibitRecord.mjs; nothing is written per exhibit by hand. Closed by
+// default, so the exhibit stays the page.
+import { getCollection } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import { withBase } from '../lib/paths';
+import { exhibitRecord, modelName } from '../lib/exhibitRecord.mjs';
+import { corrections } from '../data/corrections';
+import { REPO } from '../data/methodology.mjs';
+
+interface Props {
+  entry: CollectionEntry<'exhibits'>;
+}
+
+const { entry } = Astro.props;
+const n = entry.data.exhibit;
+const r = exhibitRecord({ exhibit: n, slug: entry.slug, file: entry.id });
+
+const fileUrl = (f: string) => `${REPO}/blob/main/${f}`;
+const dirUrl = (d: string) => `${REPO}/tree/main/${d}`;
+const commitUrl = (h: string) => `${REPO}/commit/${h}`;
+const plural = (k: number, one: string, many = `${one}s`) => `${k} ${k === 1 ? one : many}`;
+
+// Each kind of tool links to the lesson that teaches it. A lesson renamed or
+// removed fails the build here rather than leaving a dead link.
+const lessons = (await getCollection('lessons')).sort((a, b) => a.data.lesson.localeCompare(b.data.lesson));
+const lessonFor = (feature: string) => {
+  const l = lessons.find((x) => x.data.feature === feature);
+  if (!l) throw new Error(`MadeWith: no lesson has feature "${feature}"`);
+  return withBase(`/lessons/${l.slug}/`);
+};
+const kinds = {
+  subagent: lessonFor('Subagents'),
+  hook: lessonFor('Hooks'),
+  headless: lessonFor('Headless mode'),
+};
+
+// Agent runs, in pipeline order.
+const ORDER = ['exhibit-researcher', 'exhibit-drafter', 'fact-checker', 'site-builder', 'committer'];
+const runsOf = (agent: string) => r.runs.filter((x: any) => x.agent === agent);
+const agentsUsed = [...new Set(r.runs.map((x: any) => x.agent))].sort(
+  (a: any, b: any) => (ORDER.indexOf(a) + 1 || 99) - (ORDER.indexOf(b) + 1 || 99) || a.localeCompare(b),
+) as string[];
+const duration = (s?: number) => (s == null ? '' : s < 90 ? `${s} s` : `${Math.round(s / 60)} min`);
+const calls = (t?: Record<string, number>) => (t ? Object.values(t).reduce((a, b) => a + b, 0) : 0);
+const runLine = (x: any) =>
+  [
+    x.date,
+    `"${x.task}"`,
+    `${x.models.map(modelName).join(' then ')}${x.effort?.length ? `, ${x.effort.join(' then ')} effort` : ''}`,
+    [duration(x.seconds), calls(x.tools) ? plural(calls(x.tools), 'tool call') : ''].filter(Boolean).join(', '),
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
+const VERDICTS: Array<[string, string]> = [
+  ['SUPPORTED', 'supported'],
+  ['PARTIALLY SUPPORTED', 'partly supported'],
+  ['NOT SUPPORTED', 'not supported'],
+];
+const tallyLine = (t: Record<string, number>) =>
+  [
+    ...VERDICTS.filter(([k]) => t[k]).map(([k, label]) => `${t[k]} ${label}`),
+    ...Object.entries(t)
+      .filter(([k]) => !VERDICTS.some(([v]) => v === k))
+      .map(([k, v]) => `${v} ${k.toLowerCase()}`),
+  ].join(', ');
+
+const checkLines = r.factChecks.map((f: any, i: number) => ({
+  label: f.round === Infinity ? (r.factChecks.length > 1 ? 'Final' : 'Report') : `Round ${f.round}`,
+  file: f.file,
+  text: `${f.date}: ${plural(f.claims, 'claim')}, ${tallyLine(f.tally)}`,
+  after: i === 0 && f.date > (entry.data.date.toISOString().slice(0, 10)),
+}));
+
+const STATUS: Record<string, string> = { fetched: 'fetched in full', manual: 'saved by hand from a browser', failed: 'could not be fetched', 'no-url': 'have no link' };
+const sourcesLine = r.sources
+  ? `of ${plural(r.sources.total, 'source')}, ${Object.entries(r.sources.by)
+      .map(([k, v]) => `${v} ${STATUS[k] ?? k}`)
+      .join(', ')}`
+  : '';
+
+const hasRounds = r.reviews.some((v: any) => /\.round\d+\.json$/.test(v.file));
+const reviewLabel = (v: any) =>
+  /\.fulltext\.json$/.test(v.file)
+    ? 'Full-text rerun'
+    : /\.round(\d+)\.json$/.test(v.file)
+      ? `Round ${v.file.match(/\.round(\d+)\.json$/)[1]}`
+      : hasRounds
+        ? 'Final'
+        : 'Review';
+
+const reviewLine = (v: any) => {
+  const mode =
+    v.fullText === v.claims
+      ? 'each against the full source text'
+      : v.fullText === 0
+        ? "each against the fact-checker's passage"
+        : `${v.fullText} against the full source text, ${v.passage} against the fact-checker's passage, its source not fetched`;
+  const model = `${v.model}${v.servedBy.length ? `, served as ${v.servedBy.join(', ')}` : ''}`;
+  return `${v.date}: ${model}. ${plural(v.claims, 'claim')}, ${mode}: ${tallyLine(v.tally)}`;
+};
+
+const drafting = r.drafting
+  ? (() => {
+      const runs = r.drafting.runs.length;
+      const briefs = r.drafting.runs.filter((x: any) => x.brief).length;
+      const drafts = r.drafting.runs.reduce((a: number, x: any) => a + x.drafts, 0);
+      const kept = [runs === 1 ? 'its prompt' : 'their prompts', briefs ? plural(briefs, 'brief') : '', drafts ? plural(drafts, 'draft') : ''].filter(Boolean).join(', ');
+      const how = r.drafting.recovered
+        ? 'arrived after this exhibit shipped. Run by hand with --backfill, it recovered from the transcripts'
+        : 'saved, as each run ended,';
+      return { text: `${how} ${plural(runs, 'drafter run')}: ${kept}, in` };
+    })()
+  : null;
+
+const fixes = corrections
+  .filter((c) => c.exhibit === n)
+  .map((c) => c.dateCorrected.toISOString().slice(0, 10))
+  .sort();
+
+const auditLine = (a: any) =>
+  `${a.byAgent ? ', by the auditor subagent' : a.byHand ? ', run by hand' : ''}: ${a.findings.length === 1 ? 'finding' : 'findings'} ${a.findings.join(' and ')}.`;
+
+const benchDrafts =r.comparisons.reduce((a: number, c: any) => a + c.drafts, 0);
+
+const named = new RegExp(`[Ee]xhibits? ${n}\\b`);
+const writeups = [
+  ...lessons.filter((l) => named.test(l.body)).map((l) => ({ label: `Lesson ${l.data.lesson}`, title: l.data.title, href: withBase(`/lessons/${l.slug}/`) })),
+  ...(await getCollection('notes'))
+    .filter((x) => named.test(x.body))
+    .sort((a, b) => a.slug.localeCompare(b.slug))
+    .map((x) => ({ label: `Note ${x.slug.slice(0, 3)}`, title: x.data.title, href: withBase(`/notes/${x.slug}/`) })),
+];
+
+const firstCommitted = r.published?.date;
+const beforeLog = r.logSince && firstCommitted && firstCommitted < r.logSince;
+const noRunsLine = `None in the model log for this exhibit. The log's earliest run is ${r.logSince}${
+  beforeLog ? `, and this exhibit was first committed on ${firstCommitted}, before it` : ''
+}. Runs from before the log began were deleted with their transcripts.`;
+
+const summary = [
+  agentsUsed.length
+    ? agentsUsed.map((a) => (runsOf(a).length > 1 ? `${a} ×${runsOf(a).length}` : a)).join(', ')
+    : 'no agent runs on record',
+  r.factChecks.length ? plural(r.factChecks.length, 'fact-check report') : '',
+  r.reviews.length ? (r.reviews.length > 1 ? `DeepSeek ×${r.reviews.length}` : 'DeepSeek') : '',
+  benchDrafts ? plural(benchDrafts, 'benchmark draft') : '',
+  fixes.length ? plural(fixes.length, 'correction') : '',
+].filter(Boolean);
+---
+
+<details class="made-with">
+  <summary>
+    <span class="mw-h">How this exhibit was made</span>
+    <span class="mw-sum">{summary.join(' · ')}</span>
+  </summary>
+
+  <p class="method-none">
+    Every line below is read from a file in the repo when the site is built. A tool that left no record is not listed as having run. Agent runs come from{' '}
+    <a class="inline" href={fileUrl('reports/model-log.jsonl')}>the model log</a>, which a hook writes as each run ends; it keeps the date of a run, not the time, so runs on the same day are in no particular order. Report counts are as each report recorded them, before the fixes it led to. The whole setup is on{' '}
+    <a class="inline" href={withBase('/methodology/')}>the methodology page</a>.
+  </p>
+
+  <dl class="correction-body method-list mw-list">
+    {
+      agentsUsed.length === 0 && (
+        <div class="correction-row">
+          <dt>Agent runs</dt>
+          <dd>{noRunsLine}</dd>
+        </div>
+      )
+    }
+
+    {
+      (runsOf('exhibit-researcher').length > 0 || r.research) && (
+        <div class="correction-row">
+          <dt>
+            Research
+            {runsOf('exhibit-researcher').length > 0 && (
+              <>
+                {' '}· exhibit-researcher <a class="mw-kind" href={kinds.subagent}>subagent</a>
+              </>
+            )}
+          </dt>
+          <dd>
+            <ul class="mw-runs">
+              {runsOf('exhibit-researcher').map((x: any) => <li>{runLine(x)}</li>)}
+              {r.research && (
+                <li>
+                  The research run's prompt and report are kept in <a class="inline" href={dirUrl(r.research.dir)}>{r.research.dir}/</a>.
+                </li>
+              )}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+
+    {
+      (runsOf('exhibit-drafter').length > 0 || drafting) && (
+        <div class="correction-row">
+          <dt>
+            Draft
+            {runsOf('exhibit-drafter').length > 0 && (
+              <>
+                {' '}· exhibit-drafter <a class="mw-kind" href={kinds.subagent}>subagent</a>
+              </>
+            )}
+          </dt>
+          <dd>
+            <ul class="mw-runs">
+              {runsOf('exhibit-drafter').map((x: any) => <li>{runLine(x)}</li>)}
+              {drafting && r.drafting && (
+                <li>
+                  archive-drafts.mjs <a class="mw-kind" href={kinds.hook}>hook</a> {drafting.text} <a class="inline" href={dirUrl(r.drafting.dir)}>{r.drafting.dir}/</a>.
+                </li>
+              )}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+
+    {
+      (runsOf('fact-checker').length > 0 || checkLines.length > 0) && (
+        <div class="correction-row">
+          <dt>
+            Fact-check
+            {runsOf('fact-checker').length > 0 && (
+              <>
+                {' '}· fact-checker <a class="mw-kind" href={kinds.subagent}>subagent</a>
+              </>
+            )}
+          </dt>
+          <dd>
+            <ul class="mw-runs">
+              {runsOf('fact-checker').map((x: any) => <li>{runLine(x)}</li>)}
+              {checkLines.map((c: any) => (
+                <li>
+                  <a class="inline" href={fileUrl(c.file)}>{c.label}</a> {c.text}.{c.after && ' Checked after the exhibit was published.'}
+                </li>
+              ))}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+
+    {
+      (r.sources || r.reviews.length > 0) && (
+        <div class="correction-row">
+          <dt>Second opinion · DeepSeek</dt>
+          <dd>
+            <ul class="mw-runs">
+              {r.sources && (
+                <li>
+                  fetch-sources.mjs, <a class="inline" href={fileUrl(r.sources.file)}>{sourcesLine}</a>.
+                </li>
+              )}
+              {r.reviews.map((v: any) => (
+                <li>
+                  second-opinion.mjs, <a class="inline" href={fileUrl(v.file)}>{reviewLabel(v)}</a> {reviewLine(v)}.
+                </li>
+              ))}
+              {r.reviews.length > 0 && (
+                <li>A "not supported" from DeepSeek is a reason to look, not a verdict: it misses exact sentences in long documents.</li>
+              )}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+
+    <div class="correction-row">
+      <dt>
+        Build
+        {runsOf('site-builder').length > 0 && (
+          <>
+            {' '}· site-builder <a class="mw-kind" href={kinds.subagent}>subagent</a>
+          </>
+        )}
+      </dt>
+      <dd>
+        <ul class="mw-runs">
+          {runsOf('site-builder').map((x: any) => <li>{runLine(x)}</li>)}
+          {r.houseRules && (
+            <li>
+              check-house-rules.mjs <a class="mw-kind" href={kinds.hook}>hook</a>{' '}
+              {r.houseRules.inPlace
+                ? `arrived on ${r.houseRules.date}, before this exhibit's first commit. It checks every write Claude makes to an exhibit file and keeps no log, so its runs on this one are not recorded. The build runs the same check over this exhibit before every deploy.`
+                : `arrived on ${r.houseRules.date}, after this exhibit. The build has run it over this exhibit before every deploy since, and the hook checks any edit Claude makes to it.`}
+            </li>
+          )}
+        </ul>
+      </dd>
+    </div>
+
+    <div class="correction-row">
+      <dt>
+        Publish
+        {runsOf('committer').length > 0 && (
+          <>
+            {' '}· committer <a class="mw-kind" href={kinds.subagent}>subagent</a>
+          </>
+        )}
+      </dt>
+      <dd>
+        <ul class="mw-runs">
+          {runsOf('committer').map((x: any) => <li>{runLine(x)}</li>)}
+          <li>
+            {r.published ? (
+              <>
+                First committed in <a class="inline" href={commitUrl(r.published.hash)}>{r.published.hash.slice(0, 7)}</a> on {r.published.date}.
+              </>
+            ) : (
+              'Not committed yet.'
+            )}
+          </li>
+        </ul>
+      </dd>
+    </div>
+
+    {
+      agentsUsed
+        .filter((a) => !ORDER.includes(a))
+        .map((a) => (
+          <div class="correction-row">
+            <dt>
+              {a} <a class="mw-kind" href={kinds.subagent}>subagent</a>
+            </dt>
+            <dd>
+              <ul class="mw-runs">
+                {runsOf(a).map((x: any) => (
+                  <li>{runLine(x)}</li>
+                ))}
+              </ul>
+            </dd>
+          </div>
+        ))
+    }
+
+    {
+      (fixes.length > 0 || r.audits.length > 0 || r.comparisons.length > 0 || writeups.length > 0) && (
+        <div class="correction-row">
+          <dt>After publishing</dt>
+          <dd>
+            <ul class="mw-runs">
+              {fixes.length > 0 && (
+                <li>
+                  <a class="inline" href={withBase('/corrections/')}>{plural(fixes.length, 'correction')}</a>: {fixes.join(', ')}. Each entry says what caught it.
+                </li>
+              )}
+              {r.audits.map((a: any) => (
+                <li>
+                  <a class="inline" href={fileUrl(a.file)}>Audit {a.date}</a>{auditLine(a)}
+                </li>
+              ))}
+              {r.comparisons.length > 0 && (
+                <li>
+                  compare-drafts.mjs <a class="mw-kind" href={kinds.headless}>headless</a> redrafted this exhibit from its brief {benchDrafts} times, in {plural(r.comparisons.length, 'comparison')}: {r.comparisons.map((c: any, i: number) => <>{i > 0 && ', '}<a class="inline" href={dirUrl(`reports/comparisons/${c.name}`)}>{c.name}</a> ({c.drafts})</>)}.
+                </li>
+              )}
+              {writeups.length > 0 && (
+                <li>
+                  Written up in {writeups.map((w, i) => <>{i > 0 && ', '}<a class="inline" href={w.href}>{w.label}</a> ({w.title})</>)}.
+                </li>
+              )}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+  </dl>
+</details>
