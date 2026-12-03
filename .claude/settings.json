@@ -65,6 +65,17 @@
             "statusMessage": "Archiving the brief and drafts"
           }
         ]
+      },
+      {
+        "matcher": "fact-checker",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/scripts/stamp-checked-at.mjs\" --hook",
+            "timeout": 30,
+            "statusMessage": "Dating the fact-check report"
+          }
+        ]
       }
     ],
     "SessionStart": [

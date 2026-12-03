@@ -114,7 +114,7 @@ export const features = [
   {
     feature: 'Hooks',
     what: 'Commands Claude Code runs by itself at fixed moments, whether or not Claude remembers to.',
-    how: '{hooks}: stop a push to main that does not come from the committer, check the house rules after every file Claude writes, warn when a tool has no write-up, log which model ran each agent, archive each drafter brief, count sessions until an audit is due, and hold a turn open when the build would fail.',
+    how: '{hooks}: stop a push to main that does not come from the committer, check the house rules after every file Claude writes, warn when a tool has no write-up, log which model ran each agent, backfill that log at every session start, archive each drafter brief, date each fact-check report from Claude Code\'s own clock, count sessions until an audit is due, and hold a turn open when the build would fail.',
     where: '.claude/settings.json → scripts/',
   },
   {

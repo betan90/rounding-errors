@@ -35,4 +35,3 @@ npm run preview   # preview the production build
 ## Open
 
 - Lessons for features the repo does not use yet: MCP servers, plugins.
-- The fact-checker's `checkedAt` has no clock behind it. Exhibit 020 found 8 of the 24 agent-written reports for 012 to 019 stamped after the commit that contains them. Stamp it from a real clock.
