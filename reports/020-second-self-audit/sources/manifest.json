@@ -1,0 +1,55 @@
+{
+  "exhibit": "020",
+  "fetchedAt": "2026-12-03T14:48:47.156Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "text": "The fact-check-output.json files and their round1 to round3 versions, 25 files, counted by parsing the JSON directly. First pass (round1 where it exists, otherwise the final file; 011 has 1 pass only, of 29 claims): 340 claims, 276 SUPPORTED, 50 PARTIALLY SUPPORTED, 14 NOT SUPPORTED. Final pass: 375 claims, 357 SUPPORTED, 9 PARTIALLY SUPPORTED, 9 NOT SUPPORTED. The 4 claims wrong on the facts, all NOT SUPPORTED in the round1 files: 017 claim 34 (\"Probably false\" counted 3 times; the checker's note says it appears 4 times, the fourth broken across a line in the text extraction), 018 claims 15 and 16 (RSSSF said to publish 2 career counts for Pelé; its cited page gives 4 exact totals, so the teaser's 5 totals from 3 counters is at least 7), 019 claim 34 (\"all along\", contradicted for 2004 to 2016 by the committee the exhibit lists). PARTIALLY SUPPORTED claims in the round1 files whose notes also describe a contradiction include 012 claim 3, 015 claim 41, 016 claims 28, 33 and 39, 017 claim 20, 018 claim 25 and 019 claim 4. The checkedAt timestamps quoted in the body, including 012's 3 files at 2026-10-05T12:00:00Z, 017's 4 at 18:00, 20:00, 22:00 and 23:00 UTC, and 014's 3 at millisecond precision (2026-10-10T02:24:58.575Z and 02:30:22.670Z).",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "02",
+      "name": "Rounding Errors repository, reports/001-ireland through reports/010-self-audit",
+      "text": "The other 10 archived fact-check reports, whose checkedAt values complete the 35 of which 30 are stamped exactly on the hour or at midnight.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "03",
+      "name": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "text": "For exhibits 012 to 019, every fact-check file was first committed in the commit that first added the exhibit: 4c45864, 897bca8, 33e5a3e, 735297f, 642dcbe, 0fa5482, a4756da, d933f5e. Deploys are manual and follow the commit. Commit times against the late stamps: 4c45864 at 07:40Z, 642dcbe at 12:25Z, 0fa5482 at 13:02Z, giving gaps of 3.6 to 10.0 hours. Exhibit 011 was added in b1787ca and went live with deploy run 37193592917; its fact-check and fixes came in 59a0e0a at 10:04:36Z, live with run 37194198744. The tools line of .claude/agents/fact-checker.md last changed in 23984b4 on 2026-08-01.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "04",
+      "name": "Rounding Errors repository, reports/model-log.jsonl",
+      "text": "Fact-checker agent runs logged for every exhibit from 012 to 019, and none for 011. The 2 runs on 014, \"Fact-check exhibit 014 draft\" and \"Fact-check exhibit 014 round 2\", each record 1 Bash call. The log counts calls made, not whether they succeeded.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "05",
+      "name": "Rounding Errors repository, src/data/corrections.ts",
+      "text": "15 entries before this exhibit: 5 on exhibit 010, 2 each on 001 and 004, 1 each on 003, 006, 007 and 011, 1 on note 003, 1 on /methodology/, and 0 on exhibits 012 to 019. The 2026-10-04 entry on 011: \"Two claims had no backing in the exhibit's own source list\"; \"The exhibit was published without the fact-check pass CLAUDE.md requires for every exhibit\"; and \"The pass was not independent, since it was run by the session that wrote the exhibit.\" Exhibit 010's 5 are dated 2026-10-05, 2026-10-10, 2026-11-05, 2026-11-14 and 2026-11-15; the 2026-11-05 entry corrects a title that said 3 of the figures were wrong when the count was 2.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "06",
+      "name": "Rounding Errors repository, .claude/agents/fact-checker.md",
+      "text": "Line 31 asks for \"checkedAt\": \"<ISO 8601 timestamp>\". Line 4 lists the agent's tools: Read, Grep, Glob, WebFetch, WebSearch, Write. Bash is not on the list.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "07",
+      "name": "Rounding Errors repository, src/content/exhibits/010-self-audit.md and reports/003-china/fact-check-output.json",
+      "text": "The first self-audit: 127 claim checks across exhibits 001 to 009, 84 fully supported, 43 not, 2 wrong on the facts; for exhibits 001 to 006 the archived checks came after publishing. The 2 wrong, exhibit 003 claims 9 and 10, are both marked NOT SUPPORTED.",
+      "url": null,
+      "status": "no-url"
+    }
+  ]
+}

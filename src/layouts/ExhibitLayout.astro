@@ -13,6 +13,7 @@ import StepsChart from '../components/StepsChart.astro';
 import DeforestationChart from '../components/DeforestationChart.astro';
 import RebasingChart from '../components/RebasingChart.astro';
 import SelfAuditChart from '../components/SelfAuditChart.astro';
+import SecondSelfAuditChart from '../components/SecondSelfAuditChart.astro';
 import GreeceDeficitChart from '../components/GreeceDeficitChart.astro';
 import DebtGrowthChart from '../components/DebtGrowthChart.astro';
 import PheBacklogChart from '../components/PheBacklogChart.astro';
@@ -60,6 +61,7 @@ const { Content } = await entry.render();
   {data.exhibit === '017' && <IllegalGdpChart />}
   {data.exhibit === '018' && <PeleGoalsChart />}
   {data.exhibit === '019' && <WageGapChart />}
+  {data.exhibit === '020' && <SecondSelfAuditChart />}
   {data.chartNote && <ChartPending note={data.chartNote} />}
 
   <Ledger title={data.ledgerTitle} rows={data.ledger} note={data.ledgerNote} />

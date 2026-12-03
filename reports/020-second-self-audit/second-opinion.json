@@ -1,0 +1,326 @@
+{
+  "exhibit": "020",
+  "reviewedAt": "2026-12-03T15:08:09.003Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 0,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage discusses a phrase appearing four times and a line break in text extraction, but says nothing about exhibits, claim checks, or a title.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only mentions a section heading about checkedAt values for reports 011 to 019, and does not state the status \"open; counted once\" or the teaser text quoted in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists verdict labels and contains no information about ledger claims, counts, exhibits, or chart captions.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only contains a verdict field and provides none of the claimed numbers, labels, or legend text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only contains two verdict labels and does not mention Ledger, the counts 64/50/14, or the legend text in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists verdict labels without any chart data rows, numbers, or totals matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only states a verdict of \"NOT SUPPORTED\" and contains none of the chart aria-label details asserted in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage contains only workflow run metadata and says nothing about chart captions, exhibits, passes, or bars.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage discusses Pelé career totals and a committee statement about plans, but says nothing about a body's \"4\" being wrong, a ledger entry, or a disclosure note about an exhibit's cited source contradicting text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage directly states the phrase appears 4 times and that the fourth breaks across a line in the text extraction, matching the claim's correction.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage confirms RSSSF's page gives 4 career totals and that the 3 counters publish at least 7, matching the claim's arithmetic and citation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage supports that a listed committee says plans before January 2017 did not state a full count, but it does not confirm that Exhibit 019 itself said the survey plan described a full count \"all along.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage discusses unrelated citation and estimate discrepancies and never mentions claims marked partially supported, such a note, or the listed sources 012-3 through 019-4.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage confirms 127 claim checks across exhibits 001 to 009, with 84 fully supported, 43 not, and 2 wrong on the facts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage discusses the 40% and one-third figures and their timing, but says nothing about a \"same test,\" \"010's 2,\" or exhibits 003, 9, and 10 being marked NOT SUPPORTED.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only discusses exhibits 001 to 006 and says nothing about exhibit 010, its check count, or whether its checks ran after publishing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only describes a single file (017) and its commit timing, providing no evidence about reports 012–019 collectively, exhibit co-committing, or deploy ordering.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions four items and a revised verdict but never states that all four wrong claims were fixed before their exhibits went live.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only contains the fragment \"verdict\": \"SUPPORTED\" and provides none of the ledger figures or source counts cited in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only describes a round 2 revision replacing a phrase, and says nothing about claim counts, re-extraction between passes, the numbers 340/375, or 011 having one pass.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the unchecked ONS URL and the 403 on Santos FC's site, but it does not mention the 3 fixed 011 findings or the 2 club claims labeled as the club's own.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage contains no mention of a ledgerNote or of two items being cut from 014 before shipping.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the pass was run inline by the same session that drafted the exhibit (not an independent fact-checker), and gives the commit time 10:04:36Z with checkedAt 10:05:00Z, 24 seconds later.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists six individual checkedAt timestamps and never states that 35 reports exist for exhibits 001 to 019, that 30 are stamped on the hour or midnight, or that 10 other reports complete the set.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage shows only a single fact-checker run for exhibit 013, not 24 reports across exhibits 012 to 019, and says nothing about exhibit 011.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms later-stamped reports in 012, 016, and 017 with gaps of roughly 4.3, 3.6, and 10 hours, but it does not establish the total count of 8 of 24 or the breakdown of 3 in 012 and 4 in 017.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the four checkedAt times (18:00, 20:00, 22:00, 23:00 UTC), but the commit timestamp is 21:02:54+08:00, which equals 13:02 UTC, so the commit time is supported though the passage does not explicitly state the commit contains all four readings.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage shows the report was added at 13:02:54Z while its checkedAt timestamp is 22:00:00Z, confirming a check recorded after the containing commit, which supports the claim that these stamps are not when the checks ran.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists file timestamps and commit times but never states that the other on-the-hour stamps fall before their commits or that they are unverifiable rather than shown wrong.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage shows the exact field and placeholder text, but does not indicate that it is line 31 or that it comes from the fact-checker's instructions.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists exactly those six tools (Read, Grep, Glob, WebFetch, WebSearch, Write) with no Bash, and ties that tools line to commit 23984b4 dated 2026-08-01, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage shows two fact-checker runs on exhibit 014, each with a tools record listing Bash:1, and it records only the count, not whether the call ran.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage shows two millisecond-precision timestamps matching the cited values, but it does not establish that these are '014's reports or that they are the only ones stamped to the millisecond.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage shows the file was added in a commit at 07:40:23Z while checkedAt is 12:00:00Z, so the report was checked after the commit that contains it, matching the claim's example.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists tool usage for three fact-check tasks but never mentions timing 8 items, ISO 8601, or any instruction, so it does not establish the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only describes a workflow run's metadata and contains no mention of drafts, counts, 340, 011, or first-pass clearance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage confirms both that two claims lacked backing in the source list and that the exhibit was published without the required fact-check pass.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms two claims lacked backing in the exhibit's own source list and gives a dateCorrected of 2026-10-04, but it does not state that the exhibit went live before its fact-check pass or that a corrections page logged both claims the same day.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists exhibit numbers but provides no entry counts, no mention of exhibits 012–019, no statement of 15 prior entries, and no self-audit description for exhibit 010.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage shows a title corrected from \"3 of them wrong\" to \"2 of them wrong,\" but says nothing about \"1 of the 5\" correcting its title or about a count of 2 in that context.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage discusses missing source backing and a skipped fact-check pass, but contains none of the specific corrections.ts entry counts, dates, or quoted phrases the claim describes.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "passage",
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms commit 59a0e0a (fact-check exhibit 011, fixes) and deploy run 37194198744, but does not address the other commits, deploy timing claims, or that Exhibit 011 was added in b1787ca.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage shows two runs on exhibit 014 (\"Fact-check exhibit 014 draft\" and \"Fact-check exhibit 014 round 2\"), each recording 1 Bash call, matching the claim's description of the log.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "passage",
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists exactly the tools named in the claim (Read, Grep, Glob, WebFetch, WebSearch, Write) and does not include Bash, matching the claim's assertion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "passage",
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only contains a template placeholder for a verdict and does not mention disclosure, facts, checker's notes, or checkedAt timestamps.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}
