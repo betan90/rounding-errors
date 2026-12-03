@@ -19,6 +19,20 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '011',
+    dateCorrected: new Date('2026-12-03'),
+    whatItSaid:
+      "3 sentences said how long exhibit 011 was live before its fact-check. Its correction notice: 'This exhibit was corrected on 2026-10-04, hours after publishing'. Its disclosure: 'the fact-check pass ran hours after publishing'. The 2026-11-14 entry on this page under exhibit 001: 'Exhibit 011 was published without its fact-check pass, which ran hours later'.",
+    whatWasWrong:
+      'It was 11 minutes. Deploy run 37193592917 put 011 live at 09:54:00 UTC on 2026-10-04. The fact-check and its 3 fixes were committed in 59a0e0a at 10:04:36 UTC, and deploy run 37194198744 put them live at 10:05:26 UTC. The error overstated the delay. 011 still went live without its check.',
+    howItGotHere:
+      "The notice was written in 59a0e0a, the commit that made the fix, so it was wrong when it was published. The disclosure and the 001 entry repeated it in 75d32a6 on 2026-11-14. Neither commit timed the delay; the 2 deploy runs give it to the second.",
+    whatItSaysNow:
+      "The notice: 'corrected on 2026-10-04, 11 minutes after it went live'. The disclosure: 'the fact-check pass ran 11 minutes after it went live'. The 001 entry: 'which ran 11 minutes after it went live'. The notice now also lists 2026-11-14, when 011's disclosure was changed under the 001 entry.",
+    caughtBy:
+      "The research for exhibit 020 on 2026-12-01, which timed 011's commits against the GitHub Actions deploy runs, and the repo-wide consistency audit of 2026-12-03 (finding 1).",
+  },
+  {
     page: '/methodology/',
     dateCorrected: new Date('2026-11-30'),
     whatItSaid:
@@ -76,7 +90,7 @@ export const corrections: Correction[] = [
     dateCorrected: new Date('2026-11-14'),
     whatItSaid: "The disclosures of exhibits 001 and 011: 'Every figure was checked against the linked primary source before publishing.'",
     whatWasWrong:
-      "Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran hours later; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
+      "Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran 11 minutes after it went live; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
     howItGotHere:
       'The sentence was the standard disclosure, written as a rule and published as a fact. Exhibit 010 was corrected on 2026-11-05 for the same claim about exhibits 001 to 006; the disclosures themselves were not changed then.',
     whatItSaysNow:
