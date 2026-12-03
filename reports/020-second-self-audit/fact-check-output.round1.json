@@ -1,0 +1,286 @@
+{
+  "exhibit": "020",
+  "checkedAt": "2026-12-01",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title: \"9 exhibits, 340 claim checks, 4 of them wrong\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"id\": 25, \"claim\": \"body: \\\"3 counters, 3 totals.\\\" (1959: Guinness 126, FIFA 127, RSSSF 128)\" ... \"verdict\": \"PARTIALLY SUPPORTED\", \"notes\": \"The 3 named figures trace, but RSSSF also publishes 1959 as 120 in 101 on its top-level season list, which Pelé heads, so the 3 counters give at least 4 totals for that year.\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "9 exhibits and 340 first-pass checks trace, but 4 holds only if 'wrong' is limited to claims marked NOT SUPPORTED, a restriction the disclosure does not state; under its stated rule (cited source contradicts the text) 018 claim 25 qualifies exactly as 018 claim 15 does."
+    },
+    {
+      "id": 2,
+      "claim": "Ledger 'Claims checked, first pass: 340' (also ledgerTitle, body 'The first pass holds 340 claim checks', verdict row)",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"exhibit\": \"011\", \"checkedAt\": \"2026-10-04T10:05:00Z\", \"claims\": [ ... \"id\": 29,",
+      "verdict": "SUPPORTED",
+      "notes": "Grep counts of verdict lines (cross-checked against id lines) in 011 final and the round1 files of 012 to 019 are 29, 32, 29, 31, 47, 40, 43, 48, 41, which sum to 340."
+    },
+    {
+      "id": 3,
+      "claim": "Ledger 'Marked fully supported, first pass: 276'; body '276 came back fully supported'; verdict '276 of 340 cleared on the first pass'",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"verdict\": \"SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "Exact-match SUPPORTED counts per first-pass file are 25, 24, 25, 27, 40, 28, 35, 38, 34, which sum to 276."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger 'Not fully supported, first pass: 64'; body '64 did not: 50 partially supported, 14 not supported'",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"verdict\": \"PARTIALLY SUPPORTED\" ... \"verdict\": \"NOT SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "PARTIALLY per file 1, 8, 3, 2, 7, 12, 6, 5, 6 = 50 and NOT 3, 0, 1, 2, 0, 0, 2, 5, 1 = 14; 50 + 14 = 64 and 276 + 64 = 340."
+    },
+    {
+      "id": 5,
+      "claim": "Body '4 were wrong on the facts, meaning the exhibit's own cited source contradicted the text'; ledger 'Wrong on the facts, all in drafts: 4'",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"notes\": \"The phrase appears 4 times; the fourth, on cannabis being the only UK-produced drug, breaks across a line ('probably / false') in the text extraction, which a single-line search would miss.\" ... \"notes\": \"Guinness's 2 totals and CONMEBOL's 1 trace, but RSSSF's cited page gives Pelé 4 exact career totals (778, 1,324, 770, 1,274), so these 3 counters publish at least 7, not 5.\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 4 named claims are the only first-pass NOT SUPPORTED claims whose notes say the cited source contradicts the text, but the definition as worded also admits partially supported claims such as 018 claim 25, so the count depends on an unstated verdict filter."
+    },
+    {
+      "id": 6,
+      "claim": "Exhibit 017 said the phrase \"Probably false\" appears 3 times in its source. It appears 4 times. The fourth breaks across a line in the extracted text.",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey (017 round1 claim 34)",
+      "passage": "\"claim\": \"body: \\\"\\\\\\\"Probably false\\\\\\\" appears 3 times in the article\\\" (also sources text: \\\"probably false\\\" (3 occurrences))\" ... \"verdict\": \"NOT SUPPORTED\", \"notes\": \"The phrase appears 4 times; the fourth, on cannabis being the only UK-produced drug, breaks across a line ('probably / false') in the text extraction, which a single-line search would miss.\"",
+      "verdict": "SUPPORTED",
+      "notes": "The round1 claim and note match the body's description, and the published 017 now says the phrase appears 4 times."
+    },
+    {
+      "id": 7,
+      "claim": "Exhibit 018 said RSSSF publishes 2 career counts for Pelé. RSSSF's page gives 4, so the teaser's 5 totals from 3 counters was at least 7.",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey (018 round1 claims 15 and 16)",
+      "passage": "\"claim\": \"body: \\\"RSSSF publishes 2 career counts: 1,324 goals in 1,413 matches, all matches, and 778 in 851 official ones.\\\"\" ... \"verdict\": \"NOT SUPPORTED\" ... \"claim\": \"teaser: \\\"1 career, 5 published goal totals from 3 counters, 2 of them from Guinness\\\"\" ... \"notes\": \"Guinness's 2 totals and CONMEBOL's 1 trace, but RSSSF's cited page gives Pelé 4 exact career totals (778, 1,324, 770, 1,274), so these 3 counters publish at least 7, not 5.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both round1 claims and the note match the body's account, and the published 018 teaser now reads 7 totals."
+    },
+    {
+      "id": 8,
+      "claim": "Exhibit 019 said the survey plan had described a full count \"all along\". A committee it listed says the plans before January 2017 did not.",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey (019 round1 claim 34)",
+      "passage": "\"claim\": \"That was the method the survey plan had described all along.\" ... \"passage\": \"... 平成 29 年 1 月以前の調査計画には、大規模事業所が全数調査である旨の記載はなかった が、年報等の公表資料にはその旨の記載をしていた。\", \"verdict\": \"NOT SUPPORTED\", \"notes\": \"The committee, a listed source, says plans before January 2017 did not state a full count, so 'all along' is contradicted for 2004 to 2016.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Matches the round1 claim and note; 以前 strictly includes January 2017, a difference too small to matter because the full-count plan was approved in February 2017."
+    },
+    {
+      "id": 9,
+      "claim": "Disclosure: \"3 more borderline claims were marked partially supported and are not among the 4.\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"notes\": \"The 3 named figures trace, but RSSSF also publishes 1959 as 120 in 101 on its top-level season list, which Pelé heads, so the 3 counters give at least 4 totals for that year.\" / \"notes\": \"The quote, the year and Queen Elizabeth College, University of London are all right ('Inaugural Lecture' is in Rekdal's reference list), but Rekdal did not find it (Taylor-Blake and Sutton 2010b did) and never says it is the earliest.\" / \"notes\": \"July 2014 is the period of the police figures the 81% was applied to, not of the 81% itself, and HMIC's own footnote 33 gives 'the 12-month period ending March 2014' for the same estimate.\" / \"notes\": \"The fact sheet says this, but the committee's own reports (also listed) say survey plans before January 2017 did not state a full count; only published materials did, so the sentence overstates the plan for most of 2004 to 2017.\"",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Besides 012 claim 3, 016 claim 33 and 017 claim 20, at least 5 more first-pass partials (015 claim 41, 016 claims 28 and 39, 018 claim 25, 019 claim 4) have notes saying a cited source contradicts part of the text, so 3 undercounts."
+    },
+    {
+      "id": 10,
+      "claim": "Body 'For 012 to 019, every fact-check report went into the same commit as the exhibit, and deploys follow commits, so the first pass checked drafts'; verdict 'a count of drafts, apart from 011's 29'; verdictNote 'all but 011's of drafts'",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "0fa54826c46b2f7eac3d4b93fde8f6edf9bc84f8 author 2026-10-23T21:02:54+08:00 committer 2026-10-23T21:02:54+08:00 Add exhibit 017: c. 58,000 prostitutes, minus 12 weeks' holiday ... reports/017-illegal-gdp/fact-check-output.round1.json ... src/content/exhibits/017-illegal-gdp.md ... reports/017-illegal-gdp/fact-check-output.json | commits touching file: 1 | added in 0fa5482",
+      "verdict": "SUPPORTED",
+      "notes": "For each of 012 to 019 the evidence shows the exhibit file and every fact-check file added in one commit with no later commit touching the reports, and a deploy can only ship a commit, so every pass preceded publication."
+    },
+    {
+      "id": 11,
+      "claim": "Body 'All 4 wrong claims were caught in drafts and fixed before anyone could read them'; verdict 'all 4 errors were fixed before their exhibits went live'",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"notes\": \"I count exactly 4 in the extraction; 'obviously false' (twice) is a different phrase.\" ... \"notes\": \"Unchanged and carried forward; Guinness 2 plus CONMEBOL 1 plus RSSSF 4 is 7 exact career totals, and FIFA's '1,000-plus' is excluded as not exact, consistently with the verdictNote.\" ... \"notes\": \"Revised in round 2; it replaces 'all along', which the round 1 check marked NOT SUPPORTED.\"",
+      "verdict": "SUPPORTED",
+      "notes": "The final passes for 017, 018 and 019, committed in the same commit that first added each exhibit, record all 4 claims corrected, and the published files carry the corrected text."
+    },
+    {
+      "id": 12,
+      "claim": "Ledger 'Marked fully supported, final pass: 357 of 375'; body 'The final passes mark 357 of 375 claims fully supported'",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"verdict\": \"SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "Final files hold 29, 33, 29, 38, 53, 43, 55, 55, 40 claims (375) with 25, 28, 29, 35, 51, 43, 54, 52, 40 SUPPORTED (357), 9 PARTIALLY and 9 NOT."
+    },
+    {
+      "id": 13,
+      "claim": "ledgerNote: \"Claim counts change between passes because each round re-extracts claims from the revised text, so 340 and 375 are not the same claims, and 011 had 1 pass only.\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"notes\": \"Revised in round 2; it replaces 'all along', which the round 1 check marked NOT SUPPORTED.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Claim totals differ between rounds (014: 31 then 38; 017: 43, 45, 53, 55) and 011 has a single report file; the 're-extracts' cause is an inference consistent with the round notes."
+    },
+    {
+      "id": 14,
+      "claim": "ledgerNote: \"Of the 9 not supported in the final passes, none is an error in the text as published now: 3 are 011's findings, fixed and logged the day it went live; 2 were cut from 014; 1 in 017 is a note that an ONS URL no longer resolves; 3 in 018 are a 403 on Santos FC's site and 2 figures the exhibit labels as the club's own.\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"claim\": \"sources and disclosure: \\\"the ONS original URL no longer resolves\\\"\", \"source\": \"process statement; no URL given\", \"passage\": \"\", \"verdict\": \"NOT SUPPORTED\", \"notes\": \"No original ONS URL is given, so this sourcing claim was not checked (advisory, not a claim about the subject).\" ... \"claim\": \"the underlying fact, body: Santos skipped the 1967 Copa Libertadores despite qualifying\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 3 + 2 + 1 + 3 breakdown traces and neither 014 claim survives in the published 014, but 017's line was never checked so 'none is an error' overstates for it, and 1 of 018's 2 is a fact (the 1967 Libertadores) rather than a figure."
+    },
+    {
+      "id": 15,
+      "claim": "verdictNote: \"Apart from 011's 3 findings, fixed and logged the day it went live, the final passes record no error in published text.\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"verdict\": \"PARTIALLY SUPPORTED\", \"notes\": \"The quoted words appear in the erratum's paraphrase of HAP's claim ('The authors assert...'), not the authors' own concession; ... Attribution of the quoted phrase is loose but the concession itself is supported.\" ... \"notes\": \"[FINDING, FIXED] An absence claim.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "No final-pass NOT SUPPORTED claim records a contradiction in shipped text, but the final passes also hold 9 PARTIALLY SUPPORTED claims in shipped text (012's 5 include a loosely attributed quote) and 011's report tags a fourth fixed finding, claim 26."
+    },
+    {
+      "id": 16,
+      "claim": "Body: \"Each report carries a `checkedAt` timestamp written by the fact-checker agent.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "The fact-check pass, run inline after the reader asked why exhibit 011 did not have one. ... The pass was not independent, since it was run by the session that wrote the exhibit;",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Holds for the agent runs, but the corrections log says 011's pass, and so its checkedAt of 10:05:00Z, came from the main session, which unlike the agent has a shell."
+    },
+    {
+      "id": 17,
+      "claim": "Body: \"Of the 35 reports archived for exhibits 001 to 019, 30 are stamped exactly on the hour or at midnight.\" (also sources text)",
+      "source": "Rounding Errors repository, reports/001-ireland through reports/010-self-audit; reports/011-greece through reports/019-japan-wage-survey",
+      "passage": "\"checkedAt\": \"2026-08-01T00:00:00Z\" ... \"checkedAt\": \"2026-10-04T10:05:00Z\" ... \"checkedAt\": \"2026-10-10T02:24:58.575Z\" ... \"checkedAt\": \"2026-10-30T19:30:00Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "35 fact-check-output files exist for 001 to 019, and only 5 are off the hour: 011 (10:05), 014's 3 (millisecond stamps) and 018's final (19:30)."
+    },
+    {
+      "id": 18,
+      "claim": "Ledger gap row 'Fact-check reports for 011 to 019 stamped later than the commit that contains them: 8 of 25'; body '8 of the 25 reports for exhibits 011 to 019 are stamped later than the commit that contains them'",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "reports/011-greece/fact-check-output.json | commits touching file: 1 | added in 59a0e0a at 2026-10-04T18:04:36+08:00 (2026-10-04T10:04:36.000Z) | checkedAt 2026-10-04T10:05:00Z",
+      "verdict": "NOT SUPPORTED",
+      "notes": "011's report is stamped 24 seconds after the commit that contains it (.git/logs/HEAD gives 59a0e0a at epoch 1791108276, 10:04:36Z), so 9 of the 25 are stamped later, and the draft excludes 011 without saying so."
+    },
+    {
+      "id": 19,
+      "claim": "Body: \"by 3.6 to 10.0 hours: 3 in 012, 1 in 016 and 4 in 017\"; sources: \"4c45864 at 07:40Z, 642dcbe at 12:25Z, 0fa5482 at 13:02Z, giving gaps of 3.6 to 10.0 hours\"",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "reports/012-reinhart-rogoff/fact-check-output.json | commits touching file: 1 | added in 4c45864 at 2026-10-05T15:40:23+08:00 (2026-10-05T07:40:23.000Z) | checkedAt 2026-10-05T12:00:00Z ... reports/016-spinach/fact-check-output.json | commits touching file: 1 | added in 642dcbe at 2026-10-23T20:25:11+08:00 (2026-10-23T12:25:11.000Z) | checkedAt 2026-10-23T16:00:00Z ... reports/017-illegal-gdp/fact-check-output.json | commits touching file: 1 | added in 0fa5482 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T23:00:00Z",
+      "verdict": "SUPPORTED",
+      "notes": "For the 8 named, gaps run from 3h34m49s (016, 3.6) to 9h57m06s (017 final, 10.0), and .git/logs/HEAD confirms all 3 commit times; the range would start at 24 seconds if 011 were counted."
+    },
+    {
+      "id": 20,
+      "claim": "Body: \"Exhibit 017's 4 reports read 18:00, 20:00, 22:00 and 23:00 UTC. The commit containing all 4 was made at 13:02 UTC.\"",
+      "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey; git history",
+      "passage": "\"checkedAt\": \"2026-10-23T18:00:00Z\" ... \"checkedAt\": \"2026-10-23T20:00:00Z\" ... \"checkedAt\": \"2026-10-23T22:00:00Z\" ... \"checkedAt\": \"2026-10-23T23:00:00Z\" ... 0fa54826c46b2f7eac3d4b93fde8f6edf9bc84f8 author 2026-10-23T21:02:54+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "round1, round2, round3 and final stamps match, and 21:02:54+08:00 is 13:02:54 UTC, matching reflog epoch 1792760574."
+    },
+    {
+      "id": 21,
+      "claim": "Body: \"The remaining on-the-hour stamps for 013, 015, 016, 018 and 019 fall before their commits. They are not shown to be wrong, only unverifiable.\"",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "reports/013-8-glasses/fact-check-output.round1.json | commits touching file: 1 | added in 897bca8 at 2026-10-10T09:42:18+08:00 (2026-10-10T01:42:18.000Z) | checkedAt 2026-10-09T12:00:00Z ... reports/018-pele-goals/fact-check-output.round1.json | commits touching file: 1 | added in a4756da at 2026-11-03T22:43:16+08:00 (2026-11-03T14:43:16.000Z) | checkedAt 2026-10-30T15:00:00Z",
+      "verdict": "SUPPORTED",
+      "notes": "The 12 remaining on-the-hour stamps (013 x3, 015 x3, 016 round1, 018 x2, 019 x3) all precede their commits."
+    },
+    {
+      "id": 22,
+      "claim": "Body: \"The fact-checker's instructions ask for `\"checkedAt\": \"<ISO 8601 timestamp>\"`.\"",
+      "source": "Rounding Errors repository, .claude/agents/fact-checker.md",
+      "passage": "\"checkedAt\": \"<ISO 8601 timestamp>\",",
+      "verdict": "SUPPORTED",
+      "notes": "Line 31 of the agent file, as quoted."
+    },
+    {
+      "id": 23,
+      "claim": "Body: \"Its file lists 6 tools: Read, Grep, Glob, WebFetch, WebSearch and Write.\"",
+      "source": "Rounding Errors repository, .claude/agents/fact-checker.md",
+      "passage": "tools: Read, Grep, Glob, WebFetch, WebSearch, Write",
+      "verdict": "SUPPORTED",
+      "notes": "Line 4 of the file as it stands today; its history is not in the evidence."
+    },
+    {
+      "id": 24,
+      "claim": "Body: \"None of them reports the time.\"",
+      "source": "Rounding Errors repository, .claude/agents/fact-checker.md",
+      "passage": "tools: Read, Grep, Glob, WebFetch, WebSearch, Write",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "None of the 6 is a clock, but the body states as fact what the sources entry calls 'a reading of that list', and whether WebFetch can retrieve a time page went untested because both attempts at time services failed."
+    },
+    {
+      "id": 25,
+      "claim": "verdictNote: \"The fact-checker timed its own checks, as instructed, in ISO 8601, with 6 tools, none of which reports the time.\"",
+      "source": "Rounding Errors repository, .claude/agents/fact-checker.md (contradicted by reports/model-log.jsonl, which is not in the sources list)",
+      "passage": "{\"date\":\"2026-10-10\",\"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 014 draft\",\"exhibit\":\"014\", ... \"tools\":{\"Read\":3,\"Grep\":10,\"WebFetch\":12,\"WebSearch\":3,\"Bash\":1,\"Write\":1} ... {\"date\":\"2026-10-10\",\"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 014 round 2\",\"exhibit\":\"014\", ... \"tools\":{\"Read\":5,\"Glob\":1,\"WebFetch\":9,\"Bash\":1,\"Grep\":20,\"Write\":1}",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The logged runs behind the 8 late stamps (012, 016, 017) used only the listed tools, but both 014 fact-checker runs made a Bash call, and 014's are the only millisecond-precision stamps; 011's stamp came from the main session."
+    },
+    {
+      "id": 26,
+      "claim": "Body 'Exhibit 011 went live before its fact-check pass'; verdict Rules broken 'Exhibit 011 went live before the fact-check pass every exhibit requires.'",
+      "source": "Rounding Errors repository, src/data/corrections.ts; git history and the GitHub Actions deploy runs",
+      "passage": "The exhibit was published without the fact-check pass CLAUDE.md requires for every exhibit. ... run 37193592917 head 84eae873751e0c47472584088ccbff65162fcb77 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
+      "verdict": "SUPPORTED",
+      "notes": "The corrections entry states it, and the deploy of 84eae87 finished at 09:54:00Z, before the fact-check commit 59a0e0a at 10:04:36Z."
+    },
+    {
+      "id": 27,
+      "claim": "Body: \"The corrections page logged it the same day.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "exhibit: '011',\n    dateCorrected: new Date('2026-10-04'),",
+      "verdict": "SUPPORTED",
+      "notes": "011 went live on 2026-10-04 (09:54Z) and its entry, added in 59a0e0a the same day, is dated 2026-10-04."
+    },
+    {
+      "id": 28,
+      "claim": "Body: \"Exhibits 012 to 019 have 0 entries on that page. The page holds 15 entries in all. 5 are on exhibit 010, the self-audit.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "page: '/methodology/' ... exhibit: '010' ... exhibit: '004' ... exhibit: '010' ... exhibit: '001' ... exhibit: '004' ... exhibit: '007' ... exhibit: '010' ... exhibit: '001' ... note: '003' ... exhibit: '010' ... exhibit: '010' ... exhibit: '011' ... exhibit: '003' ... exhibit: '006'",
+      "verdict": "SUPPORTED",
+      "notes": "15 keyed entries, 5 keyed '010', none keyed 012 to 019."
+    },
+    {
+      "id": 29,
+      "claim": "Body: \"1 of the 5 corrected its title, which said 3 of its figures were wrong. The count was 2.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "The title: '9 exhibits, 127 figures, 3 of them wrong'. ... '9 exhibits, 127 figures, 2 of them wrong.'",
+      "verdict": "SUPPORTED",
+      "notes": "The 2026-11-05 entry on 010 records exactly this change."
+    },
+    {
+      "id": 30,
+      "claim": "Body: \"It counted 127 claim checks: 84 fully supported, 43 not, 2 wrong on the facts.\" (also verdictNote 'Exhibit 010 counted 127 checks')",
+      "source": "Rounding Errors repository, src/content/exhibits/010-self-audit.md",
+      "passage": "Across exhibits 001 to 009 that comes to 127 individual claim checks. 84 came back fully supported. 43 did not. 2 of the 43 were wrong on the facts, both in exhibit 003.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches 010, and a Grep recount of reports 001 to 009 gives 84 SUPPORTED, 29 PARTIALLY and 14 NOT, a total of 127."
+    },
+    {
+      "id": 31,
+      "claim": "Body '010 counted checks that ran mostly after publishing, on published text'; verdictNote 'Exhibit 010 counted 127 checks, mostly of published text'",
+      "source": "Rounding Errors repository, src/content/exhibits/010-self-audit.md",
+      "passage": "For exhibits 001 to 006 the archived checks came after publishing, on 2026-08-01.",
+      "verdict": "SUPPORTED",
+      "notes": "001 to 006 hold 81 of the 127 checks, so 'mostly' holds; 010 dates them partly by checkedAt, which this exhibit says dates nothing, though the checkedAt field itself only entered the agent file on 2026-08-01 (23984b4)."
+    },
+    {
+      "id": 32,
+      "claim": "Sources: \"Exhibit 011 was added in b1787ca and went live with deploy run 37193592917; its fact-check and 3 fixes came in 59a0e0a, live with run 37194198744.\"",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "59a0e0a2ffbe263066adeff8ebcb30c5db012683 author 2026-10-04T18:04:36+08:00 committer 2026-10-04T18:04:36+08:00 Fact-check exhibit 011, fix 3 findings, log the correction ... run 37194198744 head 59a0e0a2ffbe263066adeff8ebcb30c5db012683 event workflow_dispatch started 2026-10-04T10:04:48Z finished 2026-10-04T10:05:26Z success ... run 37193592917 head 84eae873751e0c47472584088ccbff65162fcb77",
+      "verdict": "SUPPORTED",
+      "notes": "Run 37193592917 shipped 84eae87, the child of b1787ca, and the earlier 2026-10-04 run shipped 2e2959d, the parent of b1787ca, so 011 first went live in 37193592917."
+    },
+    {
+      "id": 33,
+      "claim": "Sources: \"For exhibits 012 to 019, every fact-check file was first committed in the commit that first added the exhibit: 4c45864, 897bca8, 33e5a3e, 735297f, 642dcbe, 0fa5482, a4756da, d933f5e.\"",
+      "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
+      "passage": "$ git show --diff-filter=A --name-only --format='%H author %aI committer %cI %s' d933f5e -- src/content/exhibits reports ... reports/019-japan-wage-survey/fact-check-output.json ... src/content/exhibits/019-japan-wage-survey.md",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 8 commits adds the exhibit and all of its fact-check files, and section 4 of the evidence shows 1 commit touching each file; the 8 hashes match the reflog."
+    },
+    {
+      "id": 34,
+      "claim": "Sources: corrections.ts \"15 entries: 5 on exhibit 010, 2 each on 001 and 004, 1 each on 003, 006, 007 and 011, 1 on note 003, 1 on /methodology/, and 0 on exhibits 012 to 019\"; 010's 5 dated 2026-10-05, 2026-10-10, 2026-11-05, 2026-11-14, 2026-11-15",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "exhibit: '010',\n    dateCorrected: new Date('2026-11-15'), ... exhibit: '010',\n    dateCorrected: new Date('2026-11-14'), ... exhibit: '010',\n    dateCorrected: new Date('2026-11-05'), ... exhibit: '010',\n    dateCorrected: new Date('2026-10-10'), ... exhibit: '010',\n    dateCorrected: new Date('2026-10-05'),",
+      "verdict": "SUPPORTED",
+      "notes": "Counted by key, the breakdown sums to 15 and the 5 dates match; the 2026-11-14 entry keyed 001 also corrects 011's disclosure, which the per-key count does not show."
+    },
+    {
+      "id": 35,
+      "claim": "Verdict Rules broken: \"1 of this museum's own.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "None of the 5 listed sources mentions euro entry, the convergence assessment, or which year it was assessed on; ... The claim is true as history and was not checked against the list before publishing. The 20-year IMF tenure is likewise absent from the International Statistical Institute chronology that is cited for Georgiou",
+      "verdict": "SUPPORTED",
+      "notes": "The skipped pass is documented, though 010 scored figures with no listed source as a rule broken and 011 published 2 such claims, so the count of 1 is a categorisation choice."
+    }
+  ]
+}

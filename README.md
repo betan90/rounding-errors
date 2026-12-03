@@ -8,7 +8,7 @@ From 14 November 2026 the site led with lessons on the tooling. Since 30 Novembe
 
 ## What is on the site
 
-- **The museum** (`src/content/exhibits/`): 19 exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
+- **The museum** (`src/content/exhibits/`): 20 exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
 - **Lessons** (`src/content/lessons/`): CLAUDE.md and memory, subagents, hooks, slash commands and skills, settings and permissions, headless mode, models and effort. Each is checked against a stated Claude Code version.
 - **The stack** (`/stack`): every Claude Code file this project uses, by feature, marked in git, in the repo but not in git, or on 1 machine only.
 - **Methodology** (`/methodology`): every agent, hook, script, workflow and dependency, with model history and a changelog, built from the repo at build time.
@@ -35,4 +35,4 @@ npm run preview   # preview the production build
 ## Open
 
 - Lessons for features the repo does not use yet: MCP servers, plugins.
-- Exhibit 020: the meta-analysis. Every tenth exhibit turns the method on the collection; exhibit 010 was the first. Decided on 14 November to become a lesson on the review pipeline instead, and on 30 November, with the exhibits leading again, put back to an exhibit.
+- The fact-checker's `checkedAt` has no clock behind it. Exhibit 020 found 8 of the 24 agent-written reports for 012 to 019 stamped after the commit that contains them. Stamp it from a real clock.

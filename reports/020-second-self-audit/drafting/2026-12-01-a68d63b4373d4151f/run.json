@@ -1,0 +1,35 @@
+{
+  "run": "a68d63b4373d4151f",
+  "date": "2026-12-01",
+  "task": "Draft exhibit 020",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.332",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\f3020abbf55e06c0\\8fd0c5d4-ce08-41bf-b5bd-4da077dd7939\\scratchpad\\exhibit-020-brief.md",
+    "whole": true
+  },
+  "drafts": 3,
+  "editsNotApplied": [],
+  "opened": [
+    ".claude/rules/exhibits.md",
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\f3020abbf55e06c0\\8fd0c5d4-ce08-41bf-b5bd-4da077dd7939\\scratchpad\\exhibit-020-brief.md",
+    "src/content/exhibits/010-self-audit.md",
+    "src/content/exhibits/019-japan-wage-survey.md",
+    "exhibit-020-second-self-audit.md",
+    "exhibit-020-second-self-audit.md"
+  ],
+  "searched": [
+    "Glob src/content/exhibits/019*.md",
+    "Glob reports/0[0-1][0-9]-*/fact-check-output*.json"
+  ],
+  "wrote": [
+    "Write exhibit-020-second-self-audit.md",
+    "Write exhibit-020-second-self-audit.md",
+    "Write exhibit-020-second-self-audit.md"
+  ]
+}
