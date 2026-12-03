@@ -43,6 +43,7 @@ After the narrative above, write `fact-check-output.json` at the repo root (over
 ```
 
 Rules for this file:
+- `checkedAt` is replaced when your run ends: a hook (`scripts/stamp-checked-at.mjs`) puts in the time Claude Code recorded your Write of this file and keeps what you typed as `checkedAtTyped`. Write your best timestamp anyway; you have no tool that reads the clock.
 - `id` is a sequential integer starting at 1, stable for the run.
 - `passage` must be copied verbatim from the page you fetched. If you did not fetch the source, `passage` is `""` and `verdict` cannot be `SUPPORTED`.
 - Claims already flagged as self-reported or unverifiable under PROVENANCE still get an entry: `verdict: "NOT SUPPORTED"`, `passage: ""`, and a note saying why.

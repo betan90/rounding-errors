@@ -82,6 +82,10 @@ export const entries = {
     role: 'Runs archive-drafts.mjs each time the drafter finishes.',
     why: 'Saved when the run ends, a brief no longer depends on a temp file or on a transcript that is deleted after 30 days.',
   },
+  'hook:SubagentStop:stamp-checked-at.mjs': {
+    role: 'Runs stamp-checked-at.mjs each time the fact-checker finishes.',
+    why: 'Stamped as the run ends, the report is still the file the run wrote, before anyone moves it to reports/.',
+  },
   'hook:PostToolUse:check-house-rules.mjs': {
     role: 'Runs check-house-rules.mjs after every file Claude writes or edits, and hands any broken rule back to Claude before it moves on.',
     why: 'A rule caught when the file is written costs 1 edit. The same rule caught at publish time costs a review round.',
@@ -114,6 +118,10 @@ export const entries = {
   'script:archive-drafts.mjs': {
     role: 'Saves what each drafter run was given and what it wrote into reports/NNN-slug/drafting/: the prompt, the brief exactly as the drafter read it, and every version of the draft, from Claude Code\'s transcripts.',
     why: 'The brief is the drafter\'s entire input, and it was the 1 input the repo never kept. The 017 brief counted "probably false" 3 times in the ONS article; it appears 4 times, and the fact-checker caught it downstream. Backfilled for exhibits 012 to 017; earlier briefs had already been deleted.',
+  },
+  'script:stamp-checked-at.mjs': {
+    role: 'Replaces the checkedAt the fact-checker typed in its report with the time Claude Code recorded the report being written, and keeps the typed value beside it as checkedAtTyped. Stamps only a report still exactly as the run wrote it.',
+    why: 'The fact-checker has no tool that reports the time, so its checkedAt was a guess. Exhibit 020 found 8 of the 24 reports for exhibits 012 to 019 stamped later than the commit that contains them, and 020\'s own first 2 rounds typed a date with no time. Each exhibit\'s "How this exhibit was made" dates its fact-check rounds from this field.',
   },
   'script:compare-drafts.mjs': {
     role: 'Drafts 1 exhibit from its original brief at chosen model and effort settings, each as a headless Claude Code session in a plain copy of the repo from before the exhibit shipped, then measures each draft: what ran, what it was handed besides its prompt, tokens, time, house rules, numbers and links not in the brief, its choices, and how far its prose is from the others. Lines up every comparison of an exhibit by model and effort.',
@@ -176,7 +184,7 @@ export const pipeline = [
   { step: 'Pick', text: 'A human picks the topic. Claude can propose one; the decision is the human\'s.', uses: [] },
   { step: 'Research', text: 'The researcher finds primary sources and checks each figure. PDFs it can\'t read are listed for conversion with pdftotext.', uses: ['agent:exhibit-researcher'] },
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
-  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report.', uses: ['agent:fact-checker'] },
+  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
   { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
   { step: 'Decide', text: 'A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
