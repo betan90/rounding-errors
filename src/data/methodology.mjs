@@ -343,6 +343,12 @@ export const eras = [
     why: 'Leading with the lessons took the focus off the exhibits, which are the content. What the human wanted was each exhibit with the tools used on it and where. Building the record found 24 log rows tagged with the wrong exhibit: "Check lesson 011" had counted as exhibit 011, and this page\'s per-exhibit list showed lesson and note runs under exhibits 001 to 016. A run reaches an exhibit\'s page only through that tag, so a task description now names the exhibit by number. The wrong list had been live since 30 October, and the corrections log had no place for a page, so it got one: the list is its first page entry.',
     commits: ['deefe3d', '5a09691'],
   },
+  {
+    name: 'A clock for the fact-checker',
+    changed: 'A hook dates each fact-check report as the fact-checker finishes, from the moment Claude Code\'s transcript recorded the report being written, and keeps the time the fact-checker typed beside it.',
+    why: 'The fact-checker has no tool that reads the time, so its timestamp was a guess. Exhibit 020 found 8 of the 24 fact-checker reports for exhibits 012 to 019 stamped later than the commit that contains them, by 3.6 to 10.0 hours, and all 4 of 020\'s own rounds typed a date with no time.',
+    commits: ['4c3fc68'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
