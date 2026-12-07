@@ -1,0 +1,327 @@
+{
+  "exhibit": "010",
+  "checkedAt": "2026-12-07T15:11:07.824Z",
+  "checkedAtTyped": "2026-12-07T15:25:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "010 source entry (git history): \"First commits: exhibits 001 and 002 on 2026-07-11, as HTML pages before the site moved to Astro, 003 on 2026-07-12, 004 on 2026-07-13, 005 on 2026-07-17, 006 on 2026-07-25, 007 on 2026-08-01, 008 and 009 on 2026-08-12.\"",
+      "source": "Rounding Errors repository, git history of src/content/exhibits/ (fixes-evidence.txt; .git/logs/HEAD)",
+      "passage": "14d97cc 2026-07-11T18:39:53+08:00 Initial commit: exhibit 001 (Ireland) ... 660046a 2026-07-11T23:01:02+08:00 Add exhibit 002: Argentina, with cross-exhibit nav ... 639a858 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections ... 037fa73 2026-07-13T08:18:54+08:00 Add exhibit 004: US ice cream/polio correlation, with chart",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward; the line still reads exactly this at 010-self-audit.md:38."
+    },
+    {
+      "id": 2,
+      "claim": "010 source entry (corrections.ts), as changed: \"Exhibits 001 and 007 have entries added on 2026-11-05; 001 has 1 more and 004 has 2, added on 2026-11-14.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts and its git history (fixes-evidence.txt)",
+      "passage": "$ git log --format=\"%h %cI %s\" -S\"exhibit: '007'\" -- src/data/corrections.ts ... 23d7a6c 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes ... $ git log --format=\"%h %cI\" -S\"The disclosures of exhibits 001 and 011\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 advisory closed: corrections.ts now holds 2 entries keyed '001' (the 2026-08-03 one added in 23d7a6c, the 2026-11-14 one added in 75d32a6), 2 keyed '004' (both added in 75d32a6) and 1 keyed '007' (23d7a6c), on the stated days in UTC and +08:00."
+    },
+    {
+      "id": 3,
+      "claim": "010 Who lied: \"A reader who followed every citation would have found nothing behind at least 8 claims.\"",
+      "source": "Rounding Errors repository, reports/010-self-audit/fact-check-output.json (claim 11)",
+      "passage": "At least 2 more claims (003-4, 006-12) were also true and untraceable to the source list, but they were graded PARTIALLY rather than NOT SUPPORTED, so '8 did not' undercounts",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward; it agrees with the verdict and the closing note."
+    },
+    {
+      "id": 4,
+      "claim": "010 Who lied: \"Of the 8 above, 6 happened to be correct.\"",
+      "source": "Rounding Errors repository, reports/001-ireland through reports/009-nigeria (via reports/010-self-audit/fact-check-output.json claim 9)",
+      "passage": "The 8 are 001 claims 4 to 10 plus 002 claim 7, but the reports call 2 of them only 'plausible' (001-8, 002-7), so only 6 were verified as true",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 5,
+      "claim": "010 The bit continues: \"Of exhibits 001 to 009, 5 have entries on the corrections page.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "exhibit: '004', ... exhibit: '001', ... exhibit: '004', ... exhibit: '007', ... exhibit: '001', ... exhibit: '003', ... exhibit: '006',",
+      "verdict": "SUPPORTED",
+      "notes": "Re-counted this round: the distinct exhibit keys in 001 to 009 are 001, 003, 004, 006 and 007, which is 5."
+    },
+    {
+      "id": 6,
+      "claim": "010 The bit continues: \"Exhibit 004 sourced a 1941 replication to Wikipedia alone\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts (004 entry dated 2026-08-03)",
+      "passage": "'The University of Michigan had already tried to reproduce Sandler's rabbit results in 1941 and failed.' The source entry was Wikipedia's article on Benjamin P. Sandler. ... The claim had no source but a Wikipedia sentence, and no primary source for the 1941 replication was found.",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 7,
+      "claim": "010 The bit continues: \"and labelled 2 case counts official records without having seen the records.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts (004 entry dated 2026-11-14)",
+      "passage": "The ledger labelled both case counts '(NC State Health Department)', and its note said 'The case counts are official state health records.' ... No department document was ever cited or seen.",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward; the 004 entry at corrections.ts:115 to 117 still says this."
+    },
+    {
+      "id": 8,
+      "claim": "010 correctionNote: \"This exhibit was corrected on 2026-10-05, 2026-10-10, 2026-11-05, 2026-11-14, 2026-11-15 and 2026-12-07.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts",
+      "passage": "exhibit: '010', dateCorrected: new Date('2026-12-07') ... dateCorrected: new Date('2026-11-15') ... dateCorrected: new Date('2026-11-14') ... dateCorrected: new Date('2026-11-05') ... dateCorrected: new Date('2026-10-10') ... dateCorrected: new Date('2026-10-05')",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 9,
+      "claim": "corrections.ts 2026-12-07 entry on 010, whatItSaid: the 3 quoted lines ('4 have entries', 'found nothing behind 8 claims, 6 of which happened to be correct', 'First commits: exhibits 001 to 003 on 2026-07-12')",
+      "source": "Rounding Errors repository, committed 010-self-audit.md (scratchpad clone of HEAD); reports/audits/2026-12-03.md",
+      "passage": "010-self-audit.md:65 \"A reader who followed every citation would have found nothing behind 8 claims, 6 of which happened to be correct.\" ... 010-self-audit.md:38 says \"First commits: exhibits 001 to 003 on 2026-07-12\". ... src/content/exhibits/010-self-audit.md:69 \"Of exhibits 001 to 009, 4 have entries on the corrections page\", then names 006, 003, 001 and 007.",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 10,
+      "claim": "010 entry, whatWasWrong: \"Exhibit 004 has had 2 entries on this page since 2026-11-14, so the count is 5.\"",
+      "source": "Rounding Errors repository, src/data/corrections.ts and its git history (fixes-evidence.txt)",
+      "passage": "$ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 11,
+      "claim": "010 entry, whatWasWrong, as changed: \"The verdict has said 'at least 8' since 2026-11-05 and the closing note since 2026-11-14, after the fact-check of 2026-11-05 found 2 more true claims with no listed source behind them.\"",
+      "source": "Rounding Errors repository, git history of 010-self-audit.md (fixes-evidence.txt, round 2 section); reports/010-self-audit/fact-check-output.json",
+      "passage": "$ git log -S\"at least 8 did not\" --format=\"%h %cI %s\" -- src/content/exhibits/010-self-audit.md ... 23d7a6c 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log -S\"at least 8 led nowhere\" --format=\"%h %cI %s\" -- src/content/exhibits/010-self-audit.md ... 75d32a6 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes ... At least 2 more claims (003-4, 006-12) were also true and untraceable to the source list",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 failure fixed: the verdict's phrase arrived in 23d7a6c on 2026-11-05 and the closing note's in 75d32a6 on 2026-11-14, both after the archived check found 2 more true claims untraceable to the source list, and the line now agrees with the 2026-11-14 entry on the same page."
+    },
+    {
+      "id": 12,
+      "claim": "010 entry, whatWasWrong: \"Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in 14d97cc and 660046a, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.\"",
+      "source": "Rounding Errors repository, git history; GitHub pages-build-deployment runs (fixes-evidence.txt)",
+      "passage": "29157149444 head 660046a created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... $ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/001-ireland.md ... 639a858 2026-07-12T21:17:14+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 13,
+      "claim": "010 entry, howItGotHere, as changed: \"The count of 4 was right when written; the 004 entries came later, in 75d32a6, with no recount here.\"",
+      "source": "Rounding Errors repository, reports/audits/2026-11-14.md; git history of src/data/corrections.ts (fixes-evidence.txt)",
+      "passage": "1, 010's unscoped count: 23d7a6c. The body now says \"Of exhibits 001 to 009, 4 have entries on the corrections page\", which matches src/data/corrections.ts (003, 006, 001, 007). ... $ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 failure fixed: the claim no longer covers the 8, and the 4 was written in 23d7a6c when the log held 003, 006, 001 and 007, with both 004 entries arriving later in 75d32a6."
+    },
+    {
+      "id": 14,
+      "claim": "010 entry, howItGotHere, as changed: \"The sentence with the 8 was written in 23d7a6c, the fix of 2026-11-05 that changed the verdict to 'at least 8', so it was wrong when written, and the fix of 2026-11-14 changed only the closing note.\"",
+      "source": "Rounding Errors repository, git history of 010-self-audit.md (fixes-evidence.txt, round 2 section)",
+      "passage": "$ git log -S\"found nothing behind 8 claims\" --format=\"%h %cI %s\" -- src/content/exhibits/010-self-audit.md ... 23d7a6c 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log -S\"at least 8 did not\" --format=\"%h %cI %s\" -- src/content/exhibits/010-self-audit.md ... 23d7a6c 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log -S\"at least 8 led nowhere\" --format=\"%h %cI %s\" -- src/content/exhibits/010-self-audit.md ... 75d32a6 2026-11-14T17:12:07+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "The body's string and the verdict's 'at least 8 did not' both first appear in 23d7a6c, and 75d32a6 added only 'at least 8 led nowhere', leaving the other 2 strings untouched, so 'wrong when written' and 'changed only the closing note' both hold."
+    },
+    {
+      "id": 15,
+      "claim": "010 entry, howItGotHere: \"The commit dates match the history of the markdown files, which starts at the migration, so 001 and 002 were 1 day late from the start.\"",
+      "source": "Rounding Errors repository, git history (fixes-evidence.txt)",
+      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/002-argentina.md ... 639a858 2026-07-12T21:17:14+08:00 ... $ git log --diff-filter=A --format=\"%h %cI\" -- exhibit-002-argentina.html ... 660046a 2026-07-11T23:01:02+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Carried forward from round 1; only 'a day' became '1 day'."
+    },
+    {
+      "id": 16,
+      "claim": "010 entry, whatItSaysNow, as changed: the 3 new quotes, \"The corrections source entry now also names 001's second entry and 004's 2\", and \"No conclusion changes: the archived checks for 001 to 006 are dated 2026-08-01 either way.\"",
+      "source": "Rounding Errors repository, src/content/exhibits/010-self-audit.md (working tree); reports/010-self-audit/fact-check-output.json claim 15",
+      "passage": "Exhibits 001 and 007 have entries added on 2026-11-05; 001 has 1 more and 004 has 2, added on 2026-11-14. ... \"checkedAt\": \"2026-08-01T00:00:00Z\" (001 to 007); \"checkedAt\": \"2026-08-12T00:00:00Z\" (008); \"checkedAt\": \"2026-08-12T18:00:00Z\" (009)",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 quotes match 010-self-audit.md:38, :65 and :69 word for word, and the source entry at :40 now names 001's second entry and 004's 2."
+    },
+    {
+      "id": 17,
+      "claim": "010 entry, caughtBy: \"The repo-wide consistency audit of 2026-12-03 (findings 2, 3 and 4, reports/audits/2026-12-03.md).\"",
+      "source": "reports/audits/2026-12-03.md",
+      "passage": "2. **010's body says 4 of exhibits 001 to 009 have corrections entries; the log has held 5 since 14 November.** ... 3. **010's body still says a reader would find nothing behind 8 claims; its verdict and closing note say at least 8.** ... 4. **001 and 002 are dated 1 day late by their own exhibit pages, a corrections entry and 010's sources.**",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 18,
+      "claim": "/corrections/ entry, whatItSaid: \"The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 639a858 on 2026-07-12'.\"",
+      "source": "Rounding Errors repository, committed corrections.ts (scratchpad clone of HEAD); reports/audits/2026-12-03.md",
+      "passage": "The built pages for both say \"First committed in 639a858 on 2026-07-12\", the Astro migration ... corrections.ts:79 says \"Exhibit 001 went live on 2026-07-12\".",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 19,
+      "claim": "/corrections/ entry, whatWasWrong: \"001 was first committed in 14d97cc and 002 in 660046a, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 639a858, on 2026-07-12, moved the site to Astro and added their markdown files.\"",
+      "source": "Rounding Errors repository, git history; GitHub pages-build-deployment runs (fixes-evidence.txt)",
+      "passage": "29157149444 head 660046a created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... 639a858 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 20,
+      "claim": "/corrections/ entry, howItGotHere: \"Both dates match the history of the markdown files, which starts at the migration. The sections are built by src/lib/exhibitRecord.mjs, which looked only at that history.\"",
+      "source": "reports/audits/2026-12-03.md; src/lib/exhibitRecord.mjs",
+      "passage": "because src/lib/exhibitRecord.mjs:103 takes the first add of the .md path and cannot follow an .html file (rendered at src/components/MadeWith.astro:324)",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 21,
+      "claim": "/corrections/ entry, whatItSaysNow: \"The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in 14d97cc on 2026-07-11, as index.html' and 'First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.\"",
+      "source": "src/data/corrections.ts (working tree); dist/exhibits/001-ireland/index.html; dist/exhibits/002-argentina/index.html",
+      "passage": "Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/14d97cc5be11051935090647d31427033cfd4e82\">14d97cc</a> on 2026-07-11, as <code>index.html</code>. ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/660046a58c8cb248408b55bf9033b32f62911226\">660046a</a> on 2026-07-11, as <code>exhibit-002-argentina.html</code>.",
+      "verdict": "SUPPORTED",
+      "notes": "Re-read this round: corrections.ts:141 and both built pages still say exactly this."
+    },
+    {
+      "id": 22,
+      "claim": "/corrections/ entry, caughtBy: \"The repo-wide consistency audit of 2026-12-03 (finding 4).\"",
+      "source": "reports/audits/2026-12-03.md",
+      "passage": "4. **001 and 002 are dated 1 day late by their own exhibit pages, a corrections entry and 010's sources.**",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 23,
+      "claim": "/methodology/ entry, whatItSaid: \"The entry for scripts/log-models.mjs: 'No agent file sets an effort, so effort follows the session'.\"",
+      "source": "Rounding Errors repository, committed src/data/methodology.mjs (scratchpad clone of HEAD); reports/audits/2026-12-03.md",
+      "passage": "src/data/methodology.mjs:112 (the log-models.mjs `why`): \"No agent file sets an effort, so effort follows the session\".",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 24,
+      "claim": "/methodology/ entry, whatWasWrong: \"Since commit c642c9c on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files.\"",
+      "source": "Rounding Errors repository, .claude/agents/ and git history (fixes-evidence.txt)",
+      "passage": "$ git log --format=\"%h %aI %cI\" -S\"effort: medium\" -- .claude/agents/ ... c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward; it dates the commit, which is 2026-11-15 in UTC (00:19Z) and +08:00."
+    },
+    {
+      "id": 25,
+      "claim": "/methodology/ entry, whatWasWrong: \"The same page said so elsewhere.\"",
+      "source": "src/pages/methodology.astro:215; src/data/methodology.mjs:340",
+      "passage": "Until 14 November 2026 no agent file named an effort level, so every run below followed whatever the session was set to, even partway through a run; 3 agent files set one now. ... The researcher and the drafters carry medium effort in their agent files instead of a sentence asking the main session to pass it.",
+      "verdict": "SUPPORTED",
+      "notes": "The page does say 3 agent files set an effort; the 14-versus-15 November conflict round 1 noted is gone because the log-models line now names the commit, not a day."
+    },
+    {
+      "id": 26,
+      "claim": "/methodology/ entry, howItGotHere: \"The line was written on 2026-10-30, when it was true, and c642c9c did not update it.\"",
+      "source": "Rounding Errors repository, git history of src/data/methodology.mjs (fixes-evidence.txt); reports/audits/2026-12-03.md",
+      "passage": "$ git log --format=\"%h %cI\" -S\"No agent file sets an effort\" -- src/data/methodology.mjs ... 60f43e1 2026-10-30T12:56:02+08:00 ... 4fb4f2b 2026-10-30T12:55:41+08:00 ... True when written, stale since 15 November.",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 27,
+      "claim": "/methodology/ entry, whatItSaysNow, as changed: \"'No agent file set an effort before commit c642c9c, so effort followed the session ... 3 agent files have set effort: medium since that commit; the rest still follow the session.'\"",
+      "source": "src/data/methodology.mjs (working tree, line 116)",
+      "passage": "No agent file set an effort before commit c642c9c, so effort followed the session; on 29 October a running committer switched from medium to max when the next message arrived. 3 agent files have set effort: medium since that commit; the rest still follow the session.",
+      "verdict": "SUPPORTED",
+      "notes": "The quote matches methodology.mjs:116 word for word, with the elision marked."
+    },
+    {
+      "id": 28,
+      "claim": "/methodology/ entry, caughtBy: \"The repo-wide consistency audit of 2026-12-03 (finding 5).\"",
+      "source": "reports/audits/2026-12-03.md",
+      "passage": "5. **/methodology and /stack say no agent file sets an effort; 3 do, and /methodology says so itself.**",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 29,
+      "claim": "/stack/ entry, whatItSaid: \"The Models and effort row for .claude/agents: 'Each agent file names a model by alias on its model line. None names an effort level.'\"",
+      "source": "Rounding Errors repository, committed src/data/stack.mjs (scratchpad clone of HEAD); reports/audits/2026-12-03.md",
+      "passage": "src/data/stack.mjs:85 (the .claude/agents row): \"None names an effort level.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 30,
+      "claim": "/stack/ entry, whatWasWrong: \"3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit c642c9c on 2026-11-15.\"",
+      "source": "Rounding Errors repository, .claude/agents/ and git history (fixes-evidence.txt)",
+      "passage": "c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... $ grep -l \"^effort:\" .claude/agents/*.md ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 31,
+      "claim": "/stack/ entry, howItGotHere: \"The row was written in 75d32a6 on 2026-11-14, the day before, and c642c9c did not update it.\"",
+      "source": "Rounding Errors repository, git history of src/data/stack.mjs (fixes-evidence.txt)",
+      "passage": "$ git log --format=\"%h %cI\" -S\"None names an effort level\" -- src/data/stack.mjs ... 75d32a6 2026-11-14T17:12:07+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 32,
+      "claim": "/stack/ entry, whatItSaysNow, and stack.mjs:85: \"Each agent file names a model by alias on its model line. 3 of them, the exhibit-researcher, the exhibit-drafter and the lesson-drafter, set effort: medium; the rest name no effort level and follow the session.\"",
+      "source": "src/data/stack.mjs (working tree); .claude/agents/*.md",
+      "passage": "what: 'Each agent file names a model by alias on its model line. 3 of them, the exhibit-researcher, the exhibit-drafter and the lesson-drafter, set effort: medium; the rest name no effort level and follow the session.',",
+      "verdict": "SUPPORTED",
+      "notes": "Re-read this round at stack.mjs:85; unchanged since round 1."
+    },
+    {
+      "id": 33,
+      "claim": "/stack/ entry, caughtBy: \"The repo-wide consistency audit of 2026-12-03 (finding 5).\"",
+      "source": "reports/audits/2026-12-03.md",
+      "passage": "src/data/stack.mjs:85 (the .claude/agents row): \"None names an effort level.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward."
+    },
+    {
+      "id": 34,
+      "claim": "corrections.ts 2026-11-14 entry on 001, as changed: \"Exhibit 001 went live on 2026-07-11\"",
+      "source": "GitHub pages-build-deployment runs (fixes-evidence.txt)",
+      "passage": "29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success",
+      "verdict": "SUPPORTED",
+      "notes": "Unchanged since round 1 and carried forward; corrections.ts:141 still reads this."
+    },
+    {
+      "id": 35,
+      "claim": "methodology.mjs log-models.mjs why, as changed: \"No agent file set an effort before commit c642c9c, so effort followed the session\"",
+      "source": "Rounding Errors repository, git history (fixes-evidence.txt); reports/model-log.jsonl",
+      "passage": "$ git log --format=\"%h %aI %cI\" -S\"effort: medium\" -- .claude/agents/ ... c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... $ git log --diff-filter=A --format=\"%h %cI\" -- .claude/agents/lesson-drafter.md ... c642c9c 2026-11-15T08:19:37+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 failure fixed: no tracked agent file carried an effort line before c642c9c, which also first added lesson-drafter.md, and the line no longer names a day, so it does not conflict with methodology.astro:215; whether the uncommitted lesson-drafter file had the line on 14 November cannot be read from the model log, where every 14 November run, including the committer and auditor, which have no effort line, ran at medium."
+    },
+    {
+      "id": 36,
+      "claim": "methodology.mjs log-models.mjs why, as changed: \"3 agent files have set effort: medium since that commit; the rest still follow the session.\"",
+      "source": ".claude/agents/*.md; git history (fixes-evidence.txt)",
+      "passage": "$ grep -l \"^effort:\" .claude/agents/*.md ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 advisory closed: 'since that commit' now names its antecedent, and the count is 3."
+    },
+    {
+      "id": 37,
+      "claim": "001 'How this exhibit was made': \"First committed in 14d97cc on 2026-07-11, as index.html\"",
+      "source": "dist/exhibits/001-ireland/index.html; git history (fixes-evidence.txt)",
+      "passage": "First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/14d97cc5be11051935090647d31427033cfd4e82\">14d97cc</a> on 2026-07-11, as <code>index.html</code>.",
+      "verdict": "SUPPORTED",
+      "notes": "Re-read this round in the built page; index.html was first added in 14d97cc on 2026-07-11."
+    },
+    {
+      "id": 38,
+      "claim": "002 'How this exhibit was made': \"First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html\"",
+      "source": "dist/exhibits/002-argentina/index.html; git history (fixes-evidence.txt)",
+      "passage": "First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/660046a58c8cb248408b55bf9033b32f62911226\">660046a</a> on 2026-07-11, as <code>exhibit-002-argentina.html</code>.",
+      "verdict": "SUPPORTED",
+      "notes": "Re-read this round in the built page; the file was first added in 660046a, 15:01Z on 2026-07-11."
+    },
+    {
+      "id": 39,
+      "claim": "methodology.astro:215, unchanged and judged against the new line: \"Until 14 November 2026 no agent file named an effort level, so every run below followed whatever the session was set to, even partway through a run; 3 agent files set one now.\"",
+      "source": "Rounding Errors repository, git history (fixes-evidence.txt); .claude/agents/*.md",
+      "passage": "$ git log --format=\"%h %aI %cI\" -S\"effort: medium\" -- .claude/agents/ ... c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Through 14 November no tracked agent file named an effort level, so the line holds whether the change took effect on 14 or 15 November, and it is compatible with 'before commit c642c9c'."
+    },
+    {
+      "id": 40,
+      "claim": "CLAUDE.md:31, as changed: \"The exhibit-researcher, the exhibit-drafter and the lesson-drafter carry `effort: medium` in their agent files since commit c642c9c (15 November 2026)\"",
+      "source": "Rounding Errors repository, git history (fixes-evidence.txt); .claude/agents/*.md",
+      "passage": "c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "verdict": "SUPPORTED",
+      "notes": "The date given is the commit's, which is 15 November in UTC and +08:00, and these are the 3 files with an effort line."
+    }
+  ]
+}
