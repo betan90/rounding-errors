@@ -321,7 +321,7 @@ const summary = [
           <li>
             {r.published ? (
               <>
-                First committed in <a class="inline" href={commitUrl(r.published.hash)}>{r.published.hash.slice(0, 7)}</a> on {r.published.date}.
+                First committed in <a class="inline" href={commitUrl(r.published.hash)}>{r.published.hash.slice(0, 7)}</a> on {r.published.date}{r.published.as && <>, as <code>{r.published.as}</code></>}.
               </>
             ) : (
               'Not committed yet.'

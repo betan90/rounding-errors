@@ -19,6 +19,54 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '010',
+    dateCorrected: new Date('2026-12-07'),
+    whatItSaid:
+      "3 lines. The bit continues: 'Of exhibits 001 to 009, 4 have entries on the corrections page', naming 006, 003, 001 and 007. Who lied: 'A reader who followed every citation would have found nothing behind 8 claims, 6 of which happened to be correct.' The source entry for the git history: 'First commits: exhibits 001 to 003 on 2026-07-12'.",
+    whatWasWrong:
+      "Exhibit 004 has had 2 entries on this page since 2026-11-14, so the count is 5. The verdict has said 'at least 8' since 2026-11-05 and the closing note since 2026-11-14, after the fact-check of 2026-11-05 found 2 more true claims with no listed source behind them. Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in 14d97cc and 660046a, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.",
+    howItGotHere:
+      "The count of 4 was right when written; the 004 entries came later, in 75d32a6, with no recount here. The sentence with the 8 was written in 23d7a6c, the fix of 2026-11-05 that changed the verdict to 'at least 8', so it was wrong when written, and the fix of 2026-11-14 changed only the closing note. The commit dates match the history of the markdown files, which starts at the migration, so 001 and 002 were 1 day late from the start.",
+    whatItSaysNow:
+      "'Of exhibits 001 to 009, 5 have entries on the corrections page', adding 'Exhibit 004 sourced a 1941 replication to Wikipedia alone, and labelled 2 case counts official records without having seen the records.' 'A reader who followed every citation would have found nothing behind at least 8 claims. Of the 8 above, 6 happened to be correct.' 'First commits: exhibits 001 and 002 on 2026-07-11, as HTML pages before the site moved to Astro, 003 on 2026-07-12'. The corrections source entry now also names 001's second entry and 004's 2. No conclusion changes: the archived checks for 001 to 006 are dated 2026-08-01 either way.",
+    caughtBy: 'The repo-wide consistency audit of 2026-12-03 (findings 2, 3 and 4, reports/audits/2026-12-03.md).',
+  },
+  {
+    page: '/corrections/',
+    dateCorrected: new Date('2026-12-07'),
+    whatItSaid:
+      "The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 639a858 on 2026-07-12'.",
+    whatWasWrong:
+      '001 was first committed in 14d97cc and 002 in 660046a, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 639a858, on 2026-07-12, moved the site to Astro and added their markdown files.',
+    howItGotHere:
+      'Both dates match the history of the markdown files, which starts at the migration. The sections are built by src/lib/exhibitRecord.mjs, which looked only at that history.',
+    whatItSaysNow:
+      "The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in 14d97cc on 2026-07-11, as index.html' and 'First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.",
+    caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 4).',
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-07'),
+    whatItSaid: "The entry for scripts/log-models.mjs: 'No agent file sets an effort, so effort follows the session'.",
+    whatWasWrong:
+      'Since commit c642c9c on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files. The same page said so elsewhere.',
+    howItGotHere: 'The line was written on 2026-10-30, when it was true, and c642c9c did not update it.',
+    whatItSaysNow:
+      "'No agent file set an effort before commit c642c9c, so effort followed the session ... 3 agent files have set effort: medium since that commit; the rest still follow the session.'",
+    caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 5).',
+  },
+  {
+    page: '/stack/',
+    dateCorrected: new Date('2026-12-07'),
+    whatItSaid: "The Models and effort row for .claude/agents: 'Each agent file names a model by alias on its model line. None names an effort level.'",
+    whatWasWrong:
+      '3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit c642c9c on 2026-11-15.',
+    howItGotHere: 'The row was written in 75d32a6 on 2026-11-14, the day before, and c642c9c did not update it.',
+    whatItSaysNow:
+      "'Each agent file names a model by alias on its model line. 3 of them, the exhibit-researcher, the exhibit-drafter and the lesson-drafter, set effort: medium; the rest name no effort level and follow the session.'",
+    caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 5).',
+  },
+  {
     exhibit: '011',
     dateCorrected: new Date('2026-12-03'),
     whatItSaid:
@@ -90,7 +138,7 @@ export const corrections: Correction[] = [
     dateCorrected: new Date('2026-11-14'),
     whatItSaid: "The disclosures of exhibits 001 and 011: 'Every figure was checked against the linked primary source before publishing.'",
     whatWasWrong:
-      "Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran 11 minutes after it went live; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
+      "Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran 11 minutes after it went live; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
     howItGotHere:
       'The sentence was the standard disclosure, written as a rule and published as a fact. Exhibit 010 was corrected on 2026-11-05 for the same claim about exhibits 001 to 006; the disclosures themselves were not changed then.',
     whatItSaysNow:

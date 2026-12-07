@@ -82,7 +82,7 @@ export const places = [
   {
     feature: 'Models and effort',
     path: '.claude/agents',
-    what: 'Each agent file names a model by alias on its model line. None names an effort level.',
+    what: 'Each agent file names a model by alias on its model line. 3 of them, the exhibit-researcher, the exhibit-drafter and the lesson-drafter, set effort: medium; the rest name no effort level and follow the session.',
   },
 ];
 

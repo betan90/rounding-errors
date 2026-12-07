@@ -113,7 +113,7 @@ export const entries = {
   },
   'script:log-models.mjs': {
     role: 'Copies the model the API actually served for each agent run, the effort each turn ran at, the task it was given, the Claude Code version, how long the run took and its tool calls by type, from Claude Code\'s transcripts into reports/model-log.jsonl.',
-    why: 'An agent file names a model family, and the family moves to its newest model with no commit: the committer went from Haiku 4.5 to Haiku 5.5 between 5 and 10 October 2026. No agent file sets an effort, so effort follows the session; on 29 October a running committer switched from medium to max when the next message arrived. Run time and tool calls came in on 30 October, after a research run took 39 minutes against a usual 2 to 5. The transcripts that record all of it are deleted after 30 days.',
+    why: 'An agent file names a model family, and the family moves to its newest model with no commit: the committer went from Haiku 4.5 to Haiku 5.5 between 5 and 10 October 2026. No agent file set an effort before commit c642c9c, so effort followed the session; on 29 October a running committer switched from medium to max when the next message arrived. 3 agent files have set effort: medium since that commit; the rest still follow the session. Run time and tool calls came in on 30 October, after a research run took 39 minutes against a usual 2 to 5. The transcripts that record all of it are deleted after 30 days.',
   },
   'script:archive-drafts.mjs': {
     role: 'Saves what each drafter run was given and what it wrote into reports/NNN-slug/drafting/: the prompt, the brief exactly as the drafter read it, and every version of the draft, from Claude Code\'s transcripts.',
@@ -307,7 +307,7 @@ export const eras = [
   {
     name: 'What the settings change',
     changed: 'The model log now records the effort level of every turn, a hook saves each drafter brief with every version of its draft, and a script redrafts an exhibit from its saved brief at chosen model and effort settings, in a checkout from before it shipped, then measures each draft.',
-    why: 'No agent file sets an effort, so every agent ran at whatever the session was set to, and the brief was the 1 input the repo never kept. Redrafting 017 at 11 settings changed the cost of a draft 172 times over and the wording far less; 8 of the 11 drafts repeated the brief\'s 1 wrong count, and the 2 runs asked for Fable 5.1 ran on Opus 5.5.',
+    why: 'No agent file set an effort, so every agent ran at whatever the session was set to, and the brief was the 1 input the repo never kept. Redrafting 017 at 11 settings changed the cost of a draft 172 times over and the wording far less; 8 of the 11 drafts repeated the brief\'s 1 wrong count, and the 2 runs asked for Fable 5.1 ran on Opus 5.5.',
     commits: ['4fb4f2b'],
     note: '002-model-and-effort',
   },

@@ -27,6 +27,10 @@ const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', m
 // named the exhibit by its subject instead, the same day 013 was drafted.
 const RETAG = { a960a03fda1e7a171: '013' };
 
+// Exhibits 001 and 002 went live as HTML pages on 2026-07-11, before the site
+// moved to Astro in 639a858, so git first adds their markdown files a day late.
+const FIRST_FILE = { '001': 'index.html', '002': 'exhibit-002-argentina.html' };
+
 let cache;
 function shared() {
   if (cache) return cache;
@@ -100,10 +104,11 @@ export function exhibitRecord({ exhibit, slug, file }) {
   const s = shared();
   const dir = `reports/${slug}`;
   const published = (() => {
-    const out = git(['log', '--diff-filter=A', '--format=%H%x09%ad', '--date=short', '--', `src/content/exhibits/${file}`]);
+    const as = FIRST_FILE[exhibit];
+    const out = git(['log', '--diff-filter=A', '--format=%H%x09%ad', '--date=short', '--', as ?? `src/content/exhibits/${file}`]);
     if (!out) return null;
     const [hash, date] = out.split(/\r?\n/).at(-1).split('\t');
-    return { hash, date, at: s.position.get(hash) ?? Infinity };
+    return { hash, date, as, at: s.position.get(hash) ?? Infinity };
   })();
   // True when the hook's first commit is an ancestor of the publishing commit.
   const before = (hook) => Boolean(hook && (!published || (s.position.get(hook.hash) ?? Infinity) < published.at));
