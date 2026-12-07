@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-// Fetches every source URL in the exhibits and notes and reports which still
+// Fetches every source URL in the exhibits, notes and lessons and reports which still
 // resolve. CLAUDE.md only allows a url on a source you have an actual link
 // for; this checks the link is still actual.
 //
-//   node scripts/check-links.mjs            every exhibit and note
+//   node scripts/check-links.mjs            every exhibit, note and lesson
 //   node scripts/check-links.mjs <files>    just these (the committer runs it
 //                                           on the content files it commits)
 //
@@ -43,7 +43,7 @@ const HEADERS = {
 };
 
 function contentFiles() {
-  return ['exhibits', 'notes'].flatMap((dir) => {
+  return ['exhibits', 'notes', 'lessons'].flatMap((dir) => {
     const d = path.join(ROOT, 'src', 'content', dir);
     return existsSync(d) ? readdirSync(d).filter((f) => f.endsWith('.md')).map((f) => path.join(d, f)) : [];
   });

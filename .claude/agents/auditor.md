@@ -27,10 +27,10 @@ Run every item. A check you could not run is reported as not run, with the reaso
 5. Every factual statement in CLAUDE.md and .claude/rules/ about how the repo works (schema fields, chart wiring, hook behaviour, script behaviour, deploy trigger, file locations) against the file it describes: src/content/config.ts, src/layouts/ExhibitLayout.astro, .claude/settings.json, scripts/, .github/workflows/deploy.yml. Quote the line and the contradicting code.
 6. The same for each file in .claude/agents/ and README.md.
 7. The category list in .claude/rules/exhibits.md against every exhibit's `category:`; its tag lists against the `TAGS` set in scripts/check-house-rules.mjs and against the tags exhibits actually use.
-8. README's status list against src/content/exhibits/.
+8. README's exhibit count against the files in src/content/exhibits/.
 
 **Published content against itself**
-9. Each exhibit's `date:` against the day it first deployed: `git log --diff-filter=A --format=%ad --date=short -- <file>`, cross-checked with `gh run list --workflow deploy.yml`. The date must be the publish day.
+9. Each exhibit's `date:` against the day it first deployed: `git log --diff-filter=A --format=%ad --date=short -- <file>`, cross-checked with `gh run list --workflow deploy.yml`. The date must be the publish day. Exhibits 001 and 002 predate their .md files: they went live on 2026-07-11 as index.html and exhibit-002-argentina.html through `gh run list --workflow pages-build-deployment`, and the Astro migration (639a858, 2026-07-12) added their .md files a day later.
 10. Within each exhibit changed since the last audit (all exhibits on a first audit): do the body, ledger, verdict, verdictNote and the `text` of each source agree on every count and claim they share? A correction that fixed the body but not a source line is the typical miss.
 11. src/data/corrections.ts against `correctionNote:` fields: every entry has a note on its exhibit and every note has an entry. Any exhibit whose text counts corrections, exhibits or claims: does the count still match the record it cites, as of the date it claims?
 12. src/components/AboutMe.astro, AboutBlog.astro and the prose in src/data/methodology.mjs: every claim about the process (models, agents, what gets checked, how deploys happen) against the agent files and scripts.
