@@ -31,7 +31,7 @@
 //
 // Three ways to run it:
 //   node scripts/check-house-rules.mjs src/content/exhibits/*.md   (manual audit)
-//   node scripts/check-house-rules.mjs --all   (every exhibit and note; runs as
+//   node scripts/check-house-rules.mjs --all   (every exhibit, note and lesson; runs as
 //     npm's prebuild, so a file that reached src/content without Write or Edit,
 //     e.g. by cp, still can't build)
 //   as a Claude Code PostToolUse hook: reads the hook JSON on stdin, checks the

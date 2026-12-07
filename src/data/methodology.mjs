@@ -128,7 +128,7 @@ export const entries = {
     why: 'Model and effort are the 2 settings this pipeline changes without noticing. A repeated cell measures the noise, so a difference smaller than 2 runs of 1 setting counts as none. Headless and outside this folder, because agents launched from a session here were handed its CLAUDE.md and memory index, whatever checkout they read.',
   },
   'script:check-links.mjs': {
-    role: 'Fetches every source link. A dead link blocks the commit. A redirect or a bot wall is a warning to check in a browser.',
+    role: 'Fetches every source link in the exhibits, notes and lessons. A dead link stops the push. A redirect or a bot wall is a warning to check in a browser.',
     why: 'Kept out of the build on purpose, so a publisher\'s slow server can\'t stop a deploy.',
   },
   'script:check-methodology.mjs': {
@@ -166,8 +166,12 @@ export const entries = {
     why: 'No server, no database, no runtime to break. Each chart is hand-written SVG with no chart library.',
   },
   'dependency:@astrojs/check': {
-    role: 'Type checks the Astro components.',
-    why: 'Catches a component reading a field the content schema doesn\'t have.',
+    role: 'Type checks the Astro components when run by hand with npm run check. Nothing runs it automatically: not the build, the deploy or a hook.',
+    why: 'Catches a component reading a field the content schema doesn\'t have. Because nothing ran it, it reported 5 errors in src/pages/stack.astro from 14 November 2026 until @types/node was added on 7 December.',
+  },
+  'dependency:@types/node': {
+    role: 'Types for Node\'s own modules (node:fs, node:path, node:child_process, process), which the pages that read the repo at build time import.',
+    why: 'Without it the type check could not see those modules and reported 5 errors in src/pages/stack.astro.',
   },
   'dependency:typescript': {
     role: 'Types for the content schema, the corrections log, and the components.',
@@ -188,7 +192,7 @@ export const pipeline = [
   { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
   { step: 'Decide', text: 'A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
-  { step: 'Publish', text: 'A human says "commit and push". The committer checks links, commits, and starts the deploy.', uses: ['agent:committer', 'script:check-links.mjs', 'workflow:deploy.yml'] },
+  { step: 'Publish', text: 'A human says "commit and push". The committer commits, checks links, pushes, and starts the deploy.', uses: ['agent:committer', 'script:check-links.mjs', 'workflow:deploy.yml'] },
   { step: 'Audit', text: 'Every 4 sessions, the whole repo is checked against itself. Findings go to a dated report; a human decides what gets fixed, and wrong published claims go to the corrections page.', uses: ['hook:SessionStart:audit-due.mjs', 'agent:auditor'] },
 ];
 
