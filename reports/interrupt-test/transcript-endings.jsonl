@@ -1,0 +1,6 @@
+{"run":"headless run 2: the session","agentId":null,"claudeCode":["2.1.337"],"lastLine":{"type":"user","timestamp":"2026-12-08T15:12:18.283Z","text":"[Request interrupted by user]"}}
+{"run":"headless run 3: the session","agentId":null,"claudeCode":["2.1.337"],"lastLine":{"type":"user","timestamp":"2026-12-08T15:17:24.363Z","text":"[Request interrupted by user for tool use]"}}
+{"run":"headless run 3: its subagent","agentId":"a51a017f0ca1efee0","claudeCode":["2.1.337"],"lastLine":{"type":"user","timestamp":"2026-12-08T15:17:24.352Z","text":"[Request interrupted by user]"}}
+{"run":"this repo: a background subagent stopped with TaskStop","agentId":"a2b62c4ceb54291f5","claudeCode":["2.1.333"],"lastLine":{"type":"user","timestamp":"2026-12-08T15:09:11.314Z","text":"[Request interrupted by user]"}}
+{"run":"exhibit 020: \"Fact-check exhibit 020 round 3\"","agentId":"af0da6ab4e8cd6220","claudeCode":["2.1.332"],"lastLine":{"type":"user","timestamp":"2026-12-02T09:56:16.273Z","text":"[Request interrupted by user]"}}
+{"run":"exhibit 020: \"Fact-check exhibit 020 round 3, rerun\"","agentId":"a2e9a5d1025043625","claudeCode":["2.1.332"],"lastLine":{"type":"user","timestamp":"2026-12-03T09:29:04.990Z","text":"[Request interrupted by user]"}}

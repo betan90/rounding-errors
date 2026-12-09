@@ -1,0 +1,64 @@
+{
+  "what": "The pdf-text MCP server (scripts/pdf-text-mcp.mjs), run through Claude Code in a headless session before any agent here could use it. Recorded by the main session on 8 December 2026 from the session result and its transcript.",
+  "claudeCode": "2.1.337",
+  "model": "claude-haiku-5-5",
+  "command": "claude -p --model haiku --strict-mcp-config --mcp-config mcp.json --allowedTools \"mcp__pdf-text__pdf_text\" --output-format json \"<prompt>\"",
+  "shell": "Git Bash, through Claude Code's Bash tool, so pdftotext (in Git for Windows' clangarm64\bin, which only Git Bash puts on PATH) was on the server's PATH",
+  "shellNote": "Added on 9 December, from the session transcript, after the first call in an interactive session failed with \"spawnSync pdftotext ENOENT\". See scripts/lib/pdftotext.mjs.",
+  "mcpConfig": {
+    "mcpServers": {
+      "pdf-text": {
+        "command": "node",
+        "args": [
+          "<repo>/scripts/pdf-text-mcp.mjs"
+        ]
+      }
+    }
+  },
+  "prompt": "Use the pdf_text tool to read https://www.nepjol.info/index.php/NJG/article/download/39479/30219 . Quote, word for word, the sentence that says who had been adopting the 1954 height, and give the [page N] it is on. Use no other tool.",
+  "toolCalls": [
+    {
+      "name": "ToolSearch",
+      "input": {
+        "query": "select:mcp__pdf-text__pdf_text"
+      },
+      "at": "2026-12-08T15:31:20.495Z",
+      "note": "MCP tools load on demand; the model asked for this one by name"
+    },
+    {
+      "name": "mcp__pdf-text__pdf_text",
+      "input": {
+        "url": "https://www.nepjol.info/index.php/NJG/article/download/39479/30219"
+      },
+      "at": "2026-12-08T15:31:21.834Z",
+      "resultChars": 23788,
+      "isError": false,
+      "resultCharsNote": "Characters of text the tool returned. Corrected on 9 December from 24,679, which was the length of the result wrapped in JSON; the lesson-checker caught it."
+    }
+  ],
+  "interactiveCalls": {
+    "what": "The main session's calls to the same tool after the human approved the server on 9 December, copied by the main session from the 2 sessions' transcripts. Same input both times: the Nepal paper, first_page 2, last_page 2.",
+    "calls": [
+      {
+        "at": "2026-12-09T14:28:05.850Z",
+        "claudeCode": "2.1.337",
+        "isError": true,
+        "result": "spawnSync pdftotext ENOENT"
+      },
+      {
+        "at": "2026-12-09T14:38:55.168Z",
+        "claudeCode": "2.1.340",
+        "isError": false,
+        "resultChars": 2505,
+        "note": "After scripts/lib/pdftotext.mjs, in a new session. pdftotext was not on the Windows PATH (PowerShell's Get-Command found none), so the helper's Git for Windows fallback supplied it. The text included the page 2 sentence the headless run quoted."
+      }
+    ]
+  },
+  "result": {
+    "is_error": false,
+    "subtype": "success",
+    "num_turns": 3,
+    "duration_ms": 10571,
+    "text": "The sentence is on **[page 2]**:\n\n> \"In spite of different height of Sagarmatha determined by different organizations, Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954.\"\n\nThe sentence is in Section 1 (Background) of the paper, \"Measurement of Height of Mt. Sagarmatha\" (Journal on Geoinformatics, Nepal, 2020). The answer to who had been adopting the 1954 height is \"Nepal and the world.\""
+  }
+}

@@ -1,0 +1,1 @@
+{"hooks":{"Interrupt":[{"hooks":[{"type":"command","command":"node \"./capture.mjs\" headless-subagent-interrupt"}]}]}}

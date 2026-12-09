@@ -90,7 +90,6 @@ export const places = [
 // from the page is not read as an oversight. A discovered tool of the same
 // kind makes the row untrue, and stack.astro fails the build.
 export const unused = [
-  { kind: 'mcp', feature: 'MCP servers', where: '.mcp.json', why: 'Every outside service is reached by a script or by Claude Code\'s own fetch tools.' },
   { kind: 'plugin', feature: 'Plugins', where: 'enabledPlugins in .claude/settings.json', why: 'Nothing here is packaged for another repo to install.' },
 ];
 
@@ -134,6 +133,12 @@ export const features = [
     what: 'Claude Code run from a script with no terminal: claude -p.',
     how: 'The benchmark starts 1 headless session per draft, in a copy of the repo outside this folder, so no draft sees this project\'s CLAUDE.md or memory.',
     where: 'scripts/compare-drafts.mjs → reports/comparisons/',
+  },
+  {
+    feature: 'MCP servers',
+    what: 'A separate program that gives Claude Code more tools. Claude Code starts it and talks to it over the Model Context Protocol.',
+    how: '1 local server, pdf-text, gives the exhibit-researcher a tool that reads a PDF, which its web fetch tool can\'t. In an interactive session Claude Code runs a project\'s server only after a human approves it once.',
+    where: '.mcp.json → scripts/pdf-text-mcp.mjs',
   },
   {
     feature: 'Models and effort',

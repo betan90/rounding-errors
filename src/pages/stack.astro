@@ -43,6 +43,7 @@ const describe = (t: any): string => {
   if (t.kind === 'hook') return `Hook on ${t.event}, matcher ${t.matcher}. Runs: ${t.command}`;
   if (t.kind === 'command') return `Slash command. ${t.summary}`;
   if (t.kind === 'skill') return `Skill, started with /${t.name}. ${t.summary}`;
+  if (t.kind === 'mcp') return `MCP server "${t.name}", which Claude Code starts from .mcp.json; an interactive session asks a human to approve it first.`;
   return t.summary ?? '';
 };
 

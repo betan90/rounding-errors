@@ -76,7 +76,7 @@ export const entries = {
   },
   'hook:SessionStart:log-models.mjs': {
     role: 'Runs log-models.mjs --backfill in the background at the start of every session.',
-    why: 'A run that ends on an API error never fires SubagentStop. The 5 lesson-drafter runs of 14 November 2026 all ended on a rate limit, and the log had none of them until a backfill by hand the next day.',
+    why: 'A run that ends on an API error never fires SubagentStop. The 5 lesson-drafter runs of 14 November 2026 all ended on a rate limit, and the log had none of them until a backfill by hand the next day. The backfill also marks a run that was stopped, from the line its transcript ends on; Claude Code\'s Interrupt hook, tested here on 8 December 2026, fires for the session and names no agent.',
   },
   'hook:SubagentStop:archive-drafts.mjs': {
     role: 'Runs archive-drafts.mjs each time the drafter finishes.',
@@ -112,7 +112,7 @@ export const entries = {
     why: 'Counted in sessions, not days, because the site is built in bursts. A run of sessions that committed nothing triggers nothing.',
   },
   'script:log-models.mjs': {
-    role: 'Copies the model the API actually served for each agent run, the effort each turn ran at, the task it was given, the Claude Code version, how long the run took and its tool calls by type, from Claude Code\'s transcripts into reports/model-log.jsonl.',
+    role: 'Copies the model the API actually served for each agent run, the effort each turn ran at, the task it was given, the Claude Code version, how long the run took and its tool calls by type, from Claude Code\'s transcripts into reports/model-log.jsonl. A run that ended on an API error, or was stopped before it finished, is marked so.',
     why: 'An agent file names a model family, and the family moves to its newest model with no commit: the committer went from Haiku 4.5 to Haiku 5.5 between 5 and 10 October 2026. No agent file set an effort before commit c642c9c, so effort followed the session; on 29 October a running committer switched from medium to max when the next message arrived. 3 agent files have set effort: medium since that commit; the rest still follow the session. Run time and tool calls came in on 30 October, after a research run took 39 minutes against a usual 2 to 5. The transcripts that record all of it are deleted after 30 days.',
   },
   'script:archive-drafts.mjs': {
@@ -134,6 +134,14 @@ export const entries = {
   'script:check-methodology.mjs': {
     role: 'Fails the build if this page is missing a tool the repo uses, describes one it no longer uses, or makes a claim its receipt no longer supports.',
     why: 'A hand-written list of tools goes stale the first time someone adds a tool and forgets the list.',
+  },
+  'mcp:pdf-text': {
+    role: 'A local MCP server that Claude Code starts from .mcp.json, with 1 tool, pdf_text: it downloads a PDF and returns its text. The exhibit-researcher may call it.',
+    why: 'The researcher reads the web with WebFetch, which returns a PDF as binary, and Read can\'t render a PDF on this machine, so every PDF primary went on a list for the main session to convert. For exhibit 021 that was the Nepal Survey Department\'s paper. In an interactive session, where this repo\'s agents run, Claude Code runs a project server only after a human approves it once (a claude -p run loads it without asking); until then the researcher still lists its PDFs.',
+  },
+  'script:pdf-text-mcp.mjs': {
+    role: 'The pdf-text MCP server: fetches a PDF, runs pdftotext on it, and returns the text with a [page N] line before each page, cut at 100,000 characters.',
+    why: 'It runs the same pdftotext as fetch-sources.mjs, so an agent reads a PDF as the second opinion does. Its requests name the tool as their user agent: Nepal\'s journal site refused Node\'s default with a 403. It finds pdftotext through scripts/lib/pdftotext.mjs, which also looks in Git for Windows\' folders: its first call in an interactive session failed because pdftotext is on PATH only in Git Bash.',
   },
   'script:fetch-sources.mjs': {
     role: 'Fetches the full text of every source an exhibit links to and records what it got in a manifest: fetched, failed, or placed by hand from a browser copy.',
@@ -177,6 +185,10 @@ export const entries = {
     role: 'Types for the content schema, the corrections log, and the components.',
     why: 'The exhibit schema in src/content/config.ts is the template every exhibit must match.',
   },
+  'dependency:@modelcontextprotocol/sdk': {
+    role: 'The official MCP SDK. pdf-text-mcp.mjs uses its server and its stdio transport.',
+    why: 'The SDK speaks the protocol, so the server file holds only the tool.',
+  },
   'dependency:js-yaml': {
     role: 'Reads exhibit frontmatter, agent files and workflows for the check scripts and for this page.',
     why: 'Listed explicitly, because the scripts used it while it was only installed as a side effect of Astro.',
@@ -186,7 +198,7 @@ export const entries = {
 // How an exhibit gets made, in order. `uses` names ids from `entries`.
 export const pipeline = [
   { step: 'Pick', text: 'A human picks the topic. Claude can propose one; the decision is the human\'s.', uses: [] },
-  { step: 'Research', text: 'The researcher finds primary sources and checks each figure. PDFs it can\'t read are listed for conversion with pdftotext.', uses: ['agent:exhibit-researcher'] },
+  { step: 'Research', text: 'The researcher finds primary sources and checks each figure. It reads a PDF through the pdf-text MCP server once a human has approved the server; until then it lists PDFs for conversion with pdftotext.', uses: ['agent:exhibit-researcher', 'mcp:pdf-text'] },
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
   { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
   { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },

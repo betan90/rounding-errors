@@ -23,6 +23,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
+import { pdftotextPath } from './lib/pdftotext.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXHIBITS = path.join(ROOT, 'src', 'content', 'exhibits');
@@ -65,7 +66,7 @@ function pdfToText(buf) {
     const pdf = path.join(dir, 'in.pdf');
     const txt = path.join(dir, 'out.txt');
     writeFileSync(pdf, buf);
-    execFileSync('pdftotext', ['-enc', 'UTF-8', pdf, txt], { stdio: 'ignore' });
+    execFileSync(pdftotextPath(), ['-enc', 'UTF-8', pdf, txt], { stdio: 'ignore' });
     return readFileSync(txt, 'utf8');
   } finally {
     rmSync(dir, { recursive: true, force: true });
@@ -151,6 +152,9 @@ async function run(file) {
       }
       // A paywall page is not the source.
       if (text.length < 5000 && /subscribe to read|sign in to continue|to continue reading/i.test(text)) throw new Error('paywall page');
+      // Nor is a bot check. Springer answered this script with 1 for exhibit
+      // 021's 2006 paper, as a 200; a copy placed by hand is kept instead.
+      if (text.length < 5000 && /client challenge|a required part of this site couldn.t load|verify you are human|enable javascript and cookies/i.test(text)) throw new Error('bot check page');
       writeFileSync(out, text);
       entries.push({ ...entry, status: 'fetched', kind, chars: text.length, sha256: sha256(text) });
     } catch (err) {
