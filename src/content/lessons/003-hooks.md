@@ -40,6 +40,9 @@ changed:
   - version: "2.1.319"
     text: "Changed PostToolUse hooks to run, with up to 10 seconds to finish, on tool calls that finish after a new message interrupts the turn"
     url: "https://code.claude.com/docs/en/changelog"
+  - version: "2.1.335"
+    text: "Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it"
+    url: "https://code.claude.com/docs/en/changelog"
 sources:
   - text: "Claude Code docs: Hooks (events, config levels, handler types, timeouts, stdin input, exit codes, JSON output, SessionStart, PostToolUse, SubagentStop)"
     url: "https://code.claude.com/docs/en/hooks"

@@ -365,6 +365,13 @@ export const eras = [
     why: 'The fact-checker has no tool that reads the time, so its timestamp was a guess. Exhibit 020 found 8 of the 24 fact-checker reports for exhibits 012 to 019 stamped later than the commit that contains them, by 3.6 to 10.0 hours, and all 4 of 020\'s own rounds typed a date with no time.',
     commits: ['4c3fc68'],
   },
+  {
+    name: 'PDFs through an MCP server',
+    changed: 'The researcher can read a PDF itself, with pdf_text, the 1 tool of a local MCP server listed in .mcp.json, once a human has approved the server in an interactive session; until then it lists PDFs for the main session, as before. The model log also marks an agent run that was stopped before it finished, and each exhibit\'s record says so.',
+    why: 'WebFetch returns a PDF as binary and Read can\'t render one on this machine, so every PDF primary waited for the main session to convert it: for exhibit 021, the Nepal Survey Department\'s paper. The server was built to write lesson 013. Its first call in an interactive session failed, because pdftotext is on PATH only in Git Bash, and the same commit has the server also look in Git for Windows\' folders. Claude Code\'s Interrupt hook, added in 2.1.335, was tested as a way to mark a stopped run: it fires for the session and names no agent, so log-models.mjs reads the line a stopped run\'s transcript ends on instead.',
+    commits: ['3ef8dbf'],
+    note: '005-interrupt-hook',
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
