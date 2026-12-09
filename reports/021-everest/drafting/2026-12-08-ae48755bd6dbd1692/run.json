@@ -1,0 +1,32 @@
+{
+  "run": "ae48755bd6dbd1692",
+  "date": "2026-12-08",
+  "task": "Draft exhibit 021",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.333",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\157600612895\\scratchpad\\exhibit-021-brief.md",
+    "whole": true
+  },
+  "drafts": 2,
+  "editsNotApplied": [],
+  "opened": [
+    ".claude/rules/exhibits.md",
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\157600612895\\scratchpad\\exhibit-021-brief.md",
+    "src/content/exhibits/019-japan-wage-survey.md",
+    "src/content/exhibits/001-ireland.md",
+    "exhibit-021-everest.md"
+  ],
+  "searched": [
+    "Glob src/content/exhibits/001*.md"
+  ],
+  "wrote": [
+    "Write exhibit-021-everest.md",
+    "Write exhibit-021-everest.md"
+  ]
+}

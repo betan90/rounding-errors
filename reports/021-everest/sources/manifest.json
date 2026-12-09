@@ -1,0 +1,56 @@
+{
+  "exhibit": "021",
+  "fetchedAt": "2026-12-09T06:54:25.777Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Survey of India (B. L. Gulatee)",
+      "text": "\"The Height of Mount Everest: A New Determination (1952-5)\", extracts from Survey of India Technical Paper No. 8 (1954), reproduced in the Himalayan Journal 19: the height accepted by the Survey of India is 29,028 feet; determined in December to March, when the amount of snow on the top is likely to be least; the rock summit is never bare of snow; odds of 20 to 1 against an error of more than 10 feet.",
+      "url": "https://www.himalayanclub.org/hj/19/16/the-height-of-mount-everest-a-new-determination-1952-5/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 8278,
+      "sha256": "796484d6041ff55776ec118cd6ae05236f4bd4378c057314a0bd1c02b92148ae"
+    },
+    {
+      "id": "02",
+      "name": "Chen Junyong et al., Science in China Series D",
+      "text": "\"Progress in technology for the 2005 height determination of Qomolangma Feng (Mt. Everest)\", 49(5), May 2006, p. 531: in the 2005 campaign the orthometric height (height above sea level) of the snow surface of the summit was 8847.93 m, the orthometric height of the rock surface 8844.43 m, and the ice-snow layer 3.50 m thick.",
+      "url": "https://link.springer.com/article/10.1007/s11430-006-0531-1",
+      "status": "manual",
+      "error": "bot check page",
+      "chars": 1830,
+      "sha256": "a3c526a02c0d4f8bec0445627514822f3daf11ff05882e2d9a2250154fdf8ee9"
+    },
+    {
+      "id": "03",
+      "name": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "text": "\"China: No change in Qomolangma's stated height\", 11 February 2018: the administration said China maintains that the mountain measures 8,844.43 meters; the height was made public with authorisation from the State Council and has been used as \"a nationally unified standard for the height from the peak's rock base\"; as the article paraphrases it, ice depth changes from time to time, so the ice is excluded from the height of the peak. Used only for what the article quotes or reports the administration as saying.",
+      "url": "http://www.china.org.cn/china/2018-02/11/content_50483841.htm",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 3345,
+      "sha256": "093dfe2de386ffc742869cadcc76279adeea2a67e01cedbbd6c9e2e78b398d81"
+    },
+    {
+      "id": "04",
+      "name": "Ministry of Foreign Affairs of the People's Republic of China",
+      "text": "\"President Xi Jinping and Nepalese President Bidya Devi Bhandari Exchange Letters to Jointly Announce New Height of Mount Qomolangma\", 8 December 2020: the 2 presidents exchanged letters announcing 8,848.86 meters; Xi said the survey teams reached a conclusion on the snow surface height based on the International Height Reference System; Bhandari announced the new snow surface height.",
+      "url": "https://www.fmprc.gov.cn/mfa_eng/gjhdq_665435/2675_665437/2752_663508/2754_663512/202406/t20240607_11411566.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 4175,
+      "sha256": "1f61d46f97dcd3f49dba67fe659acff3ad1d75245c932688ec14985514350cbe"
+    },
+    {
+      "id": "05",
+      "name": "Survey Department, Government of Nepal (Dangol et al.)",
+      "text": "\"Measurement of Height of Mt. Sagarmatha\", Journal on Geoinformatics, Nepal, No. 20 (the paper is dated 2020), p. 59: the height measurement of Sagarmatha was conducted by Nepal for the first time; Nepal and the world had been adopting the height determined by B. L. Gulatee in 1954 (8848 m); the program answered the question, raised by the 2015 earthquakes, of whether the height had changed; gives China's 2005 snow and rock heights of 8847.93 m and 8844.43 m, citing Chen et al., and names the State Bureau of Surveying and Mapping as the body that determined them; final height 8848.86 m, determined jointly and announced on 8 December 2020.",
+      "url": "https://www.nepjol.info/index.php/NJG/article/download/39479/30219",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 23742,
+      "sha256": "3d52fc8830d492954a11857920aedf70195b5325cefc9390dc40dc2591fa3756"
+    }
+  ]
+}

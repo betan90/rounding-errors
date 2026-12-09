@@ -1,0 +1,105 @@
+---
+---
+
+<div class="chart-block">
+  <div class="legend">
+    <span><i class="swatch" style="background:var(--ink)"></i> Height of the summit above sea level, metres</span>
+    <span><i class="swatch" style="background:var(--red-line)"></i> Official height until 2020</span>
+  </div>
+  <figure>
+    <svg
+      id="chart"
+      viewBox="0 0 760 380"
+      role="img"
+      aria-label="Dot chart of 4 heights of the summit of Mount Everest in metres above sea level, on a cut axis from 8,844 to 8,849.5 metres that does not start at 0. Survey of India, 1954, snow: 29,028 feet, about 8,847.7 metres, used as 8,848 metres, the figure Nepal used, official until 2020. China, 2005, snow surface: 8,847.93 metres. China, 2005, rock surface: 8,844.43 metres, official until 2020. Nepal and China, 2020, snow surface: 8,848.86 metres. A bracket marks 3.50 metres of ice and snow between China's 2005 snow and rock heights."
+    ></svg>
+    <figcaption class="cap">4 heights of the summit of Mount Everest, in metres above sea level. The axis is cut: it runs from 8,844 m to 8,849.5 m, not from 0. Until 2020 the official heights were 8,848 m (Survey of India, 1954, snow; 29,028 ft, about 8,847.7 m) and 8,844.43 m (China, 2005, rock). China's 2005 survey measured the snow at 8,847.93 m and the ice and snow at 3.50 m thick. The 2020 height, 8,848.86 m, is a snow surface. Sources: Survey of India, 1954; Chen et al., Science in China, 2006; China.org.cn, 2018; Ministry of Foreign Affairs of the People's Republic of China, 2020; Nepal Survey Department, 2020.</figcaption>
+  </figure>
+</div>
+
+<script is:inline>
+(function(){
+  // ---- DATA ----
+  // Summit height above sea level, metres, copied as published; nothing is interpolated.
+  //   1954  Survey of India (B. L. Gulatee), snow-covered summit: 29,028 ft.
+  //         Source: "The Height of Mount Everest: A New Determination (1952-5)", Himalayan Journal 19.
+  //         Plotted as 8,848 m, the figure in use, as Nepal's Survey Department gives it.
+  //   2005  China (the State Bureau of Surveying and Mapping, per Nepal's paper): snow surface 8,847.93 m,
+  //         rock surface 8,844.43 m, ice-snow layer 3.50 m thick.
+  //         Source: Chen Junyong et al., Science in China Series D 49(5), May 2006, p. 531.
+  //   2020  Nepal and China, announced jointly 8 December 2020, snow surface 8,848.86 m.
+  //         Source: Ministry of Foreign Affairs of the PRC, 8 December 2020;
+  //         Survey Department of Nepal, Journal on Geoinformatics, Nepal No. 20 (2020).
+  // Official until 2020: 8,848 m (the figure Nepal used) and 8,844.43 m (China's height).
+  var P = {
+    y1954:  {v:8848.00, x:215},
+    snow05: {v:8847.93, x:430},
+    rock05: {v:8844.43, x:430},
+    y2020:  {v:8848.86, x:640}
+  };
+  var AX_MIN=8844, AX_MAX=8849.5;
+
+  var INK='#17181A', SOFT='#5A5C55', RED='#C22B24';
+  var MONO="'IBM Plex Mono',monospace";
+
+  var W=760, H=380;
+  var x0=96, x1=W-20;
+  var yTop=50, yBase=300;      // y of 8,849.5 m and of 8,844 m
+  function Y(v){return yBase-((v-AX_MIN)/(AX_MAX-AX_MIN))*(yBase-yTop);}
+
+  var svg=document.getElementById('chart');
+  var NS='http://www.w3.org/2000/svg';
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function text(x,y,s,o){
+    o=o||{};
+    var e=el('text',{x:x,y:y,'text-anchor':o.anchor||'start','font-family':MONO,
+                     'font-size':o.size||11,fill:o.fill||SOFT});
+    if(o.weight) e.setAttribute('font-weight',o.weight);
+    if(o.spacing) e.setAttribute('letter-spacing',o.spacing);
+    e.textContent=s; svg.appendChild(e); return e;
+  }
+
+  // ---- y axis: 8,844 to 8,849.5 m ----
+  [8844,8845,8846,8847,8848,8849].forEach(function(t){
+    svg.appendChild(el('line',{x1:x0,y1:Y(t),x2:x1,y2:Y(t),stroke:SOFT,'stroke-width':1,'stroke-opacity':t===AX_MIN?0.55:0.14}));
+    text(x0-8,Y(t)+4,t.toLocaleString('en-US'),{anchor:'end',size:10.5});
+  });
+
+  // ---- axis break marker at the base ----
+  svg.appendChild(el('path',{d:'M '+(x0-8)+' '+(yBase+14)+' l 8 -6 l 8 6 l 8 -6',fill:'none',stroke:SOFT,'stroke-width':1.2}));
+  text(x0-8,yBase+30,'AXIS CUT, NOT FROM 0',{anchor:'start',size:10,fill:RED,weight:700,spacing:'0.04em'}).setAttribute('x',x0-8);
+
+  // ---- 3.50 m bracket between China's 2005 snow and rock ----
+  var bx=P.snow05.x+26, bt=Y(P.snow05.v), bb=Y(P.rock05.v);
+  svg.appendChild(el('path',{d:'M '+(bx-6)+' '+bt+' L '+bx+' '+bt+' L '+bx+' '+bb+' L '+(bx-6)+' '+bb,fill:'none',stroke:INK,'stroke-width':1.2}));
+  text(bx+10,(bt+bb)/2-2,'3.50 m of ice and snow',{size:11,weight:700,fill:INK});
+  text(bx+10,(bt+bb)/2+13,'China, 2005, snow minus rock',{size:10.5});
+
+  // ---- points ----
+  function dot(p,official){
+    if(official) svg.appendChild(el('circle',{cx:p.x,cy:Y(p.v),r:11,fill:'none',stroke:RED,'stroke-width':1.8}));
+    svg.appendChild(el('circle',{cx:p.x,cy:Y(p.v),r:5,fill:INK}));
+  }
+  dot(P.y1954,true); dot(P.snow05,false); dot(P.rock05,true); dot(P.y2020,false);
+
+  // ---- labels ----
+  function label(p,lines,anchor,dx,dy,redLine){
+    var y=Y(p.v)+dy;
+    text(p.x+dx,y,lines[0],{anchor:anchor,size:12,weight:700,fill:INK});
+    text(p.x+dx,y+14,lines[1],{anchor:anchor,size:10.5});
+    if(redLine) text(p.x+dx,y+28,redLine,{anchor:anchor,size:10.5,weight:700,fill:RED});
+  }
+  label(P.y1954,['8,848 m','Survey of India, 1954, snow'],'middle',0,-58,'OFFICIAL, THE FIGURE NEPAL USED');
+  label(P.snow05,['8,847.93 m','China, 2005, snow surface'],'middle',0,-58,'NOT THE OFFICIAL HEIGHT');
+  label(P.rock05,['8,844.43 m','China, 2005, rock surface'],'end',-20,-6,'OFFICIAL, CHINA, UNTIL 2020');
+  label(P.y2020,['8,848.86 m','Nepal and China, 2020, snow surface'],'middle',0,-58);
+
+  // ---- x axis: years ----
+  [[215,'1954'],[430,'2005'],[640,'2020']].forEach(function(c){
+    svg.appendChild(el('line',{x1:c[0],y1:yBase,x2:c[0],y2:yBase+5,stroke:SOFT,'stroke-width':1}));
+    text(c[0],yBase+20,c[1],{anchor:'middle',size:10.5});
+  });
+  text((x0+x1)/2,yBase+48,'YEAR OF THE FIGURE',{anchor:'middle',size:10.5,spacing:'0.06em'});
+  text((x0+x1)/2,yBase+66,'HEIGHT ABOVE SEA LEVEL, METRES (AXIS 8,844 TO 8,849.5)',{anchor:'middle',size:10.5,spacing:'0.06em'});
+})();
+</script>
