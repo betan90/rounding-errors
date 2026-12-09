@@ -51,6 +51,8 @@ const runLine = (x: any) =>
     `"${x.task}"`,
     `${x.models.map(modelName).join(' then ')}${x.effort?.length ? `, ${x.effort.join(' then ')} effort` : ''}`,
     [duration(x.seconds), calls(x.tools) ? plural(calls(x.tools), 'tool call') : ''].filter(Boolean).join(', '),
+    // log-models.mjs marks a run that was stopped, or that ended on an API error.
+    x.ended === 'interrupted' ? 'stopped before it finished' : x.ended ? `ended on an API error (${x.ended})` : '',
   ]
     .filter(Boolean)
     .join(' · ');

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pdf-text": {
+      "command": "node",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/scripts/pdf-text-mcp.mjs"]
+    }
+  }
+}

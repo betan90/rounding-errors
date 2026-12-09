@@ -21,7 +21,8 @@
 //     run that ends on an API error never fires SubagentStop: the 5
 //     lesson-drafter runs of 14 November 2026 all ended on a rate limit and
 //     were missing from the log until a backfill found them the next day.
-//     Such a run gets `ended`, the error its transcript recorded.
+//     Such a run gets `ended`, the error its transcript recorded, or
+//     `interrupted` for a run that was stopped before it finished.
 
 import { readFileSync, writeFileSync, appendFileSync, existsSync, readdirSync } from 'node:fs';
 import os from 'node:os';
@@ -73,8 +74,18 @@ function row(sessionDir, file) {
   const turns = lines.filter((x) => x.type === 'assistant' && x.message?.model && x.message.model !== '<synthetic>');
   if (!turns.length) return null;
   // A run that ended on an API error (a rate limit, say) has it on its last line.
+  // A run that was stopped (Esc, or the main session stopping a background
+  // agent) ends instead on a line Claude Code writes as the user's,
+  // "[Request interrupted by user]", whoever stopped it. Claude Code's
+  // Interrupt hook does not fire for a stopped subagent and carries no agent id
+  // (tested 8 December 2026, reports/interrupt-test/), so the transcript is the
+  // only record.
   const last = lines[lines.length - 1];
-  const ended = last?.isApiErrorMessage ? last.error ?? 'unknown' : null;
+  const lastMessage = lines.filter((x) => x.type === 'user' || x.type === 'assistant').at(-1);
+  const said = lastMessage?.message?.content;
+  const lastText = typeof said === 'string' ? said : Array.isArray(said) ? said.find((c) => c.type === 'text')?.text ?? '' : '';
+  const interrupted = lastMessage?.type === 'user' && lastText.startsWith('[Request interrupted by user');
+  const ended = last?.isApiErrorMessage ? last.error ?? 'unknown' : interrupted ? 'interrupted' : null;
   const task = info.description ?? '';
   const asked = launched(`${sessionDir}.jsonl`, info.toolUseId);
   // How long the run took, launch to its last model response, and what it spent
@@ -138,7 +149,15 @@ if (process.argv.includes('--hook')) {
     const id = input.agent_id ?? '';
     const file = runsIn(sessionDir).find((f) => f === `agent-${id}.jsonl` || f === `${id}.jsonl`);
     const r = file && row(sessionDir, file);
-    if (r && !logged().some((x) => x.run === r.run)) appendFileSync(LOG, `${JSON.stringify(r)}\n`);
+    // A backfill that ran while this agent was working logged it part-way;
+    // the finished run replaces that line.
+    const all = logged();
+    const at = r ? all.findIndex((x) => x.run === r.run) : -1;
+    if (r && at === -1) appendFileSync(LOG, `${JSON.stringify(r)}\n`);
+    else if (r && JSON.stringify(all[at]) !== JSON.stringify(r)) {
+      all[at] = r;
+      writeFileSync(LOG, all.map((x) => JSON.stringify(x)).join('\n') + '\n');
+    }
   } catch (err) {
     console.error(`log-models: ${err.message}`);
   }
