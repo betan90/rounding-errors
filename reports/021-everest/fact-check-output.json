@@ -1,0 +1,487 @@
+{
+  "exhibit": "021",
+  "checkedAt": "2026-12-09T07:02:58.147Z",
+  "checkedAtTyped": "2026-12-09T07:40:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: \"The world's highest mountain, with and without its snow\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation; Chen Junyong et al., Science in China Series D",
+      "passage": "the administration said that China maintains that the world's highest mountain measures 8,844.43 meters. | The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "The administration calls it the world's highest mountain and the Chen abstract gives the summit height both with the snow and at the rock."
+    },
+    {
+      "id": 2,
+      "claim": "status: \"settled: Nepal and China jointly announced a snow surface height of 8,848.86 m on 8 December 2020\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "On December 8, 2020, President Xi Jinping and Nepalese President Bidya Devi Bhandari exchanged letters to jointly announce the new height of Mount Qomolangma. | She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "Date, joint announcement, figure and 'snow surface height' are all on the ministry page (live fetch), and Nepal's paper gives the same date for the joint announcement."
+    },
+    {
+      "id": 3,
+      "claim": "teaser: \"Everest's 2 official heights, 3.57 m apart\" (8,848 - 8,844.43)",
+      "source": "Survey Department, Government of Nepal (Dangol et al.); China.org.cn reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954). | In spite of different height of Sagarmatha determined by different organizations, Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | It has been used until now as a nationally unified standard for the height from the peak's rock base.",
+      "verdict": "SUPPORTED",
+      "notes": "8,848 - 8,844.43 = 3.57; each figure's official standing rests on the respective government body's own words (DeepSeek's NOT SUPPORTED subtracted 8,844.43 from the 2020 figure instead)."
+    },
+    {
+      "id": 4,
+      "claim": "teaser: \"3.50 m of it ice and snow\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "3.50 m is verbatim in the abstract (live Springer fetch), and 8,844.43 + 3.50 = 8,847.93, the paper's snow height."
+    },
+    {
+      "id": 5,
+      "claim": "ledger row 1 label: \"Survey of India, 1954, ... 29,028 ft\"",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "the following extracts from Technical Paper No. 8, 1954, are reproduced. | The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet.",
+      "verdict": "SUPPORTED",
+      "notes": "29,028 feet and Technical Paper No. 8, 1954 both confirmed on the live himalayanclub.org fetch."
+    },
+    {
+      "id": 6,
+      "claim": "ledger row 1: \"(the figure Nepal used)\", value \"8,848 m\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954). | In spite of different height of Sagarmatha determined by different organizations, Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954.",
+      "verdict": "SUPPORTED",
+      "notes": "Nepal's Survey Department gives 8848 m for the 1954 height and says Nepal adopted it; checked against the local extraction 05.txt because the live PDF returned binary."
+    },
+    {
+      "id": 7,
+      "claim": "ledger row 1 label: \"snow-covered summit\"",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "Although the rock summit is subject to violent seasonal winds, it is never bare of snow and the erosion is not likely to be considerable.",
+      "verdict": "SUPPORTED",
+      "notes": "The 1954 report says the rock summit is never bare of snow, so the summit it sighted was snow-covered."
+    },
+    {
+      "id": 8,
+      "claim": "ledger row 2: \"China, 2005, snow surface above sea level: 8,847.93 m\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "In the 2005 campaign the normal height and orthometric height (height above sea level) of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively.",
+      "verdict": "SUPPORTED",
+      "notes": "8847.93 m is the orthometric (above sea level) snow-surface height, confirmed on the live Springer fetch; the exhibit correctly uses the orthometric, not the normal, height."
+    },
+    {
+      "id": 9,
+      "claim": "ledger row 2 label: \"(State Bureau of Surveying and Mapping)\"; body: \"In 2005 China's State Bureau of Surveying and Mapping measured the summit.\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "In 2005, State Bureau of Surveying and Mapping (SBSM) of china determined the rock height of Sagarmatha as 8844.43m (Yamin, 2007). | In 2005, SBSM conducted GPS measurement at the top of the peak (Yamin, et. al., 2007).",
+      "verdict": "SUPPORTED",
+      "notes": "Nepal's paper names SBSM as the 2005 surveyor that measured at the top of the peak; the Chen abstract does not name the bureau, and the exhibit credits the name to Nepal's paper."
+    },
+    {
+      "id": 10,
+      "claim": "ledger row 3: \"China, 2005, thickness of the ice and snow on the summit: 3.50 m\"; body: \"The ice and snow on top was 3.50 m thick.\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim figure in the abstract."
+    },
+    {
+      "id": 11,
+      "claim": "ledger row 4: \"China, 2005, rock surface: 8,844.43 m\"; body: \"The rock under it stood at 8,844.43 m.\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "The orthometric height of the rock surface of the QF summit is 8844.43 m",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in the abstract and repeated by Nepal's paper and the administration."
+    },
+    {
+      "id": 12,
+      "claim": "\"China's official height until 2020\" (ledger row 4); chart legend \"Official height until 2020\"; chart label \"OFFICIAL, CHINA, UNTIL 2020\"; aria-label \"official until 2020\"",
+      "source": "China.org.cn reporting the National Administration of Surveying, Mapping and Geoinformation; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "It has been used until now as a nationally unified standard for the height from the peak's rock base. | Xi Jinping said today, he, together with President Bhandari, on behalf of China and Nepal, officially announced to the world that the new height of Mount Qomolangma is 8,848.86 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "The administration's quoted words put 8,844.43 m as the national standard through February 2018 and the ministry dates the official replacement to 8 December 2020; China.org.cn checked against local 03.txt (live fetch failed)."
+    },
+    {
+      "id": 13,
+      "claim": "ledger gap row: \"Gap between the 2 official heights: ice and snow / the rest: 3.57 m: 3.50 m / 7 cm\"",
+      "source": "Chen Junyong et al.; Survey Department, Government of Nepal",
+      "passage": "In the 2005 campaign the normal height and orthometric height (height above sea level) of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively. The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m. | height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954).",
+      "verdict": "SUPPORTED",
+      "notes": "8,848 - 8,844.43 = 3.57; 8,848 - 8,847.93 = 0.07; 3.50 + 0.07 = 3.57."
+    },
+    {
+      "id": 14,
+      "claim": "ledger row 6: \"Nepal and China, 2020, snow surface (announced jointly): 8,848.86 m\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China; Survey Department, Government of Nepal",
+      "passage": "She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters. | The final height was determined as 8848.86 m (IHRS) jointly.",
+      "verdict": "SUPPORTED",
+      "notes": "Figure, joint determination and 'snow surface' all trace."
+    },
+    {
+      "id": 15,
+      "claim": "ledger row 7: \"Age of the 1954 figure when Nepal's own first measurement was announced, 2020: 66\"",
+      "source": "Survey of India (B. L. Gulatee); Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "the following extracts from Technical Paper No. 8, 1954, are reproduced. | The height measurement of the highest peak of the world “Sagarmatha” was conducted by Nepal for the first time. | final height was announced jointly from Nepal and China on 8th of December 2020 from Kathmandu and Beijing through virtual media.",
+      "verdict": "SUPPORTED",
+      "notes": "2020 - 1954 = 66; 'first measurement' is Nepal's own account, attributed in the body."
+    },
+    {
+      "id": 16,
+      "claim": "ledgerNote: \"The Survey of India measured in feet: 29,028 ft is about 8,847.7 m, depending on which foot.\"",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet.",
+      "verdict": "SUPPORTED",
+      "notes": "Every height in the extract is in feet; 29,028 x 0.3048 = 8,847.734, x 0.3048006096 (US survey foot) = 8,847.752, x 0.3047996 = 8,847.723, so all candidate feet give about 8,847.7 m."
+    },
+    {
+      "id": 17,
+      "claim": "ledgerNote: \"8,848 m is the rounded figure that was in use, and the one Nepal's Survey Department gives for the 1954 height.\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954). | Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954.",
+      "verdict": "SUPPORTED",
+      "notes": "8,847.72 to 8,847.75 all round to 8,848, the figure Nepal's paper gives for Gulatee 1954."
+    },
+    {
+      "id": 18,
+      "claim": "verdict: \"Fraud detected: none.\" / \"Rules broken: none. Each height was the height of the surface it said it measured.\"",
+      "source": "Survey of India; China.org.cn (administration's words); Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "it is never bare of snow | It has been used until now as a nationally unified standard for the height from the peak's rock base. | finally reached a conclusion on the snow surface height of Mount Qomolangma based on the International Height Reference System",
+      "verdict": "SUPPORTED",
+      "notes": "China and the 2020 announcement name their surfaces outright; the 1954 report does so only implicitly (snow timing, never bare of snow), adequate for an editorial verdict that accuses no one."
+    },
+    {
+      "id": 19,
+      "claim": "verdict, Usefulness: \"full, for its surface. 2 correct figures, 3.57 m apart, for 1 mountain.\"",
+      "source": "Survey Department, Government of Nepal; China.org.cn (administration's words)",
+      "passage": "Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | the administration said that China maintains that the world's highest mountain measures 8,844.43 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "3.57 is the difference of the 2 figures in use; 'correct' is an editorial judgment on figures each true of its surface."
+    },
+    {
+      "id": 20,
+      "claim": "verdictNote: \"The 3 snow measurements, from 1954 (about 8,847.7 m), 2005 and 2020, sit within about 1.1 m of each other.\"",
+      "source": "Survey of India; Chen Junyong et al.; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet. | the normal height and orthometric height (height above sea level) of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively | She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "8,848.86 minus 8,847.72 to 8,847.75 gives 1.11 to 1.14, so 'about 1.1 m' holds for any foot; the inputs sit on different height datums (Nepal's paper says IHRS was adopted as the common datum in 2020), which the sentence does not deny."
+    },
+    {
+      "id": 21,
+      "claim": "verdictNote: \"The rock height sits 3.50 m under China's own snow height.\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "8,847.93 - 8,844.43 = 3.50, equal to the measured layer."
+    },
+    {
+      "id": 22,
+      "claim": "verdictNote: \"The joint figure is a snow height, on a summit the 1954 report described as never bare of snow.\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China; Survey of India (B. L. Gulatee)",
+      "passage": "She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters. | Although the rock summit is subject to violent seasonal winds, it is never bare of snow and the erosion is not likely to be considerable.",
+      "verdict": "SUPPORTED",
+      "notes": "Both halves trace on live fetches; the sentence sits inside the extracts from the 1954 paper."
+    },
+    {
+      "id": 23,
+      "claim": "body: \"The Survey of India measured Mount Everest between December and March, the months when, its report says, the amount of snow on the top is likely to be least.\"",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "The height has been determined during the months of December to March. This is the period when the amount of snow on the top is likely to be least as the north-west wind is in its full stride.",
+      "verdict": "SUPPORTED",
+      "notes": "Faithful paraphrase, attributed to the report."
+    },
+    {
+      "id": 24,
+      "claim": "body: \"The figure, published in 1954, was 29,028 feet: about 8,847.7 m, used as 8,848 m.\"",
+      "source": "Survey of India (B. L. Gulatee); Survey Department, Government of Nepal",
+      "passage": "the following extracts from Technical Paper No. 8, 1954, are reproduced. | Summary.—The newly determined height of Mount Everest is 29,028 feet. | height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954).",
+      "verdict": "SUPPORTED",
+      "notes": "Publication year, feet figure, the conversion (8,847.72 to 8,847.75 by foot) and the metric figure in use all trace."
+    },
+    {
+      "id": 25,
+      "claim": "body quote: \"The report added that the rock summit \"is never bare of snow\".\"",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "Although the rock summit is subject to violent seasonal winds, it is never bare of snow and the erosion is not likely to be considerable.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words are verbatim, confirmed on the live fetch."
+    },
+    {
+      "id": 26,
+      "claim": "body: \"Nepal and the world, in the words of Nepal's Survey Department, adopted it.\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "In spite of different height of Sagarmatha determined by different organizations, Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954.",
+      "verdict": "SUPPORTED",
+      "notes": "Attributed to the department and matches its wording."
+    },
+    {
+      "id": 27,
+      "claim": "body: \"A paper on the survey, in Science in China, gave its heights.\"",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "In 2005 China carried out a new geodetic campaign for the height determination of Qomolangma Feng—Mt. Everest (QF in short). | The orthometric height of the rock surface of the QF summit is 8844.43 m",
+      "verdict": "SUPPORTED",
+      "notes": "The paper reports the 2005 campaign's heights; no count claim is made."
+    },
+    {
+      "id": 28,
+      "claim": "body: \"The snow surface stood 8,847.93 m above sea level, about 20 cm above the 1954 measurement.\"",
+      "source": "Chen Junyong et al.; Survey of India (B. L. Gulatee)",
+      "passage": "the normal height and orthometric height (height above sea level) of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively | The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet.",
+      "verdict": "SUPPORTED",
+      "notes": "8,847.93 minus 8,847.72 to 8,847.75 is 18 to 21 cm, so 'about 20 cm' holds for any foot; DeepSeek's objection used the rounded 8,848, which the disclosure now explains."
+    },
+    {
+      "id": 29,
+      "claim": "body: \"China published the rock. The height, its surveying administration later said, was made public with the State Council's authorisation and became the national standard.\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "However the administration said: \"The height (of 8,844.43 meters) was made public (in 2005) with authorization from the State Council (China's cabinet) and according to due process inscribed in Surveying and Mapping Law of the People's Republic of China. It has been used until now as a nationally unified standard for the height from the peak's rock base.\"",
+      "verdict": "SUPPORTED",
+      "notes": "State Council authorisation and the national standard are inside the administration's direct quotation; checked against local 03.txt because both live fetches failed on a TLS certificate mismatch."
+    },
+    {
+      "id": 30,
+      "claim": "body: \"Until 2020 the mountain had 2 official heights, 3.57 m apart.\"",
+      "source": "Survey Department, Government of Nepal; China.org.cn (administration's words); Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | It has been used until now as a nationally unified standard for the height from the peak's rock base. | officially announced to the world that the new height of Mount Qomolangma is 8,848.86 meters",
+      "verdict": "SUPPORTED",
+      "notes": "8,848 - 8,844.43 = 3.57; the end date is the 2020 new height; 'official' is the exhibit's word for 2 government bodies' adopted figures."
+    },
+    {
+      "id": 31,
+      "claim": "body: \"3.50 m of the gap is the ice and snow China measured and left out of its official height.\"",
+      "source": "China.org.cn (administration's reasons as reported); Chen Junyong et al.",
+      "passage": "Second, they accurately measured the height of ice cover for the first time. Since the depth of ice cover changes from time to time, they exclude it from the height of the peak and measured the height of rock at 8844.43 meters. | the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "Measured and excluded is the administration's own reported description of its practice; 3.50 m is the paper's figure."
+    },
+    {
+      "id": 32,
+      "claim": "body: \"The other 7 cm is the difference between China's snow and Nepal's rounded figure.\"",
+      "source": "Chen Junyong et al.; Survey Department, Government of Nepal",
+      "passage": "of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively | height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954).",
+      "verdict": "SUPPORTED",
+      "notes": "8,848 - 8,847.93 = 0.07, described as a comparison with a rounded figure, not as agreement between surveys."
+    },
+    {
+      "id": 33,
+      "claim": "body: \"In February 2018 the National Administration of Surveying, Mapping and Geoinformation said nothing had changed.\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "China has never changed its stand on the measured height of Qomolangma, known as Mount Everest in the West, National Administration of Surveying, Mapping and Geo information said Saturday. | China Daily, February 11, 2018",
+      "verdict": "SUPPORTED",
+      "notes": "Dated 11 February 2018, statement made the Saturday before; 'nothing had changed' compresses 'never changed its stand' under the headline 'No change in Qomolangma's stated height'."
+    },
+    {
+      "id": 34,
+      "claim": "body: \"A China Daily report, carried by the state outlet China.org.cn, said that \"China maintains that the world's highest mountain measures 8,844.43 meters.\"\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "In response to a New York Times report in early Feb, the administration said that China maintains that the world's highest mountain measures 8,844.43 meters. | China Daily, February 11, 2018",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words are verbatim including the final period, and the preceding sentence puts them in the administration's mouth; the China Daily credit is on the page."
+    },
+    {
+      "id": 35,
+      "claim": "body quote: \"The administration called the figure \"a nationally unified standard for the height from the peak's rock base\".\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "It has been used until now as a nationally unified standard for the height from the peak's rock base.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, inside the administration's direct quotation; 'called the figure' slightly compresses 'has been used as'."
+    },
+    {
+      "id": 36,
+      "claim": "body: \"Its reason, as the article paraphrased it: the depth of the ice changes from time to time, so the ice is excluded from the height of the peak.\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "Explaining the discrepancy of 3.7 meters between the 1975 and 2005 figures, the administration cited three reasons. | Since the depth of ice cover changes from time to time, they exclude it from the height of the peak and measured the height of rock at 8844.43 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "Labelled as the article's paraphrase; the exclusion and its stated reason match, though in the article it is 1 of 3 reasons for the 1975 to 2005 difference."
+    },
+    {
+      "id": 37,
+      "claim": "body (Who lied): \"Nobody. Both heights were measured, and each was the height of the surface it named.\"",
+      "source": "Survey of India; China.org.cn (administration's words)",
+      "passage": "The height has been determined during the months of December to March. | It has been used until now as a nationally unified standard for the height from the peak's rock base.",
+      "verdict": "SUPPORTED",
+      "notes": "Attribution check: no person or country is accused; both figures rest on documented institutional measurements."
+    },
+    {
+      "id": 38,
+      "claim": "body: \"China's own survey measured the snow as well, about 20 cm above the 1954 survey, whose report gave odds of 20 to 1 against an error of more than 10 feet.\"",
+      "source": "Chen Junyong et al.; Survey of India (B. L. Gulatee)",
+      "passage": "the normal height and orthometric height (height above sea level) of the snow surface of the QF summit were obtained as 8846.67 m and 8847.93 m respectively | Bearing in mind the various possible sources of error, it is considered that the odds are 20 to 1 against this value being in error by more than 10 feet.",
+      "verdict": "SUPPORTED",
+      "notes": "About 20 cm holds (18 to 21 cm by foot) and the odds and 10 feet are exact on the live fetch."
+    },
+    {
+      "id": 39,
+      "claim": "body: \"Nepal had never measured its own number. The Survey Department's paper on the measurement announced in 2020 says the height measurement of Sagarmatha \"was conducted by Nepal for the first time\".\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "The height measurement of the highest peak of the world “Sagarmatha” was conducted by Nepal for the first time. | Since this was the first time Survey Department conducted the height measurement, department has developed capacity of the staff in mountain height measurement and geodetic data processing.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words verbatim in 05.txt; the first-time claim is the department's own account and is attributed as such."
+    },
+    {
+      "id": 40,
+      "claim": "body: \"Until then Nepal used the Survey of India's figure, 66 years old by 2020.\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.); Survey of India (B. L. Gulatee)",
+      "passage": "Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | the following extracts from Technical Paper No. 8, 1954, are reproduced.",
+      "verdict": "SUPPORTED",
+      "notes": "2020 - 1954 = 66, stated as the figure's age."
+    },
+    {
+      "id": 41,
+      "claim": "body: \"The department measured after the 2015 earthquakes, which, it wrote, raised the question of whether the height had changed.\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "In the mean time, devastating earthquakes triggered Nepal and arouse the question on change in the height of Sagarmatha due to the earthquake. Hence, to answer this probable query, Survey Department, Government of Nepal conducted the program to measure the height of Sagarmatha. | The major objective of this research is to determine the updated orthometric height of the Sagarmatha after devastating earthquake of 2015.",
+      "verdict": "SUPPORTED",
+      "notes": "Year, plural earthquakes and the question are all in the paper and attributed to it."
+    },
+    {
+      "id": 42,
+      "claim": "body: \"Nepal surveyed the summit, and the 2 countries determined the final height jointly.\"",
+      "source": "Survey Department, Government of Nepal; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "GNSS survey was also conducted at the top of Sagarmatha. | International Height Reference System (IHRS) was adopted as the common height datum for Nepal and China. The final height was determined as 8848.86 m (IHRS) jointly.",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's partial (China's 2020 summit survey unsourced) is fixed: the sentence now claims only Nepal's summit survey and the joint determination, both in Nepal's paper."
+    },
+    {
+      "id": 43,
+      "claim": "body: \"On 8 December 2020 Presidents Xi Jinping and Bidya Devi Bhandari exchanged letters announcing 8,848.86 m.\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "On December 8, 2020, President Xi Jinping and Nepalese President Bidya Devi Bhandari exchanged letters to jointly announce the new height of Mount Qomolangma.",
+      "verdict": "SUPPORTED",
+      "notes": "A documented institutional act on the ministry's own page (live fetch); Nepal's paper also records the presidents' messages."
+    },
+    {
+      "id": 44,
+      "claim": "body: \"In the Chinese foreign ministry's account, Xi said the survey teams had reached a conclusion on the snow surface height, based on the International Height Reference System.\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "For more than a year, the two countries' surveying teams have overcome all kinds of difficulties, solidly carried out their work, and finally reached a conclusion on the snow surface height of Mount Qomolangma based on the International Height Reference System.",
+      "verdict": "SUPPORTED",
+      "notes": "Reported, not asserted; the sentence follows 'Xi Jinping pointed out that' in the same paragraph, confirmed on the live fetch."
+    },
+    {
+      "id": 45,
+      "claim": "body: \"Bhandari, in the same account, announced the new snow surface height.\"",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "Reported through the ministry's account and matches its words."
+    },
+    {
+      "id": 46,
+      "claim": "body: \"Nepal's official height went up 0.86 m.\" (8,848.86 - 8,848)",
+      "source": "Survey Department, Government of Nepal; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954). | officially announced to the world that the new height of Mount Qomolangma is 8,848.86 meters",
+      "verdict": "SUPPORTED",
+      "notes": "8,848.86 - 8,848 = 0.86 on official figures, consistent with the disclosure's rule for figures in use."
+    },
+    {
+      "id": 47,
+      "claim": "body: \"China's went up 4.43 m, because the official height is now the snow.\" (8,848.86 - 8,844.43)",
+      "source": "China.org.cn (administration's words); Ministry of Foreign Affairs of the People's Republic of China; Chen Junyong et al.",
+      "passage": "the administration said that China maintains that the world's highest mountain measures 8,844.43 meters. | finally reached a conclusion on the snow surface height of Mount Qomolangma based on the International Height Reference System | the thickness of the ice-snow layer on the QF summit is 3.50 m.",
+      "verdict": "SUPPORTED",
+      "notes": "8,848.86 - 8,844.43 = 4.43 holds and the 2020 figure is a snow height, but 'because' explains only 3.50 m of the rise; the other 0.93 m is the 2020 snow figure sitting above the 2005 one (advisory)."
+    },
+    {
+      "id": 48,
+      "claim": "sources[0] text: Technical Paper No. 8 (1954) reproduced in Himalayan Journal 19; accepted height 29,028 feet; December to March; never bare of snow; 20 to 1 against an error of more than 10 feet",
+      "source": "Survey of India (B. L. Gulatee)",
+      "passage": "the following extracts from Technical Paper No. 8, 1954, are reproduced. | The height now accepted by the Survey of India is given as 29,028 feet. | it is considered that the odds are 20 to 1 against this value being in error by more than 10 feet.",
+      "verdict": "SUPPORTED",
+      "notes": "Every element matches the live page (Himalayan Journal 19, published 1956)."
+    },
+    {
+      "id": 49,
+      "claim": "sources[1] text: \"49(5), May 2006, p. 531\": snow 8847.93 m, rock 8844.43 m, ice-snow layer 3.50 m",
+      "source": "Chen Junyong et al., Science in China Series D",
+      "passage": "Science in China Series D 49(5), 2006/05, p. 531.",
+      "verdict": "SUPPORTED",
+      "notes": "Volume 49, pages 531 to 538 and May 2006 confirmed live; the issue number 5 is in the local 02.txt header but was not shown on my live fetch."
+    },
+    {
+      "id": 50,
+      "claim": "sources[2] name and text: \"(state media; the article is credited to China Daily)\"; \"China: No change in Qomolangma's stated height\", 11 February 2018; administration's statements as summarised; \"Used only for what the article quotes or reports the administration as saying.\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "China: No change in Qomolangma's stated height | China Daily, February 11, 2018 | It has been used until now as a nationally unified standard for the height from the peak's rock base.",
+      "verdict": "SUPPORTED",
+      "notes": "Title, date, credit and summary match local 03.txt; every use in the exhibit is either the administration's direct quotation or the article's report of what it said, so the new 'quotes or reports' wording is accurate; live fetch not retrieved."
+    },
+    {
+      "id": 51,
+      "claim": "sources[3] text: title, 8 December 2020, 8,848.86 meters, Xi's snow surface conclusion on IHRS, Bhandari's snow surface height",
+      "source": "Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "President Xi Jinping and Nepalese President Bidya Devi Bhandari Exchange Letters to Jointly Announce New Height of Mount Qomolangma | Updated: December 08, 2020 10:10",
+      "verdict": "SUPPORTED",
+      "notes": "Title and date match the live fetch; content covered in claims 43 to 45."
+    },
+    {
+      "id": 52,
+      "claim": "sources[4] text: \"Journal on Geoinformatics, Nepal, No. 20 (the paper is dated 2020), p. 59 ... gives China's 2005 snow and rock heights of 8847.93 m and 8844.43 m, citing Chen et al., and names the State Bureau of Surveying and Mapping as the body that determined them\"",
+      "source": "Survey Department, Government of Nepal (Dangol et al.)",
+      "passage": "Journal on Geoinformatics, Nepal -20, 2020 | 59 | In 2005, State Bureau of Surveying and Mapping (SBSM) of china determined the rock height of Sagarmatha as 8844.43m (Yamin, 2007). The orthometric heights of the snow surface and rock surface of the summit were determined as 8847.93m and 8844.43m respectively | in the 2005 height measurement by China (Chen, et.al, 2010, Chen, et. al., 2006).",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's 'confirms' is fixed to 'gives ... citing Chen et al.'; the paper names SBSM outright for the rock height and attributes both heights to the 2005 measurement by China that SBSM conducted, a fair synthesis."
+    },
+    {
+      "id": 53,
+      "claim": "disclosure: \"The Survey of India's 29,028 feet converts to about 8,847.7 m, depending on which foot; this exhibit uses 8,848 m for the figure in use and about 8,847.7 m where it compares measurements.\"",
+      "source": "Survey of India (B. L. Gulatee); Survey Department, Government of Nepal",
+      "passage": "The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet. | height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954).",
+      "verdict": "SUPPORTED",
+      "notes": "The rule is followed throughout: about 20 cm and about 1.1 m use about 8,847.7; the 3.57 m gap, the 7 cm and the 0.86 m use 8,848; the chart plots 8,848 labelled as the figure in use."
+    },
+    {
+      "id": 54,
+      "claim": "disclosure: \"China.org.cn is state media and is cited only for what it quotes or reports China's surveying administration as saying.\"",
+      "source": "China.org.cn (state media; the article is credited to China Daily), reporting the National Administration of Surveying, Mapping and Geoinformation",
+      "passage": "the administration said that China maintains that the world's highest mountain measures 8,844.43 meters. | Since the depth of ice cover changes from time to time, they exclude it from the height of the peak and measured the height of rock at 8844.43 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's 'own words' overstatement is fixed; the exhibit does not use the reporter's unattributed line about October 2005 or the 1975 figure."
+    },
+    {
+      "id": 55,
+      "claim": "chart caption: \"Until 2020 the official heights were 8,848 m (Survey of India, 1954, snow; 29,028 ft, about 8,847.7 m) and 8,844.43 m (China, 2005, rock). China's 2005 survey measured the snow at 8,847.93 m and the ice and snow at 3.50 m thick. The 2020 height, 8,848.86 m, is a snow surface.\" Axis 8,844 to 8,849.5 m",
+      "source": "Survey of India; Chen Junyong et al.; Survey Department, Government of Nepal; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "The weighted mean value of the height of Mount Everest works out to be 29,028 feet with a probable error of ± o.8 feet. | The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m. | She was pleased to work with His Excellency to announce the new snow surface height of Mount Qomolangma as 8,848.86 meters.",
+      "verdict": "SUPPORTED",
+      "notes": "All figures trace, the conversion holds, and the stated axis matches AX_MIN=8844 and AX_MAX=8849.5 in the code."
+    },
+    {
+      "id": 56,
+      "claim": "chart caption sources line: \"Sources: Survey of India, 1954; Chen et al., Science in China, 2006; China.org.cn, 2018; Ministry of Foreign Affairs of the People's Republic of China, 2020; Nepal Survey Department, 2020.\"",
+      "source": "All 5 listed sources",
+      "passage": "China Daily, February 11, 2018 | Updated: December 08, 2020 10:10 | Journal on Geoinformatics, Nepal -20, 2020 | 59",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's gap is fixed: China.org.cn, which carries the 'official' claim for 8,844.43 m, is now named, and the 5 names and years match the sources list."
+    },
+    {
+      "id": 57,
+      "claim": "chart labels: \"OFFICIAL, THE FIGURE NEPAL USED\" (8,848 m, Survey of India, 1954, snow); \"NOT THE OFFICIAL HEIGHT\" (8,847.93 m); \"Nepal and China, 2020, snow surface\" (8,848.86 m); bracket \"3.50 m of ice and snow\" / \"China, 2005, snow minus rock\"",
+      "source": "Survey Department, Government of Nepal; China.org.cn (administration's words); Chen Junyong et al.; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | It has been used until now as a nationally unified standard for the height from the peak's rock base. | the thickness of the ice-snow layer on the QF summit is 3.50 m. | the new snow surface height of Mount Qomolangma as 8,848.86 meters",
+      "verdict": "SUPPORTED",
+      "notes": "China's standard was the rock height, so its 2005 snow figure was not official; the bracket spans Y(8847.93) to Y(8844.43), 3.50 m."
+    },
+    {
+      "id": 58,
+      "claim": "chart x axis: \"YEAR OF THE FIGURE\", ticks 1954, 2005, 2020",
+      "source": "Survey of India; Chen Junyong et al.; Survey Department, Government of Nepal",
+      "passage": "the following extracts from Technical Paper No. 8, 1954, are reproduced. | In 2005 China carried out a new geodetic campaign for the height determination of Qomolangma Feng—Mt. Everest (QF in short). | final height was announced jointly from Nepal and China on 8th of December 2020",
+      "verdict": "SUPPORTED",
+      "notes": "Each tick is the year the figure is dated to; ticks are evenly spaced though 51 and 15 years apart, harmless because no line joins the dots."
+    },
+    {
+      "id": 59,
+      "claim": "chart aria-label: \"Survey of India, 1954, snow: 29,028 feet, about 8,847.7 metres, used as 8,848 metres, the figure Nepal used, official until 2020. China, 2005, snow surface: 8,847.93 metres. China, 2005, rock surface: 8,844.43 metres, official until 2020. Nepal and China, 2020, snow surface: 8,848.86 metres. A bracket marks 3.50 metres of ice and snow between China's 2005 snow and rock heights.\"",
+      "source": "Survey of India; Survey Department, Government of Nepal; Chen Junyong et al.; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "The height now accepted by the Survey of India is given as 29,028 feet. | Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954. | The orthometric height of the rock surface of the QF summit is 8844.43 m, and the thickness of the ice-snow layer on the QF summit is 3.50 m. | the new snow surface height of Mount Qomolangma as 8,848.86 meters",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's gap is fixed: the 1954 entry now carries the feet, the conversion, the figure in use, 'the figure Nepal used' and 'official until 2020', matching the visible caption."
+    },
+    {
+      "id": 60,
+      "claim": "chart DATA block: y1954 8848.00 (comment: 29,028 ft, Himalayan Journal 19, \"Plotted as 8,848 m, the figure in use, as Nepal's Survey Department gives it\"), snow05 8847.93, rock05 8844.43 (\"the State Bureau of Surveying and Mapping, per Nepal's paper\"; source Chen et al.), y2020 8848.86; \"Official until 2020: 8,848 m (the figure Nepal used) and 8,844.43 m (China's height)\"",
+      "source": "Survey of India; Survey Department, Government of Nepal; Chen Junyong et al.; Ministry of Foreign Affairs of the People's Republic of China",
+      "passage": "The newly determined height of Mount Everest is 29,028 feet. | height of Sagarmatha as 8848 m (290028 ft) (Gulatee, 1954). | In 2005, SBSM conducted GPS measurement at the top of the peak (Yamin, et. al., 2007). | The orthometric height of the rock surface of the QF summit is 8844.43 m | officially announced to the world that the new height of Mount Qomolangma is 8,848.86 meters",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2's partial is fixed: 8,848 m is now credited to Nepal's paper and SBSM to Nepal's paper; all 4 plotted values trace and nothing is interpolated."
+    }
+  ]
+}
