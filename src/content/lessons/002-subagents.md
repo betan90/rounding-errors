@@ -24,6 +24,9 @@ updates:
   - date: 2026-11-14
     text: "The repo has 8 agents: a lesson-drafter and a lesson-checker were added."
     lesson: "010"
+  - date: 2026-12-09
+    text: "The exhibit-researcher's tools line also names mcp__pdf-text__pdf_text, a tool from the repo's first MCP server, which reads a PDF."
+    lesson: "013"
 changed:
   - version: "2.1.316"
     text: "Added `CLAUDE_CODE_SUBAGENT_EFFORT` to set the effort level subagents run at when nothing else names one"

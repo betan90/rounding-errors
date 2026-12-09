@@ -25,6 +25,10 @@ livesIn:
     what: "1 line per agent run, with the effort each turn ran at and any effort named at launch"
   - path: "src/content/notes/003-research-time.md"
     what: "Note 003: the 39-minute research run"
+updates:
+  - date: 2026-12-09
+    text: "The exhibit-researcher's tools line also names mcp__pdf-text__pdf_text, a tool from the repo's first MCP server, which reads a PDF."
+    lesson: "013"
 changed:
   - version: "2.1.317"
     text: "Changed subagents and teammates on a different model from the main conversation to use that model's saved effort level or its default, instead of the session's effort level"

@@ -1,0 +1,145 @@
+{
+  "lesson": "013",
+  "checkedOn": "2026-12-09",
+  "scope": "Scoped recheck of the passages changed after reports/lessons/2026-12-08-013-check.json: the 2nd paragraph of \"## What went wrong\", the sentence in \"## What it does here\" starting \"It first worked through Claude Code in a headless session\", the frontmatter `simpler` and the livesIn entry for scripts/lib/pdftotext.mjs. The record's interactiveCalls block was checked against the 2 session transcripts it was copied from. 4 claims outside that list that also changed since the last check are added at the end and marked so.",
+  "claims": [
+    {
+      "claim": "The first call in an interactive session, on 9 December, failed with \"spawnSync pdftotext ENOENT\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Transcript 61bc1817-dc0b-4b4f-bec9-4e2a26481cc0.jsonl (entrypoint \"cli\", version 2.1.337): its only tool_use of mcp__pdf-text__pdf_text is at 2026-12-09T14:28:05.850Z, input {url: nepjol.info .../39479/30219, first_page: 2, last_page: 2}; the tool_result at 14:28:11.284Z has is_error: true and content \"spawnSync pdftotext ENOENT\" (26 characters). It is the first interactive call: across every transcript under ~/.claude/projects, the only earlier tool_use of the tool is the headless test (4c82f6c0, entrypoint \"sdk-cli\", 8 December); the 3184b03b main session and its 3 subagent transcripts mention the name but never call it. Recorded in reports/lessons/2026-12-08-013-mcp-test.json:43-46 and scripts/lib/pdftotext.mjs:5-6."
+    },
+    {
+      "claim": "On this machine pdftotext comes with Git for Windows",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "C:\\Program Files\\Git\\clangarm64\\bin\\pdftotext.exe exists (1,866,240 bytes); Git for Windows' own /usr/bin/astextplain:21 calls pdftotext. Recorded in scripts/lib/pdftotext.mjs:3-4 \"On this machine pdftotext comes with Git for Windows, in a folder that only Git Bash puts on PATH\" and mcp-test.json:6."
+    },
+    {
+      "claim": "pdftotext is on PATH only in Git Bash",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Git Bash: `which pdftotext` = /clangarm64/bin/pdftotext. Windows PATH (Machine + User, read from the registry): no pdftotext; its only Git entries are C:\\Program Files\\Git\\cmd. Claude Code's PowerShell tool found none in both sessions: 61bc at 14:28:17Z printed only the User PATH line \"C:\\Program Files\\Git\\cmd\", and 49f0 at 14:39:21Z printed \"pdftotext not on the Windows PATH\". A PowerShell started from Git Bash does find it, because it inherits Git Bash's PATH, which is the claim."
+    },
+    {
+      "claim": "The headless test ran in Git Bash",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Transcript 3184b03b-d790-43c2-8dbb-07e107cfb987.jsonl: a Bash tool call at 2026-12-08T15:31:13.862Z runs `mkdir -p ... cat > mcp.json <<'EOF' ... timeout 300 claude -p --model haiku --strict-mcp-config --mcp-config mcp.json ...`. Recorded in mcp-test.json:6 \"Git Bash, through Claude Code's Bash tool, so pdftotext ... was on the server's PATH\"."
+    },
+    {
+      "claim": "scripts/lib/pdftotext.mjs now also looks in Git for Windows' folders",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/lib/pdftotext.mjs:17 tries pdftotext on PATH, :18-24 then <ProgramFiles>\\Git\\{clangarm64,mingw64,mingw32}\\bin\\pdftotext.exe. Run on 9 December with only the Machine + User PATH: a bare spawnSync('pdftotext') fails with \"spawnSync pdftotext ENOENT\" and pdftotextPath() returns C:\\Program Files\\Git\\clangarm64\\bin\\pdftotext.exe. Session 61bc wrote the file at 14:29:03Z, 1 minute after the failure."
+    },
+    {
+      "claim": "Its comment records the failure",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/lib/pdftotext.mjs:4-6 \"Claude Code starts an MCP server with the Windows PATH, so on 9 December 2026 the pdf-text server's first call in an interactive session failed with \\\"spawnSync pdftotext ENOENT\\\".\""
+    },
+    {
+      "claim": "A new session's identical call returned page 2",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Transcript 49f0b07d-8afc-4a70-a91e-102f71aad682.jsonl (entrypoint \"cli\", version 2.1.340; a different session id, starting 14:38:38Z after 61bc's last entry at 14:35:05Z): tool_use at 2026-12-09T14:38:55.168Z with the same input as the failing call (same url, first_page 2, last_page 2); the tool_result at 14:39:00.050Z has no is_error field and its text opens \"[page 2]\", with no other [page N] marker."
+    },
+    {
+      "claim": "Attribution: the new session's call is recorded in reports/lessons/2026-12-08-013-mcp-test.json",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp-test.json:40 \"Same input both times: the Nepal paper, first_page 2, last_page 2.\"; :49-53 second call isError false, resultChars 2505, note \"After scripts/lib/pdftotext.mjs, in a new session.\""
+    },
+    {
+      "claim": "Record interactiveCalls[0]: at 2026-12-09T14:28:05.850Z, claudeCode 2.1.337, isError true, result \"spawnSync pdftotext ENOENT\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "61bc transcript: tool_use timestamp 2026-12-09T14:28:05.850Z, version field 2.1.337 (the only version in the file), tool_result is_error: true, content the string \"spawnSync pdftotext ENOENT\"."
+    },
+    {
+      "claim": "Record interactiveCalls[1]: at 2026-12-09T14:38:55.168Z, claudeCode 2.1.340, isError false, resultChars 2505",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "49f0 transcript: tool_use timestamp 2026-12-09T14:38:55.168Z, version field 2.1.340 (the only version in the file), tool_result without is_error. The returned text is 2,505 characters (2,505 code points too); the JSON-wrapped content array is 2,579, as is toolUseResult serialized, so 2505 measures the text, not the wrapper."
+    },
+    {
+      "claim": "Record note: pdftotext was not on the Windows PATH (PowerShell's Get-Command found none), so the helper's Git for Windows fallback supplied it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Get-Command found none in 49f0's PowerShell tool at 14:39:21Z (\"pdftotext not on the Windows PATH\") and in 61bc's at 14:28:17Z; the Machine + User PATH has none on 9 December; under that PATH the helper returns the clangarm64 path (reproduced). The session also changed Claude Code version (2.1.337 to 2.1.340), so the changelog was checked for another cause: raw CHANGELOG.md lines 3-206 (2.1.340 and 2.1.339) have no MCP PATH or environment change; the nearest, line 41 \"Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git\", is about hangs in Python servers."
+    },
+    {
+      "claim": "Record note: the text included the page 2 sentence the headless run quoted",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "49f0 tool_result text, offset 630: \"In spite of different height of Sagarmatha determined by different organizations, Nepal and the world have been adopting the height determined by B. L. Gulatee in 1954.\", verbatim, matching mcp-test.json:62."
+    },
+    {
+      "claim": "Record: the block was copied from the 2 sessions' transcripts, after the human approved the server on 9 December",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Every field in mcp-test.json:39-55 matches the 2 transcripts (above). .claude/settings.local.json:50-51 \"enabledMcpjsonServers\": [\"pdf-text\"]; the last check found it unapproved earlier on 9 December, and the 14:28Z call needed it approved."
+    },
+    {
+      "claim": "It first worked through Claude Code in a headless session, not an agent (reports/lessons/2026-12-08-013-mcp-test.json)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "The earliest tool_use of mcp__pdf-text__pdf_text in any transcript is 4c82f6c0-4e8e-43d8-b201-e0857c561bb6.jsonl (entrypoint \"sdk-cli\", no sidechain lines) at 2026-12-08T15:31:21.834Z, returning 23,788 characters with no is_error. mcp-test.json:2 \"run through Claude Code in a headless session before any agent here could use it\", :29-36 isError false."
+    },
+    {
+      "claim": "Same sentence: Claude Code 2.1.337, claude-haiku-5-5, loaded with --strict-mcp-config --mcp-config",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "4c82f6c0 transcript: version 2.1.337, message.model claude-haiku-5-5; the launching Bash call (3184b03b, 15:31:13Z) passes --strict-mcp-config --mcp-config mcp.json; mcp-test.json:3-5."
+    },
+    {
+      "claim": "simpler: no agent run has used the tool yet",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl: 146 lines, 0 match pdf_text or pdf-text, 0 match \"mcp__. No subagent transcript under ~/.claude/projects has a tool_use of mcp__pdf-text__pdf_text (3184b03b/subagents agent-a352ff2c73935653e, agent-ab3f8d0276c251b5f and agent-ab57c4a68cd4ad2a5 contain the name only as text). Both interactive calls were the main session's (0 sidechain lines in 61bc and 49f0)."
+    },
+    {
+      "claim": "simpler: its first interactive call failed",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "61bc transcript, 2026-12-09T14:28:05.850Z, is_error: true, \"spawnSync pdftotext ENOENT\". The simpler still backs `learning only`: 1 main-session call has worked, no agent run has made one."
+    },
+    {
+      "claim": "livesIn scripts/lib/pdftotext.mjs: finds pdftotext for the server and for fetch-sources.mjs: on PATH, then in Git for Windows' folders",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:25 imports pdftotextPath, :46 execFileSync(pdftotextPath(), ...); scripts/fetch-sources.mjs:26 imports it, :69 execFileSync(pdftotextPath(), ...); scripts/lib/pdftotext.mjs:17 PATH, :18-24 Git folders. The file exists but is untracked (not ignored), like .mcp.json, scripts/pdf-text-mcp.mjs and the mcp-test.json record: check-house-rules.mjs:152 checks only that the path exists, so it passes here and would fail in a CI checkout unless they are committed with the lesson."
+    },
+    {
+      "claim": "node scripts/check-house-rules.mjs src/content/lessons/013-mcp-servers.md passes",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Output \"ok  src/content/lessons/013-mcp-servers.md\", exit 0, on 9 December."
+    },
+    {
+      "claim": "(Outside the scoped passages, changed since the last check) livesIn and body: scripts/pdf-text-mcp.mjs is 88 lines",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "wc -l scripts/pdf-text-mcp.mjs = 88 (the last check counted 86, before the helper import)."
+    },
+    {
+      "claim": "(Outside the scoped passages) It runs the same pdftotext as scripts/fetch-sources.mjs",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Both now call pdftotextPath() from scripts/lib/pdftotext.mjs: pdf-text-mcp.mjs:46, fetch-sources.mjs:69."
+    },
+    {
+      "claim": "(Outside the scoped passages, changed since the last check) A human approved it in an interactive session on 9 December (enabledMcpjsonServers in .claude/settings.local.json); livesIn .claude/settings.local.json with tracked: false",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/settings.local.json:50-51 \"enabledMcpjsonServers\": [\"pdf-text\"]; git ignores it (via ~/.config/git/ignore:1 **/.claude/settings.local.json) and does not track it, so tracked: false is right."
+    },
+    {
+      "claim": "(Outside the scoped passages) checkedOn.claudeCode 2.1.337",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "The claims about Claude Code were checked on 2.1.337 (2026-12-08-013-check.json). `claude --version` now prints \"2.1.340 (Claude Code)\" and the working call ran on 2.1.340, but this recheck covered only repo claims and the lesson names no version for that call, so the field still describes the check. The changelog disclosure (2.1.326 to 2.1.339) remains accurate for the `changed` list."
+    }
+  ]
+}

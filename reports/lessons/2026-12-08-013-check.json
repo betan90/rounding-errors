@@ -1,0 +1,328 @@
+{
+  "lesson": "013",
+  "checkedOn": "2026-12-09",
+  "claims": [
+    {
+      "claim": "feature: \"MCP servers\" is a feature string /stack groups by",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "src/data/stack.mjs:138 feature: 'MCP servers' (working tree; the row moved out of `unused` in the uncommitted diff); src/pages/stack.astro:55 mcp: 'MCP servers'; .claude/rules/lessons.md:17 lists `MCP servers`"
+    },
+    {
+      "claim": "status: in use",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".mcp.json:3-6 configures the pdf-text server; .claude/agents/exhibit-researcher.md:4 names mcp__pdf-text__pdf_text; src/data/stack.mjs:138 lists it as a used feature. All uncommitted on 9 December."
+    },
+    {
+      "claim": "verdict: learning only (no agent has used the tool; the main session still converts PDFs)",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/model-log.jsonl: 0 of 144 lines mention pdf_text or an mcp__ tool; .claude/agents/exhibit-researcher.md:18 falls back to the main session's pdftotext. The evidence supports nothing stronger."
+    },
+    {
+      "claim": "simpler: the main session converted PDF primaries with pdftotext before the server existed",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show HEAD:.claude/agents/exhibit-researcher.md line 18: \"When a primary source exists only as a PDF, list its URL under a line headed \\\"PDFs for local extraction\\\" so the main session can convert it with pdftotext\"; reports/021-everest/drafting/2026-12-08-ae48755bd6dbd1692/brief.md:3 \"the Nepal paper is a PDF, read with pdftotext\""
+    },
+    {
+      "claim": "simpler: and still does until the server is approved",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/exhibit-researcher.md:18 \"If that tool is not available to you (the server runs only after a human approves it) or it returns an error, list the URL under a line headed \\\"PDFs for local extraction\\\"\"; ~/.claude.json project entry has enabledMcpjsonServers: [] (not approved on 9 December)"
+    },
+    {
+      "claim": "simpler: 1 line in the researcher's rules already handled PDFs",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git show HEAD:.claude/agents/exhibit-researcher.md: the fetching rules are 1 line (line 18) and its PDF instruction is 1 sentence"
+    },
+    {
+      "claim": "teaser: this repo's first MCP server; it reads a PDF",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "git log --all -- .mcp.json scripts/pdf-text-mcp.mjs returns nothing; git HEAD src/data/stack.mjs listed MCP servers under `unused` (\"Every outside service is reached by a script or by Claude Code's own fetch tools.\")"
+    },
+    {
+      "claim": "teaser and body: built on 8 December 2026, the day the lesson was written, in order to write it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:9 \"Built 8 December 2026 for lesson 013.\"; lesson date 2026-12-08; file times 8 December 23:30 (+0800) for .mcp.json and the script"
+    },
+    {
+      "claim": "teaser, simpler and body: no agent has called the tool; reports/model-log.jsonl shows 0 agent runs calling it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "grep -c 'pdf_text\\|pdf-text' reports/model-log.jsonl = 0; grep -c '\"mcp__' = 0 (144 lines, last run 9 December)"
+    },
+    {
+      "claim": "checkedOn.claudeCode: 2.1.337",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "claude --version prints \"2.1.337 (Claude Code)\" on 9 December; the headless test transcript (~/.claude/projects/...-scratchpad-mcptest/4c82f6c0-....jsonl) records version 2.1.337. Note: every agent run logged on 8 December, including the claude-code-guide docs research (reports/model-log.jsonl:138), ran inside a 2.1.333 session, so the brief's \"fetched against Claude Code 2.1.337 by the claude-code-guide agent\" is loose; the lesson's field follows the rule's `claude --version` definition."
+    },
+    {
+      "claim": "livesIn .mcp.json: 1 server, pdf-text, started with node",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".mcp.json:3-5 \"pdf-text\": { \"command\": \"node\", ... }"
+    },
+    {
+      "claim": "livesIn and body: scripts/pdf-text-mcp.mjs is 86 lines, with 1 tool, pdf_text, which downloads a PDF and returns its text",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "wc -l scripts/pdf-text-mcp.mjs = 86; line 65-66 server.registerTool('pdf_text', ...) is the only tool; line 33 fetch(url ...), line 44 pdftotext"
+    },
+    {
+      "claim": "livesIn .claude/agents/exhibit-researcher.md: its tools line names mcp__pdf-text__pdf_text and its fetching rules say when to use it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/exhibit-researcher.md:4 \"tools: WebSearch, WebFetch, Read, Grep, Glob, mcp__pdf-text__pdf_text\"; line 18 \"When a primary source exists only as a PDF, read it with the pdf_text tool\""
+    },
+    {
+      "claim": "livesIn reports/lessons/2026-12-08-013-mcp-test.json: the 1 run of the server through Claude Code, headless, with its tool calls and result",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/lessons/2026-12-08-013-mcp-test.json:2 \"run through Claude Code in a headless session\", toolCalls lines 17-35, result lines 36-42; only 1 headless transcript on this machine calls mcp__pdf-text__pdf_text"
+    },
+    {
+      "claim": "changed 2.1.326: \"Fixed `/mcp` not showing why a local (stdio) MCP server failed to start\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md:2177, under ## 2.1.326 (line 2092); docs changelog:2493 under **2.1.326**"
+    },
+    {
+      "claim": "changed 2.1.326: \"Improved the error for a settings or `.mcp.json` file with broken JSON: it now gives the line and column\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md:2354, under ## 2.1.326; docs changelog:2387"
+    },
+    {
+      "claim": "changed 2.1.327: \"Fixed `claude mcp add` and `claude mcp remove` with project scope deleting other top-level keys from `.mcp.json`, such as `$schema` or another tool's `servers`\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md:1928, under ## 2.1.327 (line 1916); docs changelog:2172"
+    },
+    {
+      "claim": "changed 2.1.332: \"Fixed the terminal freezing, and ignoring Ctrl+C, while a local MCP server floods its standard output\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "raw CHANGELOG.md:1217, under ## 2.1.332 (line 1200); docs changelog:1380"
+    },
+    {
+      "claim": "sources: the 4 pages (mcp, sub-agents, cli-reference, changelog) carry what each source line says they support",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "All 4 fetched on 9 December as .md (HTTP 200); each supported passage is cited in the claims below"
+    },
+    {
+      "claim": "An MCP server gives Claude Code tools it does not have built in: \"MCP servers give Claude Code access to your tools, databases, and APIs\", through the Model Context Protocol, \"an open source standard for AI-tool integrations\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:9 \"through the [Model Context Protocol (MCP)](...), an open source standard for AI-tool integrations. MCP servers give Claude Code access to your tools, databases, and APIs.\""
+    },
+    {
+      "claim": "\"The simplest kind runs on your own computer.\"",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "mcp.md never calls any kind simplest; it lists the local stdio server as \"Option 3\" of 4 (headings at lines 65, 91, 113, 152)",
+      "fix": "Cut \"simplest\": \"One kind runs on your own computer.\""
+    },
+    {
+      "claim": "Quote: \"Stdio servers run as local processes on your machine. They're ideal for tools that need direct system access or custom scripts.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:115, verbatim"
+    },
+    {
+      "claim": "Quote: \"Project-scoped servers enable team collaboration by storing configurations in a `.mcp.json` file at your project's root directory.\" The page says to check that file into version control.",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:886, verbatim; same line \"Check `.mcp.json` into version control so everyone on your team gets the same MCP tools and services.\""
+    },
+    {
+      "claim": "Quote: \"Claude Code prompts for approval in interactive sessions before using project-scoped servers from `.mcp.json` files.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:906, verbatim after \"For security reasons, \""
+    },
+    {
+      "claim": "\"A project server does not run on arrival\" (introducing the approval quote)",
+      "kind": "claude-code",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "mcp.md:908, the paragraph after the quoted one: \"In `claude -p` runs, [Agent SDK](...) sessions, and [cloud sessions](...) outside a [project](...)'s threads, Claude Code can't show that prompt: it loads project-scoped servers without asking.\" The approval applies to interactive sessions only.",
+      "fix": "\"In an interactive session a project server does not run until approved:\" + the quote, and add that in `claude -p` runs Claude Code \"loads project-scoped servers without asking\" (mcp.md). This also explains why the lesson's headless test used --strict-mcp-config."
+    },
+    {
+      "claim": "Claude Code sets CLAUDE_PROJECT_DIR in the server's environment to the project root",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:117 \"Claude Code sets `CLAUDE_PROJECT_DIR` in the spawned server's environment to the project root\""
+    },
+    {
+      "claim": "Using it in a project .mcp.json \"requires a default such as `${CLAUDE_PROJECT_DIR:-.}`.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:119 \"referencing it via `${VAR}` expansion in the `command` or `args` of a project-scoped `.mcp.json` entry ... requires a default such as `${CLAUDE_PROJECT_DIR:-.}`.\""
+    },
+    {
+      "claim": "Each tool gets a full name of the form mcp__<server>__<tool>; /mcp shows it",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:1830 \"Run `/mcp` in your session and select the tool to see its full name, such as `mcp__<server>__<tool>`.\""
+    },
+    {
+      "claim": "Subagents \"inherit the built-in tools and MCP tools available in the main conversation\", narrowed by 2 filters",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:445 \"Subagents inherit the [built-in tools](...) and MCP tools available in the main conversation, narrowed by two filters.\" (link formatting only)"
+    },
+    {
+      "claim": "Quote: \"The `tools` and `disallowedTools` fields also take entries for a whole MCP server.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "sub-agents.md:499 \"The `tools` and `disallowedTools` fields also take entries for a whole MCP server:\" (the page ends the sentence with a colon before a table; the words are verbatim)"
+    },
+    {
+      "claim": "claude mcp list shows each server's health, \"such as `✔ Connected`, `! Needs authentication`, or `✘ Failed to connect`.\"",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:249, verbatim"
+    },
+    {
+      "claim": "A headless run can load servers from a file with --mcp-config",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "cli-reference.md:109 `--mcp-config`: \"Load MCP servers from JSON files or strings (space-separated).\""
+    },
+    {
+      "claim": "--strict-mcp-config skips the ones in .mcp.json and loads only those passed",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "cli-reference.md:134 \"Skip the MCP servers configured in places such as `.mcp.json`, `~/.claude.json`, or a plugin, and load the ones you pass with `--mcp-config`.\""
+    },
+    {
+      "claim": "It has had 1 day to produce results",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "Server built 8 December (scripts/pdf-text-mcp.mjs:9); lesson dated 8 December; no result is claimed beyond the 1 headless test"
+    },
+    {
+      "claim": "Quote from the researcher's rules: \"Read cannot render PDFs on this machine (pdftoppm is not installed) and WebFetch returns them as binary\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/exhibit-researcher.md:18, verbatim (also in git HEAD)"
+    },
+    {
+      "claim": "For exhibit 021 the Nepal Survey Department paper is a PDF, the main session read it with pdftotext by hand, and reports/021-everest/drafting/2026-12-08-ae48755bd6dbd1692/brief.md records it",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "brief.md:3 \"the main session fetched ... the Nepal Survey Department paper directly (plain curl; the Nepal paper is a PDF, read with pdftotext)\"; brief.md:48 \"Nepal's Survey Department\". File is untracked on 9 December."
+    },
+    {
+      "claim": "Built on the official SDK, @modelcontextprotocol/sdk 1.32.2, a devDependency in package.json",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "package.json:21 \"@modelcontextprotocol/sdk\": \"^1.32.2\" under devDependencies (uncommitted); package-lock.json:1353 \"version\": \"1.32.2\"; scripts/pdf-text-mcp.mjs:21-22 imports McpServer and StdioServerTransport from it; node_modules/@modelcontextprotocol/sdk/package.json author \"Anthropic, PBC\", repository modelcontextprotocol/typescript-sdk; src/data/methodology.mjs:189 \"The official MCP SDK.\" No page in the lesson's sources calls it official."
+    },
+    {
+      "claim": "It runs the same pdftotext as scripts/fetch-sources.mjs",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/fetch-sources.mjs:68 execFileSync('pdftotext', ['-enc', 'UTF-8', pdf, txt], ...); scripts/pdf-text-mcp.mjs:44 execFileSync('pdftotext', ['-enc', 'UTF-8', ...range, pdf, txt], ...)"
+    },
+    {
+      "claim": "It returns the text with a [page N] line before each page, cut at 100,000 characters",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:26 MAX_CHARS = 100_000; :48 `[page ${start + i}]\\n${p.trim()}`; :50-53 cut"
+    },
+    {
+      "claim": "Code block: the registerTool call, trimmed",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "diff of lesson lines 66-73 against scripts/pdf-text-mcp.mjs:65-72: identical"
+    },
+    {
+      "claim": "The researcher's tools line now ends mcp__pdf-text__pdf_text; its rules say to read a PDF primary with the tool or, if it is not available, list the PDF for the main session as before",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": ".claude/agents/exhibit-researcher.md:4 and :18; git diff shows the old rule only listed PDFs for the main session"
+    },
+    {
+      "claim": "It has run through Claude Code once, in a headless session, not in an agent: Claude Code 2.1.337, claude-haiku-5-5, loaded with --strict-mcp-config --mcp-config",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "reports/lessons/2026-12-08-013-mcp-test.json:3-5; the transcript records version 2.1.337 and model claude-haiku-5-5"
+    },
+    {
+      "claim": "The session first called ToolSearch with select:mcp__pdf-text__pdf_text, which the record notes as \"MCP tools load on demand\", then called the tool on the Nepal paper",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp-test.json:19-31, :24 \"MCP tools load on demand; the model asked for this one by name\"; transcript tool_use at 15:31:20.495Z (ToolSearch) and 15:31:21.834Z (mcp__pdf-text__pdf_text, nepjol.info URL)"
+    },
+    {
+      "claim": "The tool call got 24,679 characters back",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The record says it (mcp-test.json:32 \"resultChars\": 24679), but the figure is wrong. The transcript's tool_result text is 23,788 characters, and `node scripts/pdf-text-mcp.mjs --test <the Nepal URL>` returns 23,788 characters over 8 pages on 9 December. 24,679 is the length of the JSON-serialized result object, [{\"type\":\"text\",\"text\":\"...\"}], with its escapes.",
+      "fix": "\"got 23,788 characters back\", and correct resultChars in reports/lessons/2026-12-08-013-mcp-test.json to 23788 (or rename the field to say it measures the JSON), since the transcript that shows it is untracked and deleted after 30 days"
+    },
+    {
+      "claim": "It quoted the page 2 sentence it was asked for",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp-test.json:41 \"The sentence is on **[page 2]**\"; in the transcript's tool result the sentence (offset 3544) falls between [page 2] (2884) and [page 3] (5391)"
+    },
+    {
+      "claim": "The project server waits for a human to approve it in an interactive session",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:906 (approval in interactive sessions); mcp.md:253 \"Pending approval (run `claude` to approve)\"; ~/.claude.json shows enabledMcpjsonServers: [] for this project on 9 December"
+    },
+    {
+      "claim": "Nepal's journal site refused the server's download with a 403",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:29-30; the main-session transcript (untracked) shows \"Error: https://www.nepjol.info/index.php/NJG/article/download/39479/30219 answered HTTP 403.\""
+    },
+    {
+      "claim": "Quote of the script's comment: \"The request names this tool as its user agent: Nepal's journal site refuses Node's default one with a 403 and serves the same PDF to this.\"",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:29-30, verbatim across 2 comment lines"
+    },
+    {
+      "claim": "The request now sends 'User-Agent': 'pdf-text-mcp/1.0'",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "scripts/pdf-text-mcp.mjs:33 headers: { Accept: ..., 'User-Agent': 'pdf-text-mcp/1.0' }"
+    },
+    {
+      "claim": "/methodology carries the same line (src/data/methodology.mjs, entry script:pdf-text-mcp.mjs)",
+      "kind": "repo",
+      "verdict": "NOT SUPPORTED",
+      "evidence": "The entry records the same fact in a different line. src/data/methodology.mjs:144 \"Its requests name the tool as their user agent: Nepal's journal site refused Node's default with a 403.\" The script says \"refuses Node's default one with a 403 and serves the same PDF to this.\"",
+      "fix": "\"/methodology records the same fix (src/data/methodology.mjs, entry script:pdf-text-mcp.mjs)\""
+    },
+    {
+      "claim": "Try it: write a stdio server with 1 tool, list it in .mcp.json at the project root, start Claude Code there and approve it when asked",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:886 (.mcp.json at the project root); mcp.md:906 (approval prompt in interactive sessions)"
+    },
+    {
+      "claim": "Code block: this repo's .mcp.json",
+      "kind": "repo",
+      "verdict": "SUPPORTED",
+      "evidence": "diff of lesson lines 89-96 against .mcp.json:1-8: identical"
+    },
+    {
+      "claim": "Run claude mcp list to see whether it connected, and /mcp to see its tool's full name",
+      "kind": "claude-code",
+      "verdict": "SUPPORTED",
+      "evidence": "mcp.md:249 (health status); mcp.md:1830 (\"Run `/mcp` in your session and select the tool to see its full name\")"
+    }
+  ]
+}

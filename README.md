@@ -8,8 +8,8 @@ From 14 November 2026 the site led with lessons on the tooling. Since 30 Novembe
 
 ## What is on the site
 
-- **The museum** (`src/content/exhibits/`): 20 exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
-- **Lessons** (`src/content/lessons/`): CLAUDE.md and memory, subagents, hooks, slash commands and skills, settings and permissions, headless mode, models and effort. Each is checked against a stated Claude Code version.
+- **The museum** (`src/content/exhibits/`): 21 exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
+- **Lessons** (`src/content/lessons/`): CLAUDE.md and memory, subagents, hooks, slash commands and skills, settings and permissions, headless mode, models and effort, MCP servers. Each is checked against a stated Claude Code version.
 - **The stack** (`/stack`): every Claude Code file this project uses, by feature, marked in git, in the repo but not in git, or on 1 machine only.
 - **Methodology** (`/methodology`): every agent, hook, script, workflow and dependency, with model history and a changelog, built from the repo at build time.
 - **Notes** (`src/content/notes/`): experiments and their results, such as the drafting benchmark across models and effort levels.
@@ -34,4 +34,4 @@ npm run preview   # preview the production build
 
 ## Open
 
-- Lessons for features the repo does not use yet: MCP servers, plugins.
+- A lesson for the 1 feature the repo does not use yet: plugins.
