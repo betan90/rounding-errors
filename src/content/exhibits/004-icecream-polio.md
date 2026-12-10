@@ -18,7 +18,7 @@ ledger:
     gap: true
   - label: "Sugar consumption drop (Sandler's self-report, no independent measurement)"
     value: "~90%"
-ledgerNote: "The case counts are the pair later accounts attribute to the North Carolina State Health Department. This site has not seen the department's own table, and other counts exist: a state history encyclopedia gives 2,516 for 1948, and Sandler's book gives 214 for 1949, 2,402 fewer than 1948, crediting the National Office of Vital Statistics. Each pair is a drop of 91% to 92%. The sugar figure has exactly 1 source: Sandler himself. No independent measurement of statewide sugar consumption in 1949 has ever been produced."
+ledgerNote: "The case counts are the pair later accounts attribute to the North Carolina State Health Department. This site has not seen the department's own table, and other counts exist: a state history encyclopedia gives 2,516 for 1948, and Sandler's book gives 214 for 1949, 2,402 fewer than 1948, which puts its 1948 count at 2,616, crediting the National Office of Vital Statistics. Each pair is a drop of 91% to 92%. The sugar figure has exactly 1 source: Sandler himself. No independent measurement of statewide sugar consumption in 1949 has ever been produced."
 verdict:
   - key: "Fraud detected"
     value: "none. A sincere doctor and a genuine correlation."
@@ -27,7 +27,7 @@ verdict:
   - key: "Usefulness of the headline figure"
     value: "it was true, and it meant nothing."
     long: true
-verdictNote: "Ireland's numbers disagreed. Argentina's were disputed. China's didn't add up. This one is different, and worse in an instructive way: every number here is real. Polio really fell 91%. Sugar sales really dropped. The correlation was genuine. It just wasn't the reason, which is the most expensive number there is, the true one that means nothing."
+verdictNote: "Ireland's numbers disagreed. Argentina's were disputed. China's didn't add up. This one is different, and worse in an instructive way: the drop was real. Polio fell 91% to 92% on every count of it. Sugar sales dropped, by the only measure there is, Sandler's. The correlation was genuine. It just wasn't the reason, which is the most expensive number there is, the true one that means nothing."
 sources:
   - name: "Mountain Xpress"
     text: "Asheville Archives: Sugar-free theory for curing polio elicits harsh criticism, 1948, confirmed by direct quotation: on Aug. 8, 1948, The Asheville Citizen reported Dr. James H. Cherry, president of the Buncombe County Medical Society and chief of staff of the Asheville Orthopedic Home, calling Sandler's theory \"ridiculous\" in an official statement on behalf of both organizations: \"We feel Dr. Sandler's theory is absolutely without foundation. We do not feel that reducing the intake of soft drinks, pastries, and other sweets has been proved to have any effect on the immunity of the human body against polio.\""
