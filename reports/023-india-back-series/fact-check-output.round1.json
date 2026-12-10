@@ -1,0 +1,359 @@
+{
+  "exhibit": "023",
+  "checkedAt": "2026-12-10T09:28:54.097Z",
+  "checkedAtTyped": "2026-12-10T12:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title: \"10.78% in the draft, 8.5% in the official series\" (figures)",
+      "source": "Committee on Real Sector Statistics draft, p. 145, Table 5.2; CSO Press Note 28 November 2018, p. 3, Table 1",
+      "passage": "2010-11  10.26               10.78               8.91         9.42 [...] GDP Growth                                                                              8.5   5.2",
+      "verdict": "SUPPORTED",
+      "notes": "10.78 is the committee's market-price new back series for 2010-11; the CSO's 8.5 matches 83,01,235 / 76,51,078 = 8.50% from the same table's levels."
+    },
+    {
+      "id": 2,
+      "claim": "Calling the CSO's series \"official\" (title, status, ledger label, body x3, verdictNote context)",
+      "source": "PIB Release ID 1543342, paras 3, 5 and 6; CSO Press Note, pp. 2-3",
+      "passage": "For back casting the series till 2004-05, various alternatives are being worked out and the back series will be finalized and released after due consultation with Advisory Committee on National Accounts. [...] Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "verdict": "SUPPORTED",
+      "notes": "No retrieved passage applies the word official to the CSO's series, but the ministry calls the committee's estimates not official and says the back series will be finalised and released after the Advisory Committee, which the CSO's Government of India release then is; the label is a fair institutional characterisation."
+    },
+    {
+      "id": 3,
+      "claim": "Usefulness verdict: \"as official history, the CSO's 7.7% and 8.5%, by the ministry's designation\"",
+      "source": "PIB Release ID 1543342; CSO Press Note, p. 3",
+      "passage": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The only designation in the sources is negative (the committee's figures are not official); no retrieved passage shows the ministry designating the CSO's series official, so 'by the ministry's designation' overstates an act the sources do not show."
+    },
+    {
+      "id": 4,
+      "claim": "Status: \"the Central Statistics Office released the official back series on 28 November 2018\"",
+      "source": "CSO Press Note, pp. 1-2",
+      "passage": "This press Release is embargoed against publication, telecast or circulation on internet till 4.30 pm today i.e. 28th November 2018",
+      "verdict": "SUPPORTED",
+      "notes": "Cover embargo line and the p. 2 dateline 'Dated, the 28th November, 2018' both give the date."
+    },
+    {
+      "id": 5,
+      "claim": "\"the committee's draft is still on the ministry's website\" (status); \"It is still there.\" (body)",
+      "source": "https://www.mospi.gov.in/sites/default/files/committee_reports/DraftReport_of_Committee_on_RealSectorStatistics.pdf",
+      "passage": "Archived file | MoSPI [...] This archived file from the previous MoSPI website",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The main session downloaded the 178-page PDF from this URL with curl on 10 December 2026, but 2 WebFetch attempts the same day got an 'Archived file' notice saying the file was not migrated to the new site, is no longer maintained and opens only from the Additional Legacy Data page (passage fragments are as quoted by WebFetch's summariser); the claim needs a browser check and a date."
+    },
+    {
+      "id": 6,
+      "claim": "Teaser: \"1 government, 2 back series of GDP growth for the same 7 years, both on the same ministry's website\"",
+      "source": "Committee draft, pp. 143-145; CSO Press Note, p. 3",
+      "passage": "Here an attempt has been made to generate a new back series up to 1993-94 with 2011-12 as the base year.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 2 series overlap on 2005-06 to 2011-12, but the committee's runs from 1994-95 to 2013-14, so 'for the same 7 years' describes the overlap, not either series; the website half carries the same doubt as claim 5."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: committee, growth in 2007-08, 10.23%; body: \"It has real GDP growing 10.23% in 2007-08 and 10.78% in 2010-11.\"",
+      "source": "Committee draft, p. 145, Table 5.2",
+      "passage": "2007-08        9.80          10.23               9.32         9.79",
+      "verdict": "SUPPORTED",
+      "notes": "Second column is Market Price New back series at constant prices; Table 5.1 on the same page also gives GDPMP constant 10.23 and 10.78."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: CSO, growth in 2007-08, 7.7%; body: \"It gives 7.7% for 2007-08 and 8.5% for 2010-11.\"",
+      "source": "CSO Press Note, p. 3, Table 1",
+      "passage": "59,14,614   63,91,375   68,81,007   70,93,403   76,51,078 [...] 7.9         8.1         7.7         3.1         7.9",
+      "verdict": "SUPPORTED",
+      "notes": "68,81,007 / 63,91,375 = 7.66%, rounding to the published 7.7; 83,01,235 / 76,51,078 = 8.50%."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger (gap row): Committee / CSO, growth in 2010-11, 10.78% / 8.5%",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2010-11  10.26               10.78               8.91         9.42 [...] GDP             54,80,380       8.3         8.1         7.4         4.3         6.9     83,01,235 87,36,331",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures trace; the CSO rate recomputes from the 2009-10 and 2010-11 levels to 8.50%."
+    },
+    {
+      "id": 10,
+      "claim": "Ledger: Committee / CSO, growth in 2008-09, 4.15% / 3.1%",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2008-09        3.89          4.15                6.72         7.16 [...] 7.9         8.1         7.7         3.1         7.9",
+      "verdict": "SUPPORTED",
+      "notes": "70,93,403 / 68,81,007 = 3.09%, matching the published 3.1."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger: Old series (2004-05 base), as the committee's Table 5.2 gives it, growth in 2010-11, 10.26%",
+      "source": "Committee draft, p. 145, Table 5.2",
+      "passage": "2010-11  10.26               10.78               8.91         9.42",
+      "verdict": "SUPPORTED",
+      "notes": "First column is Market Price Old series."
+    },
+    {
+      "id": 12,
+      "claim": "Ledger: years in which the committee's figure is higher, 7 of 7; body: \"The committee's figure is higher in all 7 years\"",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2005-06        9.28          9.60                9.48         9.83",
+      "verdict": "SUPPORTED",
+      "notes": "Committee 9.60, 9.70, 10.23, 4.15, 8.84, 10.78, 6.96 against CSO 7.9, 8.1, 7.7, 3.1, 7.9, 8.5, 5.2: higher every year, gaps 1.7, 1.6, 2.53, 1.05, 0.94, 2.28, 1.76."
+    },
+    {
+      "id": 13,
+      "claim": "Body: \"by as much as 2.5 percentage points in 2007-08\"",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2007-08        9.80          10.23               9.32         9.79",
+      "verdict": "SUPPORTED",
+      "notes": "10.23 minus the published 7.7 is 2.53, the largest of the 7 gaps; against the unrounded 7.66% from levels it would be 2.57, so the figure holds only as arithmetic on the published rate, which the ledgerNote says it is."
+    },
+    {
+      "id": 14,
+      "claim": "Ledger and body: cumulative growth 2005-06 to 2011-12, committee 78.0% (compounded rates) / CSO 59.4% (levels)",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "GDP             54,80,380       8.3         8.1         7.4         4.3         6.9     83,01,235 87,36,331",
+      "verdict": "SUPPORTED",
+      "notes": "1.0960 x 1.0970 x 1.1023 x 1.0415 x 1.0884 x 1.1078 x 1.0696 = 1.7801; 87,36,331 / 54,80,380 = 1.5941 (compounding the CSO's 1-decimal rates instead would give 59.5%, so 'levels' is the right word)."
+    },
+    {
+      "id": 15,
+      "claim": "ledgerNote: \"The committee publishes 2 decimals, the CSO 1.\"",
+      "source": "Committee draft, p. 145; CSO Press Note, p. 3",
+      "passage": "2008-09        3.89          4.15                6.72         7.16",
+      "verdict": "SUPPORTED",
+      "notes": "Table 5.2 is to 2 decimals and Table 1 growth rows to 1."
+    },
+    {
+      "id": 16,
+      "claim": "\"In January 2015 India moved its national accounts to a new base year, 2011-12.\"",
+      "source": "CSO Press Note, p. 2, para 3",
+      "passage": "The Ministry had released the new series of national accounts, revising the base year from 2004-05 to 2011-12 in January, 2015.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim match on month, year and base."
+    },
+    {
+      "id": 17,
+      "claim": "\"2 bodies of the same government published one.\"",
+      "source": "Committee draft, p. 1; PIB para 4; CSO Press Note, p. 1",
+      "passage": "Constituted by National Statistical Commission, Govt. of India",
+      "verdict": "SUPPORTED",
+      "notes": "Both are Government of India bodies; strictly the NSC, not the committee, placed the committee's report online, which the body goes on to say."
+    },
+    {
+      "id": 18,
+      "claim": "\"the Committee on Real Sector Statistics, set up by the National Statistical Commission and chaired by Sudipto Mundle\"",
+      "source": "Committee draft, pp. 3 and 7",
+      "passage": "Subsequently, Prof. Sudipto Mundle, Emeritus Professor, National Institute of Public Finance and Policy, New Delhi was appointed as the Chairman of the Real Sector Statistics Committee on 17 April 2017.",
+      "verdict": "SUPPORTED",
+      "notes": "The forwarding letter (p. 3) is signed 'Sudipto Mundle Chairman'; p. 7 says the committee was constituted by the Barman Commission."
+    },
+    {
+      "id": 19,
+      "claim": "\"Its draft report is dated 15 July 2018.\"",
+      "source": "Committee draft, pp. 1-2",
+      "passage": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation.",
+      "verdict": "SUPPORTED",
+      "notes": "Cover reads '15 JULY 2018' and the forwarding letter '15th July 2018'; 'Draft' is the cover's and the URL's word."
+    },
+    {
+      "id": 20,
+      "claim": "\"Its cover says the figures are not final, have not been approved by the Commission or the ministry, and \\\"should not be quoted anywhere.\\\"\"",
+      "source": "Committee draft, p. 1",
+      "passage": "These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere. [...] The Reports have not been approved by National Statistical Commission or MoSPI.",
+      "verdict": "SUPPORTED",
+      "notes": "The quote is verbatim; the cover says the Reports were not approved, which covers the figures in them."
+    },
+    {
+      "id": 21,
+      "claim": "\"The committee had said as much on its cover.\" (body) and \"The committee's cover said its figures should not be quoted anywhere\" (Rules broken verdict)",
+      "source": "Committee draft, pp. 1-2; PIB para 4",
+      "passage": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation. These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere. [...] The report has just been finalised at the committee's meeting held on 13th July, 2018",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The cover notice speaks of 'The Committees' in the third person and plural, describes a public consultation the NSC only decided on 16-17 July, and contradicts the chairman's own letter calling the report finalised, so the source does not show the committee wrote it."
+    },
+    {
+      "id": 22,
+      "claim": "\"At its meeting of 16 and 17 July, the Commission decided to place the report on the ministry's website for wider consultation.\"",
+      "source": "PIB Release ID 1543342, para 4",
+      "passage": "The NSC, in its meeting held on 16-17 July, 2018 decided to place these reports on the website of MoSPI for wider consultation.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim match; 'these reports' includes the Committee on Real Sector Statistics."
+    },
+    {
+      "id": 23,
+      "claim": "\"In each sector, the 2011-12 gap between the old series and the new one is redistributed backwards with an annual declining rate.\"",
+      "source": "Committee draft, p. 143, V.2.2",
+      "passage": "This difference in output, which appears in the year 2011-12, needs to be redistributed asymptotically backwards with an annual declining rate up to year 1993-94.",
+      "verdict": "SUPPORTED",
+      "notes": "V.2.2 computes 'the difference in output of each sector for period 2011-12 between the old series (2004-05 base) and the new series (2011-12 base)'."
+    },
+    {
+      "id": 24,
+      "claim": "\"The report calls this superior to standard splicing\"",
+      "source": "Committee draft, p. 143, V.2.1",
+      "passage": "This method is superior compared to the standard splicing method generally adopted for generating back series of GDP and GSDP as and when base year is changed.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim match."
+    },
+    {
+      "id": 25,
+      "claim": "Body: its series and the old one are \"very close and consistent with each other\"; verdictNote: \"stays very close to the old series by its own account\"",
+      "source": "Committee draft, p. 146, V.2.7",
+      "passage": "It may be noted that the two series are very close and consistent with each other.",
+      "verdict": "SUPPORTED",
+      "notes": "V.2.7 refers to the growth-rate trends of the old series and the new back series."
+    },
+    {
+      "id": 26,
+      "claim": "\"It re-estimated the components largely by the new series' method, and used splicing or 2011-12 ratios where data were limited\"",
+      "source": "CSO Press Note, pp. 2-3, paras 3-4",
+      "passage": "The methodology for preparing the back-series estimates for the years 2004-05 to 2010-11 is largely the same as the methodology followed in the new base (2011-12). In certain cases, owing to the limitations of the availability of data, either splicing method or ratios observed in the estimates in base year 2011-12 have been applied.",
+      "verdict": "SUPPORTED",
+      "notes": "Para 3 (pp. 2-3) adds that 'the various components in NAS were re-estimated'; para 4 sits wholly on p. 3, so the sources entry's 'pp. 2-3, para 4' is a slightly loose page cite."
+    },
+    {
+      "id": 27,
+      "claim": "\"for Construction entirely, and partly in 9 other sectors\"",
+      "source": "CSO Press Note, p. 3, para 4",
+      "passage": "Splicing method has been applied for preparing the estimates in Construction Sector entirely and applied partially in Agriculture and Allied Sectors, Gas, Trade, Repair, Hotels and Restaurants, Real Estate, Ownership of Dwelling and Professional Services, Public Administration and Defence and Other Services.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Construction entirely traces, but the note gives no count: 9 comes from splitting at every comma, while 'Trade, Repair, Hotels and Restaurants' and 'Real Estate, Ownership of Dwelling and Professional Services' each read as a single sector name, which gives 6."
+    },
+    {
+      "id": 28,
+      "claim": "\"The ministry's Advisory Committee on National Accounts Statistics recommended the approach.\"",
+      "source": "CSO Press Note, p. 3, para 4",
+      "passage": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates.",
+      "verdict": "SUPPORTED",
+      "notes": "The recommendation traces; 'the ministry's' is an inference from the PIB release, which names the Advisory Committee as part of the ministry's process."
+    },
+    {
+      "id": 29,
+      "claim": "\"Both are GDP at market prices, at constant 2011-12 prices, for 2005-06 to 2011-12.\"",
+      "source": "Committee draft, pp. 143-145; CSO Press Note, p. 3",
+      "passage": "In the next step, we [...] compute the price deflator with 2011-12 by simple splicing and then divide the nominal series by this deflator to get real GDP at 2011-12 prices.",
+      "verdict": "SUPPORTED",
+      "notes": "The committee's Table 5.2 column is 'Market Price New back series' at constant prices; the CSO's Table 1 is GDP at 'Constant (2011-12) Prices'."
+    },
+    {
+      "id": 30,
+      "claim": "\"On 19 August 2018, after what it called media reports on the back series, the ministry issued a clarification.\"",
+      "source": "PIB Release ID 1543342, para 1",
+      "passage": "Posted On: 19 AUG 2018 2:03PM by PIB Delhi [...] However, recently certain sections of the media have reported on the revision in base years of various statistical products and estimates brought out by the Government of India and the Back Series of these estimates.",
+      "verdict": "SUPPORTED",
+      "notes": "The date and the media framing both trace."
+    },
+    {
+      "id": 31,
+      "claim": "The committee had used the production shift approach and \"came out with some experimental results to see how the approach compares with the earlier series.\"",
+      "source": "PIB Release ID 1543342, para 5",
+      "passage": "The Committee used the production shift approach and came out with some experimental results to see how the approach compares with the earlier series.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim quote, correctly attributed to the ministry's release."
+    },
+    {
+      "id": 32,
+      "claim": "Its estimates \"are not official estimates\" and were meant only to help decide on the appropriate approach.",
+      "source": "PIB Release ID 1543342, para 5",
+      "passage": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted fragment is verbatim and the paraphrase is faithful."
+    },
+    {
+      "id": 33,
+      "claim": "\"The committee's adjusts the old series by the gap measured in 2011-12. The CSO's re-estimates the old years with the new series' procedure.\"",
+      "source": "Committee draft, p. 143; PIB para 3; CSO Press Note, pp. 2-3",
+      "passage": "For the years from the last base (2004-05) to the current base (2011-12), the components are re-estimated by following the same procedure as for the new series of NAS.",
+      "verdict": "SUPPORTED",
+      "notes": "That is the PIB's statement of CSO practice; the CSO note qualifies it to 'largely the same', a point the incident section already makes."
+    },
+    {
+      "id": 34,
+      "claim": "\"The clarification said the Advisory Committee would deliberate on the back series \\\"for continuity, consistency and reliability\\\" before it was finalised.\"",
+      "source": "PIB Release ID 1543342, para 6",
+      "passage": "The Advisory Committee on National Accounts Statistics will be deliberating on the Back Series estimates before finalising the same for continuity, consistency and reliability.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words are verbatim; in the original the phrase follows 'finalising the same', so the exhibit moves its attachment from finalising to deliberating, which is a small change in meaning."
+    },
+    {
+      "id": 35,
+      "claim": "\"The November release is the result\"",
+      "source": "CSO Press Note, p. 3, para 4",
+      "passage": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates.",
+      "verdict": "SUPPORTED",
+      "notes": "The release states the Advisory Committee deliberated and recommended its method, which closes the process the PIB described."
+    },
+    {
+      "id": 36,
+      "claim": "\"The 2 series disagree on direction once. The committee has growth rising in 2007-08, to 10.23%. The CSO has it falling, to 7.7%.\"",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2006-07        9.26          9.70                9.57         10.08 [...] 2007-08        9.80          10.23               9.32         9.79",
+      "verdict": "SUPPORTED",
+      "notes": "Year-on-year changes 2006-07 to 2011-12 agree in 5 of 6 (up, down, up, up, down); in 2007-08 the committee goes 9.70 to 10.23 and the CSO 8.1 to 7.7 (8.06 to 7.66 from levels); 2005-06 can't be compared because the CSO's table gives no 2004-05 rate."
+    },
+    {
+      "id": 37,
+      "claim": "\"Both have 2008-09 as the slowest year, at 4.15% and 3.1%.\"",
+      "source": "Committee draft, p. 145, Table 5.2; CSO Press Note, p. 3, Table 1",
+      "passage": "2008-09        3.89          4.15                6.72         7.16",
+      "verdict": "SUPPORTED",
+      "notes": "4.15 is the committee's minimum over 2005-06 to 2011-12 (next lowest 6.96) and 3.1 is the CSO's (next lowest 5.2)."
+    },
+    {
+      "id": 38,
+      "claim": "\"The draft that should not be quoted anywhere is on the same ministry's website as the official series.\"; verdictNote: \"sit on the same ministry's website\"",
+      "source": "https://www.mospi.gov.in/sites/default/files/committee_reports/DraftReport_of_Committee_on_RealSectorStatistics.pdf; https://www.mospi.gov.in/sites/default/files/press_release/Press-Note-28Nov2018.pdf",
+      "passage": "Archived file | MoSPI [...] This archived file from the previous MoSPI website",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The CSO note URL served the PDF (application/pdf, 1.4MB) to WebFetch, but the committee URL served a notice saying the file is archived from the previous website, was not migrated and is no longer maintained, while the main session's curl got the PDF; what a reader's browser shows is unverified."
+    },
+    {
+      "id": 39,
+      "claim": "verdictNote: \"Both series start from the same base year, cover the same 7 years\"",
+      "source": "Committee draft, pp. 143-145; CSO Press Note, p. 3",
+      "passage": "Here an attempt has been made to generate a new back series up to 1993-94 with 2011-12 as the base year.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Same base year traces, but the committee's series covers far more than the 7 years (Table 5.2 runs 1994-95 to 2013-14); the 2 series overlap on those 7."
+    },
+    {
+      "id": 40,
+      "claim": "verdictNote: \"The ministry called the first experimental. Its advisory committee recommended the second.\"",
+      "source": "PIB Release ID 1543342, para 5; CSO Press Note, p. 3, para 4",
+      "passage": "The Committee used the production shift approach and came out with some experimental results to see how the approach compares with the earlier series.",
+      "verdict": "SUPPORTED",
+      "notes": "'Experimental' is the ministry's word for the committee's results, and the CSO note records the Advisory Committee's recommendation."
+    },
+    {
+      "id": 41,
+      "claim": "verdictNote: \"The CSO's re-estimates the components with the new series' procedure and splices where the data run out.\"",
+      "source": "CSO Press Note, p. 3, para 4",
+      "passage": "In certain cases, owing to the limitations of the availability of data, either splicing method or ratios observed in the estimates in base year 2011-12 have been applied.",
+      "verdict": "SUPPORTED",
+      "notes": "This leaves out the 2011-12 ratios, which the body includes; acceptable compression."
+    },
+    {
+      "id": 42,
+      "claim": "Disclosure: every growth rate in Table 1 was recomputed from the levels in the same table and each matched to 1 decimal",
+      "source": "CSO Press Note, p. 3, Table 1",
+      "passage": "TOTAL GVA at    2004-05     2005-06     2006-07     2007-08     2008-09     2009-10     2010-11 2011-12",
+      "verdict": "SUPPORTED",
+      "notes": "I recomputed all 28 rates (GDP and GVA, current and constant) from the levels and all match to 1 decimal; the disclosure says 'GDP levels' but the GVA rates come from GVA levels, a wording nit."
+    },
+    {
+      "id": 43,
+      "claim": "Sources entry: quoted title \"Report of the Committee on Real Sector Statistics, Constituted by National Statistical Commission, Govt. of India\"",
+      "source": "Committee draft, p. 1",
+      "passage": "COOMMITTEE ON REAL SECTOR STATISTICS",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The cover's text layer misspells COMMITTEE; the quoted title silently corrects it, which is harmless but not verbatim."
+    },
+    {
+      "id": 44,
+      "claim": "Ledger labels and body naming the committee's report a \"draft\" of 15 July 2018, which the committee chair called finalised",
+      "source": "Committee draft, pp. 1-2",
+      "passage": "The report has just been finalised at the committee's meeting held on 13th July, 2018",
+      "verdict": "SUPPORTED",
+      "notes": "'Draft' is the label on the cover and in the ministry's URL, so it is sourced, but the chair's own letter calls the report finalised; this matters for claim 21."
+    }
+  ]
+}

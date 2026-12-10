@@ -1,0 +1,32 @@
+{
+  "run": "a4004646b36d0bc31",
+  "date": "2026-12-10",
+  "task": "Draft exhibit 023",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.340",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\304341724323\\scratchpad\\exhibit-023-brief.md",
+    "whole": true
+  },
+  "drafts": 3,
+  "editsNotApplied": [],
+  "opened": [
+    ".claude/rules/exhibits.md",
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\304341724323\\scratchpad\\exhibit-023-brief.md",
+    "src/content/exhibits/022-hurricane-maria.md",
+    "src/content/exhibits/009-nigeria.md"
+  ],
+  "searched": [],
+  "wrote": [
+    "Write exhibit-023-india-back-series.md",
+    "Edit exhibit-023-india-back-series.md",
+    "Edit exhibit-023-india-back-series.md",
+    "Edit exhibit-023-india-back-series.md",
+    "Write exhibit-023-india-back-series.md"
+  ]
+}

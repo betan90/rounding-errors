@@ -23,6 +23,7 @@ import PeleGoalsChart from '../components/PeleGoalsChart.astro';
 import WageGapChart from '../components/WageGapChart.astro';
 import EverestChart from '../components/EverestChart.astro';
 import HurricaneMariaChart from '../components/HurricaneMariaChart.astro';
+import IndiaBackSeriesChart from '../components/IndiaBackSeriesChart.astro';
 import ChartPending from '../components/ChartPending.astro';
 import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
@@ -66,6 +67,7 @@ const { Content } = await entry.render();
   {data.exhibit === '020' && <SecondSelfAuditChart />}
   {data.exhibit === '021' && <EverestChart />}
   {data.exhibit === '022' && <HurricaneMariaChart />}
+  {data.exhibit === '023' && <IndiaBackSeriesChart />}
   {data.chartNote && <ChartPending note={data.chartNote} />}
 
   <Ledger title={data.ledgerTitle} rows={data.ledger} note={data.ledgerNote} />
