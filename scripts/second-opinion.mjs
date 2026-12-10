@@ -10,7 +10,17 @@
 //   - If all of the exhibit's source texts fit in BUDGET characters, every
 //     claim sees every source (and DeepSeek caches the shared prefix).
 //   - Otherwise each claim gets the sources whose name, description or URL
-//     match the fact-checker's `source` field, cut to fit if still too long.
+//     match the fact-checker's `source` field.
+//   - If those are still over BUDGET, short sources go whole and each long
+//     one is sent as excerpts: the 4,000-character parts that best match the
+//     claim's own quoted phrases, figures and rarer words, in document order,
+//     with the gaps marked. The terms come from the claim alone, never from
+//     the fact-checker's passage or page reference, so DeepSeek is not shown
+//     where the fact-checker looked. Each result records the character
+//     ranges sent (`excerpts`). Until 2026-12-10 a long source was cut from
+//     the end instead (`truncated: true` in older reviews), which for exhibit
+//     023 sent the committee report's first 300,000 characters and none of
+//     its tables.
 //   - A claim whose sources couldn't be fetched falls back to passage mode:
 //     the claim and the fact-checker's passage, as before. Each result says
 //     which mode it used.
@@ -35,6 +45,7 @@ const API_URL = "https://api.deepseek.com/chat/completions";
 const MODEL = process.env.DEEPSEEK_MODEL ?? "deepseek-chat";
 const API_KEY = process.env.DEEPSEEK_API_KEY;
 const BUDGET = 300000; // characters of source text per request
+const CHUNK = 4000; // characters per excerpt candidate in a source over BUDGET
 const CONCURRENCY = 4;
 
 if (!API_KEY) {
@@ -56,6 +67,7 @@ const FULLTEXT_PROMPT = `You are a strict fact-checker. You will be given the fu
 Decide whether the SOURCES, read as a whole, support the CLAIM. Check every figure, date, name and quotation in the claim against the sources. A claim that quotes a source must match its wording. A claim that adds something the sources do not say is not fully supported.
 Do not use outside knowledge. Judge only the text given. Source texts were extracted automatically from web pages and PDFs, so expect broken lines, stray headers and lost symbols.
 If the source text is clearly not the full document (a paywall, a landing page or abstract only, a cookie notice), say so on the SOURCE line.
+A source marked EXCERPTS was too long to send whole: only the parts that best match the claim's words and figures were sent, in document order, with the gaps marked. Something missing from the excerpts may still be in the document. If the excerpts do not show what the claim needs, answer NOT SUPPORTED and say the excerpts lack it. Excerpting alone does not make a source INCOMPLETE on the SOURCE line.
 
 Respond in exactly this format, four lines, nothing else:
 VERDICT: SUPPORTED
@@ -154,27 +166,112 @@ function matchSources(all, claimSource) {
   return scored.filter((x) => x.score >= Math.max(2, best / 2)).sort((a, b) => b.score - a.score).map((x) => x.s);
 }
 
+// What to look for in a source too long to send whole, taken from the claim
+// alone: quoted phrases, figures (any with a decimal point or comma, and
+// whole numbers of 3 digits or more), and words of 5 letters or more.
+const COMMON = new Set("about after again against being below between could every first other there these those through under where while would years".split(" "));
+function claimTerms(claim) {
+  const text = String(claim ?? "");
+  const quoted = [...text.matchAll(/["“]([^"”]{8,}?)["”]/g)].map((m) => normalize(m[1])).filter((q) => q.length >= 8);
+  const numbers = (text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((n) => n.replace(/,+$/, "")).filter((n) => /[.,]/.test(n) || n.length >= 3);
+  const plain = (text.toLowerCase().match(/[a-z][a-z'-]{4,}/g) ?? []).filter((w) => !STOP.has(w) && !COMMON.has(w));
+  return [
+    ...[...new Set(quoted)].map((t) => ({ t, kind: 5 })),
+    ...[...new Set(numbers)].map((t) => ({ t, kind: 2 })),
+    ...[...new Set(plain)].map((t) => ({ t, kind: 1 })),
+  ];
+}
+
+// The parts of 1 long source to send for 1 claim, up to `room` characters.
+// The text is cut into CHUNK-sized parts at line breaks; each part scores the
+// terms it contains, a term weighted by its kind and by how few parts contain
+// it, so a figure found on 1 page outweighs a word found on every page. The
+// first part (title, cover) always goes; then the best-scoring parts, then
+// the parts either side of them, until the room is used. Parts that match
+// nothing are not sent.
+function excerpt(body, terms, room) {
+  const parts = [];
+  for (let start = 0; start < body.length; ) {
+    let end = Math.min(body.length, start + CHUNK);
+    const nl = body.lastIndexOf("\n", end);
+    if (end < body.length && nl > start + CHUNK / 2) end = nl + 1;
+    parts.push({ start, end, norm: normalize(body.slice(start, end)) });
+    start = end;
+  }
+  const df = terms.map(({ t }) => parts.filter((p) => p.norm.includes(t)).length);
+  const score = parts.map((p) => terms.reduce((n, { t, kind }, i) => n + (df[i] && p.norm.includes(t) ? kind / df[i] : 0), 0));
+  const take = new Set([0]);
+  let used = parts[0].end - parts[0].start;
+  const add = (i) => {
+    if (i < 0 || i >= parts.length || take.has(i)) return;
+    const len = parts[i].end - parts[i].start;
+    if (used + len > room) return;
+    take.add(i);
+    used += len;
+  };
+  const ranked = parts.map((_, i) => i).filter((i) => score[i] > 0).sort((a, b) => score[b] - score[a]);
+  ranked.forEach(add);
+  ranked.forEach((i) => { add(i - 1); add(i + 1); });
+  const ranges = [];
+  for (const i of [...take].sort((a, b) => a - b)) {
+    const last = ranges[ranges.length - 1];
+    if (last && last[1] === parts[i].start) last[1] = parts[i].end;
+    else ranges.push([parts[i].start, parts[i].end]);
+  }
+  let text = "";
+  let at = 0;
+  for (const [s, e] of ranges) {
+    if (s > at) text += `\n[... characters ${at} to ${s} not sent ...]\n`;
+    text += body.slice(s, e);
+    at = e;
+  }
+  if (at < body.length) text += `\n[... characters ${at} to ${body.length} not sent ...]\n`;
+  return { text, ranges };
+}
+
 // The texts to send for 1 claim, or { missing } when every source it cites
 // is one that couldn't be fetched (the caller then falls back to the passage).
-function pick(all, claimSource, everything) {
+function pick(all, entry, everything) {
   const fetched = all.filter((s) => s.body);
-  const matched = matchSources(all, claimSource);
+  const matched = matchSources(all, entry.source);
   const missing = (matched ?? []).filter((s) => !s.body).map((s) => s.id);
   // The source that best matches what the fact-checker cited wasn't fetched:
   // judging the claim against the others would only produce false dissents.
   if (matched && !matched[0].body) return { missing };
   let chosen = everything || !matched ? fetched : matched.filter((s) => s.body);
-  let truncated = false;
+  let excerpts = null;
   if (chosen.reduce((n, s) => n + s.body.length, 0) > BUDGET) {
-    const share = Math.floor(BUDGET / chosen.length);
-    chosen = chosen.map((s) => ({ ...s, body: s.body.slice(0, share) }));
-    truncated = true;
+    // Shortest first: a source that fits its share goes whole, and what it
+    // leaves unused passes to the longer ones.
+    const terms = claimTerms(entry.claim);
+    const order = [...chosen].sort((a, b) => a.body.length - b.body.length);
+    const sent = new Map();
+    let left = BUDGET;
+    excerpts = {};
+    order.forEach((s, i) => {
+      const share = Math.floor(left / (order.length - i));
+      if (s.body.length <= share) {
+        sent.set(s.id, s);
+        left -= s.body.length;
+        return;
+      }
+      const ex = excerpt(s.body, terms, share);
+      sent.set(s.id, { ...s, body: ex.text, excerpted: { of: s.body.length, sent: ex.ranges.reduce((n, [a, b]) => n + b - a, 0) } });
+      excerpts[s.id] = ex.ranges;
+      left -= ex.text.length;
+    });
+    chosen = chosen.map((s) => sent.get(s.id));
   }
-  return { chosen, truncated, missing };
+  return { chosen, excerpts, missing };
 }
 
 function sourceBlock(chosen) {
-  return chosen.map((s) => `=== SOURCE ${s.id}: ${s.name ?? ""} (${s.url}) ===\n${s.body}`).join("\n\n");
+  return chosen
+    .map((s) => {
+      const note = s.excerpted ? `, EXCERPTS: ${s.excerpted.sent} of its ${s.excerpted.of} characters, the parts that best match the claim, gaps marked` : "";
+      return `=== SOURCE ${s.id}: ${s.name ?? ""} (${s.url})${note} ===\n${s.body}`;
+    })
+    .join("\n\n");
 }
 
 async function main() {
@@ -194,8 +291,9 @@ async function main() {
   // --dry-run prints which sources each claim would get, without calling the API.
   if (process.argv.includes("--dry-run")) {
     for (const entry of claims) {
-      const p = fetched.length ? pick(sources, entry.source, everything) : { missing: [] };
-      console.log(`#${entry.id} ${p.chosen ? "full-text " + p.chosen.map((s) => s.id).join(",") : "passage"}${p.missing?.length ? " (not fetched: " + p.missing.join(",") + ")" : ""} | ${String(entry.source).slice(0, 90)}`);
+      const p = fetched.length ? pick(sources, entry, everything) : { missing: [] };
+      const ids = p.chosen?.map((s) => (s.excerpted ? `${s.id}[${p.excerpts[s.id].length} parts, ${s.excerpted.sent} of ${s.excerpted.of}: ${p.excerpts[s.id].map(([a, b]) => `${a}-${b}`).join(" ")}]` : s.id));
+      console.log(`#${entry.id} ${p.chosen ? "full-text " + ids.join(",") : "passage"}${p.missing?.length ? " (not fetched: " + p.missing.join(",") + ")" : ""} | ${String(entry.claim).slice(0, 70)}`);
     }
     return;
   }
@@ -217,13 +315,15 @@ async function main() {
         results[i] = await viaPassage(entry, {});
         continue;
       }
-      const { chosen, truncated, missing } = pick(sources, entry.source, everything);
+      const { chosen, excerpts, missing } = pick(sources, entry, everything);
       if (!chosen) {
         results[i] = await viaPassage(entry, { notFetched: missing });
         continue;
       }
       const r = await call(FULLTEXT_PROMPT, `${sourceBlock(chosen)}\n\n=== CLAIM ===\n${entry.claim}`);
-      results[i] = { id: entry.id, mode: "full-text", sourcesUsed: chosen.map((s) => s.id), notFetched: missing, truncated, verdict: r.verdict, quote: r.quote ?? null, quoteFound: quoteFound(r.quote, chosen.map((s) => s.body)), sourceComplete: r.sourceComplete ?? null, reasoning: r.reasoning, servedBy: r.servedBy };
+      // A quote is looked for in the whole source, not only the excerpts sent.
+      const whole = chosen.map((s) => sources.find((x) => x.id === s.id).body);
+      results[i] = { id: entry.id, mode: "full-text", sourcesUsed: chosen.map((s) => s.id), notFetched: missing, excerpts, verdict: r.verdict, quote: r.quote ?? null, quoteFound: quoteFound(r.quote, whole), sourceComplete: r.sourceComplete ?? null, reasoning: r.reasoning, servedBy: r.servedBy };
     }
   }
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));

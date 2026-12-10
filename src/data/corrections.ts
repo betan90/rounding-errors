@@ -19,6 +19,32 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    page: '/',
+    dateCorrected: new Date('2026-12-10'),
+    whatItSaid:
+      "The About sidebar, on every page: 'Since October it reads the full text of each cited source, not the fact-checker's chosen passage'.",
+    whatWasWrong:
+      "scripts/second-opinion.mjs sent DeepSeek at most 300,000 characters of source text a claim and cut any longer source from the end, so for some claims it read only the start of a source. That happened in 4 exhibits' reviews: 6 of 29 claims for 011, 9 of 29 for 013, 27 of 53 for 015 and 35 of 54 for 023. In 023's the cut fell before the committee report's tables, and 29 of DeepSeek's 32 dissents were on claims it had no way to check.",
+    howItGotHere:
+      "The limit and the cut came in with the full-text reviews, in commit 59f09ad on 2026-10-23, and the script's own comment said a long source was 'cut to fit'. The About line was written on 2026-11-05, in commit c4310ec, and no review was checked for cut claims until 023's.",
+    whatItSaysNow:
+      "'Since October it reads the full text of each cited source, not the fact-checker's chosen passage; a source too long to send whole goes as the parts that best match the claim.' Since 2026-12-10 the script sends those parts, and each exhibit's 'How this exhibit was made' panel counts the claims that got only the start of a source in older reviews.",
+    caughtBy: "The main session, reading DeepSeek's dissents on exhibit 023 on 2026-12-10.",
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-10'),
+    whatItSaid:
+      "The entry for scripts/second-opinion.mjs: 'Sends each claim, with the full text of its cited sources, to DeepSeek'. The entry for scripts/fetch-sources.mjs: 'The second opinion reads whole sources, not excerpts.'",
+    whatWasWrong:
+      "A source over the script's limit of 300,000 characters a claim was cut from the end, so DeepSeek read only its start: for claims in the reviews of exhibits 011, 013, 015 and 023. The entry for the About sidebar, above, gives the counts.",
+    howItGotHere:
+      "Both entries were written with the full-text reviews, in commit 59f09ad on 2026-10-23, and described the usual case. The cut was in the script's comment only.",
+    whatItSaysNow:
+      "The second-opinion entry: 'A source too long to send whole (the script sends at most 300,000 characters a claim) goes as the parts that best match the claim's own quoted phrases, figures and rarer words, and the review records which parts went.' The fetch-sources entry: 'The second opinion reads whole sources, not the fact-checker's excerpts.'",
+    caughtBy: "The main session, reading DeepSeek's dissents on exhibit 023 on 2026-12-10.",
+  },
+  {
     exhibit: '010',
     dateCorrected: new Date('2026-12-10'),
     whatItSaid: "The closing note: 'Its arithmetic held, 2 errors in 127 claims, none of them in an amount.'",

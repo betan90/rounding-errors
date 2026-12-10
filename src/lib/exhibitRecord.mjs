@@ -98,7 +98,7 @@ const tally = (claims) =>
 
 // "fact-check-output.round2.json" -> 2; the file without a round is the final.
 const roundOf = (f) => Number(f.match(/round(\d+)/)?.[1] ?? Infinity);
-const reviewRank = (f) => (/\.fulltext\.json$/.test(f) ? 1e6 : Number(f.match(/round(\d+)/)?.[1] ?? 1e5));
+const reviewRank = (f) => (/\.excerpts\.json$/.test(f) ? 2e6 : /\.fulltext\.json$/.test(f) ? 1e6 : Number(f.match(/round(\d+)/)?.[1] ?? 1e5));
 
 export function exhibitRecord({ exhibit, slug, file }) {
   const s = shared();
@@ -134,7 +134,13 @@ export function exhibitRecord({ exhibit, slug, file }) {
       // Reviews from before the full-text change (59f09ad) carry no mode:
       // each claim was read against the fact-checker's chosen passage.
       const fullText = j.claims.filter((c) => c.mode === 'full-text').length;
+      // A source over second-opinion.mjs's limit was cut from the end until
+      // 2026-12-10 (`truncated`), and is sent as excerpts since (`excerpts`).
+      const cut = j.claims.filter((c) => c.truncated === true).length;
+      const excerpted = j.claims.filter((c) => c.excerpts && Object.keys(c.excerpts).length).length;
       return {
+        cut,
+        excerpted,
         file: `${dir}/${f}`,
         date: j.reviewedAt?.slice(0, 10),
         model: j.model,

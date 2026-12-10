@@ -145,10 +145,10 @@ export const entries = {
   },
   'script:fetch-sources.mjs': {
     role: 'Fetches the full text of every source an exhibit links to and records what it got in a manifest: fetched, failed, or placed by hand from a browser copy.',
-    why: 'The second opinion reads whole sources, not excerpts. The texts stay off the repo because they are other publishers\' work; the manifest, with each text\'s size and hash, is tracked.',
+    why: 'The second opinion reads whole sources, not the fact-checker\'s excerpts. The texts stay off the repo because they are other publishers\' work; the manifest, with each text\'s size and hash, is tracked.',
   },
   'script:second-opinion.mjs': {
-    role: 'Sends each claim, with the full text of its cited sources, to DeepSeek, a model from a different company. DeepSeek must quote the sentence it relied on, and the script checks the quote is really in the source. A claim whose source could not be fetched falls back to the fact-checker\'s passage.',
+    role: 'Sends each claim, with the full text of its cited sources, to DeepSeek, a model from a different company. A source too long to send whole (the script sends at most 300,000 characters a claim) goes as the parts that best match the claim\'s own quoted phrases, figures and rarer words, and the review records which parts went. DeepSeek must quote the sentence it relied on, and the script checks the quote is really in the source. A claim whose source could not be fetched falls back to the fact-checker\'s passage.',
     why: '2 models from the same company can share a blind spot. Given only the passage the fact-checker chose, DeepSeek could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed.',
   },
   'script:second-opinion.sh': {
