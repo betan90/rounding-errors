@@ -1,0 +1,85 @@
+---
+---
+
+<div class="chart-block">
+  <div class="legend">
+    <span><i class="swatch" style="background:var(--ink)"></i> Committee on Real Sector Statistics, draft of 15 July 2018</span>
+    <span><i class="swatch" style="background:var(--red-line)"></i> Central Statistics Office, official back series of 28 November 2018</span>
+    <span><i class="swatch" style="background:#8A8C84"></i> Old series (2004-05 base), as the committee's Table 5.2 gives it</span>
+  </div>
+  <figure>
+    <svg
+      id="chart"
+      viewBox="0 0 760 380"
+      role="img"
+      aria-label="Line chart of India's real GDP growth at market prices, in percent, for 7 fiscal years from 2005-06 to 2011-12, on an axis from 0 to 12 percent. Committee on Real Sector Statistics, draft of 15 July 2018: 9.60, 9.70, 10.23, 4.15, 8.84, 10.78, 6.96. Central Statistics Office, official back series of 28 November 2018: 7.9, 8.1, 7.7, 3.1, 7.9, 8.5, 5.2. Old series at its 2004-05 base, as the committee's Table 5.2 gives it: 9.28, 9.26, 9.80, 3.89, 8.48, 10.26, 6.64. The committee's figure is higher than the CSO's in all 7 years."
+    ></svg>
+    <figcaption class="cap">Real GDP growth at market prices, 2005-06 to 2011-12, as each body published it. The committee's figure is higher than the CSO's in all 7 years, and the 2 series move in opposite directions once, in 2007-08. The grey line is the old series at its own 2004-05 base. Sources: Committee on Real Sector Statistics, draft report, 15 July 2018, Table 5.2; Central Statistics Office, press note, 28 November 2018, Table 1.</figcaption>
+  </figure>
+</div>
+
+<script is:inline>
+(function(){
+  // ---- DATA ----
+  // Real GDP growth at market prices, %, copied as published; nothing is interpolated.
+  // Fiscal years: 2005-06, 2006-07, 2007-08, 2008-09, 2009-10, 2010-11, 2011-12.
+  //   Committee on Real Sector Statistics, draft of 15 July 2018:
+  //     9.60, 9.70, 10.23, 4.15, 8.84, 10.78, 6.96
+  //     Source: draft report, Table 5.2, PDF p. 145, column "Market Price New back series".
+  //   Central Statistics Office, official back series of 28 November 2018:
+  //     7.9, 8.1, 7.7, 3.1, 7.9, 8.5, 5.2
+  //     Source: CSO Press Note, 28 November 2018, Table 1, PDF p. 3,
+  //     GDP growth at constant (2011-12) prices.
+  //   Old series (2004-05 base), as the committee's Table 5.2 gives it:
+  //     9.28, 9.26, 9.80, 3.89, 8.48, 10.26, 6.64
+  //     Source: the same Table 5.2, PDF p. 145, column "Market Price Old series".
+  var YEARS = ['2005-06','2006-07','2007-08','2008-09','2009-10','2010-11','2011-12'];
+  var COMMITTEE = [9.60, 9.70, 10.23, 4.15, 8.84, 10.78, 6.96];
+  var CSO       = [7.9, 8.1, 7.7, 3.1, 7.9, 8.5, 5.2];
+  var OLD       = [9.28, 9.26, 9.80, 3.89, 8.48, 10.26, 6.64];
+  var AX_MIN=0, AX_MAX=12;
+
+  var INK='#17181A', SOFT='#5A5C55', RED='#C22B24', GREY='#8A8C84';
+  var MONO="'IBM Plex Mono',monospace";
+
+  var W=760, H=380;
+  var x0=60, x1=W-40, yTop=30, yBase=320;
+  function X(i){return x0+(i/(YEARS.length-1))*(x1-x0);}
+  function Y(v){return yBase-((v-AX_MIN)/(AX_MAX-AX_MIN))*(yBase-yTop);}
+
+  var svg=document.getElementById('chart');
+  var NS='http://www.w3.org/2000/svg';
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function text(x,y,s,o){
+    o=o||{};
+    var e=el('text',{x:x,y:y,'text-anchor':o.anchor||'start','font-family':MONO,
+                     'font-size':o.size||11,fill:o.fill||SOFT});
+    if(o.weight) e.setAttribute('font-weight',o.weight);
+    if(o.spacing) e.setAttribute('letter-spacing',o.spacing);
+    e.textContent=s; svg.appendChild(e); return e;
+  }
+
+  // ---- y axis: 0% to 12% ----
+  for(var t=0;t<=12;t+=2){
+    svg.appendChild(el('line',{x1:x0,y1:Y(t),x2:x1,y2:Y(t),stroke:SOFT,'stroke-width':1,'stroke-opacity':t===0?0.55:0.14}));
+    text(x0-8,Y(t)+4,t+'%',{anchor:'end',size:10.5});
+  }
+  YEARS.forEach(function(y,i){ text(X(i),yBase+20,y,{anchor:'middle',size:10.5}); });
+  text((x0+x1)/2,yBase+46,'FISCAL YEAR; REAL GDP GROWTH AT MARKET PRICES (AXIS 0% TO 12%)',{anchor:'middle',size:10.5,spacing:'0.06em'});
+
+  function series(vals,color,width,dash,r){
+    var pts=vals.map(function(v,i){return X(i)+','+Y(v);}).join(' ');
+    var pl=el('polyline',{points:pts,fill:'none',stroke:color,'stroke-width':width,'stroke-linejoin':'round'});
+    if(dash) pl.setAttribute('stroke-dasharray',dash);
+    svg.appendChild(pl);
+    if(r) vals.forEach(function(v,i){ svg.appendChild(el('circle',{cx:X(i),cy:Y(v),r:r,fill:color})); });
+  }
+  series(OLD,GREY,1.2,'4 4',2);
+  series(CSO,RED,2,null,4);
+  series(COMMITTEE,INK,2,null,4);
+
+  // ---- labels: 2010-11 points ----
+  text(X(5),Y(COMMITTEE[5])-12,'10.78%',{anchor:'middle',size:12,weight:700,fill:INK});
+  text(X(5),Y(CSO[5])+22,'8.5%',{anchor:'middle',size:12,weight:700,fill:RED});
+})();
+</script>

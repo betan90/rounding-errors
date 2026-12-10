@@ -1,0 +1,36 @@
+{
+  "exhibit": "023",
+  "fetchedAt": "2026-12-10T09:47:22.268Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Committee on Real Sector Statistics, National Statistical Commission",
+      "text": "Report of the Committee on Real Sector Statistics, Constituted by National Statistical Commission, Govt. of India, draft, 15 July 2018; PDF page numbers: the cover, \"These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere. The Reports have not been approved by National Statistical Commission or MoSPI.\" (p. 1); the forwarding letter of 15 July 2018 signed by Sudipto Mundle, Chairman (pp. 2-3); the production shift approach, each sector's 2011-12 gap between the old and new series \"redistributed asymptotically backwards with an annual declining rate\", and the method called superior to standard splicing (p. 143, V.2.1 and V.2.2); Table 5.2, growth rates at constant prices, old series and new back series, 1994-95 to 2013-14, at market prices and factor cost, including, at market prices, 10.23% for 2007-08, 4.15% for 2008-09, 10.78% and 10.26% for 2010-11 (p. 145); the 2 series \"very close and consistent with each other\" (p. 146, V.2.7); the first main recommendation, that the CSO's estimates for 2004-05 to 2011-12 \"may be considered by the National Statistical Commission as and when they are approved by the Advisory Committee on National Accounts Statistics\" (p. 146, V.3.1), repeated as the first of its recommendations on converting the old GDP series to the new base year in the summary chapter (p. 177, VII.5.1); its own production shift estimates for 1993-94 to 2013-14 \"are being presented to the National Statistical Commission for consideration\" (p. 147, V.3.3). On 10 December 2026 the file's direct link (mospi.gov.in/sites/default/files/committee_reports/DraftReport_of_Committee_on_RealSectorStatistics.pdf) opened MoSPI's notice in a browser: \"This is an archived file from the previous MoSPI website\", \"not migrated to the new website\", \"no longer maintained\", to be opened from the Additional Legacy Data page, which lists it.",
+      "url": "https://www.mospi.gov.in/additional-legacy-data?search=DraftReport_of_Committee_on_RealSectorStatistics",
+      "status": "manual",
+      "error": "only 71 characters of text",
+      "chars": 436426,
+      "sha256": "6aa191c04cf8f8c102bc110740671481f62ccb16533ee903ca563beadb55eb17"
+    },
+    {
+      "id": "02",
+      "name": "Press Information Bureau, Ministry of Statistics & Programme Implementation",
+      "text": "\"Back Series of National Accounts Statistics - A Clarification\", 19 August 2018, Release ID 1543342: certain sections of the media had reported on the back series (para 1); the CSO's back series to be finalized after consultation with the Advisory Committee on National Accounts (para 3); the committees presented their reports to the National Statistical Commission in July 2018, and the Commission, at its meeting of 16-17 July 2018, decided to place them on the MoSPI website for wider consultation (para 4); the committee used the production shift approach and \"came out with some experimental results\", so its estimates \"are not official estimates and are meant only to facilitate taking a decision on the appropriate approach\" (para 5); the Advisory Committee to deliberate \"for continuity, consistency and reliability\" (para 6).",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1543342",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 19782,
+      "sha256": "3a92ecd40c845478b4f3864ea44f997a3b0060e536fcdac8e788589f9bd4ea99"
+    },
+    {
+      "id": "03",
+      "name": "Central Statistics Office, Ministry of Statistics & Programme Implementation",
+      "text": "\"Press Note on National Accounts Statistics: Back-Series 2004-05 to 2011-12, Base 2011-12\", 28 November 2018; PDF page numbers: the new series with base year 2011-12 released in January 2015 (p. 2, para 3); back-series methodology largely the same as the new base, with splicing or 2011-12 ratios where data were limited, splicing for Construction entirely, and the approach recommended by the Advisory Committee on National Accounts Statistics (p. 3, para 4); Table 1, GDP growth at constant 2011-12 prices, 2005-06 to 2011-12, including 7.7% for 2007-08, 3.1% for 2008-09 and 8.5% for 2010-11, and GDP levels of Rs 54,80,380 crore for 2004-05 and Rs 87,36,331 crore for 2011-12 (p. 3). On 10 December 2026 its link still opened the PDF.",
+      "url": "https://www.mospi.gov.in/sites/default/files/press_release/Press-Note-28Nov2018.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 75939,
+      "sha256": "533929b16735315eea0735e4f04d9e0ffd0887ef9aeb687bbb8ef4e8b0674018"
+    }
+  ]
+}

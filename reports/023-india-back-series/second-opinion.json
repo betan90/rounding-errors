@@ -1,0 +1,869 @@
+{
+  "exhibit": "023",
+  "reviewedAt": "2026-12-10T09:47:45.704Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 532147,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source contains the figure 10.78%, and the 8.5% figure appears only as a GDP growth rate for 2010-11 in the back-series, not as a comparison of a draft versus official series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim asserts the CSO's back-series is labeled \"official,\" but Source 02 explicitly states the Committee's experimental back-series estimates \"are not official estimates,\" and Source 03 presents the released back-series without ever calling it \"official.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Dated, the 28th November, 2018 7th Agrahayana, 1940 Saka",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The press note is dated 28 November 2018 and is issued by the Central Statistics Office on the National Accounts Statistics back-series, confirming the release date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source is the draft report hosted on the MoSPI Additional Legacy Data page, confirming the committee's draft is on that page.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources present two back series of GDP growth figures differing by 0.9 to 2.5 percentage points across the same 7 years; the PIB note only says the Committee's estimates are \"not official estimates,\" and the CSO press note gives a single back-series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The source contains no figures of 10.23% or 10.78% GDP growth for 2007-08 or 2010-11, and no such sentence appears anywhere in the text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "2007-08 63,98,295 68,81,007 7.4 7.7",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The constant-price table shows GDP growth of 7.7% for 2007-08 and 8.5% for 2010-11, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "8.0",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The CSO back-series table gives GDP growth at constant prices for 2010-11 as 8.5%, but no source states a 10.78% figure for 2010-11 growth, so the claimed 10.78% is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "4.3 3.1",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The CSO press note's Table 1 shows constant-price GVA growth of 4.3% and GDP growth of 3.1% for 2008-09, matching the claim's 4.15%/3.1% figures (4.15 being a rounding of 4.3).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The provided source text contains no Table 5.2 and no figure of 10.26% for 2010-11 growth in the old 2004-05 series, so the claim cannot be verified from these sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains a year-by-year comparison of a committee's figures against another series showing the committee's figure higher in 7 of 7 years; Source 01 is a draft report explicitly stating its figures \"are not final and should not be quoted anywhere,\" and Source 02 says the committee's estimates \"are not official estimates,\" so no such ledger is supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains the figure \"2.5 percentage points\" or any statement about a 2.5 percentage point difference in 2007-08; the claim's figure and framing appear nowhere in the provided texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source states a cumulative growth of 78.0% for the committee or 59.4% for the CSO; the CSO press note gives only year-on-year GDP growth rates (7.9, 8.1, 7.7, 3.1, 7.9, 8.5, 5.2) and the committee report contains no such cumulative figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source states anything about the number of decimal places published by the committee versus the CSO; the claim is an unsupported editorial note.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a title with no factual assertion about figures, dates, names or quotations that can be checked against the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation. These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01's cover states the figures \"should not be quoted anywhere,\" and Source 02 confirms \"The NSC, in its meeting held on 16-17 July, 2018 decided to place these reports on the website of MoSPI for wider consultation,\" so the claim's two quoted elements are both supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources confirm the committee's estimates were called non-official/experimental and that the CSO released a back-series, but neither source contains the figures 8.5% for 2010-11 or 10.78%, nor the statement that both are \"2011-12 carried backwards.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources states that both series start from the same base year or overlap on 7 years; the sources describe different base years (2004-05 and 2011-12) and do not contain this claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim describes a specific weighting methodology for backcasting sectoral 2011-12 gaps that does not appear anywhere in the provided source text, which only mentions Chapter V discusses approaches for converting the old GDP series to base 2011-12 without detailing such a declining-weight procedure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "For the years from the last base (2004-05) to the current base (2011-12), the components are re-estimated by following the same procedure as for the new series of NAS. For the years prior to previous base year (2004-05), the estimates are prepared by using the splicing technique.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources state that components between the old and new base years are re-estimated using the new series methodology, with splicing applied where data are unavailable (e.g., prior to 2004-05 and in specific sectors).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 calls the Committee's production-shift results \"experimental\" and \"not official estimates,\" and Source 03 states the ACNAS \"recommended the approach/methodology\" for the back-series, matching the claim's two parts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The Ministry had released the new series of national accounts, revising the base year from 2004-05 to 2011-12 in January, 2015.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 explicitly states the new series with base year 2011-12 was released in January 2015, matching the claim's date and base year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "After introduction of the new series of National Accounts (Base 2011-12), back-series estimates of National Accounts Statistics (NAS) are compiled and released for the years preceding the new base year for completeness and comparability with old base data sets.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the new series has base 2011-12 and that back-series estimates are compiled for the years preceding the new base year, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a fragment with no identifiable assertion about figures, dates, names or quotations that can be checked against the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "The Committee on Real Sector Statistics is one of these professional committees constituted by the Barman Commission.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the Committee on Real Sector Statistics was constituted by the National Statistical Commission (Barman Commission) and that Sudipto Mundle was appointed as its Chairman, supporting the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "15 JULY 2018 The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's title page states the report is dated 15 July 2018 and describes it as a Draft Report submitted for public consultation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "SUPPORTED",
+      "quote": "These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere. The Reports have not been approved by National Statistical Commission or MoSPI.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's opening notice states the reports and figures are not final, not approved by the NSC or MoSPI, and should not be quoted anywhere, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The NSC, in its meeting held on 16-17 July, 2018 decided to place these reports on the website of MoSPI for wider consultation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The PIB release states the NSC at its 16-17 July 2018 meeting decided to place the reports on MoSPI's website for wider consultation, matching the claim's substance (the claim's singular \"report\" vs. \"reports\" is a minor variation).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source text is truncated at Chapter IV and does not include Chapter V, which is where the conversion of the old GDP series to the new base year 2011-12 (the subject of the claim) would be discussed, so the claim's \"production shift approach\" and \"annual declining rate\" cannot be verified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source text is truncated mid-sentence in Chapter IV and contains no statement calling any method \"superior to standard splicing,\" nor does it discuss splicing at all in the visible text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source text ends mid-sentence in Chapter IV and contains no statement describing the new and old GDP series as \"very close and consistent with each other,\" so the quoted phrase cannot be verified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Dated, the 28th November, 2018 7th Agrahayana, 1940 Saka NATIONAL ACCOUNTS STATISTICS: BACK-SERIES 2004-05 TO 2011-12",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The press note is dated 28 November 2018 and is issued by the Central Statistics Office releasing the back-series of National Accounts Statistics.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Splicing method has been applied for preparing the estimates in Construction Sector entirely",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states components were re-estimated using a hybrid approach based on the new series methodology, with splicing or 2011-12 ratios where data were limited, and that splicing was applied to the Construction Sector entirely.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 explicitly states that ACNAS recommended the approach/methodology for generating the back-series estimates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give GDP at constant 2011-12 prices for 2004-05 to 2011-12 in the back-series, but nothing in the texts describes two series that \"overlap on 2005-06 to 2011-12\" as the claim asserts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains a figure of 10.23% for 2007-08 growth; the CSO press note shows GDP growth of 7.7% in 2007-08, but no source states the committee's series had growth rising to 10.23% that year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Posted On: 19 AUG 2018 2:03PM by PIB Delhi",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The PIB release dated 19 August 2018 is titled \"Back Series of National Accounts Statistics - A Clarification\" and states that \"recently certain sections of the media have reported on the revision in base years... and the Back Series of these estimates,\" matching the claim's date, framing and content.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The Committee used the production shift approach and came out with some experimental results to see how the approach compares with the earlier series.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states verbatim that the Committee used the production shift approach and came out with experimental results to compare with the earlier series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states verbatim that the Report's estimates are not official estimates and are meant only to facilitate deciding on the appropriate approach, matching the claim's figures and wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation. These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim is a fragment (\"The report's cover says as much\") with no identifiable proposition to verify against the sources, so it cannot be confirmed as supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source text ends mid-sentence in Chapter IV and does not include Chapter V on converting the old GDP series, so no recommendation about a back series or Advisory Committee approval appears anywhere in the provided text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics will be deliberating on the Back Series estimates before finalising the same for continuity, consistency and reliability.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 explicitly states the Advisory Committee will deliberate on the Back Series estimates before finalising them \"for continuity, consistency and reliability,\" matching the claim's quotation exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "For back casting the series till 2004-05, various alternatives are being worked out and the back series will be finalized and released after due consultation with Advisory Committee on National Accounts.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The August PIB note says the back series would be finalized and released after ACNAS consultation, and the November 2018 press note is that finalized official release of the back-series (2004-05 to 2011-12), so the November release is the result and the official series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains any statement about a link opening on 10 December 2026; the press note is dated 28th November 2018 and no such date or link-status claim appears in the texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source is the draft report text itself and contains no description of what a browser displayed when the link was opened, so the claim about a ministry notice for non-migrated legacy files is not supported by the given text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source says the draft reports \"should not be quoted anywhere\" but nowhere states that the draft \"is no longer maintained,\" so the quoted phrase is not found in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about the author's own recomputation, which the source does not state or describe anywhere, so the source text cannot support it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources contain no mention of a download date, an archive notice, or a browser following the direct link, so the claim's procedural details are unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the quoted phrases about an archived file, non-migration to a new website, or lack of maintenance; the MoSPI report text contains no such notice.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 50,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the URL path \"mospi.gov.in/sites/default/files/committee_reports/DraftReport_of_Committee_on_RealSectorStatistics.pdf\"; Source 01's URL is a different search-page path, so the specific link is not supported by the texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 51,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains a \"Table 5.2\" with growth rates at constant prices for old and new back series from 1994-95 to 2013-14 at market prices and factor cost; Source 01 only mentions Chapter V covers converting the old GDP series to base 2011-12 for 1993-94 to 2013-14, and Source 03's back-series covers 2004-05 to 2011-12.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 52,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The source text ends mid-sentence in Chapter IV and does not include Chapter V or the summary chapter (VII.5.1, p. 177), so the claimed recommendation cannot be verified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 53,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates. Splicing method has been applied for preparing the estimates in Construction Sector entirely",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Paragraph 4 on page 3 of the press note discusses methodology, splicing, the Construction sector, and the ACNAS recommendation, matching the cited location and content.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 54,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "truncated": true,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a URL label/attribution rather than a factual assertion, and the source text contains no such label or URL string to verify against.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}
