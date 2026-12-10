@@ -1,0 +1,30 @@
+{
+  "run": "afa673100dc2f6e28",
+  "date": "2026-12-09",
+  "task": "Draft exhibit 022",
+  "models": [
+    "claude-opus-5-5"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.340",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\304341724323\\scratchpad\\exhibit-022-brief.md",
+    "whole": true
+  },
+  "drafts": 1,
+  "editsNotApplied": [],
+  "opened": [
+    ".claude/rules/exhibits.md",
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\304341724323\\scratchpad\\exhibit-022-brief.md",
+    "src/content/exhibits/021-everest.md",
+    "src/content/exhibits/015-police-recorded-crime.md"
+  ],
+  "searched": [
+    "Glob src/content/exhibits/01[58]*.md"
+  ],
+  "wrote": [
+    "Write exhibit-022-hurricane-maria.md"
+  ]
+}

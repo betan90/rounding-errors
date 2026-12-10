@@ -24,6 +24,9 @@ livesIn:
     what: "The agent allowed to call the tool: its tools line names mcp__pdf-text__pdf_text, and its fetching rules say when to use it."
   - path: "reports/lessons/2026-12-08-013-mcp-test.json"
     what: "The server's headless run through Claude Code, with its tool calls and result."
+updates:
+  - date: 2026-12-09
+    text: "The first agent run to call pdf_text was the exhibit-researcher's for exhibit 022, with 3 calls (reports/model-log.jsonl). It read the George Washington University report on Hurricane Maria's death toll that way, and Harvard's repository refused the authors' copy of the other study (the brief, in reports/022-hurricane-maria/drafting/)."
 changed:
   - version: "2.1.326"
     text: "Fixed `/mcp` not showing why a local (stdio) MCP server failed to start"
