@@ -115,3 +115,9 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 **What worked:** logging what actually ran instead of what was asked for. It caught 2 runs asked for Fable that ran on Opus, and it held the numbers that explained the slow research run.
 
 **What I'd change:** name the effort when launching an agent rather than letting it follow the session. This session ran at max, so every agent did. Ask the researcher for the 4 or 5 facts an exhibit stands on, not 9, and fetch pages that block scripts myself. Both are now in CLAUDE.md.
+
+---
+
+## After session 10 (3 November to 9 December)
+
+*Not written up yet. What happened, from git: exhibits 018 and 019 (a4756da, d933f5e, 3 November); the model-generation benchmarks and note 004 (627decb to 5df82c1, 5 November); the pivot to lessons and /stack (75d32a6, 14 November); lessons 008 to 012, the deploy guard and the model-log backfill (c642c9c, 858bec6, 15 November); the exhibits leading again, each ending with how it was made (deefe3d, 30 November); exhibit 020 and the fact-checker's clock (e0007b4, 4c3fc68, 3 December); exhibit 021, the pdf-text MCP server, lesson 013 and note 005 (41df64a, 3ef8dbf, 33f5712, 9 December). /methodology's "How it got here" gives the reasons for each tooling change.*

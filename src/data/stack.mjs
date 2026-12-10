@@ -62,7 +62,7 @@ export const places = [
   {
     feature: 'Hooks',
     path: 'reports/017-illegal-gdp/drafting',
-    what: 'What the other SubagentStop hook writes: each drafter run\'s prompt, brief and drafts. 1 folder per exhibit from 012 on.',
+    what: 'What the other SubagentStop hook writes: each exhibit-drafter run\'s prompt, brief and drafts. 1 folder per exhibit from 012 on.',
   },
   {
     feature: 'Subagents',

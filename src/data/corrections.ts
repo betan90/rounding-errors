@@ -20,6 +20,19 @@ export interface Correction {
 export const corrections: Correction[] = [
   {
     exhibit: '010',
+    dateCorrected: new Date('2026-12-10'),
+    whatItSaid: "The closing note: 'Its arithmetic held, 2 errors in 127 claims, none of them in an amount.'",
+    whatWasWrong:
+      "It was true of the 2 errors, both dates, and read as more: that every amount in exhibits 001 to 009 checked out. Exhibit 004's 1948 polio count never matched a second source exactly, and since 2026-11-14 004 has said its case counts are attributed to a department table this site has not seen.",
+    howItGotHere:
+      "010's fact-check of 2026-11-05 marked the tally partially supported, noting that it did not discuss 004's count. The line was kept while 3 of that check's points waited for a ruling; the other 2 were ruled on in the entry of 2026-11-15.",
+    whatItSaysNow:
+      "'Its arithmetic held: 2 errors in 127 claims, both of them dates. 004's polio case counts have since been marked unverified.'",
+    caughtBy:
+      "The fact-check of exhibit 010 on 2026-11-05 (claim 12, reports/010-self-audit/fact-check-output.json, on the tally's earlier wording), carried as not ruled on by the repo-wide consistency audits of 2026-11-14 (finding 14) and 2026-12-03 (finding 18). The human ruled on 2026-12-09: narrow it.",
+  },
+  {
+    exhibit: '010',
     dateCorrected: new Date('2026-12-07'),
     whatItSaid:
       "3 lines. The bit continues: 'Of exhibits 001 to 009, 4 have entries on the corrections page', naming 006, 003, 001 and 007. Who lied: 'A reader who followed every citation would have found nothing behind 8 claims, 6 of which happened to be correct.' The source entry for the git history: 'First commits: exhibits 001 to 003 on 2026-07-12'.",
@@ -76,7 +89,7 @@ export const corrections: Correction[] = [
     howItGotHere:
       "The notice was written in 59a0e0a, the commit that made the fix, so it was wrong when it was published. The disclosure and the 001 entry repeated it in 75d32a6 on 2026-11-14. Neither commit timed the delay; the 2 deploy runs give it to the second.",
     whatItSaysNow:
-      "The notice: 'corrected on 2026-10-04, 11 minutes after it went live'. The disclosure: 'the fact-check pass ran 11 minutes after it went live'. The 001 entry: 'which ran 11 minutes after it went live'. The notice now also lists 2026-11-14, when 011's disclosure was changed under the 001 entry.",
+      "The notice: 'corrected on 2026-10-04, 11 minutes after it went live'. The disclosure: 'the fact-check pass ran 11 minutes after it went live'. The 2026-11-14 entry, under exhibit 001 until 2026-12-10 and now under 011: 'which ran 11 minutes after it went live'. The notice now also lists 2026-11-14, when 011's disclosure was changed.",
     caughtBy:
       "The research for exhibit 020 on 2026-12-01, which timed 011's commits against the GitHub Actions deploy runs, and the repo-wide consistency audit of 2026-12-03 (finding 1).",
   },
@@ -134,16 +147,30 @@ export const corrections: Correction[] = [
       "The repo-wide consistency audit of 2026-11-14 (finding 14). The same finding lists 3 points from 010's fact-check that are still not ruled on: the ledger label 'Fully supported by the exhibit's own cited sources: 84', the phrase 'none of them in an amount', and a ledger note that accounts for 25 of the remaining 41.",
   },
   {
-    exhibit: '001',
+    exhibit: '011',
     dateCorrected: new Date('2026-11-14'),
-    whatItSaid: "The disclosures of exhibits 001 and 011: 'Every figure was checked against the linked primary source before publishing.'",
+    whatItSaid: "The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
     whatWasWrong:
-      "Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. Exhibit 011 was published without its fact-check pass, which ran 11 minutes after it went live; this page has said so since 2026-10-04. The About page and the README made the same promise in general terms.",
+      'Exhibit 011 was published without its fact-check pass, which ran 11 minutes after it went live; this page has said so since 2026-10-04.',
     howItGotHere:
       'The sentence was the standard disclosure, written as a rule and published as a fact. Exhibit 010 was corrected on 2026-11-05 for the same claim about exhibits 001 to 006; the disclosures themselves were not changed then.',
     whatItSaysNow:
-      "Both disclosures say the figures were checked against the linked primary sources, give when the check ran, and point here. The About page states the rule without the word 'before'. This page's opening now says the logging rule has been broken and where.",
-    caughtBy: 'The repo-wide consistency audit of 2026-11-14 (finding 16).',
+      'The disclosure says the figures were checked against the linked primary source, gives when the check ran, and points here.',
+    caughtBy:
+      'The repo-wide consistency audit of 2026-11-14 (finding 16). Until 2026-12-10 this fix was logged only in the entry under exhibit 001 of the same date, which covered both disclosures; the audit of 2026-12-03 (finding 6) asked for an entry of its own.',
+  },
+  {
+    exhibit: '001',
+    dateCorrected: new Date('2026-11-14'),
+    whatItSaid: "The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      'Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. The About page and the README made the same promise in general terms.',
+    howItGotHere:
+      'The sentence was the standard disclosure, written as a rule and published as a fact. Exhibit 010 was corrected on 2026-11-05 for the same claim about exhibits 001 to 006; the disclosures themselves were not changed then.',
+    whatItSaysNow:
+      "The disclosure says the figures were checked against the linked primary sources, gives when the check ran, and points here. The About page states the rule without the word 'before'. This page's opening now says the logging rule has been broken and where.",
+    caughtBy:
+      'The repo-wide consistency audit of 2026-11-14 (finding 16). Until 2026-12-10 this entry also covered exhibit 011\'s disclosure, which now has an entry of its own.',
   },
   {
     exhibit: '004',

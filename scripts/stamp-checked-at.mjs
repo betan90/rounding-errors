@@ -18,6 +18,9 @@
 //     report from the run that just ended, and never blocks it.
 //   node scripts/stamp-checked-at.mjs --transcript <agent-run .jsonl> [--dry-run]:
 //     the same for 1 run by hand; --dry-run prints the change and writes nothing.
+//     --into <file> stamps an archived copy of the report instead, as was done
+//     for exhibit 020's 4 reports on 9 December 2026, before their transcripts
+//     were deleted.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
@@ -64,9 +67,13 @@ export function lastReportWrite(transcript) {
 
 const norm = (s) => s.replace(/\r\n/g, '\n');
 
-export function stamp(transcript, { dryRun = false } = {}) {
-  const w = lastReportWrite(transcript);
-  if (!w) return 'no successful Write of fact-check-output.json in this run; nothing stamped';
+export function stamp(transcript, { dryRun = false, into = null } = {}) {
+  const found = lastReportWrite(transcript);
+  if (!found) return 'no successful Write of fact-check-output.json in this run; nothing stamped';
+  // An archived copy (reports/NNN-slug/fact-check-output.roundN.json) takes
+  // the stamp in place of the file the run wrote, under the same rule: its
+  // contents must still be exactly what the run wrote.
+  const w = into ? { ...found, file: path.resolve(into) } : found;
   if (!existsSync(w.file)) return `${w.file} is gone (moved or archived already); nothing stamped`;
   const text = readFileSync(w.file, 'utf8');
   if (norm(text) !== norm(w.content)) return `${w.file} has changed since the run wrote it; nothing stamped`;
@@ -103,8 +110,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     }
   } else if (args.includes('--transcript')) {
     const file = args[args.indexOf('--transcript') + 1];
-    console.log(stamp(file, { dryRun: args.includes('--dry-run') }));
+    const into = args.includes('--into') ? args[args.indexOf('--into') + 1] : null;
+    console.log(stamp(file, { dryRun: args.includes('--dry-run'), into }));
   } else {
-    console.log('usage: node scripts/stamp-checked-at.mjs --hook (stdin: SubagentStop hook input) | --transcript <agent-run .jsonl> [--dry-run]');
+    console.log('usage: node scripts/stamp-checked-at.mjs --hook (stdin: SubagentStop hook input) | --transcript <agent-run .jsonl> [--into <archived copy>] [--dry-run]');
   }
 }

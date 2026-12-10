@@ -116,11 +116,11 @@ export const entries = {
     why: 'An agent file names a model family, and the family moves to its newest model with no commit: the committer went from Haiku 4.5 to Haiku 5.5 between 5 and 10 October 2026. No agent file set an effort before commit c642c9c, so effort followed the session; on 29 October a running committer switched from medium to max when the next message arrived. 3 agent files have set effort: medium since that commit; the rest still follow the session. Run time and tool calls came in on 30 October, after a research run took 39 minutes against a usual 2 to 5. The transcripts that record all of it are deleted after 30 days.',
   },
   'script:archive-drafts.mjs': {
-    role: 'Saves what each drafter run was given and what it wrote into reports/NNN-slug/drafting/: the prompt, the brief exactly as the drafter read it, and every version of the draft, from Claude Code\'s transcripts.',
+    role: 'Saves what each exhibit-drafter run was given and what it wrote into reports/NNN-slug/drafting/: the prompt, the brief exactly as the drafter read it, and every version of the draft, from Claude Code\'s transcripts.',
     why: 'The brief is the drafter\'s entire input, and it was the 1 input the repo never kept. The 017 brief counted "probably false" 3 times in the ONS article; it appears 4 times, and the fact-checker caught it downstream. Backfilled for exhibits 012 to 017; earlier briefs had already been deleted.',
   },
   'script:stamp-checked-at.mjs': {
-    role: 'Replaces the checkedAt the fact-checker typed in its report with the time Claude Code recorded the report being written, and keeps the typed value beside it as checkedAtTyped. Stamps only a report still exactly as the run wrote it.',
+    role: 'Replaces the checkedAt the fact-checker typed in its report with the time Claude Code recorded the report being written, and keeps the typed value beside it as checkedAtTyped. Stamps only a report still exactly as the run wrote it, in place or, with --into, as an archived copy: exhibit 020\'s 4 reports were stamped that way on 9 December 2026, from transcripts due to be deleted at the end of the month.',
     why: 'The fact-checker has no tool that reports the time, so its checkedAt was a guess. Exhibit 020 found 8 of the 24 reports for exhibits 012 to 019 stamped later than the commit that contains them, and 020\'s own first 2 rounds typed a date with no time. Each exhibit\'s "How this exhibit was made" dates its fact-check rounds from this field.',
   },
   'script:compare-drafts.mjs': {
