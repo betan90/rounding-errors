@@ -1,0 +1,56 @@
+{
+  "exhibit": "022",
+  "fetchedAt": "2026-12-10T07:35:31.526Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Kishore N, Marqués D, Mahmud A, et al., New England Journal of Medicine (abstract, PubMed)",
+      "text": "\"Mortality in Puerto Rico after Hurricane Maria\", N Engl J Med 2018;379(2):162-170, published online 29 May 2018, PMID 29809109: \"The official death count is 64\"; a survey of 3299 randomly chosen households; excess deaths calculated against official rates for the same period in 2016; 4645 excess deaths from September 20 through December 31, 2017 (95% CI, 793 to 8498), a 62% increase in the mortality rate; \"likely to be an underestimate because of survivor bias\"; one third of the deaths attributed to delayed or interrupted health care; excess deaths \"more than 70 times the official estimate\". Read from the abstract only.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29809109/",
+      "status": "manual",
+      "error": "only 129 characters of text",
+      "chars": 3292,
+      "sha256": "e5551839044ac69e17b57b3b1f87fcbcd38d5cb80439af1b8044e303ef27f8e9"
+    },
+    {
+      "id": "02",
+      "name": "The George Washington University Milken Institute School of Public Health",
+      "text": "\"Ascertainment of the Estimated Excess Mortality from Hurricane María in Puerto Rico\", Project Report, released 28 August 2018 (the date is from the AP, Frontline and KFF reports; this undated copy is served from a folder dated June 2023); PDF page numbers, printed page in brackets: the Governor of Puerto Rico commissioned the assessment; monthly deaths modelled from July 2010 to August 2017 to predict mortality had the storm not occurred, compared with deaths recorded by the Puerto Rico Vital Statistics Records division (p. 5 [i]); population down by approximately 8%, factored into the migration displacement scenario (p. 6 [ii]); 2,975 excess deaths (95% CI: 2,658-3,290), September 2017 through February 2018 (p. 7 [iii]); 16,608 deaths documented, September 2017 to February 2018 (p. 22 [8]); Table 1: 2,098 excess (1,872 to 2,315) for September to December 2017, 13,633 predicted for September 2017 to February 2018 (p. 23 [9]); the official estimate of 64 low primarily because the attribution conventions only allowed deaths attributable directly to the storm, e.g. structural collapse, flying debris, floods and drownings, and verification of attribution takes time (p. 25 [11]); physician unawareness of certification practices and the government's lack of communication about death certificate reporting substantially limited the count, and reluctance over subjectivity and liability (p. 26 [12]); about 75 deaths per day normally, and certificates relating deaths to the hurricane found \"scarce\" (p. 27 [13]).",
+      "url": "https://publichealth.gwu.edu/sites/g/files/zaxdzs4586/files/2023-06/acertainment-of-the-estimated-excess-mortality-from-hurricane-maria-in-puerto-rico.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 138041,
+      "sha256": "30f5b537f644d7610c384241feb5f9bd68b0abb63ca42e49dd80e9e3fa0547e2"
+    },
+    {
+      "id": "03",
+      "name": "Dánica Coto, Associated Press, via PBS NewsHour",
+      "text": "\"Hurricane's death toll in Puerto Rico put at nearly 3,000\", 28 August 2018: the Sept. 20 hurricane; the governor raised the official toll from 64 to 2,975 after an independent study; months earlier the Rossello administration stopped updating the toll at 64 and ordered the investigation amid suspicions the dead were substantially undercounted; the first phase of the study cost $305,000; no national standard for counting disaster-related deaths, and the National Hurricane Center reports only direct deaths.",
+      "url": "https://www.pbs.org/newshour/nation/hurricanes-death-toll-in-puerto-rico-put-at-nearly-3000",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 7969,
+      "sha256": "e2bae46419acac25fffc765e37be923f2f3e4914a6c820eaeb90069d81a2b8f2"
+    },
+    {
+      "id": "04",
+      "name": "Emma Schwartz, PBS Frontline",
+      "text": "\"Hurricane Maria's New Death Toll Estimate Is Higher than Katrina's\", 28 August 2018: Gov. Ricardo Rosselló revised the official death count from 64 to the study's count of 2,975.",
+      "url": "https://www.pbs.org/wgbh/frontline/article/hurricane-marias-new-death-toll-estimate-is-higher-than-katrinas/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 6877,
+      "sha256": "5888904d0ea035498c16953dd18067a66e326c981ce982ef653deeb7e95dd1bf"
+    },
+    {
+      "id": "05",
+      "name": "Carmen Heredia Rodriguez, KFF Health News",
+      "text": "\"Hurricane Maria's Official Death Toll In Puerto Rico Now Stands At Nearly 3,000\", 29 August 2018: Rosselló, who asked for the research, said his government accepts the new numbers; his quote that \"there was certainly disagreement with the total number\".",
+      "url": "https://kffhealthnews.org/public-health/hurricane-marias-official-death-toll-in-puerto-rico-now-stands-at-nearly-3000/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 7382,
+      "sha256": "b42a2105af4daf4671b658980ef045b4de663b1e0844b15635add2674b01f1f6"
+    }
+  ]
+}

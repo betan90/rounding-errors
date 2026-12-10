@@ -1,0 +1,91 @@
+---
+---
+
+<div class="chart-block">
+  <div class="legend">
+    <span><i class="swatch" style="background:var(--ink)"></i> Estimate, with 95% confidence interval where there is one</span>
+    <span><i class="swatch" style="background:var(--red-line)"></i> Ringed: the official toll, before and after 28 August 2018</span>
+  </div>
+  <figure>
+    <svg
+      id="chart"
+      viewBox="0 0 760 380"
+      role="img"
+      aria-label="Dot and interval chart of 4 death counts after Hurricane Maria in Puerto Rico, on an axis from 0 to 9,000 deaths. Official count, deaths attributed directly to the storm: 64, no interval. GWU, excess deaths, September to December 2017: 2,098, 95 percent confidence interval 1,872 to 2,315. GWU, excess deaths, September 2017 to February 2018: 2,975, interval 2,658 to 3,290, the official toll from 28 August 2018. Harvard-led survey, excess deaths, 20 September to 31 December 2017: 4,645, interval 793 to 8,498. The 2 GWU intervals sit inside the survey's interval. The 64 sits below all 3 intervals."
+    ></svg>
+    <figcaption class="cap">4 death counts after Hurricane Maria, Puerto Rico, 2017 to 2018, each with its period. Dots are point values and bars are 95% confidence intervals. Both GWU intervals sit inside the survey's interval, and the 64 sits below all 3. The 64 counts deaths attributed directly to the storm and has no interval. Sources: Kishore et al., NEJM, 2018; GWU Milken Institute School of Public Health, 2018.</figcaption>
+  </figure>
+</div>
+
+<script is:inline>
+(function(){
+  // ---- DATA ----
+  // Deaths, copied as published; nothing is interpolated.
+  //   Official count, deaths attributed directly to the storm: 64, no interval.
+  //     Source: GWU report, "Ascertainment of the Estimated Excess Mortality from Hurricane Maria
+  //     in Puerto Rico", PDF p. 25 [11]; Kishore et al., N Engl J Med 2018;379(2):162-170,
+  //     abstract: "The official death count is 64" (PMID 29809109).
+  //   GWU, excess deaths, September to December 2017: 2,098 (95% CI 1,872 to 2,315).
+  //     Source: GWU report, Table 1, PDF p. 23 [9].
+  //   GWU, excess deaths, September 2017 to February 2018: 2,975 (95% CI 2,658 to 3,290);
+  //     the official toll from 28 August 2018. Source: GWU report, PDF p. 7 [iii] and p. 23 [9].
+  //   Harvard-led survey, excess deaths, 20 September to 31 December 2017: 4,645 (95% CI 793 to 8,498).
+  //     Source: Kishore et al., N Engl J Med 2018, abstract (PMID 29809109).
+  var ROWS = [
+    {v:64,   lo:null, hi:null, name:'Official count, deaths attributed directly to the storm', official:true},
+    {v:2098, lo:1872, hi:2315, name:'GWU, excess deaths', per:'September to December 2017'},
+    {v:2975, lo:2658, hi:3290, name:'GWU, excess deaths', per:'September 2017 to February 2018', official2:true},
+    {v:4645, lo:793,  hi:8498, name:'Harvard-led survey, excess deaths', per:'20 September to 31 December 2017'}
+  ];
+  var AX_MIN=0, AX_MAX=9000;
+
+  var INK='#17181A', SOFT='#5A5C55', RED='#C22B24';
+  var MONO="'IBM Plex Mono',monospace";
+
+  var W=760, H=380;
+  var x0=40, x1=W-30;
+  var yTop=40, rowH=64, yBase=yTop+rowH*4;
+  function X(v){return x0+((v-AX_MIN)/(AX_MAX-AX_MIN))*(x1-x0);}
+  function fmt(n){return n.toLocaleString('en-US');}
+
+  var svg=document.getElementById('chart');
+  var NS='http://www.w3.org/2000/svg';
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function text(x,y,s,o){
+    o=o||{};
+    var e=el('text',{x:x,y:y,'text-anchor':o.anchor||'start','font-family':MONO,
+                     'font-size':o.size||11,fill:o.fill||SOFT});
+    if(o.weight) e.setAttribute('font-weight',o.weight);
+    if(o.spacing) e.setAttribute('letter-spacing',o.spacing);
+    e.textContent=s; svg.appendChild(e); return e;
+  }
+
+  // ---- x axis: 0 to 9,000 deaths ----
+  [0,1000,2000,3000,4000,5000,6000,7000,8000,9000].forEach(function(t){
+    svg.appendChild(el('line',{x1:X(t),y1:yTop-10,x2:X(t),y2:yBase,stroke:SOFT,'stroke-width':1,'stroke-opacity':t===0?0.55:0.14}));
+    text(X(t),yBase+18,fmt(t),{anchor:'middle',size:10.5});
+  });
+  text((x0+x1)/2,yBase+42,'DEATHS (AXIS 0 TO 9,000)',{anchor:'middle',size:10.5,spacing:'0.06em'});
+
+  // ---- rows ----
+  ROWS.forEach(function(r,i){
+    var y=yTop+rowH*i+rowH/2+8;
+    var labelY=y-30;
+    if(r.lo!==null){
+      svg.appendChild(el('line',{x1:X(r.lo),y1:y,x2:X(r.hi),y2:y,stroke:INK,'stroke-width':2}));
+      svg.appendChild(el('line',{x1:X(r.lo),y1:y-6,x2:X(r.lo),y2:y+6,stroke:INK,'stroke-width':2}));
+      svg.appendChild(el('line',{x1:X(r.hi),y1:y-6,x2:X(r.hi),y2:y+6,stroke:INK,'stroke-width':2}));
+    }
+    if(r.official||r.official2) svg.appendChild(el('circle',{cx:X(r.v),cy:y,r:11,fill:'none',stroke:RED,'stroke-width':1.8}));
+    svg.appendChild(el('circle',{cx:X(r.v),cy:y,r:5,fill:INK}));
+
+    var head=fmt(r.v)+(r.lo!==null?' (95% CI '+fmt(r.lo)+' to '+fmt(r.hi)+')':'');
+    var anchor='start', tx=Math.max(x0, X(r.lo!==null?r.lo:r.v)-6);
+    if(r.v>=4000){anchor='end'; tx=X(r.hi)+6;}
+    text(tx,labelY,head,{anchor:anchor,size:12,weight:700,fill:INK});
+    text(tx,labelY+13,r.official?r.name:r.name+', '+r.per,{anchor:anchor,size:10.5});
+    if(r.official) text(X(r.v)+18,y+4,'OFFICIAL UNTIL 28 AUGUST 2018',{anchor:'start',size:10.5,weight:700,fill:RED});
+    if(r.official2) text(X(r.hi)+16,y+4,'OFFICIAL FROM 28 AUGUST 2018',{anchor:'start',size:10.5,weight:700,fill:RED});
+  });
+})();
+</script>

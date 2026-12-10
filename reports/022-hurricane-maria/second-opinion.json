@@ -1,0 +1,961 @@
+{
+  "exhibit": "022",
+  "reviewedAt": "2026-12-10T07:34:16.204Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 163561,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Puerto Rico's governor raised the island's official death toll from Hurricane Maria from 64 to 2,975 on Tuesday",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The AP article (dated Aug 28, 2018, a Tuesday) states the governor raised the official toll from 64 to 2,975, and the GW report gives 2,975 as its estimate, matching both the status and ledger figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official death count is 64.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give the official count of 64 (NEJM abstract), the GW estimate of 2,975 excess deaths, and the Harvard/NEJM midpoint estimate of 4,645, matching all three figures in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official government estimate of 64 deaths was low because it counted only those directly attributable to the storm, such as drowning deaths or injuries caused when buildings collapsed",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give the official direct count of 64 and two independent excess-mortality estimates (Harvard's 4,645 and GW's 2,975), matching the teaser's \"1 hurricane, 3 death tolls.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "In September 2017, Hurricane Maria caused massive infrastructural damage to Puerto Rico",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Multiple sources state Hurricane Maria struck Puerto Rico in September 2017, with the GW report specifying landfall on September 20, 2017.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official death count is 64.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The NEJM abstract explicitly states the official death count is 64, and the GW report and news sources corroborate the initial official tally of 64.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Months ago, the Rossello administration stopped updating its official death toll at 64 and ordered the independent investigation amid suspicions the dead were substantially undercounted.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The AP article (Source 03) states exactly that the Rossello administration stopped updating its official death toll at 64 months earlier and ordered an independent investigation amid suspicions of substantial undercounting, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "N Engl J Med. 2018 Jul 12;379(2):162-170. doi: 10.1056/NEJMsa1803972. Epub 2018 May 29.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The PubMed record confirms the journal, volume/pages (379(2):162-170), PMID 29809109, title, authors, and the May 29, 2018 online (Epub) publication date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "From the Departments of Epidemiology (N.K., A.M., C.O.B.), Social and Behavioral Sciences (M.V.K.), and Biostatistics (R.A.I.) and the Center for Communicable Disease Dynamics (N.K., A.M., C.O.B.) and the François-Xavier Bagnoud Center for Health and Human Rights (A.F., J. Leaning, S.B.), Harvard T.H. Chan School of Public Health, Harvard University",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources describe the Harvard study as a \"household-based survey\" but never call it \"Harvard-led,\" and the GW report is the one commissioned by the governor, so the \"Harvard-led\" characterization is not stated in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Using a representative, stratified sample, we surveyed 3299 randomly chosen households across Puerto Rico",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the survey covered 3299 randomly chosen households, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "We calculated excess deaths by comparing our estimated post-hurricane mortality rate with official rates for the same period in 2016.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The NEJM abstract states exactly that the researchers compared their estimated post-hurricane mortality rate with official rates for the same period in 2016.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "This rate yielded a total of 4645 excess deaths during this period (95% CI, 793 to 8498), equivalent to a 62% increase in the mortality rate as compared with the same period in 2016.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 (the NEJM abstract) states the 4,645 excess deaths, the 95% CI of 793 to 8,498, the 62% increase, and the period September 20 through December 31, 2017, matching every figure in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source contains the phrase \"the interval is wider than the estimate,\" and the sources only report confidence intervals alongside point estimates (e.g., 2,975 with 95% CI 2,658–3,290) without any statement comparing the width of the interval to the estimate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "However, this number is likely to be an underestimate because of survivor bias.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The NEJM abstract states directly that the 4645 excess-death figure is likely an underestimate because of survivor bias.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "This household-based survey suggests that the number of excess deaths related to Hurricane Maria in Puerto Rico is more than 70 times the official estimate.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The NEJM abstract states verbatim that the excess deaths are more than 70 times the official estimate, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "one third of the deaths were attributed to delayed or interrupted health care",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The NEJM abstract states exactly that one third of the deaths were attributed to delayed or interrupted health care.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "A new study made public today found that the government of Puerto Rico severely underestimated the number of deaths from Hurricane Maria",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Frontline article dated August 28, 2018 states the GW Milken Institute study was \"made public today,\" and the AP and KFF pieces dated Aug 28–29, 2018 describe the report as released Tuesday, confirming the 28 August 2018 publication date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "the Governor of Puerto Rico sought an independent assessment of mortality and commissioned The George Washington University Milken Institute School of Public Health (GW SPH) to complete the assessment.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GWU report explicitly states the Governor of Puerto Rico commissioned the assessment, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "We developed a series of generalized linear models (GLMs) with monthly data for the pre-hurricane period of July 2010-August 2017",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states the models used monthly data from July 2010 to August 2017 to project expected mortality had the hurricane not occurred.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The PRVSR documented 16,608 deaths from September 2017 to February 2018—9,054 males and 7,554 females.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states the Puerto Rico Vital Statistics Registry (PRVSR, the health department's vital statistics division) recorded 16,608 deaths from September 2017 to February 2018, matching the claim's figures and period.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "SEPT 2017-FEB 2018 16,608 13,633 2,975 (2658, 3290) 1.22",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report's Table 1 lists observed 16,608, predicted 13,633, and excess 2,975 (95% CI 2,658-3,290) for September 2017-February 2018, matching every figure in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "2,098 excess deaths from September to December (95% CI: 1,872-2,315)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report gives 2,098 excess deaths (95% CI 1,872-2,315) for September to December 2017, and the survey period began September 20, 2017, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "This rate yielded a total of 4645 excess deaths during this period (95% CI, 793 to 8498)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GWU estimates of 2,975 (95% CI 2,658–3,290) and 1,427 both fall within the Harvard survey's 793–8,498 interval, and none of the three intervals (793–8,498; 2,658–3,290; and the 1,427 figure's range) includes 64.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official government estimate of 64 deaths from the hurricane is low primarily because the conventions used for causal attribution only allowed for classification of deaths attributable directly to the storm, e.g., those caused by structural collapse, flying debris, floods and drownings",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GWU report states this sentence nearly verbatim, matching every element of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The George Washington researchers instead inspected death certificates and other records, and they calculated the excess deaths by comparing historical death rates to the actual number of people who perished.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 describes the GW estimate as excess all-cause deaths calculated by comparing historical death rates to actual deaths, and Source 02 confirms the estimate is of \"all-cause excess mortality,\" supporting the claim that these figures count every death above expected from any cause.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The analysis shows that physician unawareness of appropriate death certification practices after a natural disaster and the Government of Puerto Rico’s lack of communication about death certificate reporting prior to the 2017 hurricane season substantially limited the count of deaths related to María.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states this finding almost verbatim, matching every element of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Others expressed reluctance to relate deaths to hurricanes due to concern about the subjectivity of this determination and about liability.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 quotes the GW report's statement that respondents expressed reluctance to relate deaths to hurricanes due to concern about subjectivity and liability, and Source 02 contains the same finding.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "When they saw that the numbers of death per day were considerably higher than normal, which is about 75 deaths per day, they began checking death certificates",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states normal deaths run at about 75 per day, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "When they saw that the numbers of death per day were considerably higher than normal, which is about 75 deaths per day, they began checking death certificates and found that those relating the deaths to the hurricane were scarce.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states exactly that PRVSR personnel, seeing daily deaths considerably higher than normal, began checking death certificates and found those relating deaths to the hurricane scarce, matching the claim's wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "As a result of the study, Puerto Rican Gov. Ricardo Rosselló revised the official death count for the storm from 64 to the study’s count of 2,975.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Frontline source states Rosselló revised the official death count from 64 to 2,975, and the AP/PBS source confirms this occurred on Tuesday, the same day the study was released.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The first phase of the study cost $305,000.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 (AP via PBS) states directly that \"The first phase of the study cost $305,000,\" matching the claim's figure and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Gov. Ricardo Rosselló, who asked for the research following criticism of the American territory’s low death count, said his government accepts the new numbers and wants to learn from the crisis.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The KFF source directly states Rosselló said his government accepts the new numbers, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Verification of attribution takes time, while excess mortality estimation is a more immediate indicator.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report contains this exact sentence verbatim in its excess mortality findings section.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "There is no national standard for how to count disaster-related deaths.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The AP article (SOURCE 03) states verbatim that there is no national standard for how to count disaster-related deaths.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "While the National Hurricane Center reports only direct deaths, such as those caused by flying debris or drowning, some local governments may include indirect deaths from such things as heart attacks and house fires.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states verbatim that the National Hurricane Center reports only direct deaths such as those caused by flying debris or drowning, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official government estimate of 64 deaths was low because it counted only those directly attributable to the storm, such as drowning deaths or injuries caused when buildings collapsed, according to the report.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 explicitly states the official government estimate of 64 counted only deaths directly attributable to the storm, matching the claim's label and figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "We estimate that in mid-September 2017 there were 3,327,917 inhabitants and in mid-February 2018 there were 3,048,173 inhabitants of Puerto Rico, representing a population reduction by approximately 8%. We factored this into the migration “displacement scenario”",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states the ~8% population reduction was factored into the \"displacement scenario,\" and its 2,975 estimate is explicitly the displacement-scenario figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is not a factual assertion about the sources' content but an unsupported accusation of fraud, and none of the sources state or imply fraud.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official government estimate of 64 deaths from the hurricane is low primarily because the conventions used for causal attribution only allowed for classification of deaths attributable directly to the storm",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report states the official count of 64 was low primarily because conventions only allowed classification of deaths directly attributable to the storm, matching the claim's wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "PARTIALLY SUPPORTED",
+      "quote": "The official government estimate of 64 deaths was low because it counted only those directly attributable to the storm, such as drowning deaths or injuries caused when buildings collapsed, according to the report.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources support that the 64 figure was replaced by the government on Aug. 28, 2018, and that GWU found certification practice substantially limited the count, but the claim's characterization of the headline figure as \"partial, even for what it counted\" is not stated in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources state that the two estimates (Harvard's 4,645 and GW's 2,975) used different methods and periods and agree within their intervals; the sources describe them as separate studies with differing figures but never assert interval agreement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "The official government estimate of 64 deaths from the hurricane is low primarily because the conventions used for causal attribution only allowed for classification of deaths attributable directly to the storm, e.g., those caused by structural collapse, flying debris, floods and drownings",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GW report explicitly states the official 64 count was low because its conventions only allowed classification of deaths directly attributable to the storm.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Puerto Rico's governor raised the island's official death toll from Hurricane Maria from 64 to 2,975 on Tuesday after an independent study found that the number of people who succumbed in the desperate, sweltering months after the storm had been severely undercounted.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The AP article states the governor raised the official toll to 2,975 on the day the commissioned GW study was released, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "By — Dánica Coto, Associated Press ... Hurricane's death toll in Puerto Rico put at nearly 3,000 ... Aug 28, 2018 4:48 PM EDT",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Source 03 shows the byline \"Dánica Coto, Associated Press,\" the headline \"Hurricane's death toll in Puerto Rico put at nearly 3,000,\" and the date Aug 28, 2018, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Hurricane Maria’s New Death Toll Estimate Is Higher than Katrina’s",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 shows the headline \"Hurricane Maria’s New Death Toll Estimate Is Higher than Katrina’s,\" byline \"Emma Schwartz,\" and date \"August 28, 2018,\" matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "By Carmen Heredia Rodriguez Aug. 29, 2018 Hurricane Maria’s Official Death Toll In Puerto Rico Now Stands At Nearly 3,000 ... “The magnitude of the catastrophe was without precedent in Puerto Rico and there was certainly disagreement with the total number,” Rosselló said",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The KFF source matches the byline, headline, date, and the quoted phrase exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim consists only of page citations with no factual assertion to verify, and the cited page numbers do not match the source's pagination (e.g., the executive summary findings appear on pages ii–iii, not 5–7).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "1. N Engl J Med. 2018 Jul 12;379(2):162-170. doi: 10.1056/NEJMsa1803972. Epub 2018 May 29.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source is explicitly labeled an abstract from PubMed, and the claim's disclosure that the NEJM paper was read only from its abstract is consistent with the source text provided.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The GWU report text contains no statement that the copy is undated or a 2023 re-host; the only date-like reference is the URL path \"2023-06,\" which the source never describes as a re-host date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "SUPPORTED",
+      "quote": "Puerto Rico's governor raised the island's official death toll from Hurricane Maria from 64 to 2,975 on Tuesday after an independent study found that the number of people who succumbed in the desperate, sweltering months after the storm had been severely undercounted.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "All three outlets (AP dated Aug 28, 2018; Frontline Aug 28, 2018; KFF Aug 29, 2018) report the 2,975 figure over the six months after the storm, matching the claim's figure, timeframe and dates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 50,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "truncated": false,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains the quoted disclosure sentence or any statement that other published toll figures were unverified and unused; in fact the sources cite and discuss multiple other estimates (1,085, 1,052, 4,645, 1,427, 1,100).",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}
