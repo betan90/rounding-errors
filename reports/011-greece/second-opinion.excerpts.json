@@ -1,0 +1,618 @@
+{
+  "exhibit": "011",
+  "reviewedAt": "2026-12-10T13:02:40.562Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 349497,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "At the same time, the Greek authorities also revised the planned deficit ratio for 2009 from 3.7% of GDP (the figure reported in spring) to 12.5% of GDP",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The executive summary states the 2009 planned deficit was revised from 3.7% of GDP (reported in spring) to 12.5% of GDP in the 21 October notification, matching the claim's figures and dates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In the 21 October notification, the Greek government deficit for 2008 was revised from 5.0% of GDP (the ratio reported by Greece, and published and validated by Eurostat in April 2009) to 7.7% of GDP.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The executive summary states exactly this revision, with the same figures and the same April 2009 validation wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In fact, the Greek authorities reported twice in October: on 2 October and 21 October, with data in the second notification including a significant revision.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states the Greek authorities reported twice in October, on 2 October and 21 October.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "At the same time, the Greek authorities also revised the planned deficit ratio for 2009 from 3.7% of GDP (the figure reported in spring) to 12.5% of GDP, reflecting a number of factors (the impact of the economic crisis, budgetary slippages in an electoral year and accounting decisions).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the 2009 planned deficit revision reflected the economic crisis, budgetary slippages in an electoral year, and accounting decisions, though it attributes the revision to the Greek authorities rather than the Commission.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 2009 the largest government deficits in percentage of GDP were recorded by Ireland (-14.3%), Greece (-13.6%) the United Kingdom (-11.5%)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The April 2010 Eurostat release (55/2010) lists Greece's 2009 deficit at -13.6% of GDP, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "2009",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Source 02's Greece table for 2009 shows a government debt ratio of 115.1% of GDP, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Greece: Eurostat is expressing a reservation on the quality of the data reported by Greece, due to uncertainties on the surplus of social security funds for 2009, on the classification of some public entities and on the recording of offmarket swaps.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 (the April 2010 Eurostat release) states the reservation was due to uncertainties on the surplus of social security funds, classification of some public entities, and recording of offmarket swaps, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "this could lead to a revision for the year 2009 of the order of 0.3 to 0.5 percentage points of GDP for the deficit and 5 to 7 percentage points of GDP for the debt.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states exactly that the Greek reservation could lead to a revision of 0.3 to 0.5 percentage points of GDP for the deficit and 5 to 7 percentage points of GDP for the debt.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 2009 the largest government deficits in percentage of GDP were recorded in Greece (-15.4%) ... Twelve Member States had government debt ratios higher than 60% of GDP in 2009: Greece (126.8%)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 15 November 2010 Eurostat release states Greece's 2009 deficit was 15.4% of GDP and its debt 126.8% of GDP, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Greece: Eurostat is lifting the reservation on Greek data expressed in its News Release 55/2010 of 22 April 2010. Eurostat and the Hellenic Statistical Authority have addressed all of the issues identified in the last reservation during a series of EDP methodological visits.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 (dated 15 November 2010) states Eurostat is lifting the reservation after a series of EDP methodological visits, matching the claim's substance and timing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            56224
+          ],
+          [
+            67253,
+            75011
+          ],
+          [
+            82314,
+            86217
+          ],
+          [
+            90089,
+            112689
+          ],
+          [
+            138052,
+            153192
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Revision in deficit/surplus and debt ratios -2.2 -1.3 -1.8 -1.8 8.3 9.3 11.1 11.7",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Eurostat revisions table shows Greece's 2009 deficit revised by -1.8 percentage points and debt by 11.7 percentage points between the April and October 2010 notifications (published 15 November 2010), matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This is to be considered as a case of deliberate misreporting of figures by the GAO in the April and 2 October 2009 EDP notifications.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report repeatedly labels the April and 2 October 2009 notifications as deliberate misreporting by the GAO (swaps write-offs, interest, extra-budgetary accounts) and by the NSSG (EU grants), naming the specific notifications.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Even if the existing governance framework for fiscal statistics at EU level functions satisfactorily and enables improvements of a statistical and methodological nature, it cannot prevent deliberate misreporting of data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report's conclusions state explicitly that the existing governance framework cannot prevent deliberate misreporting of data, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "On 22 November 2004, Eurostat published a comprehensive report on the revision of the Greek government deficit and debt figures. The report showed that, in the years preceding 2004, the Greek authorities had misreported deficit figures to the Commission by not following ESA 95 rules. The misreporting involved no less than eleven separate issues.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source dates the report 22 November 2004 and confirms 11 separate issues, but it describes the report as showing misreporting rather than \"restating the figures,\" so the claim's wording is not fully matched.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "On five occasions between 2005 and 2009 Eurostat expressed reservations on the Greek data in the biannual press release on deficit and debt data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states verbatim that Eurostat expressed reservations on Greek data on five occasions between 2005 and 2009.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Over the last eight years, whenever the Greek EDP data have been published without reservations, this was very often the result of Eurostat interventions before or during the notification period in order to correct mistakes or inappropriate recording.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states that publication without reservations was \"very often\" the result of Eurostat interventions, and elsewhere notes these interventions occurred \"with the result of increasing the notified deficit in both instances,\" matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "1997: 6,6 % of GDP instead of 4,0 %; 1998: 4,3 % of GDP instead of 2,5 %; 1999: 3,4 % of GDP instead of 1,8 %",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states these exact revised deficit figures for 1997-1999 against the previously notified values.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "04",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The reference values are specified in the protocol on the excessive deficit procedure, annexed to the Treaty (3% for the deficit and 60% for the debt).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states the Treaty protocol sets a 3% deficit reference value, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "ELSTAT itself had just been established, under the same law, as an independent statistical authority to replace the National Statistical Service of Greece (NSSG)... Andreas Georgiou took up his position as President of ELSTAT in August 2010... in November 2010 Eurostat published the statistics lifting all reservations on them – something it has continued to do in respect of all subsequent annual EDP submissions over the following nine years.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states ELSTAT was established as an independent authority under the 2010 law, Georgiou took office in August 2010, and Eurostat lifted all reservations and continued to do so for all subsequent annual EDP submissions over the following nine years.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            22309
+          ],
+          [
+            26202,
+            59836
+          ],
+          [
+            75011,
+            82314
+          ],
+          [
+            86217,
+            93355
+          ],
+          [
+            100880,
+            104868
+          ],
+          [
+            108754,
+            134563
+          ],
+          [
+            141882,
+            145260
+          ],
+          [
+            153192,
+            155632
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains the phrases \"the year assessed against the 3% reference value for euro entry\" or \"5 years after the decision it supported,\" nor any statement that 1999 was the reference year for euro entry or that the restatement came five years after that decision.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "the Greek authorities also revised the planned deficit ratio for 2009 from 3.7% of GDP (the figure reported in spring) to 12.5% of GDP, reflecting a number of factors (the impact of the economic crisis, budgetary slippages in an electoral year and accounting decisions)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source gives 12.5%, not 15.4%, for the 2009 planned deficit, and it does explicitly list other causes (economic crisis, electoral-year slippages, accounting decisions) alongside misreporting, so the claim's figures and its characterization of the source both fail.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            3959
+          ],
+          [
+            30084,
+            44874
+          ],
+          [
+            48679,
+            59836
+          ],
+          [
+            86217,
+            97107
+          ],
+          [
+            127466,
+            155632
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source describes Georgiou as \"a 20-year IMF official\"; the ISI source only mentions his IMF employment ending in November 2010, without any such characterization.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "March 2019: For the third time, the Council of the Appeals Court recommended the acquittal of Andreas Georgiou, and his co-accused, on the criminal charges of falsifying the 2009 deficit figures and causing the Greek State damage amounting to over 200 billion euro (the latter figure was revised upwards as the proceedings continued).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the accusation was that Georgiou and two managers conspired with Eurostat and the IMF to artificially inflate the 2009 deficit, with damage of €171 billion that was later revised upwards to over €200 billion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "After almost eight years of detailed deliberations, the very serious criminal charge against Mr Georgiou and two senior staff of ELSTAT of falsifying the 2009 deficit (and debt) figures and thereby causing Greece extraordinary damage was finally dismissed by the Greek courts at the highest level in April 2019.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the September 2011 investigation and the April 2019 full acquittal, describing \"almost eight years of detailed deliberations,\" matching the claim's figures and dates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Court, however, convicted him on the third count of not putting up the 2009 EDP figures for approval by the former ELSTAT Board and imposed a two-year suspended prison sentence.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the Appeals Court convicted him on 1 August 2017 on the count of not putting the 2009 EDP figures to the ELSTAT Board with a two-year suspended sentence, and that the Supreme Court's June 2018 rejection of his appeal rendered the conviction and sentence irreversible.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05",
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources states that no court found the deficit figure wrong or that Eurostat never withdrew it; the ISI source describes courts convicting Georgiou on one count and the Eurostat sources only report the figures and lifting of reservations, not any such claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            11527
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the five sources is Wikipedia; they are European Commission/Eurostat documents and an International Statistical Institute page, so no source is Wikipedia under any name or text field.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            3959
+          ],
+          [
+            7863,
+            19075
+          ],
+          [
+            30084,
+            82314
+          ],
+          [
+            90089,
+            116034
+          ],
+          [
+            134563,
+            145260
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains the phrase \"Criterion 3, ATTRIBUTION\" or any statement that \"the narrator never accuses, and the named individual has a paper trail\"; the claim's wording and concepts appear nowhere in the provided texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "04": [
+          [
+            0,
+            15400
+          ],
+          [
+            104868,
+            116034
+          ],
+          [
+            123489,
+            145260
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a style instruction about em dashes and word count, not a factual assertion, and none of the sources address it.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

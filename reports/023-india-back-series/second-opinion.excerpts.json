@@ -1,0 +1,3646 @@
+{
+  "exhibit": "023",
+  "reviewedAt": "2026-12-10T11:15:21.895Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 532147,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            41262
+          ],
+          [
+            44901,
+            48877
+          ],
+          [
+            56200,
+            60131
+          ],
+          [
+            78034,
+            85592
+          ],
+          [
+            93575,
+            101532
+          ],
+          [
+            109531,
+            117520
+          ],
+          [
+            125510,
+            133372
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            160010,
+            167554
+          ],
+          [
+            171230,
+            175115
+          ],
+          [
+            178690,
+            182666
+          ],
+          [
+            203599,
+            207200
+          ],
+          [
+            211052,
+            218563
+          ],
+          [
+            222496,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            244689,
+            248676
+          ],
+          [
+            252549,
+            255442
+          ],
+          [
+            259415,
+            263278
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            300796,
+            304559
+          ],
+          [
+            320100,
+            323948
+          ],
+          [
+            327824,
+            331788
+          ],
+          [
+            343446,
+            363106
+          ],
+          [
+            367026,
+            374294
+          ],
+          [
+            381001,
+            391925
+          ],
+          [
+            402079,
+            409705
+          ],
+          [
+            425318,
+            429258
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2010-11 19.22 9.42 20.73 10.78",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The draft report's Table 5.1 shows GDP at market price (constant) growth of 10.78% for 2010-11, while the CSO press note's Table 1 shows official GDP growth of 8.5% for 2010-11, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim asserts the CSO's series is called \"official,\" but Source 02 explicitly states the Committee's back-series estimates \"are not official estimates,\" and no source labels the CSO series as \"official.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This press Release is embargoed against publication, telecast or circulation on internet till 4.30 pm today i.e. 28th November 2018",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source is a CSO press note dated 28 November 2018 releasing the back-series of National Accounts Statistics, matching the claim's date and agency.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            23245
+          ],
+          [
+            41262,
+            52499
+          ],
+          [
+            56200,
+            137195
+          ],
+          [
+            148848,
+            163729
+          ],
+          [
+            199744,
+            211052
+          ],
+          [
+            229999,
+            240898
+          ],
+          [
+            248676,
+            278298
+          ],
+          [
+            409705,
+            425318
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The excerpts show the report is a draft submitted for public consultation and hosted on a mospi.gov.in page, but nothing in the excerpts states that the draft is on the ministry's \"Additional Legacy Data\" page, so the claim's specific status assertion is not shown.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            23245
+          ],
+          [
+            30105,
+            37669
+          ],
+          [
+            41262,
+            48877
+          ],
+          [
+            63665,
+            74484
+          ],
+          [
+            89593,
+            93575
+          ],
+          [
+            129467,
+            148848
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            163729,
+            167554
+          ],
+          [
+            175115,
+            178690
+          ],
+          [
+            182666,
+            189572
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            207200,
+            226466
+          ],
+          [
+            229999,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            274298,
+            288931
+          ],
+          [
+            312210,
+            316180
+          ],
+          [
+            339563,
+            367026
+          ],
+          [
+            370335,
+            381001
+          ],
+          [
+            391925,
+            395875
+          ],
+          [
+            402079,
+            409705
+          ],
+          [
+            413685,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources presents two competing back series of GDP growth figures on the ministry's website that differ by 0.9 to 2.5 percentage points in each of the same 7 years; the CSO press note gives a single back-series and the PIB note says the Committee's estimates are \"not official estimates,\" so the specific figures and comparison in the claim are absent.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            78034
+          ],
+          [
+            81592,
+            97563
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            113526,
+            152096
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            175115,
+            178690
+          ],
+          [
+            182666,
+            189572
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            207200,
+            218563
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            248676,
+            252549
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            274298,
+            288931
+          ],
+          [
+            292882,
+            296798
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            331788,
+            377850
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            391925,
+            402079
+          ],
+          [
+            405989,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2007-08 9.80 10.23 9.32 9.79",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Table 5.2 shows the new back series (2011-12 base) GDP at market price growth of 10.23% in 2007-08 and 10.78% in 2010-11, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "2007-08 63,98,295 68,81,007 7.4 7.7",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The constant-price table shows GDP growth of 7.7% for 2007-08 and 8.5% for 2010-11, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            70911
+          ],
+          [
+            74484,
+            78034
+          ],
+          [
+            81592,
+            85592
+          ],
+          [
+            113526,
+            117520
+          ],
+          [
+            137195,
+            148848
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            175115,
+            178690
+          ],
+          [
+            182666,
+            189572
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            207200,
+            218563
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            248676,
+            252549
+          ],
+          [
+            274298,
+            288931
+          ],
+          [
+            320100,
+            323948
+          ],
+          [
+            339563,
+            367026
+          ],
+          [
+            370335,
+            377850
+          ],
+          [
+            395875,
+            399575
+          ],
+          [
+            413685,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2010-11 10.26 10.78 8.91 9.42",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Committee's Table-5.2 gives GDP at market prices (constant) growth of 10.78% for 2010-11 in the new back series, and the CSO press note's Statement 1.2 gives GDP growth of 8.5% for 2010-11.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            7571,
+            15343
+          ],
+          [
+            19268,
+            23245
+          ],
+          [
+            30105,
+            34043
+          ],
+          [
+            37669,
+            44901
+          ],
+          [
+            48877,
+            52499
+          ],
+          [
+            70911,
+            74484
+          ],
+          [
+            137195,
+            141093
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            167554,
+            175115
+          ],
+          [
+            182666,
+            192571
+          ],
+          [
+            195896,
+            203599
+          ],
+          [
+            214583,
+            222496
+          ],
+          [
+            226466,
+            229999
+          ],
+          [
+            274298,
+            278298
+          ],
+          [
+            282282,
+            308464
+          ],
+          [
+            312210,
+            316180
+          ],
+          [
+            323948,
+            331788
+          ],
+          [
+            335727,
+            367026
+          ],
+          [
+            370335,
+            384983
+          ],
+          [
+            391925,
+            402079
+          ],
+          [
+            409705,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2008-09 3.89 4.15 6.72 7.16",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Committee's Table 5.2 gives the new back series GDP at market prices growth for 2008-09 as 4.15%, and the CSO press note's constant-price table gives GDP growth of 3.1% for 2008-09.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            19268,
+            23245
+          ],
+          [
+            30105,
+            41262
+          ],
+          [
+            60131,
+            63665
+          ],
+          [
+            67214,
+            70911
+          ],
+          [
+            78034,
+            85592
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            113526,
+            117520
+          ],
+          [
+            137195,
+            148848
+          ],
+          [
+            160010,
+            167554
+          ],
+          [
+            175115,
+            182666
+          ],
+          [
+            185999,
+            189572
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            207200,
+            222496
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            248676,
+            252549
+          ],
+          [
+            259415,
+            263278
+          ],
+          [
+            274298,
+            288931
+          ],
+          [
+            300796,
+            367026
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            395875,
+            402079
+          ],
+          [
+            413685,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2010-11 10.26 10.78 8.91 9.42",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Table 5.2 of the committee report lists the old series (2004-05 base) market price growth for 2010-11 as 10.26, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            7571
+          ],
+          [
+            93575,
+            121513
+          ],
+          [
+            137195,
+            148848
+          ],
+          [
+            163729,
+            175115
+          ],
+          [
+            192571,
+            207200
+          ],
+          [
+            211052,
+            222496
+          ],
+          [
+            320100,
+            355110
+          ],
+          [
+            381001,
+            402079
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The excerpts of the committee report (Source 01) contain no year-by-year comparison table of the committee's back-series figures against the CSO's figures, so the claim that the committee's figure is higher in all 7 years cannot be verified from the supplied text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            7571,
+            19268
+          ],
+          [
+            26860,
+            52499
+          ],
+          [
+            129467,
+            148848
+          ],
+          [
+            160010,
+            171230
+          ],
+          [
+            189572,
+            199744
+          ],
+          [
+            214583,
+            226466
+          ],
+          [
+            331788,
+            370335
+          ],
+          [
+            374294,
+            384983
+          ],
+          [
+            388336,
+            399575
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains the figure \"2.5 percentage points\" or any statement about a 2007-08 gap of that size; the claim's figure and year cannot be matched to any passage in the provided texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            19268,
+            23245
+          ],
+          [
+            30105,
+            37669
+          ],
+          [
+            41262,
+            52499
+          ],
+          [
+            67214,
+            70911
+          ],
+          [
+            89593,
+            93575
+          ],
+          [
+            97563,
+            101532
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            133372
+          ],
+          [
+            137195,
+            141093
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            152096,
+            163729
+          ],
+          [
+            171230,
+            178690
+          ],
+          [
+            182666,
+            189572
+          ],
+          [
+            203599,
+            207200
+          ],
+          [
+            211052,
+            222496
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            259415,
+            263278
+          ],
+          [
+            274298,
+            278298
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            300796,
+            304559
+          ],
+          [
+            308464,
+            316180
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            335727,
+            359109
+          ],
+          [
+            363106,
+            367026
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            395875,
+            402079
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source states a cumulative growth of 78.0% for the committee series or 59.4% for the CSO series over 2005-06 to 2011-12; the CSO press note gives only year-on-year growth rates (e.g., 8.3, 8.1, 7.4, 4.3, 6.9, 8.0, 5.2) and the committee report gives its own annual growth rates, but neither presents these cumulative figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            30105
+          ],
+          [
+            37669,
+            63665
+          ],
+          [
+            70911,
+            81592
+          ],
+          [
+            85592,
+            156086
+          ],
+          [
+            211052,
+            222496
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            282282,
+            285584
+          ],
+          [
+            292882,
+            296798
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            339563,
+            351115
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            399575,
+            402079
+          ],
+          [
+            405989,
+            413685
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains any statement about the number of decimal places published by the committee versus the CSO, so the claim's assertion is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            23245,
+            48877
+          ],
+          [
+            63665,
+            67214
+          ],
+          [
+            70911,
+            74484
+          ],
+          [
+            81592,
+            85592
+          ],
+          [
+            89593,
+            93575
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            129467
+          ],
+          [
+            133372,
+            148848
+          ],
+          [
+            160010,
+            178690
+          ],
+          [
+            185999,
+            192571
+          ],
+          [
+            211052,
+            222496
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            259415,
+            263278
+          ],
+          [
+            274298,
+            285584
+          ],
+          [
+            339563,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            395875,
+            399575
+          ],
+          [
+            402079,
+            409705
+          ],
+          [
+            413685,
+            417611
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a ledger title with no factual assertion to verify against the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            7571,
+            11568
+          ],
+          [
+            15343,
+            23245
+          ],
+          [
+            30105,
+            34043
+          ],
+          [
+            41262,
+            44901
+          ],
+          [
+            48877,
+            52499
+          ],
+          [
+            81592,
+            121513
+          ],
+          [
+            125510,
+            137195
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            214583,
+            226466
+          ],
+          [
+            240898,
+            248676
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            285584,
+            292882
+          ],
+          [
+            296798,
+            304559
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            331788
+          ],
+          [
+            335727,
+            339563
+          ],
+          [
+            343446,
+            351115
+          ],
+          [
+            367026,
+            377850
+          ],
+          [
+            381001,
+            388336
+          ],
+          [
+            395875,
+            409705
+          ],
+          [
+            421375,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation. These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01's cover states the figures \"should not be quoted anywhere,\" and Source 02 confirms the NSC \"decided to place these reports on the website of MoSPI for wider consultation,\" matching both parts of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources confirm the committee's estimates were called \"not official estimates\" and that the CSO released a back-series, but neither source gives a figure of 10.78% for 2010-11 nor states that both figures are \"2011-12 carried backwards,\" so the specific numbers in the claim are unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            15343,
+            23245
+          ],
+          [
+            30105,
+            41262
+          ],
+          [
+            56200,
+            60131
+          ],
+          [
+            67214,
+            70911
+          ],
+          [
+            78034,
+            81592
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            129467,
+            133372
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            160010,
+            167554
+          ],
+          [
+            171230,
+            175115
+          ],
+          [
+            178690,
+            182666
+          ],
+          [
+            203599,
+            207200
+          ],
+          [
+            211052,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            244689,
+            248676
+          ],
+          [
+            255442,
+            259415
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            300796,
+            312210
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            335727,
+            374294
+          ],
+          [
+            381001,
+            388336
+          ],
+          [
+            399575,
+            413685
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source states that both series start from the same base year or overlap on 7 years; the CSO press note describes the old series as base 2004-05 and the new series as base 2011-12, and the claim's quoted sentence appears nowhere in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            15343,
+            26860
+          ],
+          [
+            30105,
+            85592
+          ],
+          [
+            93575,
+            101532
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            125510
+          ],
+          [
+            129467,
+            133372
+          ],
+          [
+            137195,
+            141093
+          ],
+          [
+            145069,
+            192571
+          ],
+          [
+            195896,
+            252549
+          ],
+          [
+            274298,
+            278298
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            300796,
+            312210
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            335727,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            391925,
+            399575
+          ],
+          [
+            409705,
+            413685
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "This difference in output, which appears in the year 2011-12, needs to be redistributed asymptotically backwards with an annual declining rate up to year 1993-94.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report describes redistributing the 2011-12 output gap backwards with declining weights (i/19) and states the old and new back series growth rates are \"very close and consistent with each other,\" matching both parts of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "For the years from the last base (2004-05) to the current base (2011-12), the components are re-estimated by following the same procedure as for the new series of NAS. For the years prior to previous base year (2004-05), the estimates are prepared by using the splicing technique.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states components for 2004-05 to 2011-12 are re-estimated by the new series procedure and earlier years use splicing, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 says the Committee's experimental estimates are \"not official estimates\" and meant only to facilitate a decision, while Source 03 states the Advisory Committee on National Accounts Statistics \"recommended the approach/methodology\" for the back-series, matching the claim's contrast between experimental and recommended.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Ministry had released the new series of national accounts, revising the base year from 2004-05 to 2011-12 in January, 2015.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 explicitly states the new series revising the base year to 2011-12 was released in January 2015.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "After introduction of the new series of National Accounts (Base 2011-12), back-series estimates of National Accounts Statistics (NAS) are compiled and released for the years preceding the new base year for completeness and comparability with old base data sets.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the new series has base year 2011-12 and that back-series estimates are compiled for the years preceding the new base year for comparability, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            15343,
+            37669
+          ],
+          [
+            41262,
+            44901
+          ],
+          [
+            48877,
+            81592
+          ],
+          [
+            85592,
+            93575
+          ],
+          [
+            97563,
+            133372
+          ],
+          [
+            137195,
+            148848
+          ],
+          [
+            160010,
+            171230
+          ],
+          [
+            178690,
+            185999
+          ],
+          [
+            192571,
+            199744
+          ],
+          [
+            229999,
+            237073
+          ],
+          [
+            252549,
+            259415
+          ],
+          [
+            274298,
+            278298
+          ],
+          [
+            285584,
+            304559
+          ],
+          [
+            323948,
+            331788
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            395875,
+            399575
+          ],
+          [
+            417611,
+            425318
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a fragment with no identifiable assertion about figures, dates, names or quotations that can be checked against the sources, and none of the sources contains the phrase \"2 bodies of the same government published one.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            67214
+          ],
+          [
+            74484,
+            109531
+          ],
+          [
+            113526,
+            152096
+          ],
+          [
+            156086,
+            203599
+          ],
+          [
+            214583,
+            218563
+          ],
+          [
+            222496,
+            226466
+          ],
+          [
+            240898,
+            244689
+          ],
+          [
+            252549,
+            255442
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            282282,
+            304559
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            339563,
+            351115
+          ],
+          [
+            367026,
+            413685
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "The Committee on Real Sector Statistics is one of these professional committees constituted by the Barman Commission.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report states the Committee on Real Sector Statistics was constituted by the National Statistical Commission (Barman Commission) and was chaired by Sudipto Mundle, matching the claim's attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            15343
+          ],
+          [
+            37669,
+            56200
+          ],
+          [
+            93575,
+            105532
+          ],
+          [
+            109531,
+            121513
+          ],
+          [
+            125510,
+            145069
+          ],
+          [
+            152096,
+            163729
+          ],
+          [
+            189572,
+            199744
+          ],
+          [
+            211052,
+            229999
+          ],
+          [
+            233637,
+            278298
+          ],
+          [
+            308464,
+            343446
+          ],
+          [
+            367026,
+            377850
+          ],
+          [
+            425318,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "15 JULY 2018 The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report's title page is dated 15 July 2018 and describes itself as a Draft Report submitted for public consultation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            34043
+          ],
+          [
+            41262,
+            63665
+          ],
+          [
+            74484,
+            160010
+          ],
+          [
+            167554,
+            175115
+          ],
+          [
+            178690,
+            182666
+          ],
+          [
+            189572,
+            207200
+          ],
+          [
+            214583,
+            226466
+          ],
+          [
+            229999,
+            237073
+          ],
+          [
+            240898,
+            248676
+          ],
+          [
+            252549,
+            255442
+          ],
+          [
+            282282,
+            292882
+          ],
+          [
+            296798,
+            304559
+          ],
+          [
+            308464,
+            320100
+          ],
+          [
+            323948,
+            339563
+          ],
+          [
+            347442,
+            351115
+          ],
+          [
+            367026,
+            374294
+          ],
+          [
+            381001,
+            391925
+          ],
+          [
+            395875,
+            417611
+          ],
+          [
+            421375,
+            429258
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere. The Reports have not been approved by National Statistical Commission or MoSPI.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's opening notice states the reports and figures are not final, should not be quoted anywhere, and have not been approved by the National Statistical Commission or MoSPI (the ministry).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The NSC, in its meeting held on 16-17 July, 2018 decided to place these reports on the website of MoSPI for wider consultation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states the NSC meeting on 16-17 July 2018 decided to place the reports on MoSPI's website for wider consultation, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            15343,
+            52499
+          ],
+          [
+            56200,
+            67214
+          ],
+          [
+            74484,
+            81592
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            152096
+          ],
+          [
+            160010,
+            195896
+          ],
+          [
+            203599,
+            207200
+          ],
+          [
+            211052,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            248676,
+            252549
+          ],
+          [
+            267250,
+            278298
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            292882,
+            296798
+          ],
+          [
+            300796,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            335727,
+            374294
+          ],
+          [
+            381001,
+            391925
+          ],
+          [
+            395875,
+            399575
+          ],
+          [
+            402079,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "This difference in output, which appears in the year 2011-12, needs to be redistributed asymptotically backwards with an annual declining rate up to year 1993-94.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source describes the production shift approach and states the 2011-12 output difference for each sector is redistributed backwards with an annual declining rate, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            7571,
+            26860
+          ],
+          [
+            41262,
+            52499
+          ],
+          [
+            56200,
+            74484
+          ],
+          [
+            78034,
+            105532
+          ],
+          [
+            267250,
+            278298
+          ],
+          [
+            312210,
+            351115
+          ],
+          [
+            370335,
+            395875
+          ],
+          [
+            399575,
+            421375
+          ],
+          [
+            425318,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "This method is superior compared to the standard splicing method generally adopted for generating back series of GDP and GSDP as and when base year is changed.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report explicitly states the production shift approach is \"superior compared to the standard splicing method,\" directly matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            23245
+          ],
+          [
+            30105,
+            41262
+          ],
+          [
+            56200,
+            60131
+          ],
+          [
+            63665,
+            74484
+          ],
+          [
+            78034,
+            81592
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            105532,
+            117520
+          ],
+          [
+            129467,
+            133372
+          ],
+          [
+            141093,
+            195896
+          ],
+          [
+            199744,
+            248676
+          ],
+          [
+            282282,
+            288931
+          ],
+          [
+            296798,
+            320100
+          ],
+          [
+            323948,
+            402079
+          ],
+          [
+            409705,
+            413685
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "It may be noted that the two series are very close and consistent with each other.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report's Chapter V (V.2.7) states that the old series and new back series are \"very close and consistent with each other,\" matching the claim's quotation exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This press Release is embargoed against publication, telecast or circulation on internet till 4.30 pm today i.e. 28th November 2018",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source is a CSO press note dated 28 November 2018 releasing the National Accounts Statistics back-series 2004-05 to 2011-12, matching the claim's date and content.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Splicing method has been applied for preparing the estimates in Construction Sector entirely and applied partially in Agriculture and Allied Sectors, Gas, Trade, Repair, Hotels and Restaurants, Real Estate, Ownership of Dwelling and Professional Services, Public Administration and Defence and Other Services.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the back-series used the new base methodology with splicing or 2011-12 ratios where data were limited, and that splicing was applied to Construction entirely.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states directly that ACNAS recommended the approach/methodology for generating the back-series estimates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            23245,
+            48877
+          ],
+          [
+            70911,
+            74484
+          ],
+          [
+            81592,
+            85592
+          ],
+          [
+            89593,
+            93575
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            121513,
+            129467
+          ],
+          [
+            137195,
+            141093
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            160010,
+            182666
+          ],
+          [
+            185999,
+            192571
+          ],
+          [
+            203599,
+            207200
+          ],
+          [
+            211052,
+            214583
+          ],
+          [
+            218563,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            248676,
+            252549
+          ],
+          [
+            259415,
+            263278
+          ],
+          [
+            274298,
+            288931
+          ],
+          [
+            300796,
+            312210
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            339563,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            395875,
+            399575
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim's \"both\" refers to two series that are never identified in the claim, and no source sentence states that two GDP-at-market-prices constant-2011-12 series overlap on 2005-06 to 2011-12; Source 03 gives only one such series (Table 1/Statement 1.2) and Source 01's back series is a different, non-official construct.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            52499
+          ],
+          [
+            56200,
+            60131
+          ],
+          [
+            63665,
+            70911
+          ],
+          [
+            85592,
+            89593
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            121513,
+            125510
+          ],
+          [
+            137195,
+            152096
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            175115,
+            178690
+          ],
+          [
+            182666,
+            189572
+          ],
+          [
+            207200,
+            218563
+          ],
+          [
+            229999,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            274298,
+            285584
+          ],
+          [
+            320100,
+            327824
+          ],
+          [
+            335727,
+            367026
+          ],
+          [
+            370335,
+            377850
+          ],
+          [
+            405989,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "2007-08 9.80 10.23 9.32 9.79",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The committee's back series shows GDP at market prices (constant) rising from 9.60% in 2005-06 to 9.70% in 2006-07 to 10.23% in 2007-08, while the CSO back-series table shows GDP growth falling from 8.1% (2006-07) to 7.7% (2007-08), matching the claim's figures and the single direction disagreement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Posted On: 19 AUG 2018 2:03PM by PIB Delhi ... However, recently certain sections of the media have reported on the revision in base years of various statistical products and estimates brought out by the Government of India and the Back Series of these estimates. The Government would like to present a proper perspective on these issues",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 is a Ministry clarification dated 19 August 2018 that explicitly responds to media reports on the Back Series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Committee used the production shift approach and came out with some experimental results to see how the approach compares with the earlier series.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states verbatim that the Committee used the production shift approach and came out with experimental results to compare with the earlier series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus the estimates in the Report are not official estimates and are meant only to facilitate taking a decision on the appropriate approach.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states verbatim that the Committee's Report estimates are not official estimates and are meant only to facilitate a decision on the appropriate approach.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            19268,
+            30105
+          ],
+          [
+            37669,
+            113526
+          ],
+          [
+            121513,
+            178690
+          ],
+          [
+            182666,
+            211052
+          ],
+          [
+            218563,
+            248676
+          ],
+          [
+            263278,
+            274298
+          ],
+          [
+            282282,
+            304559
+          ],
+          [
+            308464,
+            312210
+          ],
+          [
+            316180,
+            320100
+          ],
+          [
+            331788,
+            335727
+          ],
+          [
+            367026,
+            374294
+          ],
+          [
+            381001,
+            391925
+          ],
+          [
+            402079,
+            421375
+          ],
+          [
+            425318,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "15 JULY 2018 The Committees constituted by the National Statistical Commission has submitted Draft Reports for wider Public Consultation. These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The report's opening page states the reports are drafts, not final, and should not be quoted, which supports the claim that the cover says as much.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            60131
+          ],
+          [
+            70911,
+            109531
+          ],
+          [
+            113526,
+            152096
+          ],
+          [
+            156086,
+            167554
+          ],
+          [
+            171230,
+            175115
+          ],
+          [
+            178690,
+            182666
+          ],
+          [
+            185999,
+            233637
+          ],
+          [
+            237073,
+            240898
+          ],
+          [
+            252549,
+            255442
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            282282,
+            296798
+          ],
+          [
+            300796,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            335727,
+            351115
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            377850,
+            384983
+          ],
+          [
+            388336,
+            391925
+          ],
+          [
+            405989,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "The estimates of GVA/GDP prepared by the CSO using its methodology for the period 2004-05 to 2011-12 may be considered by the National Statistical Commission as and when they are approved by the Advisory Committee on National Accounts Statistics.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The first main recommendation in Chapter V (V.3.1, repeated as VII.5.1) states exactly that the CSO's estimates should be considered by the NSC once approved by the Advisory Committee on National Accounts Statistics.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics will be deliberating on the Back Series estimates before finalising the same for continuity, consistency and reliability.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 (the clarification) states verbatim that the Advisory Committee will deliberate on the Back Series estimates before finalising them \"for continuity, consistency and reliability,\" matching the claim's quotation exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The present release gives a snapshot of domestic product, capital formation (at industry/item level) and other macroeconomic aggregates till the year 2004- 05, as per the new series of NAS with base year 201112.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 is the official CSO press note dated 28 November 2018 releasing the back-series estimates, while Source 02 (August 2018) describes the earlier committee results as \"not official estimates,\" confirming the November release is the official series.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            7571,
+            23245
+          ],
+          [
+            37669,
+            60131
+          ],
+          [
+            81592,
+            97563
+          ],
+          [
+            101532,
+            113526
+          ],
+          [
+            121513,
+            137195
+          ],
+          [
+            167554,
+            178690
+          ],
+          [
+            192571,
+            203599
+          ],
+          [
+            214583,
+            229999
+          ],
+          [
+            240898,
+            252549
+          ],
+          [
+            288931,
+            300796
+          ],
+          [
+            308464,
+            320100
+          ],
+          [
+            359109,
+            388336
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source mentions 10 December 2026 or any statement that the press note's link still opened on that date; the CSO note is dated 28 November 2018 and contains no such claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3893
+          ],
+          [
+            52499,
+            63665
+          ],
+          [
+            74484,
+            101532
+          ],
+          [
+            125510,
+            137195
+          ],
+          [
+            141093,
+            163729
+          ],
+          [
+            214583,
+            229999
+          ],
+          [
+            240898,
+            270685
+          ],
+          [
+            308464,
+            327824
+          ],
+          [
+            331788,
+            343446
+          ],
+          [
+            395875,
+            417611
+          ],
+          [
+            425318,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The excerpts contain only the report's text and no page notice about a previous ministry website or unmigrated files, so the claim about what the link opened is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            19268
+          ],
+          [
+            34043,
+            60131
+          ],
+          [
+            70911,
+            160010
+          ],
+          [
+            167554,
+            175115
+          ],
+          [
+            178690,
+            182666
+          ],
+          [
+            189572,
+            222496
+          ],
+          [
+            229999,
+            240898
+          ],
+          [
+            255442,
+            274298
+          ],
+          [
+            296798,
+            300796
+          ],
+          [
+            304559,
+            308464
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            339563
+          ],
+          [
+            347442,
+            351115
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            381001,
+            413685
+          ],
+          [
+            417611,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "These Reports are not final and the figures/estimates are also not final and should not be quoted anywhere.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source says the draft reports \"should not be quoted anywhere\" but nowhere states that the draft \"is no longer maintained,\" so the quoted phrase is not found in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about the author's own recomputation of Table 1 growth rates, which the source does not state or describe anywhere, so the document cannot support it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            70911
+          ],
+          [
+            74484,
+            125510
+          ],
+          [
+            129467,
+            137195
+          ],
+          [
+            141093,
+            148848
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            182666,
+            195896
+          ],
+          [
+            199744,
+            226466
+          ],
+          [
+            233637,
+            237073
+          ],
+          [
+            240898,
+            248676
+          ],
+          [
+            252549,
+            259415
+          ],
+          [
+            263278,
+            270685
+          ],
+          [
+            278298,
+            282282
+          ],
+          [
+            285584,
+            292882
+          ],
+          [
+            296798,
+            300796
+          ],
+          [
+            308464,
+            327824
+          ],
+          [
+            335727,
+            339563
+          ],
+          [
+            359109,
+            370335
+          ],
+          [
+            377850,
+            381001
+          ],
+          [
+            384983,
+            395875
+          ],
+          [
+            399575,
+            421375
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources contain the report itself but say nothing about a download date of 10 December 2026, an archive notice, or the Additional Legacy Data page listing the file, so the claim's procedural details are unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            37669,
+            60131
+          ],
+          [
+            74484,
+            81592
+          ],
+          [
+            89593,
+            97563
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            141093
+          ],
+          [
+            145069,
+            152096
+          ],
+          [
+            156086,
+            160010
+          ],
+          [
+            192571,
+            195896
+          ],
+          [
+            214583,
+            226466
+          ],
+          [
+            244689,
+            274298
+          ],
+          [
+            282282,
+            285584
+          ],
+          [
+            292882,
+            296798
+          ],
+          [
+            312210,
+            327824
+          ],
+          [
+            335727,
+            343446
+          ],
+          [
+            388336,
+            395875
+          ],
+          [
+            399575,
+            402079
+          ],
+          [
+            405989,
+            413685
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "Neither source contains the quoted notice text (\"This is an archived file from the previous MoSPI website\", \"not migrated to the new website\", \"no longer maintained\"), and Source 01 is only excerpts, so the claim's quoted wording is unverified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 50,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            34043
+          ],
+          [
+            41262,
+            60131
+          ],
+          [
+            74484,
+            78034
+          ],
+          [
+            89593,
+            101532
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            129467
+          ],
+          [
+            133372,
+            141093
+          ],
+          [
+            145069,
+            156086
+          ],
+          [
+            163729,
+            167554
+          ],
+          [
+            192571,
+            199744
+          ],
+          [
+            214583,
+            218563
+          ],
+          [
+            226466,
+            229999
+          ],
+          [
+            240898,
+            248676
+          ],
+          [
+            267250,
+            270685
+          ],
+          [
+            282282,
+            285584
+          ],
+          [
+            292882,
+            296798
+          ],
+          [
+            300796,
+            308464
+          ],
+          [
+            312210,
+            320100
+          ],
+          [
+            323948,
+            331788
+          ],
+          [
+            335727,
+            351115
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            399575,
+            402079
+          ],
+          [
+            405989,
+            413685
+          ],
+          [
+            425318,
+            429258
+          ],
+          [
+            433134,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the URL path \"mospi.gov.in/sites/default/files/committee_reports/DraftReport_of_Committee_on_RealSectorStatistics.pdf\"; Source 01's URL is a different search-based path, and no source text shows the claimed direct link.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 51,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            11568
+          ],
+          [
+            19268,
+            41262
+          ],
+          [
+            52499,
+            60131
+          ],
+          [
+            70911,
+            89593
+          ],
+          [
+            93575,
+            97563
+          ],
+          [
+            137195,
+            141093
+          ],
+          [
+            145069,
+            148848
+          ],
+          [
+            160010,
+            167554
+          ],
+          [
+            171230,
+            189572
+          ],
+          [
+            207200,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            274298,
+            285584
+          ],
+          [
+            304559,
+            312210
+          ],
+          [
+            316180,
+            327824
+          ],
+          [
+            331788,
+            335727
+          ],
+          [
+            339563,
+            367026
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            399575,
+            402079
+          ],
+          [
+            405989,
+            417611
+          ],
+          [
+            421375,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Table-5.2: Comparison of growth rates (constant prices) between old series and new back series (in %)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source contains Table 5.2 titled exactly as the claim describes, with columns for Market Price Old series, Market Price New back series, Factor Cost Old series, and Factor Cost New back series, covering years 1994-95 to 2013-14.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 52,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            26860
+          ],
+          [
+            30105,
+            34043
+          ],
+          [
+            37669,
+            60131
+          ],
+          [
+            74484,
+            78034
+          ],
+          [
+            85592,
+            97563
+          ],
+          [
+            105532,
+            109531
+          ],
+          [
+            117520,
+            129467
+          ],
+          [
+            133372,
+            141093
+          ],
+          [
+            145069,
+            163729
+          ],
+          [
+            167554,
+            171230
+          ],
+          [
+            182666,
+            192571
+          ],
+          [
+            195896,
+            207200
+          ],
+          [
+            211052,
+            222496
+          ],
+          [
+            226466,
+            233637
+          ],
+          [
+            237073,
+            244689
+          ],
+          [
+            267250,
+            278298
+          ],
+          [
+            282282,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            331788,
+            377850
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            395875,
+            402079
+          ],
+          [
+            405989,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "V.3.1. The estimates of GVA/GDP prepared by the CSO using its methodology for the period 200405 to 2011-12 may be considered by the National Statistical Commission as and when they are approved by the Advisory Committee on National Accounts Statistics.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim accurately describes that V.3.1 is repeated as VII.5.1, the first recommendation in the summary chapter's section on converting the old GDP series to the new base year 2011-12, and the wording matches.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 53,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Advisory Committee on National Accounts Statistics (ACNAS) deliberated on the availability of data and the various approaches for estimation of the back-series at the sectoral level and recommended the approach/methodology summarised in Annex-I for generating the back-series estimates. Splicing method has been applied for preparing the estimates in Construction Sector entirely",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Para 4 on page 3 of the press note discusses methodology, splicing, the Construction sector and the ACNAS recommendation, matching the claim's citation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 54,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            30105
+          ],
+          [
+            37669,
+            156086
+          ],
+          [
+            199744,
+            222496
+          ],
+          [
+            229999,
+            240898
+          ],
+          [
+            248676,
+            274298
+          ],
+          [
+            278298,
+            300796
+          ],
+          [
+            308464,
+            320100
+          ],
+          [
+            323948,
+            327824
+          ],
+          [
+            339563,
+            351115
+          ],
+          [
+            370335,
+            374294
+          ],
+          [
+            381001,
+            384983
+          ],
+          [
+            399575,
+            425318
+          ],
+          [
+            429258,
+            436426
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a URL label with no factual assertion about the report's content, so there is nothing in the sources to confirm or contradict it.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

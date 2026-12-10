@@ -372,6 +372,12 @@ export const eras = [
     commits: ['3ef8dbf'],
     note: '005-interrupt-hook',
   },
+  {
+    name: 'Long sources sent as excerpts',
+    changed: 'A source too long for 1 DeepSeek request, 300,000 characters a claim, is no longer cut from the end. second-opinion.mjs sends the parts that best match the claim\'s own quoted phrases, figures and rarer words, never steered by the fact-checker\'s passage, and each review records which parts went. Each exhibit\'s panel counts the claims that got only the start of a source in older reviews.',
+    why: 'Exhibit 023\'s committee report is 436,426 characters, and its tables start after character 346,000: DeepSeek saw none of them and dissented on 29 claims it could not check. Reviews for 011, 013 and 015 had been cut too, for 6, 9 and 27 claims. Rerun with excerpts, 023\'s dissents fell from 32 to 20, and 4 dissents on cut claims in 013 and 015 became supported, each with a quote found in the source.',
+    commits: ['c649367'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
