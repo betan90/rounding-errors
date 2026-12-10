@@ -89,7 +89,9 @@ const sourcesLine = r.sources
 
 const hasRounds = r.reviews.some((v: any) => /\.round\d+\.json$/.test(v.file));
 const reviewLabel = (v: any) =>
-  /\.fulltext\.json$/.test(v.file)
+  /\.excerpts\.json$/.test(v.file)
+    ? 'Excerpts rerun'
+    : /\.fulltext\.json$/.test(v.file)
     ? 'Full-text rerun'
     : /\.round(\d+)\.json$/.test(v.file)
       ? `Round ${v.file.match(/\.round(\d+)\.json$/)[1]}`
@@ -98,14 +100,20 @@ const reviewLabel = (v: any) =>
         : 'Review';
 
 const reviewLine = (v: any) => {
+  // "Full" only when no claim got part of a source (the lines below say which).
+  const text = v.cut || v.excerpted ? 'the source text' : 'the full source text';
   const mode =
     v.fullText === v.claims
-      ? 'each against the full source text'
+      ? `each against ${text}`
       : v.fullText === 0
         ? "each against the fact-checker's passage"
-        : `${v.fullText} against the full source text, ${v.passage} against the fact-checker's passage, its source not fetched`;
+        : `${v.fullText} against ${text}, ${v.passage} against the fact-checker's passage, its source not fetched`;
   const model = `${v.model}${v.servedBy.length ? `, served as ${v.servedBy.join(', ')}` : ''}`;
-  return `${v.date}: ${model}. ${plural(v.claims, 'claim')}, ${mode}: ${tallyLine(v.tally)}`;
+  const long = [
+    v.cut ? `${plural(v.cut, 'claim')} got only the start of a source too long to send whole, so a "not supported" there may mean DeepSeek never saw the passage` : '',
+    v.excerpted ? `${plural(v.excerpted, 'claim')} got a source too long to send whole as the parts that best match the claim's own words and figures` : '',
+  ].filter(Boolean);
+  return `${v.date}: ${model}. ${plural(v.claims, 'claim')}, ${mode}: ${tallyLine(v.tally)}${long.length ? `. ${long.join('. ')}` : ''}`;
 };
 
 const drafting = r.drafting
