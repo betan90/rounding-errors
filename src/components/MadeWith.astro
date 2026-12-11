@@ -1,6 +1,8 @@
 ---
 // The foot of every exhibit page: which tools made it and what each one did
-// here. Every line is read from a tracked file at build time by
+// here. Each step opens with what the tool is, in plain words (madeWith in
+// src/data/methodology.mjs), then what it did on this exhibit, then the record
+// it came from. Every line is read from a tracked file at build time by
 // src/lib/exhibitRecord.mjs; nothing is written per exhibit by hand. Closed by
 // default, so the exhibit stays the page.
 import { getCollection } from 'astro:content';
@@ -8,7 +10,7 @@ import type { CollectionEntry } from 'astro:content';
 import { withBase } from '../lib/paths';
 import { exhibitRecord, modelName } from '../lib/exhibitRecord.mjs';
 import { corrections } from '../data/corrections';
-import { REPO } from '../data/methodology.mjs';
+import { REPO, madeWith } from '../data/methodology.mjs';
 
 interface Props {
   entry: CollectionEntry<'exhibits'>;
@@ -154,15 +156,146 @@ const noRunsLine = `None in the model log for this exhibit. The log's earliest r
   beforeLog ? `, and this exhibit was first committed on ${firstCommitted}, before it` : ''
 }. Runs from before the log began were deleted with their transcripts.`;
 
-const summary = [
-  agentsUsed.length
-    ? agentsUsed.map((a) => (runsOf(a).length > 1 ? `${a} ×${runsOf(a).length}` : a)).join(', ')
-    : 'no agent runs on record',
-  r.factChecks.length ? plural(r.factChecks.length, 'fact-check report') : '',
-  r.reviews.length ? (r.reviews.length > 1 ? `DeepSeek ×${r.reviews.length}` : 'DeepSeek') : '',
-  benchDrafts ? plural(benchDrafts, 'benchmark draft') : '',
-  fixes.length ? plural(fixes.length, 'correction') : '',
+// Runs on or before the day the exhibit was first committed, as against later
+// runs for a correction or a rebuild.
+const atLaunch = (agent: string) => runsOf(agent).filter((x: any) => !r.published || x.date <= r.published.date);
+const stepsDone = [
+  runsOf('exhibit-researcher').length ? 'researched' : '',
+  runsOf('exhibit-drafter').length ? 'drafted' : '',
+  r.factChecks.length ? (r.factChecks.length > 1 ? `fact-checked in ${r.factChecks.length} rounds` : 'fact-checked') + (checkLines[0]?.after ? ' after it went live' : '') : '',
+  r.reviews.length ? 'second opinion from DeepSeek' : '',
+  atLaunch('site-builder').length ? 'built' : '',
+  atLaunch('committer').length ? 'published' : '',
 ].filter(Boolean);
+const summary = [
+  stepsDone.length ? stepsDone.join(', ').replace(/^./, (c) => c.toUpperCase()) : '',
+  fixes.length ? plural(fixes.length, 'correction') : '',
+  runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',
+].filter(Boolean);
+// ---- Plain words: what each step did on this exhibit ----
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const day = (iso?: string) => {
+  if (!iso) return '';
+  const [y, m, d] = iso.split('-').map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+};
+const times = (k: number) => (k === 1 ? 'once' : k === 2 ? 'twice' : `${k} times`);
+const when = (rs: any[]) => {
+  const ds = [...new Set(rs.map((x: any) => x.date))].sort();
+  if (!ds.length) return '';
+  return ds.length === 1 ? ` on ${day(ds[0])}` : ` between ${day(ds[0])} and ${day(ds.at(-1))}`;
+};
+const ranLine = (agent: string) => {
+  const rs = runsOf(agent);
+  return rs.length ? `It ran ${times(rs.length)}${when(rs)}.` : '';
+};
+const held = (t: Record<string, number>) => {
+  const parts = [
+    t['SUPPORTED'] ? `${t['SUPPORTED']} held up` : '',
+    t['PARTIALLY SUPPORTED'] ? `${t['PARTIALLY SUPPORTED']} held up in part` : '',
+    t['NOT SUPPORTED'] ? `${t['NOT SUPPORTED']} did not` : '',
+    ...Object.entries(t)
+      .filter(([k]) => !VERDICTS.some(([v]) => v === k))
+      .map(([k, v]) => `${v} marked ${k.toLowerCase()}`),
+  ].filter(Boolean);
+  return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0] ?? 'no verdicts recorded';
+};
+const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}` : xs[0] ?? '');
+const noRun = (what: string) => `No ${what} run is on record for this exhibit.`;
+
+const here = {
+  research: [ranLine('exhibit-researcher'), r.research ? 'Its prompt and its report are kept in the repo.' : ''].filter(Boolean).join(' '),
+  draft: [
+    ranLine('exhibit-drafter'),
+    r.drafting
+      ? (() => {
+          const briefs = r.drafting.runs.filter((x: any) => x.brief).length;
+          const drafts = r.drafting.runs.reduce((a: number, x: any) => a + x.drafts, 0);
+          const kept = [briefs ? (briefs === 1 ? 'the brief it was given' : `the ${briefs} briefs it was given`) : '', drafts ? plural(drafts, 'version') + ' of the draft' : ''].filter(Boolean);
+          return kept.length ? `${list(kept).replace(/^./, (c) => c.toUpperCase())} ${r.drafting.recovered ? 'were recovered later from the Claude Code transcripts' : 'are kept'}.` : '';
+        })()
+      : '',
+  ].filter(Boolean).join(' '),
+  factCheck: (() => {
+    const f = r.factChecks;
+    if (!f.length) return '';
+    const first = f[0];
+    const last = f.at(-1);
+    const live = checkLines[0]?.after ? ' This check ran after the exhibit was already live.' : '';
+    if (f.length === 1) return `It checked ${plural(first.claims, 'claim')}: ${held(first.tally)}.${live}`;
+    return `${f.length} rounds. The first checked ${plural(first.claims, 'claim')}: ${held(first.tally)}. After the fixes, the last checked ${first.claims === last.claims ? 'the same claims again' : plural(last.claims, 'claim')}: ${held(last.tally)}.${live}`;
+  })(),
+  secondOpinion: (() => {
+    const out: string[] = [];
+    if (r.sources) {
+      const by = r.sources.by as Record<string, number>;
+      const total = r.sources.total;
+      const VERB: Record<string, string> = {
+        fetched: 'downloaded in full',
+        manual: 'saved by hand from a browser',
+        failed: 'could not be fetched',
+      };
+      const ORDER_S = ['fetched', 'manual', 'failed', 'no-url'];
+      const statuses = Object.entries(by)
+        .filter(([, k]) => k)
+        .sort(([a], [b]) => (ORDER_S.indexOf(a) + 1 || 99) - (ORDER_S.indexOf(b) + 1 || 99));
+      if (statuses.length === 1 && statuses[0][0] === 'no-url') out.push(`None of its ${plural(total, 'source')} has a web link to fetch.`);
+      else if (statuses.length === 1) out.push(`${total === 1 ? 'Its 1 source was' : `All ${total} of its sources were`} ${VERB[statuses[0][0]] ?? statuses[0][0]}.`);
+      else
+        out.push(
+          `Of its ${plural(total, 'source')}, ${list(
+            statuses.map(([k, v]) => (k === 'no-url' ? `${v} had no web link to fetch` : `${v} ${k === 'failed' ? '' : 'were '}${VERB[k] ?? k}`)),
+          )}.`,
+        );
+    }
+    const v = r.reviews.at(-1);
+    if (v) {
+      const sup = v.tally['SUPPORTED'] ?? 0;
+      const part = v.tally['PARTIALLY SUPPORTED'] ?? 0;
+      const not = v.tally['NOT SUPPORTED'] ?? 0;
+      const which = r.reviews.length > 1 ? `In the latest of its ${r.reviews.length} reviews` : 'In its review';
+      const saw =
+        v.fullText === 0
+          ? ', reading only the passage the fact-checker picked for each claim, not the full sources,'
+          : v.fullText < v.claims
+            ? `, reading the full sources except for ${plural(v.passage, 'claim')} whose source could not be fetched,`
+            : '';
+      out.push(`${which}, DeepSeek checked ${plural(v.claims, 'claim')}${saw} and found support for ${sup}${part ? ` and part support for ${part}` : ''}.`);
+      if (not) out.push(`It marked ${not} not supported. That is a reason for a person to look again, not a finding that the claim is wrong: DeepSeek misses exact sentences in long documents.`);
+    }
+    return out.join(' ');
+  })(),
+  build: atLaunch('site-builder').length
+    ? ranLine('site-builder')
+    : runsOf('site-builder').length
+      ? `No site-builder run is on record for its first build. It ran ${times(runsOf('site-builder').length)}${when(runsOf('site-builder'))}, for a later change.`
+      : noRun('site-builder'),
+  publish: [
+    atLaunch('committer').length
+      ? ranLine('committer')
+      : runsOf('committer').length
+        ? `No committer run is on record for its first publication. It ran ${times(runsOf('committer').length)}${when(runsOf('committer'))}, for a later change.`
+        : noRun('committer'),
+    r.published ? `It was first saved to the repo on ${day(r.published.date)}.` : 'It is not in the repo yet.',
+  ].join(' '),
+  after: [
+    fixes.length ? `${plural(fixes.length, 'correction')} since, the first on ${day(fixes[0])}.` : '',
+    r.audits.length ? `The auditor named it in ${r.audits.length === 1 ? `its report of ${day(r.audits[0].date)}` : `${r.audits.length} reports`}.` : '',
+    benchDrafts ? `Other models later redrafted it ${benchDrafts} times from the same brief, to compare them.` : '',
+  ].filter(Boolean).join(' '),
+};
+
+const more = (key: keyof typeof madeWith) =>
+  withBase(`/methodology/#step-${madeWith[key].pipeline.toLowerCase().replace(/\s+/g, '-')}`);
+
+const noRunsPlain = r.logSince
+  ? `Agent runs have been logged since ${day(r.logSince)}. ${
+      beforeLog
+        ? `This exhibit was first saved to the repo on ${day(firstCommitted)}, before that, and the earlier runs were deleted when Claude Code cleared its transcripts after 30 days.`
+        : 'No logged run names this exhibit.'
+    } So the record cannot say which agent researched, drafted or built it. What it does show is below.`
+  : 'No agent run is on record for this exhibit.';
+
 ---
 
 <details class="made-with">
@@ -172,8 +305,7 @@ const summary = [
   </summary>
 
   <p class="method-none">
-    Every line below is read from a file in the repo when the site is built. A tool that left no record is not listed as having run. Agent runs come from{' '}
-    <a class="inline" href={fileUrl('reports/model-log.jsonl')}>the model log</a>, which a hook writes as each run ends; it keeps the date of a run, not the time, so runs on the same day are in no particular order. Report counts are as each report recorded them, before the fixes it led to. The whole setup is on{' '}
+    Each step below says what the tool is, then what it did on this exhibit, then the record that says so. The record is read from files in the repo when the site is built, never written by hand, so a tool that left no record is not shown as having run. Every tool is described at length on{' '}
     <a class="inline" href={withBase('/methodology/')}>the methodology page</a>.
   </p>
 
@@ -182,7 +314,12 @@ const summary = [
       agentsUsed.length === 0 && (
         <div class="correction-row">
           <dt>Agent runs</dt>
-          <dd>{noRunsLine}</dd>
+          <dd>
+            <p class="mw-plain">{noRunsPlain}</p>
+            <ul class="mw-runs mw-record">
+              <li>{noRunsLine}</li>
+            </ul>
+          </dd>
         </div>
       )
     }
@@ -199,7 +336,9 @@ const summary = [
             )}
           </dt>
           <dd>
-            <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.research.plain} <a class="inline" href={more('research')}>More</a></p>
+            {here.research && <p class="mw-here"><b>On this exhibit:</b> {here.research}</p>}
+            <ul class="mw-runs mw-record">
               {runsOf('exhibit-researcher').map((x: any) => <li>{runLine(x)}</li>)}
               {r.research && (
                 <li>
@@ -224,7 +363,9 @@ const summary = [
             )}
           </dt>
           <dd>
-            <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.draft.plain} <a class="inline" href={more('draft')}>More</a></p>
+            {here.draft && <p class="mw-here"><b>On this exhibit:</b> {here.draft}</p>}
+            <ul class="mw-runs mw-record">
               {runsOf('exhibit-drafter').map((x: any) => <li>{runLine(x)}</li>)}
               {drafting && r.drafting && (
                 <li>
@@ -249,7 +390,9 @@ const summary = [
             )}
           </dt>
           <dd>
-            <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.factCheck.plain} <a class="inline" href={more('factCheck')}>More</a></p>
+            {here.factCheck && <p class="mw-here"><b>On this exhibit:</b> {here.factCheck}</p>}
+            <ul class="mw-runs mw-record">
               {runsOf('fact-checker').map((x: any) => <li>{runLine(x)}</li>)}
               {checkLines.map((c: any) => (
                 <li>
@@ -272,7 +415,9 @@ const summary = [
         <div class="correction-row">
           <dt>Second opinion · DeepSeek</dt>
           <dd>
-            <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.secondOpinion.plain} <a class="inline" href={more('secondOpinion')}>More</a></p>
+            {here.secondOpinion && <p class="mw-here"><b>On this exhibit:</b> {here.secondOpinion}</p>}
+            <ul class="mw-runs mw-record">
               {r.sources && (
                 <li>
                   fetch-sources.mjs, <a class="inline" href={fileUrl(r.sources.file)}>{sourcesLine}</a>.
@@ -302,7 +447,9 @@ const summary = [
         )}
       </dt>
       <dd>
-        <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.build.plain} <a class="inline" href={more('build')}>More</a></p>
+            {here.build && <p class="mw-here"><b>On this exhibit:</b> {here.build}</p>}
+            <ul class="mw-runs mw-record">
           {runsOf('site-builder').map((x: any) => <li>{runLine(x)}</li>)}
           {r.houseRules && (
             <li>
@@ -326,7 +473,9 @@ const summary = [
         )}
       </dt>
       <dd>
-        <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.publish.plain} <a class="inline" href={more('publish')}>More</a></p>
+            {here.publish && <p class="mw-here"><b>On this exhibit:</b> {here.publish}</p>}
+            <ul class="mw-runs mw-record">
           {runsOf('committer').map((x: any) => <li>{runLine(x)}</li>)}
           <li>
             {r.published ? (
@@ -365,7 +514,9 @@ const summary = [
         <div class="correction-row">
           <dt>After publishing</dt>
           <dd>
-            <ul class="mw-runs">
+            <p class="mw-plain">{madeWith.after.plain} <a class="inline" href={more('after')}>More</a></p>
+            {here.after && <p class="mw-here"><b>On this exhibit:</b> {here.after}</p>}
+            <ul class="mw-runs mw-record">
               {fixes.length > 0 && (
                 <li>
                   <a class="inline" href={withBase('/corrections/')}>{plural(fixes.length, 'correction')}</a>: {fixes.join(', ')}. Each entry says what caught it.
