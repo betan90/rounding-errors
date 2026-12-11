@@ -114,7 +114,7 @@ function facts(t: any): Array<[string, string]> {
   <ol class="method-pipeline">
     {
       pipeline.map((s) => (
-        <li>
+        <li id={`step-${s.step.toLowerCase().replace(/\s+/g, '-')}`}>
           <b>{s.step}.</b> {s.text}
           {s.uses.length > 0 && <span class="method-uses">{s.uses.map(nameOf).join(' · ')}</span>}
         </li>

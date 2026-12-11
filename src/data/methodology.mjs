@@ -208,6 +208,57 @@ export const pipeline = [
   { step: 'Audit', text: 'Every 4 sessions, the whole repo is checked against itself. Findings go to a dated report; a human decides what gets fixed, and wrong published claims go to the corrections page.', uses: ['hook:SessionStart:audit-due.mjs', 'agent:auditor'] },
 ];
 
+// What each step of "How this exhibit was made" means, in plain words, for a
+// reader who has never heard of a subagent. MadeWith.astro shows `plain` under
+// each step's heading, before the record of what that step did on the
+// exhibit. `pipeline` names the step on /methodology that holds the longer
+// version; `uses` names the tools, and check-methodology.mjs fails the build
+// if either names something that no longer exists.
+export const madeWith = {
+  research: {
+    title: 'Research',
+    plain: 'An AI agent (Claude, made by Anthropic) looks for the primary sources: the statistics office, the court record, the original study. It checks each figure against them before any sentence is written. It can read the web. It cannot edit the site.',
+    pipeline: 'Research',
+    uses: ['agent:exhibit-researcher'],
+  },
+  draft: {
+    title: 'Draft',
+    plain: 'A second Claude agent turns that research into a draft of the text above, following the house rules on voice and length. It cannot run commands or publish. A script checks the rules as the file is written, and another saves the brief it was given and every version of the draft.',
+    pipeline: 'Draft',
+    uses: ['agent:exhibit-drafter', 'hook:SubagentStop:archive-drafts.mjs'],
+  },
+  factCheck: {
+    title: 'Fact-check',
+    plain: 'A separate Claude agent that did not write the draft checks every figure, date and quote against the sources listed under Receipts, and records a verdict for each claim: supported, partly supported, or not supported. Problems it finds go back for a fix, and the record below shows each round.',
+    pipeline: 'Check',
+    uses: ['agent:fact-checker'],
+  },
+  secondOpinion: {
+    title: 'Second opinion',
+    plain: 'DeepSeek is an AI model from a different company, there because 2 models from the same company can share a blind spot. A script downloads the full text of each source, then asks DeepSeek to check the same claims and quote the sentence it relied on. The script confirms the quote is really in the source. Where DeepSeek and the fact-checker disagree, a person reads both.',
+    pipeline: 'Second opinion',
+    uses: ['script:fetch-sources.mjs', 'script:second-opinion.mjs', 'script:compare-reviews.mjs'],
+  },
+  build: {
+    title: 'Build',
+    plain: 'A Claude agent places the approved text on the site and builds the chart, if there is one. Before the site can be built, a script checks the house rules a machine can judge: no em dashes, 500 words at most, the 3-row verdict.',
+    pipeline: 'Build',
+    uses: ['agent:site-builder', 'script:check-house-rules.mjs'],
+  },
+  publish: {
+    title: 'Publish',
+    plain: 'Nothing goes live until a person types "commit and push". A small Claude agent then saves the change to the repo, checks the source links in what it is publishing, and starts the deploy.',
+    pipeline: 'Publish',
+    uses: ['agent:committer', 'script:check-links.mjs', 'workflow:deploy.yml'],
+  },
+  after: {
+    title: 'After publishing',
+    plain: 'Mistakes found later are fixed in the open on the corrections page. Every 4 sessions an auditor agent rechecks the whole site against its own sources and reports what no longer holds; a person decides what gets fixed.',
+    pipeline: 'Audit',
+    uses: ['agent:auditor'],
+  },
+};
+
 // Services and programs the repo depends on but can't discover as files.
 // Each receipt is a file in the repo that must still contain the text, or
 // the build fails.

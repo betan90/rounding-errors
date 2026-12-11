@@ -6,7 +6,8 @@
 //      script, workflow, MCP server, plugin or dependency and didn't say so)
 //   2. an entry names a tool that no longer exists
 //   3. a receipt no longer holds: its file is gone or lost the quoted text
-//   4. a pipeline step names an id that doesn't exist
+//   4. a pipeline step, or an exhibit page's plain-words step (madeWith),
+//      names an id that doesn't exist
 //   5. the write-ups contain an em dash (house voice)
 //   6. an era's history doesn't hold: a commit hash doesn't exist, the
 //      commits across all eras aren't in git order, an era with no commits
@@ -52,6 +53,12 @@ async function check() {
   }
   for (const s of reg.pipeline) {
     for (const id of s.uses) if (!ids.has(id)) problems.push(`pipeline step "${s.step}" uses '${id}', which does not exist`);
+  }
+  // The plain-words steps on each exhibit page (MadeWith.astro).
+  const steps = new Set(reg.pipeline.map((s) => s.step));
+  for (const [key, m] of Object.entries(reg.madeWith ?? {})) {
+    for (const id of m.uses) if (!ids.has(id)) problems.push(`madeWith.${key} uses '${id}', which does not exist`);
+    if (!steps.has(m.pipeline)) problems.push(`madeWith.${key} points to pipeline step "${m.pipeline}", which does not exist`);
   }
   problems.push(...checkEras(reg.eras ?? []));
   if (readFileSync(REGISTRY, 'utf8').includes('—')) problems.push('src/data/methodology.mjs contains an em dash');
