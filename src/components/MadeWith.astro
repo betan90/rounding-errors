@@ -244,7 +244,7 @@ const here = {
       else
         out.push(
           `Of its ${plural(total, 'source')}, ${list(
-            statuses.map(([k, v]) => (k === 'no-url' ? `${v} had no web link to fetch` : `${v} ${k === 'failed' ? '' : 'were '}${VERB[k] ?? k}`)),
+            statuses.map(([k, v]) => (k === 'no-url' ? `${v} had no web link to fetch` : `${v} ${k === 'failed' ? '' : v === 1 ? 'was ' : 'were '}${VERB[k] ?? k}`)),
           )}.`,
         );
     }
