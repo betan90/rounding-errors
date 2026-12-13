@@ -5,7 +5,7 @@ country: "United States and Canada"
 status: "settled: since the January 1990 statistics, each country has compiled its exports to the other from the other's import records"
 category: "the paperwork stayed home"
 tags: ["measurement-definitions", "north-america"]
-date: 2026-12-13
+date: 2026-12-14
 teaser: "Trade statistics · the same goods counted leaving 1 country and entering the other, $11.5 billion apart in 1986"
 ledgerTitle: "The numbers: US exports to Canada against Canada's imports from the US"
 ledger:
