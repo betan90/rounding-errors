@@ -27,6 +27,7 @@ import IndiaBackSeriesChart from '../components/IndiaBackSeriesChart.astro';
 import ChartPending from '../components/ChartPending.astro';
 import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
+import { claudeDuet } from '../data/methodology.mjs';
 
 interface Props {
   entry: CollectionEntry<'exhibits'>;
@@ -77,7 +78,7 @@ const { Content } = await entry.render();
     <Verdict rows={data.verdict} note={data.verdictNote} />
   </div>
 
-  <Receipts sources={data.sources} disclosure={data.disclosure} />
+  <Receipts sources={data.sources} disclosure={data.disclosure} madeInDuet={data.tags.includes(claudeDuet.tag)} />
 
   {
     data.correctionNote && (

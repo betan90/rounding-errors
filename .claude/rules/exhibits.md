@@ -24,7 +24,7 @@ This is the schema `src/content/config.ts` actually enforces. It supersedes any 
 Frontmatter fields (all required unless marked optional):
 - `title`, `country`, `status`, `category`, `teaser`: strings.
 - `exhibit`: string, zero-padded to match the file name (`"006"`, not `6`).
-- `tags`: array of strings, from the vocabulary below.
+- `tags`: array of strings, from the vocabulary below. An exhibit made in Claude Duet also carries `claude-duet` (see Tags).
 - `date`: YAML date. Must be the exhibit's actual publish day (the day it's built into the site), not a draft or research date. The homepage and tag/country pages sort newest-first by this field (ties broken by exhibit number, descending), so a stale draft date pushes a newer exhibit below an older one.
 - `ledgerTitle`: string, e.g. `"The numbers: West and O'Neal 2004"`.
 - `ledger`: array of `{ label, value, gap? }` rows: this is "The numbers" table. Set `gap: true` on the one row that is the discrepancy.
@@ -55,5 +55,9 @@ Evidence-failure taxonomy. Diagnostic: go looking for the source and see what yo
 Cross-cutting threads: correlation-someone-believed, outlived-the-evidence, measurement-definitions.
 Domain tags: healthcare, crime, education, epidemiology, gdp, national-accounts, inflation, imf, provincial-data, environment.
 Region tags: europe, asia, latin-america, africa, north-america.
-Meta tags: self-audit (010 and 020, the exhibits whose subject is this site).
-Country is its own frontmatter field and is never a tag. This list is the live vocabulary as of exhibit 023 (mirrored in the `TAGS` set in `scripts/check-house-rules.mjs`); before inventing a tag, check what the existing exhibits actually use (`grep "^tags:" src/content/exhibits/*.md`), because a near-duplicate of a live tag (eu next to europe) is worse than no tag.
+Meta tags: self-audit (010 and 020, the exhibits whose subject is this site); claude-duet (024 and 025, and every exhibit after them made in Claude Duet).
+Country is its own frontmatter field and is never a tag. This list is the live vocabulary as of exhibit 025 (mirrored in the `TAGS` set in `scripts/check-house-rules.mjs`); before inventing a tag, check what the existing exhibits actually use (`grep "^tags:" src/content/exhibits/*.md`), because a near-duplicate of a live tag (eu next to europe) is worse than no tag.
+
+### The claude-duet tag
+
+`claude-duet` marks an exhibit that Claude researched, drafted and built in a Claude Duet session, a Claude app, rather than in Claude Code on the human's laptop. It is the only place that fact is recorded: the tag adds a "Made in Claude Duet" line to the exhibit's disclosure (`Receipts.astro`) and to its "How this exhibit was made" record (`MadeWith.astro`), both worded once in `claudeDuet` in `src/data/methodology.mjs`, and lists the exhibit at /tag/claude-duet/. A Claude Duet session that creates an exhibit adds the tag in the same commit, without being asked. A session in Claude Code on the laptop never adds it, and the tag is never removed from an exhibit once published. Before 14 December 2026 the 2 exhibits made there, 024 and 025, were identified from git: they are the only exhibits whose first commit was authored by `Claude <noreply@anthropic.com>`, the identity those Claude Duet sessions committed as; every earlier exhibit was committed by the human.

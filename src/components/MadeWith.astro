@@ -10,7 +10,7 @@ import type { CollectionEntry } from 'astro:content';
 import { withBase } from '../lib/paths';
 import { exhibitRecord, modelName } from '../lib/exhibitRecord.mjs';
 import { corrections } from '../data/corrections';
-import { REPO, madeWith } from '../data/methodology.mjs';
+import { REPO, madeWith, claudeDuet } from '../data/methodology.mjs';
 
 interface Props {
   entry: CollectionEntry<'exhibits'>;
@@ -18,6 +18,8 @@ interface Props {
 
 const { entry } = Astro.props;
 const n = entry.data.exhibit;
+// Made in Claude Duet, not with this repo's agents (see claudeDuet in methodology.mjs).
+const duet = entry.data.tags.includes(claudeDuet.tag);
 const r = exhibitRecord({ exhibit: n, slug: entry.slug, file: entry.id });
 
 const fileUrl = (f: string) => `${REPO}/blob/main/${f}`;
@@ -168,9 +170,10 @@ const stepsDone = [
   atLaunch('committer').length ? 'published' : '',
 ].filter(Boolean);
 const summary = [
+  duet ? 'Made in Claude Duet' : '',
   stepsDone.length ? stepsDone.join(', ').replace(/^./, (c) => c.toUpperCase()) : '',
   fixes.length ? plural(fixes.length, 'correction') : '',
-  runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',
+  duet || runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',
 ].filter(Boolean);
 // ---- Plain words: what each step did on this exhibit ----
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -288,7 +291,9 @@ const here = {
 const more = (key: keyof typeof madeWith) =>
   withBase(`/methodology/#step-${madeWith[key].pipeline.toLowerCase().replace(/\s+/g, '-')}`);
 
-const noRunsPlain = r.logSince
+const noRunsPlain = duet
+  ? claudeDuet.record
+  : r.logSince
   ? `Agent runs have been logged since ${day(r.logSince)}. ${
       beforeLog
         ? `This exhibit was first saved to the repo on ${day(firstCommitted)}, before that, and the earlier runs were deleted when Claude Code cleared its transcripts after 30 days.`

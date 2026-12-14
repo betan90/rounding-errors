@@ -1,4 +1,7 @@
 ---
+import { withBase } from '../lib/paths';
+import { claudeDuet } from '../data/methodology.mjs';
+
 interface Source {
   name?: string;
   text: string;
@@ -9,9 +12,10 @@ interface Source {
 interface Props {
   sources: Source[];
   disclosure: string;
+  madeInDuet?: boolean;
 }
 
-const { sources, disclosure } = Astro.props;
+const { sources, disclosure, madeInDuet = false } = Astro.props;
 ---
 
 <div class="receipts">
@@ -35,5 +39,14 @@ const { sources, disclosure } = Astro.props;
   </ol>
   <div class="disclosure">
     <b>Disclosure.</b> {disclosure}
+    {
+      madeInDuet && (
+        <>
+          {' '}
+          <b>Made in Claude Duet.</b> {claudeDuet.disclosure}{' '}
+          <a class="inline" href={withBase(`/tag/${claudeDuet.tag}/`)}>Every exhibit made there.</a>
+        </>
+      )
+    }
   </div>
 </div>
