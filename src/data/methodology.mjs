@@ -259,6 +259,18 @@ export const madeWith = {
   },
 };
 
+// An exhibit made in Claude Duet, a Claude app, rather than in Claude Code on
+// the human's laptop, carries the claude-duet tag (vocabulary in
+// .claude/rules/exhibits.md). This repo's agents are not used there, so the
+// model log has nothing on such an exhibit. Receipts.astro adds the disclosure line
+// and MadeWith.astro the record line to every tagged exhibit; nothing is
+// written per exhibit.
+export const claudeDuet = {
+  tag: 'claude-duet',
+  disclosure: 'Claude researched, drafted and built this exhibit in a Claude Duet session, not in Claude Code on my laptop, so the agent pipeline on the methodology page did not make it.',
+  record: 'This exhibit was made in a Claude Duet session, not with this repo\'s agents, so no logged run names it. What the record does show is below.',
+};
+
 // Services and programs the repo depends on but can't discover as files.
 // Each receipt is a file in the repo that must still contain the text, or
 // the build fails.
@@ -297,6 +309,7 @@ export const offRepo = [
   { name: 'Claude Code transcripts', role: 'Every session and agent run, saved by Claude Code under ~/.claude/projects/ and deleted after 30 days by default. 2 scripts copy parts of them into the repo. scripts/log-models.mjs copies each agent run\'s served model id, the effort each turn ran at, any model or effort named at launch, the task description, the Claude Code version, the run\'s duration and its tool calls by type into reports/model-log.jsonl. scripts/archive-drafts.mjs copies each drafter run\'s prompt, the brief as it read it, every version of the draft and its report into reports/NNN-slug/drafting/. Nothing else is copied out. Runs before 4 October 2026 were already deleted when logging began.' },
   { name: 'Source texts', role: 'The full source texts the second opinion reads, in reports/*/sources/. Gitignored as other publishers\' work; each folder\'s manifest.json records what was fetched, its size and its sha256.' },
   { name: '.claude/settings.local.json', role: 'Per-machine permission settings. Never committed, so never read for this page.' },
+  { name: 'Claude Duet', role: 'A Claude app in which a Claude session works on a cloud copy of this repo and pushes to it. Exhibits made there are researched, drafted and built by that session, not by the agents above, so the model log has no runs for them and their transcripts stay in the app. Each carries the claude-duet tag, which says so on its page.' },
   { name: 'curl and headless Chrome', role: 'Used by hand when needed: curl for sites that block the other fetchers, Chrome to check layouts. Not part of the scripted pipeline.' },
 ];
 

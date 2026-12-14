@@ -61,7 +61,7 @@ const TAGS = new Set([
   'healthcare', 'crime', 'education', 'epidemiology', 'gdp', 'national-accounts',
   'inflation', 'imf', 'provincial-data', 'environment',
   'europe', 'asia', 'latin-america', 'africa', 'north-america',
-  'self-audit',
+  'self-audit', 'claude-duet',
 ]);
 
 function wiredCharts() {

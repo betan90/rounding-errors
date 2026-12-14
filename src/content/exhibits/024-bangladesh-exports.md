@@ -4,7 +4,7 @@ exhibit: "024"
 country: "Bangladesh"
 status: "settled: Bangladesh Bank's revised figures are the ones in the balance of payments; the IMF recommended in June 2025 that the bank take full responsibility for trade statistics"
 category: "the count depended on who was counting"
-tags: ["national-accounts", "measurement-definitions", "asia"]
+tags: ["national-accounts", "measurement-definitions", "asia", "claude-duet"]
 date: 2026-12-13
 teaser: "Trade statistics · 2 offices of 1 government, the same 10 months of exports, $13.8 billion apart"
 ledgerTitle: "The numbers: Bangladesh's goods exports, July to April of fiscal year 2023-24"
