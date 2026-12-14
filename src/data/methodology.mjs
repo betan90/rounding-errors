@@ -442,6 +442,12 @@ export const eras = [
     why: 'Exhibit 023\'s committee report is 436,426 characters, and its tables start after character 346,000: DeepSeek saw none of them and dissented on 29 claims it could not check. Reviews for 011, 013 and 015 had been cut too, for 6, 9 and 27 claims. Rerun with excerpts, 023\'s dissents fell from 32 to 20, and 4 dissents on cut claims in 013 and 015 became supported, each with a quote found in the source.',
     commits: ['c649367'],
   },
+  {
+    name: 'Exhibits made in Claude Duet',
+    changed: 'Exhibits 024 and 025 were researched, drafted and built by Claude in Claude Duet, a Claude app, working on a cloud copy of this repo, and published on the human\'s word there. None of the agents above made them, so the model log has no runs for them, and neither got a fact-checker run or a DeepSeek review. Each exhibit made there now carries the claude-duet tag, which says so in its disclosure and its record and lists it at /tag/claude-duet/.',
+    why: 'The human asked for every exhibit made in Claude Duet to be marked as made there, the published ones and every new one, so a reader can tell which exhibits went through the pipeline on this page and which did not. The 2 were found from git: they are the only exhibits whose first commit was not authored by the human.',
+    commits: ['dc4a3ef', '91aa9cd'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
