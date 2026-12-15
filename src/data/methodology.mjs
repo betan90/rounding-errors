@@ -267,6 +267,8 @@ export const madeWith = {
 // written per exhibit.
 export const claudeDuet = {
   tag: 'claude-duet',
+  // The human's own words, 15 December 2026.
+  lead: 'Built with Claude Duet, because free credits.',
   disclosure: 'Claude researched, drafted and built this exhibit in a Claude Duet session, not in Claude Code on my laptop, so the agent pipeline on the methodology page did not make it.',
   record: 'This exhibit was made in a Claude Duet session, not with this repo\'s agents, so no logged run names it. What the record does show is below.',
 };
