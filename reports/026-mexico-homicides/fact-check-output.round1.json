@@ -1,0 +1,238 @@
+{
+  "exhibit": "026",
+  "checkedAt": "2026-12-15T06:30:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "INEGI, homicides in deaths registered in 2025, preliminary (7 August 2026): 27,989",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025_RR.pdf",
+      "passage": "En México, en 2025, se registraron 27 989 homicidios. | 7 de agosto de 2026 | REPORTE DE RESULTADOS 29/26 | El INEGI da a conocer las cifras preliminares de las Estadísticas de Defunciones Registradas (EDR) 2025.",
+      "verdict": "SUPPORTED",
+      "notes": "Figure, date, report number and preliminary status all match the August release."
+    },
+    {
+      "id": 2,
+      "claim": "INEGI, the same, final (10 November 2026): 29,488",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025-def_RR.pdf",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios. | 10 de noviembre de 2026 | REPORTE DE RESULTADOS 52/26",
+      "verdict": "SUPPORTED",
+      "notes": "Figure, date and report number match the November release."
+    },
+    {
+      "id": 3,
+      "claim": "The 10 November 2026 count is INEGI's final figure (ledger label 'final', body 'the final figure was 29,488', verdictNote 'final on 10 November 2026', source text 'final figures')",
+      "source": "Both INEGI PDFs",
+      "passage": "Para la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS (August release) | El INEGI da a conocer las cifras de las Estadísticas de Defunciones Registradas (EDR) 2025. (November release)",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The August release says the definitive statistics would come in November 2026 and the November release drops the word preliminary, but the November release itself never uses definitiva, definitivas or final for these figures, so 'final' is an inference from the August announcement, not a label the November source carries."
+    },
+    {
+      "id": 4,
+      "claim": "SESNSP, victims of homicidio doloso in investigation files, 2025: 23,612",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1009066/CNSP-V_ctimas-2025_ago26.pdf (local extraction of author-supplied copy)",
+      "passage": "1.1.1          Homicidio doloso                                                                          2,381          2,108        2,343    1,990       2,022      2,019       2,021        1,864      1,825    1,709    1,674    1,656    23,612",
+      "verdict": "SUPPORTED",
+      "notes": "National table total matches, as of the 20 September 2026 edition supplied by the author."
+    },
+    {
+      "id": 5,
+      "claim": "SESNSP, victims of feminicidio, 2025: 736",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1009066/CNSP-V_ctimas-2025_ago26.pdf (local extraction of author-supplied copy)",
+      "passage": "1.3         Feminicidio                                                                                       63               47      65        56         67          58            59           51      73       75       79        43       736",
+      "verdict": "SUPPORTED",
+      "notes": "National table total matches."
+    },
+    {
+      "id": 6,
+      "claim": "SESNSP, homicidio doloso and feminicidio together: 24,348",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Homicidio doloso ... 23,612 | Feminicidio ... 736",
+      "verdict": "SUPPORTED",
+      "notes": "23,612 + 736 = 24,348; both inputs trace."
+    },
+    {
+      "id": 7,
+      "claim": "Gap, INEGI final against SESNSP homicidio doloso and feminicidio: 5,140",
+      "source": "INEGI November PDF and SESNSP PDF",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios. | Homicidio doloso ... 23,612 | Feminicidio ... 736",
+      "verdict": "SUPPORTED",
+      "notes": "29,488 - 24,348 = 5,140; inputs trace."
+    },
+    {
+      "id": 8,
+      "claim": "5,140 is 17.4% of INEGI's count",
+      "source": "INEGI November PDF and SESNSP PDF",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios.",
+      "verdict": "SUPPORTED",
+      "notes": "5,140 / 29,488 = 17.43%, rounds to 17.4%."
+    },
+    {
+      "id": 9,
+      "claim": "Gap, INEGI final against SESNSP homicidio doloso alone: 5,876",
+      "source": "INEGI November PDF and SESNSP PDF",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios. | Homicidio doloso ... 23,612",
+      "verdict": "SUPPORTED",
+      "notes": "29,488 - 23,612 = 5,876."
+    },
+    {
+      "id": 10,
+      "claim": "5,876 is 19.9% of INEGI's count",
+      "source": "INEGI November PDF and SESNSP PDF",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios.",
+      "verdict": "SUPPORTED",
+      "notes": "5,876 / 29,488 = 19.93%, rounds to 19.9%."
+    },
+    {
+      "id": 11,
+      "claim": "29,488 is 1,499 more than INEGI's own August number",
+      "source": "Both INEGI PDFs",
+      "passage": "En México, en 2025, se registraron 27 989 homicidios. | En México, en 2025, se registraron 29 488 homicidios.",
+      "verdict": "SUPPORTED",
+      "notes": "29,488 - 27,989 = 1,499."
+    },
+    {
+      "id": 12,
+      "claim": "INEGI said the final figure would follow in November, after cross-checking homicides (among 4 groups of deaths) with the Health Secretariat",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025_RR.pdf",
+      "passage": "Para la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS para cuatro grupos de defunciones: maternas, de menores de 5 años, por agresiones (presuntos homicidios) y las provocadas por causas sujetas a vigilancia epidemiológica (incluyen las que causó la COVID-19).",
+      "verdict": "SUPPORTED",
+      "notes": "Plan, timing, the 4 groups and homicides among them all match."
+    },
+    {
+      "id": 13,
+      "claim": "97.24% of the deaths registered in 2025 occurred in 2025",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025_RR.pdf",
+      "passage": "Del total de defunciones registradas, 97.24 % ocurrió en 2025; 2.21 %, en 2024; y 0.51 %, en años anteriores.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches the preliminary release; the source text correctly attributes it to that release."
+    },
+    {
+      "id": 14,
+      "claim": "Rate of 22.6 per 100,000, down from 25.8 in 2024; 11.3% women, 87.5% men",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025-def_RR.pdf",
+      "passage": "A nivel nacional, la tasa de homicidios por cada 100 mil habitantes fue de 22.6. | Esta resultó menor a la de 2024, que fue de 25.8 (ver gráfica 29). | De estos, 11.3 % fueron de mujeres y 87.5 %, de hombres.",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 figures match the November release."
+    },
+    {
+      "id": 15,
+      "claim": "INEGI counts homicides among the deaths registered each year, from death certificates, forensic services and the prosecutors' statistical notebooks",
+      "source": "Both INEGI PDFs",
+      "passage": "Registro administrativo. El certificado de defunción es el principal instrumento de captación. | Las Oficialías del Registro Civil y los Servicios Médicos Forenses suministran los certificados de defunción | Los cuadernos estadísticos de defunción que proporcionan las Agencias del Ministerio Público, a partir de los instrumentos que diseña el INEGI, complementan la captación de las defunciones de tipo accidental y violento.",
+      "verdict": "SUPPORTED",
+      "notes": "Same 3 inputs named in both releases."
+    },
+    {
+      "id": 16,
+      "claim": "The SESNSP counts the victims in investigation files that the 32 state prosecutors' offices opened and reported",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Las cifras se refieren al número de víctimas registradas en carpetas de investigación iniciadas en las Agencias del Ministerio Público y reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas | 1/ Se refiere al número de presuntas víctimas registradas en carpetas de investigación iniciadas.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 32 are entidades federativas (31 states and Mexico City), not 32 states, and the table footnote counts presuntas víctimas (presumed victims), a qualifier the exhibit drops."
+    },
+    {
+      "id": 17,
+      "claim": "The SESNSP's report names the state prosecutors as responsible for the accuracy of its figures",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas, instancias responsables de la veracidad y actualización de las cifras.",
+      "verdict": "SUPPORTED",
+      "notes": "Cover text says so; quoted phrase in the sources entry is verbatim."
+    },
+    {
+      "id": 18,
+      "claim": "Víctimas de Delitos del Fuero Común 2025, instrument CNSP/38/15, published 20 September 2026, cut-off 31 December 2025",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Víctimas de Delitos del Fuero Común 2025 | Instrumento para el Registro, Clasificación y Reporte de Delitos y las Víctimas CNSP/38/15 | Fecha de publicación: 20/09/2026 | Corte informativo: 31/12/2025",
+      "verdict": "SUPPORTED",
+      "notes": "Title, instrument, publication date and cut-off match the cover."
+    },
+    {
+      "id": 19,
+      "claim": "homicidio doloso 2,381 in January, 1,656 in December",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "1.1.1          Homicidio doloso                                                                          2,381          2,108        2,343    1,990       2,022      2,019       2,021        1,864      1,825    1,709    1,674    1,656    23,612",
+      "verdict": "SUPPORTED",
+      "notes": "First and last monthly values match."
+    },
+    {
+      "id": 20,
+      "claim": "Footnote: \"Datos preliminares al 20 de septiembre de 2026\"; the SESNSP marks its figures preliminary",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted phrase is a verbatim leading fragment of the footnote, which appears on every table page."
+    },
+    {
+      "id": 21,
+      "claim": "INEGI's release reports homicides as 1 category with no feminicide line",
+      "source": "Both INEGI PDFs",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "WebFetch reported feminicidio not found in either release across both parts of each text (0 to 100,000 and 100,000 to end); an absence cannot be quoted, and the check rests on WebFetch's reading rather than a local text search."
+    },
+    {
+      "id": 22,
+      "claim": "Neither publication mentions the other",
+      "source": "All 3 sources",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "A text search of the SESNSP extraction finds no INEGI, and WebFetch reported no SESNSP or Secretariado Ejecutivo in either INEGI release across their full length; absence cannot be quoted and the INEGI side rests on WebFetch's reading."
+    },
+    {
+      "id": 23,
+      "claim": "neither says which 5,140 people appear in one count and not the other",
+      "source": "All 3 sources",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Follows from claim 22, since neither side refers to the other; same caveat on absence."
+    },
+    {
+      "id": 24,
+      "claim": "The year it describes ended 9 months earlier",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Fecha de publicación: 20/09/2026 | Corte informativo: 31/12/2025",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "31 December 2025 to 20 September 2026 is 8 months and 20 days; 9 months is a round-up."
+    },
+    {
+      "id": 25,
+      "claim": "INEGI's count, the one that went through a second check, rose by 1,499 on the way to final",
+      "source": "Both INEGI PDFs",
+      "passage": "Para la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS (August release) | requiere de un proceso de confronta que realizan la SS y el INEGI. (November release, about deaths subject to epidemiological surveillance)",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 1,499 traces, but the only source for the cross-check is the August plan in the future tense; the November release does not say the homicide cross-check was carried out."
+    },
+    {
+      "id": 26,
+      "claim": "status: 'both 2025 counts stand, and the prosecutors' is still marked preliminary' (and 'The SESNSP's is still marked preliminary' in verdictNote)",
+      "source": "https://www.gob.mx/cms/uploads/attachment/file/1009066/CNSP-V_ctimas-2025_ago26.pdf",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The supplied copy is the 20 September 2026 edition; gob.mx refuses this machine, and a web search shows SESNSP reissues the same 2025 file monthly (suffixes sep25, oct25, nov25, ago26) and reissued the 2024 file with a sep25 suffix, so whether a later edition of the 2025 file exists by 15 December 2026, with revised totals, was not retrieved."
+    },
+    {
+      "id": 27,
+      "claim": "chartNote: 'Each office publishes 1 total for 2025, so a chart would be 2 bars restating the ledger'",
+      "source": "SESNSP PDF (local extraction)",
+      "passage": "Clave       Tipo de delito, subtipo y modalidad   Enero        Febrero Marzo             Abril       Mayo       Junio       Julio       Agosto Septiembre Octubre Noviembre Diciembre   Total",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The SESNSP report publishes 12 monthly figures for 2025 (the exhibit's own source entry quotes January and December), so the stated reason is contradicted by the source, even if a comparable monthly INEGI series may not exist in its release."
+    },
+    {
+      "id": 28,
+      "claim": "Disclosure: 'The fact-checker agent and the DeepSeek second opinion did not run on this exhibit.'",
+      "source": "This run",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The fact-checker agent has now run on this exhibit, so the sentence is false as of this report and must be updated before publishing."
+    },
+    {
+      "id": 29,
+      "claim": "Both are official. Both cover 2025.",
+      "source": "All 3 sources",
+      "passage": "En México, en 2025, se registraron 29 488 homicidios. | Corte informativo: 31/12/2025",
+      "verdict": "SUPPORTED",
+      "notes": "INEGI counts deaths registered in 2025 (97.24% occurring in 2025) and SESNSP counts files opened in 2025; the ledgerNote states the registration basis."
+    }
+  ]
+}
