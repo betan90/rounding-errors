@@ -1,0 +1,198 @@
+{
+  "exhibit": "027",
+  "checkedAt": "2026-12-16T00:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Census, 9 May 2011: 80,219,695 (ledger); \"On 9 May 2011 the census counted 80,219,695 residents.\" (body)",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/gemeinschaftsveroeff/zen/Zensus_2011_GemVOE_Endg.pdf",
+      "passage": "Deutschland hat zum Zensusstichtag 9. Mai 2011 insgesamt 80 219 695 Einwohnerinnen und Einwohner.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact count and date quoted from page 9 of the final-results PDF; this line of the extraction was clean."
+    },
+    {
+      "id": 2,
+      "claim": "Sources field quotes the final-results PDF as \"rund 1,5 Millionen weniger als bislang angenommen\" (page 9)",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/gemeinschaftsveroeff/zen/Zensus_2011_GemVOE_Endg.pdf",
+      "passage": "1,5 Millionen weniger als bislang angenommen.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The figure and the trailing phrase are in the PDF, but the preceding word sits in a font-shifted (garbled) line that decodes to 'etwa' ('VLQGLQHWZD'), not 'rund', so the quotation marks around 'rund 1,5 Millionen' are likely a misquote; 'rund 1,4 Millionen ... weniger als bislang angenommen' is the 2022 press release's wording."
+    },
+    {
+      "id": 3,
+      "claim": "Gap, 2011: 1,509,460 / 1.8%; \"About 1.5 million people, 1.8% of the country, existed only on paper.\"",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/monatshefte/2013/Juli/07-2013-645.pdf",
+      "passage": "Im Bundesdurchschnitt lag die Abweichung zwischen Zählung und Bevölkerungsfortschreibung bei –1,8 Prozent.",
+      "verdict": "SUPPORTED",
+      "notes": "The 1.8% is quoted verbatim; chart G3 lists '-1 509 460' for Deutschland beside '-1.8', though the PDF extraction scrambles chart label order so the pairing rests on position, corroborated by the 1.8% sentence and the final results' '1,5 Millionen'."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger: \"Running total on the same day (census plus the published gap)\": 81,729,155; body: \"On 9 May 2011 the census counted 80,219,695 residents. The running total had 1,509,460 more.\"",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/monatshefte/2013/Juli/07-2013-645.pdf",
+      "passage": "G 3 Abweichung der Bevölkerungszahl des Zensus am 9. Mai gegenüber der Bevölkerungsfortschreibung zum 30. April 2011 nach Ländern",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "80,219,695 + 1,509,460 = 81,729,155 holds, but the published gap is against the running total for 30 April 2011, not the census day, so the ledger label 'on the same day' and the body's same-day framing are contradicted by the chart's own title."
+    },
+    {
+      "id": 5,
+      "claim": "Of which foreign citizens, 2011: nearly 1.1 million / 14.9% below the running total",
+      "source": "https://www.bpb.de/medien/169559/Zensus-TG%20-%20Demografische%20Merkmale.pdf",
+      "passage": "Bei den Ausländern lag die Differenz der Bevölkerungszahlen hingegen bei minus 14,9 Prozent ... nahezu 1,1 Millionen Personen weniger als bislang angenommen",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures quoted from the bpb document's running prose, which extracted cleanly; it is a bpb copy citing 'Quelle: Statistisches Bundesamt: Zensus 2011', as the disclosure says."
+    },
+    {
+      "id": 6,
+      "claim": "German citizens, 2011: 428,000 / 0.6% below the running total",
+      "source": "https://www.bpb.de/medien/169559/Zensus-TG%20-%20Demografische%20Merkmale.pdf",
+      "passage": "bei den Deutschen mit einem Minus von 0,6 Prozent eine relativ geringe Abweichung (minus 428.000 Personen)",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures quoted verbatim."
+    },
+    {
+      "id": 7,
+      "claim": "\"In 2011 the federal and state statistical offices wrote that some people in the running total had, for example, gone back to their home countries without telling the registration office.\" (sources field cites page 30)",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/gemeinschaftsveroeff/zen/Zensus_2011_GemVOE_Endg.pdf",
+      "passage": "dass ein Teil der bis zum Zählungsstichtag in der Bevölkerungsfortschreibung nachgewiesenen Personen beispielsweise in ihre Heimatländer zurückgekehrt",
+      "verdict": "SUPPORTED",
+      "notes": "The clean fragment supports it; the rest ('sind, ohne diesen Fortzug der Meldebehörde gegenüber anzuzeigen') is font-shifted text decoded rather than read, and the nearest page header is 29, so the 'page 30' locator could not be confirmed."
+    },
+    {
+      "id": 8,
+      "claim": "The running total restarted from the census and counted on for 11 years.",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "gegenüber der Bevölkerungsfortschreibung auf Basis des Zensus 2011.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2022 comparison is against a running total based on the 2011 census; 2011 to 2022 is 11 years."
+    },
+    {
+      "id": 9,
+      "claim": "Verdict: \"Usefulness of the headline figure: good for about 11 years at a time.\"",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/gemeinschaftsveroeff/zen/Zensus_2011_GemVOE_Endg.pdf",
+      "passage": "die für die alten Bundesländer auf der dort stattgefundenen Volkszählung von 1987 ... für die neuen Bundesländer auf einem Auszug aus dem zentralen Einwohnerregister der ehemaligen DDR vom 3. Oktober 1990",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The running total the 2011 census corrected ran from 1987 in the western states and from 1990 in the eastern ones, about 24 and 21 years, so 'about 11 years at a time' describes only the second cycle."
+    },
+    {
+      "id": 10,
+      "claim": "Germany keeps a running population total, the Bevölkerungsfortschreibung. It starts from the last census and adds births, deaths and every move someone reports to a residents' office.",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/monatshefte/2013/Juli/07-2013-645.pdf",
+      "passage": "in der amtlichen Statistik zwischen zwei Zählungen auf der Basis von Meldungen ... eine Million Sterbefälle sowie 8,5 Millionen Zu- und Fortzüge in die Bevölkerungsfortschreibung ein.",
+      "verdict": "SUPPORTED",
+      "notes": "The article describes the running total as updated between censuses from reports, with births, deaths and moves in and out flowing into it."
+    },
+    {
+      "id": 11,
+      "claim": "Census, 15 May 2022: about 82.7 million",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "rund 82,7 Millionen Einwohnerinnen und Einwohner in Deutschland.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted from press release No. 44 of 25 June 2024; the census day of 15 May 2022 is also in the release."
+    },
+    {
+      "id": 12,
+      "claim": "Destatis headline gap about 1.4 million (\"about 1.4 million fewer than previously assumed\"); title \"1.4 million fewer in 2022\"",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "rund 1,4 Millionen Einwohnerinnen und Einwohner weniger als bislang angenommen",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted verbatim."
+    },
+    {
+      "id": 13,
+      "claim": "Running total 30 June 2022 about 84.1 million; the headline gap of about 1.4 million is measured against it",
+      "source": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/aktuell-neuberechnung.html",
+      "passage": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted in consecutive fragments from the recalculation page."
+    },
+    {
+      "id": 14,
+      "claim": "Running total 15 May 2022 about 84 million; same-day gap about 1.3 million",
+      "source": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/aktuell-neuberechnung.html",
+      "passage": "Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022)",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted in consecutive fragments."
+    },
+    {
+      "id": 15,
+      "claim": "Of which foreign citizens, 2022: nearly 1.0 million / about 71% of the gap; body: \"the gap was about 1.3 million. Nearly 1.0 million of it, about 71%, was foreign citizens again.\"",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "Das sind nahezu 1,0 Millionen weniger als durch die Bevölkerungsfortschreibung bisher amtlich ausgewiesen. ... Rund 71 % der Abweichung ist damit auf die nicht deutsche Bevölkerung zurückzuführen.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Both figures are in the release and fit the 1.4 million headline gap, but in the body 'it' refers back to the 1.3 million same-day gap, of which 1.0 million would be about 77%, not 71%."
+    },
+    {
+      "id": 16,
+      "claim": "The country had still grown by about 2.5 million since 2011",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "um rund 2,5 Millionen Einwohnerinnen und Einwohner gewachsen",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted verbatim; consistent with 80.2 million to 82.7 million."
+    },
+    {
+      "id": 17,
+      "claim": "\"In 2022 Destatis said the gap probably came from foreign residents who left again without deregistering, a pattern it called known from earlier population studies.\"; verdict \"in 2022 Destatis called it probable\"",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "Gründe hierfür sind vermutlich einerseits die Einflüsse von Fluchtbewegungen auf die melderechtliche ... bereits wieder weggezogen sein, beispielsweise in ihre Herkunftsländer, ohne dass dies melderechtlich erfasst worden ist. ... Diese häufig ausbleibende Abmeldung von ausländischen Einwohnerinnen und Einwohnern ... ein bereits aus früheren Bevölkerungsuntersuchungen bekanntes Phänomen.",
+      "verdict": "SUPPORTED",
+      "notes": "'vermutlich' supports 'probably' and the earlier-studies phrase is verbatim; the release frames it as the effects of refugee movements on registration, gives departures as an example, and also names an opposite effect (protection seekers not yet registered), which the exhibit leaves out."
+    },
+    {
+      "id": 18,
+      "claim": "Among the 10 largest cities, Cologne came in 5.9% below its running total and Munich 2.0% below.",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "Unter den zehn größten Städten Deutschlands verzeichnet Köln mit -5,9 % die größte und München mit -2,0 % die geringste prozentuale Abweichung der Bevölkerungszahl nach unten gegenüber der Bevölkerungsfortschreibung auf Basis des Zensus 2011.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted in consecutive fragments."
+    },
+    {
+      "id": 19,
+      "claim": "Dortmund and Bremen came in above.",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "Bei den Großstädten ist die festgestellte Bevölkerungszahl in Dortmund um 0,9 % und Bremen um 1,8 % höher als bisher angenommen.",
+      "verdict": "SUPPORTED",
+      "notes": "Supported; Destatis introduces them as 'Großstädte', not as among the 10 largest, which the body's placement right after 'Among the 10 largest cities' implies."
+    },
+    {
+      "id": 20,
+      "claim": "Berlin, Hamburg and Mecklenburg-Vorpommern were each 3.5% down at state level.",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "darunter am deutlichsten mit jeweils -3,5 % in den Stadtstaaten Berlin und Hamburg sowie in Mecklenburg-Vorpommern.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted verbatim."
+    },
+    {
+      "id": 21,
+      "claim": "Destatis recalculated the running total from the 2022 census and finished in March 2025, with the figures for November 2024.",
+      "source": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/aktuell-neuberechnung.html",
+      "passage": "Mit der Veröffentlichung des Berichtsmonats 11/2024 im März 2025 wurde die Revision abgeschlossen.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted verbatim."
+    },
+    {
+      "id": 22,
+      "claim": "It now starts from 82.7 million (body); status \"the running total now starts from the 2022 census\"; verdictNote \"The running total now starts from 82.7 million again.\"",
+      "source": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/aktuell-neuberechnung.html",
+      "passage": "Ab Berichtsmonat 12/2024 werden nur noch Bevölkerungszahlen auf Basis Zensus 2022 bereitgestellt.",
+      "verdict": "SUPPORTED",
+      "notes": "The running total is now based on the 2022 census result of about 82.7 million."
+    },
+    {
+      "id": 23,
+      "claim": "Title: \"1.5 million fewer residents in 2011, 1.4 million fewer in 2022\"; verdictNote: overstated by about 1.5 million in 2011 and about 1.4 million in 2022",
+      "source": "https://www.statistik.rlp.de/fileadmin/dokumente/gemeinschaftsveroeff/zen/Zensus_2011_GemVOE_Endg.pdf",
+      "passage": "1,5 Millionen weniger als bislang angenommen.",
+      "verdict": "SUPPORTED",
+      "notes": "2011 figure from the final-results PDF (and chart G3's -1,509,460); 2022 figure from press release No. 44 ('rund 1,4 Millionen ... weniger als bislang angenommen')."
+    },
+    {
+      "id": 24,
+      "claim": "\"Who lied: Nobody. The explanation was the same both times.\"",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zensus2022-Pressemitteilungen/PM_zensus2022_44.html",
+      "passage": "Diese häufig ausbleibende Abmeldung von ausländischen Einwohnerinnen und Einwohnern ... ein bereits aus früheren Bevölkerungsuntersuchungen bekanntes Phänomen.",
+      "verdict": "SUPPORTED",
+      "notes": "Both offices attribute the overcount to unreported departures (2011 final results page 29, 2022 release); no accusation is made of any person or country."
+    }
+  ]
+}
