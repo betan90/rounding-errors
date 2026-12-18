@@ -1,0 +1,230 @@
+{
+  "exhibit": "030",
+  "checkedAt": "2026-12-18T14:30:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: 6 exhibits pitched, 6 published, 3 with different numbers",
+      "source": "Rounding Errors, nightly pitch posts; live pages 024 to 029",
+      "passage": "Your Rounding Errors pitch: Exhibit 024 ... Exhibit 025 ... Exhibit 026 ... Exhibit 027 ... Exhibit 028 ... Exhibit 029",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The counts hold (024, 026, 028 changed figures), but 'different numbers' also reads as exhibit numbers, of which 2 changed, not 3; out of context the title is ambiguous."
+    },
+    {
+      "id": 2,
+      "claim": "024 Bangladesh, central bank exports: pitched / title / ledger: $33.67 billion / $33.68 billion / $33.675 billion",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/024-bangladesh-exports/",
+      "passage": "Gap: $47.47B from the Export Promotion Bureau, $33.67B from the central bank, July to April of fiscal 2023-24. | H1: \"$47.47 billion from 1 office, $33.68 billion from the other\" | Bangladesh Bank, balance of payments, June 2024 report | $33.675 billion",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 figures match the pitch post and the live page."
+    },
+    {
+      "id": 3,
+      "claim": "025 US and Canada, 1986 gap: pitched / published: $11.5 billion / $11.5 billion",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/025-us-canada-trade/",
+      "passage": "in 1986 US-recorded exports to Canada fell $11.5 billion short of Canada's record of the same goods, over 20 percent. | Gap, 1986 | $11.5 billion / over 20%",
+      "verdict": "SUPPORTED",
+      "notes": "Pitch and live ledger agree."
+    },
+    {
+      "id": 4,
+      "claim": "026 Mexico, gap: pitched / published: 5,876, 19.9% / 5,140, 17.4%",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/026-mexico-homicides/",
+      "passage": "29,488 homicides on INEGI's death records vs 23,612 victims in the SESNSP's prosecutor files for 2025, a 19.9% gap. | Gap, INEGI November figure against SESNSP homicidio doloso and feminicidio | 5,140 / 17.4% of INEGI's count",
+      "verdict": "SUPPORTED",
+      "notes": "The pitch states 19.9% but not 5,876; 29,488 - 23,612 = 5,876 and 5,876 / 29,488 = 19.9%, so the pitched gap is arithmetic, which the ledgerNote should say."
+    },
+    {
+      "id": 5,
+      "claim": "027 Germany, 2011 and 2022 gaps: pitched / published: about 1.5 million and 1.4 million / the same",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/027-germany-census/",
+      "passage": "80.2 million counted vs about 81.7 million registered in 2011, then 82.7 million vs about 84.1 million in 2022. ... [Exhibit 028: 1.5 million residents missing in 2011, 1.4 million more in 2022] | Gap, 2011 | 1,509,460 / 1.8% | Gap, 2022, Destatis headline / same day | about 1.4 million / about 1.3 million",
+      "verdict": "SUPPORTED",
+      "notes": "81.7 - 80.2 = 1.5 and 84.1 - 82.7 = 1.4; the pitch's draft title also states 1.5 million and 1.4 million; the live page agrees."
+    },
+    {
+      "id": 6,
+      "claim": "028 Spain and Portugal, border gap: pitched / published: 27 km, 2.1% / 85 km, 6.9%",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/028-spain-portugal-border/",
+      "passage": "Gap: Spain's geographers say 1,292 km, Portugal's figure is 1,319 km. | Gap, Portugal's figure over Spain's newest | 85 km / 6.9%",
+      "verdict": "SUPPORTED",
+      "notes": "1,319 - 1,292 = 27 and 27 / 1,292 = 2.1%, on the same base as the published 85 / 1,234 = 6.9%; the pitch gives neither 27 nor 2.1%, so both are this exhibit's arithmetic."
+    },
+    {
+      "id": 7,
+      "claim": "029 world fish catch, 1996: pitched / published: 86 and 130 million tonnes / the same",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/029-global-fish-catch/",
+      "passage": "for 1996, the FAO had 86 million tonnes and a peer-reviewed reconstruction found 130 million. | Reported to the FAO, peak year 1996 | 86 million tonnes | Reconstructed by Pauly and Zeller, peak year 1996 | 130 million tonnes",
+      "verdict": "SUPPORTED",
+      "notes": "Pitch and live ledger agree."
+    },
+    {
+      "id": 8,
+      "claim": "Exhibits whose headline number changed between pitch and publication: 3 of 6",
+      "source": "nightly pitch posts; live pages 024 to 029",
+      "passage": "$33.67B from the central bank | H1: \"$47.47 billion from 1 office, $33.68 billion from the other\" | a 19.9% gap | 5,140 / 17.4% of INEGI's count | Spain's geographers say 1,292 km | 85 km / 6.9%",
+      "verdict": "SUPPORTED",
+      "notes": "024, 026 and 028 changed; 025, 027 and 029 held."
+    },
+    {
+      "id": 9,
+      "claim": "Exhibits published under a different number from the pitched number: 2 of 6",
+      "source": "nightly pitch posts; live pages 027 and 028",
+      "passage": "Your Rounding Errors pitch: Exhibit 027, Spain and Portugal ... Your Rounding Errors pitch: Exhibit 028, Germany. | Exhibit 027: Germany · Rounding Errors | Exhibit 028: Spain and Portugal · Rounding Errors",
+      "verdict": "SUPPORTED",
+      "notes": "Spain and Portugal pitched as 027, live as 028; Germany pitched as 028, live as 027."
+    },
+    {
+      "id": 10,
+      "claim": "ledgerNote: the 027 and 028 pitches gave the 2011 and 2022 census counts and running totals, and the gaps are the arithmetic on them",
+      "source": "nightly pitch posts",
+      "passage": "Your Rounding Errors pitch: Exhibit 027, Spain and Portugal ... Gap: Spain's geographers say 1,292 km, Portugal's figure is 1,319 km.",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Only the Germany pitch gave census counts; the pitch numbered 027 (and the exhibit published as 028) is Spain and Portugal, which gave border lengths, and the note also omits that 026's 5,876 is arithmetic."
+    },
+    {
+      "id": 11,
+      "claim": "Rules broken: none. Every change was made before publication, and each exhibit's page shows its sources.",
+      "source": "live pages 024 to 029; src/data/corrections.ts; reports/026-mexico-homicides/fact-check-output.round1.json",
+      "passage": "The fact-checker agent ran on 15 December 2026, after publication, and its findings were applied the same day.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "No corrections.ts entry exists for 024 to 029 and 026's post-publication fact-check already checked 5,140, but 026's own disclosure records changes applied after publication, so 'every change' overclaims; 024's pre-publication history is not in this shallow clone."
+    },
+    {
+      "id": 12,
+      "claim": "verdictNote: 3 went live with a different headline number: Bangladesh by $5 million in its title, Mexico by 736 feminicides, and Spain and Portugal by a newer Spanish figure",
+      "source": "nightly pitch posts; live pages 024, 026, 028",
+      "passage": "SESNSP, victims of feminicidio, 2025 | 736 | Spain, foreign ministry country file on Portugal, November 2026 | 1,234 km",
+      "verdict": "SUPPORTED",
+      "notes": "33.68 - 33.675 = 0.005 billion; 5,876 - 5,140 = 736; Spain's 1,234 km replaced the pitched 1,292 km."
+    },
+    {
+      "id": 13,
+      "claim": "Since 12 December this museum has had a research assistant that pitches 1 exhibit a night, each with a headline gap.",
+      "source": "nightly pitch posts",
+      "passage": "2026-12-12T12:40:41Z UTC Your Rounding Errors pitch: Exhibit 024",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Start date and nightly cadence hold; 'research assistant' leaves unnamed that the pitcher is Claude, which the voice rule and a hostile read both object to."
+    },
+    {
+      "id": 14,
+      "claim": "6 of those pitches have now gone live, 024 to 029.",
+      "source": "live pages 024 to 029",
+      "passage": "Exhibit 024: Bangladesh · Rounding Errors ... Exhibit 029: The world's oceans · Rounding Errors",
+      "verdict": "SUPPORTED",
+      "notes": "All 6 pages are live."
+    },
+    {
+      "id": 15,
+      "claim": "The Bangladesh pitch put the central bank's export figure at $33.67 billion. The exhibit's ledger says $33.675 billion, which is the bank's own figure, and its title says $33.68 billion.",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/024-bangladesh-exports/",
+      "passage": "$33.67B from the central bank | \"33,675 for July to April 2023-24 (provisional)\" | H1: \"$47.47 billion from 1 office, $33.68 billion from the other\"",
+      "verdict": "SUPPORTED",
+      "notes": "Matches the pitch, the live ledger, the receipts' quote of the bank's table and the title."
+    },
+    {
+      "id": 16,
+      "claim": "The pitch cut the last digit and the title rounded it up, so the museum's first literal rounding error was made by the museum, about itself, worth $5 million either way.",
+      "source": "nightly pitch posts; live page 024; exhibits 010 and 020",
+      "passage": "$33.67B from the central bank | $33.675 billion | $33.68 billion",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "$5 million either way holds (33.675 - 33.67 and 33.68 - 33.675), but no source shows it is the museum's 'first', and the error was about Bangladesh's exports, not 'about itself'."
+    },
+    {
+      "id": 17,
+      "claim": "The gap it was reporting was $13.8 billion.",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/024-bangladesh-exports/",
+      "passage": "Gap, and share of the bureau's figure | $13.8 billion / 29%",
+      "verdict": "SUPPORTED",
+      "notes": "Matches the live ledger; 47.47 - 33.67 is also 13.80."
+    },
+    {
+      "id": 18,
+      "claim": "The Mexico pitch set 29,488 homicides on the death records against 23,612 victims in the prosecutors' files, a gap of 19.9%.",
+      "source": "nightly pitch posts",
+      "passage": "29,488 homicides on INEGI's death records vs 23,612 victims in the SESNSP's prosecutor files for 2025, a 19.9% gap.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim match."
+    },
+    {
+      "id": 19,
+      "claim": "Before publishing, someone asked whether feminicides were in the first count and not the second.",
+      "source": "none listed",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "No listed source records who asked or when; 'someone' is an unnamed hedge the voice rule cuts."
+    },
+    {
+      "id": 20,
+      "claim": "The prosecutors record 736 of them separately. Add them back and the gap is 5,140, or 17.4%. The exhibit prints both.",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/026-mexico-homicides/",
+      "passage": "SESNSP, victims of feminicidio, 2025 | 736 ... Leave feminicides out and the gap is 5,876, or 19.9%. With them in, it is 17.4%.",
+      "verdict": "SUPPORTED",
+      "notes": "29,488 - 24,348 = 5,140 and 5,140 / 29,488 = 17.4%; both gaps are on the live page."
+    },
+    {
+      "id": 21,
+      "claim": "The Spain and Portugal pitch set 1,292 km against 1,319 km and flagged that the Spanish figure was from 2008.",
+      "source": "nightly pitch posts",
+      "passage": "Two points are flagged: Spain may have revised its figure since 2008, and the shared yearbook doesn't name who publishes it.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The lengths match; the pitch flagged a possible revision since 2008, which is close to but not the same as saying the figure was from 2008."
+    },
+    {
+      "id": 22,
+      "claim": "The search for a newer figure found the Spanish foreign ministry's November 2026 country file, which says 1,234 km. The gap went from 27 km to 85 km.",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/028-spain-portugal-border/",
+      "passage": "Spain, foreign ministry country file on Portugal, November 2026 | 1,234 km | Gap, Portugal's figure over Spain's newest | 85 km / 6.9%",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The figures hold and 27 km is arithmetic on the pitch; that a 'search for a newer figure' found it is a process claim no listed source records."
+    },
+    {
+      "id": 23,
+      "claim": "The pitch also said the 2 countries had shared the border since 1297; the published exhibit dates the line to a treaty of 1864 and a convention of 1926.",
+      "source": "nightly pitch posts; https://betan90.github.io/rounding-errors/exhibits/028-spain-portugal-border/",
+      "passage": "who have shared one border since 1297 | The line comes from a treaty signed in Lisbon in 1864 and a 1926 convention for the southern stretch.",
+      "verdict": "SUPPORTED",
+      "notes": "Both halves match their sources; neither source says 1297 is wrong, which a reader may infer from the contrast."
+    },
+    {
+      "id": 24,
+      "claim": "The other 3 held: the US and Canada's $11.5 billion, Germany's 1.5 million and 1.4 million, and the fish catch's 86 and 130 million tonnes, though the fish title changed \"caught\" to \"reconstructed\".",
+      "source": "nightly pitch posts; live pages 025, 027, 029",
+      "passage": "The draft is [Exhibit 029: 86 million tonnes reported, 130 million caught]. | H1: \"86 million tonnes reported, 130 million reconstructed\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 sets of figures and the title change match."
+    },
+    {
+      "id": 25,
+      "claim": "Spain and Portugal was pitched as 027 and Germany as 028. Germany was ready first and went live as 027, so Spain and Portugal is 028.",
+      "source": "nightly pitch posts; live pages 027 and 028; git log (not a listed source)",
+      "passage": "1b914bb 2026-12-18 01:35:28 +0000 Claude | Add exhibit 027: Germany's census against its running population total ... d788904 2026-12-18 13:59:15 +0000 Claude | Add exhibits 028 and 029",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The numbering is supported; 'ready first' rests on commit order, which supports it but git is not in the exhibit's source list."
+    },
+    {
+      "id": 26,
+      "claim": "sources: Posted in the museum's Claude Duet chat at about 20:40 SGT each night, with the listed per-night figures",
+      "source": "nightly pitch posts",
+      "passage": "2026-12-12T12:40:41Z UTC ... 2026-12-17T12:39:51Z UTC",
+      "verdict": "SUPPORTED",
+      "notes": "12:40 UTC is 20:40 SGT; every figure in the source text matches the posts."
+    },
+    {
+      "id": 27,
+      "claim": "disclosure: The percentages are arithmetic on the published figures.",
+      "source": "nightly pitch posts; live pages",
+      "passage": "a 19.9% gap | 5,140 / 17.4% of INEGI's count | 85 km / 6.9%",
+      "verdict": "NOT SUPPORTED",
+      "notes": "19.9%, 17.4% and 6.9% are printed in the pitch or on the pages, and the one percentage this exhibit computes, 2.1%, is arithmetic on the pitched lengths, not the published figures."
+    },
+    {
+      "id": 28,
+      "claim": "disclosure: The pitches were written by the same Claude Duet sessions that this exhibit audits.",
+      "source": "nightly pitch posts",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The source list places the posts in the museum's Claude Duet chat, but the sentence is circular and does not say what it means to disclose (that this exhibit was also made in Claude Duet)."
+    }
+  ]
+}
