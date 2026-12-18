@@ -1,0 +1,190 @@
+{
+  "exhibit": "029",
+  "checkedAt": "2026-12-18T12:00:00+08:00",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "By that count, the world's marine catch rose fairly steadily to 86 million tonnes in 1996 (also title, ledger row 'Reported to the FAO, peak year 1996: 86 million tonnes', verdictNote)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "The FAO statistics suggest that, starting in 1950, the world catch (actually 'landings' [...] increased fairly steadily to 86 million tonnes (mt) in 1996, stagnated and then slowly declined to around 77 mt by 2010.",
+      "verdict": "SUPPORTED",
+      "notes": "Figure, year and 'fairly steadily' match the paper's Results sentence."
+    },
+    {
+      "id": 2,
+      "claim": "then eased off by about 0.38 million tonnes a year (ledger: 'Reported catch, average decline a year after 1996: 0.38 million tonnes')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "though it exhibited a gradual decline (−0.38 mt·per year)",
+      "verdict": "SUPPORTED",
+      "notes": "Rate matches; 'eased off' fits 'gradual decline'."
+    },
+    {
+      "id": 3,
+      "claim": "Add it all back and the 1996 peak becomes 130 million tonnes (ledger: 'Reconstructed by Pauly and Zeller, peak year 1996: 130 million tonnes')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since",
+      "verdict": "SUPPORTED",
+      "notes": "Peak figure and year match."
+    },
+    {
+      "id": 4,
+      "claim": "The reconstructed catch fell by 1.22 million tonnes a year (ledger: 'Reconstructed catch, average decline a year after 1996: 1.22 million tonnes')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "since the year of peak catches in 1996, the reconstructed catch declined strongly at a mean rate of −1.22 mt·per year",
+      "verdict": "SUPPORTED",
+      "notes": "Rate and base year match."
+    },
+    {
+      "id": 5,
+      "claim": "44 million more than reported; ledger gap row '44 million tonnes / 51%'; teaser and status '44 million tonnes apart'",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "increased fairly steadily to 86 million tonnes (mt) in 1996 [...] the reconstructed catch peaked at 130 mt in 1996",
+      "verdict": "SUPPORTED",
+      "notes": "Derived: 130 - 86 = 44; 44 / 86 = 51.2%, rounds to 51%; both inputs trace."
+    },
+    {
+      "id": 6,
+      "claim": "about 3 times the reported rate (verdictNote: 'falling about 3 times as fast since')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "though it exhibited a gradual decline (−0.38 mt·per year) [...] the reconstructed catch declined strongly at a mean rate of −1.22 mt·per year",
+      "verdict": "SUPPORTED",
+      "notes": "Derived: 1.22 / 0.38 = 3.21, 'about 3 times' holds."
+    },
+    {
+      "id": 7,
+      "claim": "Its results say 53% (ledger: 'Reconstructed over reported, overall, the paper's results: 53%')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "verdict": "SUPPORTED",
+      "notes": "Sentence sits in Results under 'Global pattern' and refers to 1950 to 2010."
+    },
+    {
+      "id": 8,
+      "claim": "Its introduction says reconstructed catches between 1950 and 2010 were 50% higher than the reported data (ledger: '1950 to 2010, the paper's introduction: 50%')",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "We find that reconstructed global catches between 1950 and 2010 were 50% higher than data reported to FAO suggest,",
+      "verdict": "SUPPORTED",
+      "notes": "Sentence is in the Introduction; both 50% and 53% cover 1950 to 2010, so the stated inconsistency is real."
+    },
+    {
+      "id": 9,
+      "claim": "The paper notes that the FAO's world catch is really landings, because discarded catch is explicitly excluded from its data set (body and ledgerNote)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "the world catch (actually 'landings' [...] , as discarded catches are explicitly excluded from the global FAO data set)",
+      "verdict": "SUPPORTED",
+      "notes": "Close paraphrase of the paper's parenthesis."
+    },
+    {
+      "id": 10,
+      "claim": "Rules broken: none. Discards are left out of the FAO data on purpose.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "as discarded catches are explicitly excluded from the global FAO data set",
+      "verdict": "SUPPORTED",
+      "notes": "Factually supported; 'on purpose' is a wording risk under hostile read (implies intent beyond a data-set definition)."
+    },
+    {
+      "id": 11,
+      "claim": "Leaving out the bycatch is not an oversight.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "as discarded catches are explicitly excluded from the global FAO data set",
+      "verdict": "SUPPORTED",
+      "notes": "Fact holds, but read alone the sentence can be screenshot as the site saying the FAO deliberately hides catch; flagged under HOSTILE READ."
+    },
+    {
+      "id": 12,
+      "claim": "it set out to add back what the reported figures generally leave out: small-scale and subsistence fishing, recreational fishing, illegal and unreported catch, and bycatch thrown back over the side",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "This data set, however, may not only underestimate artisanal (that is, small scale, commercial) and subsistence fisheries [...] but also generally omit the catch of recreational fisheries, discarded bycatch and illegal and otherwise unreported catch, even when some estimates are available.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The paper says the data 'generally omit' recreational, discards and illegal/unreported catch, but only 'may underestimate' small-scale and subsistence fisheries; the sentence puts all 4 under 'generally leave out'."
+    },
+    {
+      "id": 13,
+      "claim": "A reconstruction that adds small-scale, recreational, illegal and discarded catch (verdictNote)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "reconstructed data are 'reported FAO data+unreported catches'",
+      "verdict": "SUPPORTED",
+      "notes": "'Adds' fits: the reconstruction adds the unreported part of each sector to the reported data."
+    },
+    {
+      "id": 14,
+      "claim": "It was built from 247 country-level reconstructions, with 103 first authors and 279 co-authors between them",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "Altogether, 273 EEZs (or EEZ 'components') were covered in 247 catch reconstructions, which had 103 unique first authors",
+      "verdict": "SUPPORTED",
+      "notes": "247, 103 and 279 (the rest of the same sentence: 279 unique co-authors in over 50 countries) match; 'country-level' is backed by the Discussion's 'our country-by-country reconstructed data'."
+    },
+    {
+      "id": 15,
+      "claim": "In January 2016 Daniel Pauly and Dirk Zeller of the University of British Columbia published a different count in Nature Communications (source text: Nature Communications 7, 10244, 19 January 2016, DOI 10.1038/ncomms10244)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "2016 Jan 19;7:10244. doi: 10.1038/ncomms10244 [...] Sea Around Us, Global Fisheries Cluster, University of British Columbia",
+      "verdict": "SUPPORTED",
+      "notes": "Authors, affiliation, journal, volume, article number, DOI and date match."
+    },
+    {
+      "id": 16,
+      "claim": "Source title: \"Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining\"",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining",
+      "verdict": "SUPPORTED",
+      "notes": "Title matches exactly."
+    },
+    {
+      "id": 17,
+      "claim": "Every year the UN's Food and Agriculture Organization publishes how much fish the world took out of the sea. The figures come from member countries, who report them.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "the landings data updated and disseminated annually by the FAO on behalf of member countries [...] member countries of the Food and Agriculture Organization of the United Nations (FAO) [...] voluntary submissions of its member countries",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Annual publication, UN agency and country reporting all trace; the paper calls what FAO publishes 'landings', not 'how much fish the world took out of the sea', which the exhibit itself goes on to say."
+    },
+    {
+      "id": 18,
+      "claim": "The paper says some countries \"may sometimes send to FAO a stripped down version\" of the catch data their own institutes hold.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "Also, countries may sometimes send to FAO a stripped down version of the national catch data [...] their fisheries research institutes actually possess, and may even publish on their websites.",
+      "verdict": "SUPPORTED",
+      "notes": "Quote is verbatim and attributed to the paper; no country is named, so attribution rule holds."
+    },
+    {
+      "id": 19,
+      "claim": "The FAO adds up what it receives.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "FAO harmonizes the data submitted by its members, which then becomes the only global data set",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The paper says the FAO harmonizes what members submit; 'adds up' understates that and is the narrator's own characterization of an institution."
+    },
+    {
+      "id": 20,
+      "claim": "Its response, as Nature reported it, was that the idea of catch reconstructions \"has merit\"",
+      "source": "https://www.nature.com/doifinder/10.1038/nature.2016.19197",
+      "passage": "In a statement, the FAO welcomed the paper, saying that \"the idea of catch reconstructions has merit\"",
+      "verdict": "SUPPORTED",
+      "notes": "Quote matches and is an institutional statement, not a named official."
+    },
+    {
+      "id": 21,
+      "claim": "It had \"technical reservations\" about the trends, agreed with the paper's basic conclusions, and said better statistics would need additional funding, international collaboration and country commitment. (verdictNote: 'The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions.')",
+      "source": "https://www.nature.com/doifinder/10.1038/nature.2016.19197",
+      "passage": "The FAO adds that it has some \"technical reservations\" about the trends identified, but \"agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment\"",
+      "verdict": "SUPPORTED",
+      "notes": "All phrases match Nature's report of the FAO statement."
+    },
+    {
+      "id": 22,
+      "claim": "Nature News source: Daniel Cressey, \"Independent study tallies 'true catch' of global fishing\", 2016",
+      "source": "https://www.nature.com/doifinder/10.1038/nature.2016.19197",
+      "passage": "Independent study tallies 'true catch' of global fishing [...] Cressey, D.",
+      "verdict": "SUPPORTED",
+      "notes": "Headline and surname match; page citation gives 2016 (the Published field was blank, change note dated 20 January 2016); the first name 'Daniel' was not shown in the fetched text."
+    },
+    {
+      "id": 23,
+      "claim": "Title: \"86 million tonnes reported, 130 million caught\"",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "passage": "We suggest that catch actually peaked at 130 million tonnes, and has been declining much more strongly since.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "130 million is the paper's reconstruction ('we suggest'), an estimate; the title states it as the amount caught without that label."
+    }
+  ]
+}
