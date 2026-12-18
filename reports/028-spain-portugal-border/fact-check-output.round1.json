@@ -1,0 +1,198 @@
+{
+  "exhibit": "028",
+  "checkedAt": "2026-12-18T12:00:00+08:00",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Ledger: Spain, National Geographic Institute, in the 1988 statistical yearbook: 1,232 km (body: In 1988 the border with Portugal was 1,232 km)",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "Frontera con Portugal 1 .232",
+      "verdict": "SUPPORTED",
+      "notes": "OCR of the Anuario 1988 scan reads 1 .232 for the Portugal row, and the rows add up to the printed total (see claim 2)."
+    },
+    {
+      "id": 2,
+      "claim": "LedgerNote: its border rows, 712 + 1,232 + 1, add up to the 1,945 km total printed beside them",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "Total de las fronteras terrestres 1 .945 ... Frontera con Francia y Andorra : 71 ... 2 ... Frontera con Portugal 1 .232 ... Límite con Gibraltar 1",
+      "verdict": "SUPPORTED",
+      "notes": "The France row is split by OCR as 71 / 2; reading it as 712 makes 712 + 1,232 + 1 = 1,945, the printed total, so the reading holds."
+    },
+    {
+      "id": 3,
+      "claim": "In 1988 ... the table noted that its figures had been corrected to the institute's latest measurements",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "NOTA.—Las cifras de este cuadro han sido rectificadas de acuerdo con las últimas mediciones realizadas por la Dirección General de l ... Instituto Geográfico Nacional.",
+      "verdict": "SUPPORTED",
+      "notes": "The note is cut mid-word by OCR but its meaning (figures rectified to the latest IGN measurements) is intact."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger: Spain, National Geographic Institute, in the 2001 to 2008 statistical yearbooks: 1,292 km (body: By 2001 the border was 1,292 km. The 2008 yearbook still said 1,292)",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Frontera con Portugal 1.292",
+      "verdict": "SUPPORTED",
+      "notes": "The 2008 yearbook table 1.1.2 (page 8) gives 1,292; the 2001 yearbook (01territ.pdf, table 1.1.3, page 7) and 2004 yearbook (anu04_1entorno.pdf, table 1.1.2, page 10) were also fetched and give the same 1.292; the 2002-03, 2005, 2006 and 2007 yearbooks were not opened, so 2001 to 2008 is inferred for those years."
+    },
+    {
+      "id": 5,
+      "claim": "Spain's statistics office printed its length ... in a table of coasts and borders supplied by Spain's National Geographic Institute",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Fuente de información: Dirección General del Instituto Geográfico Nacional.",
+      "verdict": "SUPPORTED",
+      "notes": "Same source line appears in the 2001 and 2004 yearbook tables."
+    },
+    {
+      "id": 6,
+      "claim": "The 2008 yearbook still said 1,292, a few rows above the border with Gibraltar, which gets 1",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Frontera con Portugal 1.292 ... Límite con Gibraltar 1",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Gibraltar does get 1, but the Gibraltar row is the row directly below Portugal, not a few rows below."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: Spain's own change between the 1988 and 2001 yearbooks: +60 km / 4.9%",
+      "source": "Anuario 1988 scan; Anuario 2001 (https://www.ine.es/prodyser/pubweb/anuario01/01territ.pdf, not in the sources list)",
+      "passage": "Frontera con Portugal 1 .232 / Frontera con Portugal 1.292",
+      "verdict": "SUPPORTED",
+      "notes": "1,292 - 1,232 = 60; 60 / 1,232 = 4.87%, rounds to 4.9%."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: Portugal, national data, Península Ibérica en cifras (2019 and 2021 data): 1,319 km (body: The 2020 and 2022 editions give Portugal's land border as 1,319 km and Spain's as 1,962 km, with National data under both)",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "92 225 3 911 2 612 1 319 506 010 9 841 7 879 1 962 ... Fonte Fuente Source: Dados nacionais Datos nacionales National data",
+      "verdict": "SUPPORTED",
+      "notes": "2022 edition (2021 data) gives 1 319 and 1 962; the 2020 edition page (pin2020/7, 2019 data, not linked in sources) was also fetched and gives the same two figures with the same source line."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger: Spain, all land borders, national data, Península Ibérica en cifras (2019 and 2021 data): 1,962 km",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "Perímetro de la frontera terrestre internacional (km) ... 1 962",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The figure is right, but the source calls it the international land border; whether it includes Ceuta, Melilla or Gibraltar is not stated, so 'all land borders' is the exhibit's gloss."
+    },
+    {
+      "id": 10,
+      "claim": "Gap, Portugal's figure over Spain's last published figure: 27 km / 2.1%",
+      "source": "pin2022/7 and anu08_01entor.pdf",
+      "passage": "1 319 / Frontera con Portugal 1.292",
+      "verdict": "SUPPORTED",
+      "notes": "1,319 - 1,292 = 27; 27 / 1,292 = 2.09%, rounds to 2.1%; 'last published' is supported only for the yearbook (see claim 14)."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger: Spain, peninsula land borders only, 2001 to 2008 yearbooks: 2,013 km",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Total de las fronteras terrestres 2.013",
+      "verdict": "SUPPORTED",
+      "notes": "Same total in the 2001 and 2004 yearbooks; the rows sit under the peninsula heading, with Ceuta and Melilla listed separately."
+    },
+    {
+      "id": 12,
+      "claim": "Spain's 1,962 km also sits 51 km below the 2,013 km its old yearbooks gave for the peninsula's land borders alone",
+      "source": "pin2022/7 and anu08_01entor.pdf",
+      "passage": "1 962 / Total de las fronteras terrestres 2.013",
+      "verdict": "SUPPORTED",
+      "notes": "2,013 - 1,962 = 51."
+    },
+    {
+      "id": 13,
+      "claim": "Teaser and verdict: 3 official lengths, 87 km apart",
+      "source": "Anuario 1988 scan and pin2022/7",
+      "passage": "Frontera con Portugal 1 .232 / 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "1,319 - 1,232 = 87; the 3 lengths are 1,232, 1,292 and 1,319. The 1985 and 1992 yearbooks (not listed) also give 1,232, so no fourth length was found."
+    },
+    {
+      "id": 14,
+      "claim": "Later yearbooks dropped the table / Spain's most recent published figure for its border with Portugal is still 1,292 km, from a table its yearbook no longer prints (status: Spain's last published figure for the border is 1,292 km)",
+      "source": "Instituto Nacional de Estadística (Spain), Anuario Estadístico de España 2008 source entry (2011 to 2025 absence claims have no URL)",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Fetched (unlisted) 2009 table index, 2010 and 2011 chapter 1: no coasts-and-borders table, so 'later yearbooks dropped the table' holds for those; but 'Spain's most recent published figure' and 'last published figure' reach beyond the yearbook (IGN's own publications were not checked by the exhibit), and the 2012 to 2025 absence claims carry no link."
+    },
+    {
+      "id": 15,
+      "claim": "Península Ibérica en cifras, a pocketbook the 2 national statistics offices publish together in 3 languages; the 2024 edition names both institutes as co-editors",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/ (2024 edition page not linked)",
+      "passage": "Fonte Fuente Source: Dados nacionais Datos nacionales National data",
+      "verdict": "SUPPORTED",
+      "notes": "The trilingual labels confirm 3 languages; the unlisted pin2024/2 page lists 'Co-editores / Coeditores' Instituto Nacional de Estatística, I. P., Portugal and Instituto Nacional de Estadística, España."
+    },
+    {
+      "id": 16,
+      "claim": "LedgerNote / body: Portugal has 1 land neighbour, so its whole international land border is the border with Spain",
+      "source": "none listed",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "No listed source states it (Biger's article does not); it is uncontroversial geography, but the exhibit's equation of 1,319 with the Spain border rests on it."
+    },
+    {
+      "id": 17,
+      "claim": "The line was settled in 1297 and 1479 (verdictNote: The line itself was settled in 1297 and 1479; teaser: 1 border settled in 1479)",
+      "source": "https://www.cambridge.org/core/product/D3C59A7195EC47DCEDCCE4E81977CB5E/core-reader",
+      "passage": "its boundaries with Portugal and France were established in 1297 and 1479 (with Portugal)",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Biger says 'established' in a sentence about the age of Spain's united territory; a peer-reviewed Scripta Nova article (2022, not listed) says the line was set by the 1864 Treaty of Lisbon and the 1926 Convenio, with the Olivenza lands left unmarked because Portugal does not recognise Spanish sovereignty, so 'settled' and 'It has had a while to sit still' overstate it."
+    },
+    {
+      "id": 18,
+      "claim": "In 1961 Lewis Fry Richardson measured land frontiers at different scales and found that the finer the scale, the longer the frontier",
+      "source": "https://gauss.math.yale.edu/fractals/Panorama/Nature/Coastlines/Coastlines.html%20copy",
+      "passage": "An early quantitative assessment of this effect was done by Lewis Richardson in 1961.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Yale supports the scale effect and the 1961 date, but Richardson died on 30 September 1953 (MacTutor, St Andrews), so 1961 is the posthumous publication year, not when he measured; 'Fry' is not in the listed source."
+    },
+    {
+      "id": 19,
+      "claim": "For Portugal's land frontier he got 1.14 (ledger: Richardson's fractal dimension for Portugal's land frontier: 1.14)",
+      "source": "https://gauss.math.yale.edu/fractals/Panorama/Nature/Coastlines/Coastlines.html%20copy",
+      "passage": "D = 1.14 for the land frontier of Portugal",
+      "verdict": "SUPPORTED",
+      "notes": "Matches; the disclosure correctly labels it as taken from Yale's notes, not Richardson's paper."
+    },
+    {
+      "id": 20,
+      "claim": "which Benoit Mandelbrot later read as a fractal dimension",
+      "source": "https://gauss.math.yale.edu/fractals/Panorama/Nature/Coastlines/Coastlines.html%20copy",
+      "passage": "In 1967 Mandelbrot interpreted D as a dimension and described these geological features as statistically self-similar.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Source says 'a dimension'; Mandelbrot's 1967 title says 'fractional dimension' and the word fractal came later, so 'fractal dimension' is a slight anachronism."
+    },
+    {
+      "id": 21,
+      "claim": "Mandelbrot's 1967 paper in Science was called \"How Long Is the Coast of Britain?\" The answer was that it depends on the ruler.",
+      "source": "https://doi.org/10.1126/science.156.3775.636",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The DOI and its science.org redirect both failed (client_error) on 2 attempts, so the listed source was not retrieved; search-result titles agree with the title but are not a fetched page."
+    },
+    {
+      "id": 22,
+      "claim": "A 2006 book from the US National Academies' press notes that Spanish and Portuguese textbooks have differed on the shared border by up to 20%, because the smaller country draws itself on larger-scale maps, which show more of the bends",
+      "source": "https://www.nationalacademies.org/read/11543/chapter/41",
+      "passage": "In Spanish and Portuguese textbooks, for example, the lengths of the common border deviate by up to 20 percent. This is because the smaller state uses larger-scale maps to depict the fatherland, which results in longer borders.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches; the book cites no source for the 20%, the essay is numbered 40 on the page (sources entry says Chapter 41), and 'which show more of the bends' is the exhibit's gloss."
+    },
+    {
+      "id": 23,
+      "claim": "The 60 km Spain added to its own figure between 1988 and 2001 is more than twice the 27 km the 2 countries now disagree by",
+      "source": "Anuario 1988 scan, Anuario 2001/2008, pin2022/7",
+      "passage": "Frontera con Portugal 1 .232 / Frontera con Portugal 1.292 / 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "60 > 2 x 27 = 54."
+    },
+    {
+      "id": 24,
+      "claim": "Portugal's is still 1,319 km",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "1 319",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The unlisted 2023 edition (2021 data) also gives 1 319; the 2024 and 2025 editions show no figures as text, so 'still' is verified only through the 2023 edition."
+    }
+  ]
+}
