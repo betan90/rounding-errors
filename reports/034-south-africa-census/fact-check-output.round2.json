@@ -1,0 +1,230 @@
+{
+  "exhibit": "034",
+  "checkedAt": "2026-12-23T12:00:00+08:00",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: \"36.59 million counted, 62.03 million reported\"; teaser: \"1 census, 62.03 million on record, 36.59 million of them enumerated\"",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "headlined a population of 62.03 million at the census date in February 2022 ... the overall Census 2022 population number is derived from an enumerated population of 36.59 million people",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures are on page 9 of the review."
+    },
+    {
+      "id": 2,
+      "claim": "South Africa's census set out to count everyone in the country as of the night of 2 February 2022.",
+      "source": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf",
+      "passage": "individuals are counted according to where they were on the census night ... 2nd February 2022.",
+      "verdict": "SUPPORTED",
+      "notes": "The presentation states the census-night rule and date; the media release also gives the \"census reference night, 02 February 2022\"."
+    },
+    {
+      "id": 3,
+      "claim": "In October 2023, Statistics South Africa announced the result: 62,027,503 people. (ledger: Reported population, 2 February 2022: 62,027,503)",
+      "source": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf; https://www.statssa.gov.za/?p=16716",
+      "passage": "South Africa's Population on 2 February 2022 62,027,503",
+      "verdict": "SUPPORTED",
+      "notes": "Figure is verbatim on the presentation; the media release is dated \"10 October 2023\" and says \"the population of South Africa was 62 million in 2022\"."
+    },
+    {
+      "id": 4,
+      "claim": "Media release, 10 October 2023: the date of the announcement and the census reference night of 2 February 2022 (sources text).",
+      "source": "https://www.statssa.gov.za/?p=16716",
+      "passage": "census reference night, 02 February 2022",
+      "verdict": "SUPPORTED",
+      "notes": "Release page carries the date 10 October 2023 and this phrase."
+    },
+    {
+      "id": 5,
+      "claim": "In July 2022 it had put the population at 60.6 million by the end of June (ledger: Stats SA mid-year estimate, end of June 2022: 60.6 million).",
+      "source": "https://www.statssa.gov.za/?p=15601; https://www.statssa.gov.za/?m=202207",
+      "passage": "The population of South Africa is estimated to be 60,6 million by the end of June 2022.",
+      "verdict": "SUPPORTED",
+      "notes": "Figure is verbatim on the release page; the July 2022 timing rests on the 21 July 2022 media advisory, which sets the release briefing \"to be held on Thursday, 28 July 2022 in Pretoria.\""
+    },
+    {
+      "id": 6,
+      "claim": "Media advisory, 21 July 2022: briefing \"to be held on Thursday, 28 July 2022 in Pretoria.\" (sources text)",
+      "source": "https://www.statssa.gov.za/?m=202207",
+      "passage": "to be held on Thursday, 28 July 2022 in Pretoria.",
+      "verdict": "SUPPORTED",
+      "notes": "Advisory titled \"Statistics South Africa releases the Mid-year population estimates\", dated 21 July 2022, in the July 2022 archive."
+    },
+    {
+      "id": 7,
+      "claim": "That came in about 1.4 million above Stats SA's own estimate.",
+      "source": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf; https://www.statssa.gov.za/?p=15601",
+      "passage": "South Africa's Population on 2 February 2022 62,027,503 / The population of South Africa is estimated to be 60,6 million by the end of June 2022.",
+      "verdict": "SUPPORTED",
+      "notes": "62,027,503 minus 60,600,000 is 1,427,503, about 1.4 million; both inputs trace."
+    },
+    {
+      "id": 8,
+      "claim": "which is 5 months after the census night. The census found more people earlier.",
+      "source": "https://www.statssa.gov.za/?p=15601; https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf",
+      "passage": "by the end of June 2022 / 2nd February 2022.",
+      "verdict": "SUPPORTED",
+      "notes": "2 February to 30 June is 148 days, about 4.9 months, so 5 months holds as a rounding; the earlier census figure is the higher one."
+    },
+    {
+      "id": 9,
+      "claim": "According to an actuarial review of the census, the 62.03 million was built from 3 parts (also ledgerNote: \"the actuarial review of the census\").",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "Thus, the overall Census 2022 population number is derived from an enumerated population of 36.59 million people",
+      "verdict": "SUPPORTED",
+      "notes": "The 3-part derivation is the review's; \"actuarial\" rests on its authorship by the \"CENTRE FOR ACTUARIAL RESEARCH (CARe)\", which is how the exhibit uses it, not a claim about the authors' profession."
+    },
+    {
+      "id": 10,
+      "claim": "36.59 million people the census actually enumerated (ledger: Enumerated by the census, 36.59 million)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "derived from an enumerated population of 36.59 million people",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, page 9."
+    },
+    {
+      "id": 11,
+      "claim": "16.78 million people a follow-up survey found that the census had not recorded (ledger: Found by the post-enumeration survey, not recorded by the census, 16.78 million)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": ", to which is added 16.78 million people identified from the PES but not recorded in the census enumeration",
+      "verdict": "SUPPORTED",
+      "notes": "Matches page 9."
+    },
+    {
+      "id": 12,
+      "claim": "8.66 million people estimated to have been missed by both (ledger: Estimated missed by both, 8.66 million)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "and an estimated 8.66 million people who were estimated to be missed in both",
+      "verdict": "SUPPORTED",
+      "notes": "Matches page 9."
+    },
+    {
+      "id": 13,
+      "claim": "The 3 parts sum to the total; ledger: Added after the counting, 25.44 million; ledgerNote: \"25.44 million is 16.78 plus 8.66\"; body: \"about 25 million of the people in it were added after the counting\"",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "derived from an enumerated population of 36.59 million people ... , to which is added 16.78 million people identified from the PES but not recorded in the census enumeration and an estimated 8.66 million people who were estimated to be missed in both",
+      "verdict": "SUPPORTED",
+      "notes": "36.59 + 16.78 + 8.66 = 62.03 and 16.78 + 8.66 = 25.44; \"added\" is the review's own verb, and the PES is by definition run after the census, so \"after the counting\" holds."
+    },
+    {
+      "id": 14,
+      "claim": "The follow-up survey, the post-enumeration survey, is a smaller second count run to check the first.",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "the complete re-enumeration of a representative sample of the census population",
+      "verdict": "SUPPORTED",
+      "notes": "The review (page 29) cites the UN definition of a PES as a re-enumeration of a sample, matched against the census records."
+    },
+    {
+      "id": 15,
+      "claim": "It put the census undercount at 31.06%. (ledger: Census undercount 2022, 31.06%; ledgerNote: the 2022 undercount is from Stats SA's census presentation)",
+      "source": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf; https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "RSA 31,06 30,49",
+      "verdict": "SUPPORTED",
+      "notes": "Net undercount rate for persons is 31,06 for RSA on the presentation; the review's page 9 says the PES report \"estimated the undercount to be 31.06%\"."
+    },
+    {
+      "id": 16,
+      "claim": "The same review notes that is more than double 2011's 14.6%. (ledger: 2011 undercount 14.6%)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "estimated the undercount to be 31.06%, more than double that observed in 2011. / ZA 14.6 0.132 29.6 0.82",
+      "verdict": "SUPPORTED",
+      "notes": "\"More than double\" is the review's text; 14.6 is Table 8's 2011 value for South Africa, and 31.06 / 14.6 is 2.13."
+    },
+    {
+      "id": 17,
+      "claim": "Disclosure: \"The actuarial review's own Table 8 gives the 2022 undercount as 29.6%; the exhibit uses the 31.06% that Stats SA published and the review's text repeats.\"",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "ZA 14.6 0.132 29.6 0.82",
+      "verdict": "SUPPORTED",
+      "notes": "Table 8 (page 31) gives 29.6 for 2022, footnoted as the \"(p)reliminary net undercount rate for persons\"; the 31.06 is on Stats SA's presentation and in the review's page 9 text."
+    },
+    {
+      "id": 18,
+      "claim": "The review is dated June 2024 and came out on 9 July 2024.",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf; https://www.statssa.gov.za/?p=17379",
+      "passage": "JUNE 2024 / report \u201cTHE 2022 SOUTH AFRICA CENSUS\u201d released on July 9, 2024",
+      "verdict": "SUPPORTED",
+      "notes": "Title page date and Stats SA's statement of the release date both trace."
+    },
+    {
+      "id": 19,
+      "claim": "Tom Moultrie and Rob Dorrington of the University of Cape Town's Centre for Actuarial Research wrote it for the South African Medical Research Council.",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "TOM MOULTRIE AND ROB DORRINGTON / CENTRE FOR ACTUARIAL RESEARCH (CARe) / UNIVERSITY OF CAPE TOWN / A TECHNICAL REPORT PREPARED FOR THE SOUTH AFRICAN MEDICAL RESEARCH COUNCIL",
+      "verdict": "SUPPORTED",
+      "notes": "All on the title page; the named individuals have the report itself as their paper trail."
+    },
+    {
+      "id": 20,
+      "claim": "They said the 62.03 million \"might be overstated by approximately one million people\" (also verdict row, verdictNote, The bit continues: about 1 million / roughly a million may not be there)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "the population of 62.03 million revealed by the 2022 Census might be overstated by approximately one million people.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in the Executive Summary (page 3) and the Foreword (page 2); the paraphrases keep the hedge."
+    },
+    {
+      "id": 21,
+      "claim": "and that \"uncritical use of the 2022 census results for policy and planning purposes would be unwise, pending a full review of the 2022 census results.\" (also verdict: the review calls uncritical use for policy and planning unwise, pending a full review)",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "Uncritical use of the 2022 census results for policy and planning purposes would be unwise, / pending a full review of the 2022 census results",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, page 3, now quoted with its qualifier; only the initial capital is lowered."
+    },
+    {
+      "id": 22,
+      "claim": "Before the census, they noted, credible estimates had ranged from 57.2 million (the Institute for Health Metrics and Evaluation) to 60.3 million, the figure they give for Stats SA's own mid-year estimate.",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "Prior to the release of the census, the estimates of the size of the South African population in 2022, / based on population projections from a variety of credible sources ranged from the Institute for Health Metrics / and Evaluation's 57.2 million / to Stats SA's 2022 mid-year population estimate (MYPE) of 60.3 million",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Figures, \"credible\" and the attribution trace, but the review says \"Prior to the release of the census\", not before the census: the 2022 mid-year estimate came out in July 2022, after the 2 February 2022 census night, as the exhibit's own previous section says."
+    },
+    {
+      "id": 23,
+      "claim": "Stats SA answered on 11 July 2024.",
+      "source": "https://www.statssa.gov.za/?p=17379",
+      "passage": "Thursday 11 July 2024",
+      "verdict": "SUPPORTED",
+      "notes": "The statement is dated 11 July 2024 and responds to the CARe report \"THE 2022 SOUTH AFRICA CENSUS\"."
+    },
+    {
+      "id": 24,
+      "claim": "It called claims that the census fell short of standards \"unfounded and misleading,\" (also verdict row: Stats SA calls claims that the census fell short of standards unfounded and misleading)",
+      "source": "https://www.statssa.gov.za/?p=17379",
+      "passage": "the claims made about the Census 2022 results not meeting standards are unfounded and misleading.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted phrase is verbatim and the paraphrase is faithful."
+    },
+    {
+      "id": 25,
+      "claim": "and said the numbers \"serve as counts for government planning and resource allocation every decade.\" (also verdict: Stats SA says it serves as the count for government planning; verdictNote: Stats SA says the numbers are counts; The bit continues: Stats SA says government planning uses the first one)",
+      "source": "https://www.statssa.gov.za/?p=17379",
+      "passage": "The numbers from the Census 2022 Report serve as counts for government planning and resource allocation every decade.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim; the paraphrases are attributed to Stats SA and stay within the sentence."
+    },
+    {
+      "id": 26,
+      "claim": "status: \"live: Stats SA stands by the 62,027,503 as a count, and the University of Cape Town review stands too\"",
+      "source": "https://www.statssa.gov.za/?p=17379; https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "The numbers from the Census 2022 Report serve as counts for government planning and resource allocation every decade.",
+      "verdict": "SUPPORTED",
+      "notes": "Stats SA's position traces to its statement; the review was still hosted at the SAMRC address with no withdrawal notice when fetched on 23 December 2026, which is the only evidence that it stands."
+    },
+    {
+      "id": 27,
+      "claim": "verdictNote: \"South Africa's population of record is 62,027,503. Of that, 36.59 million were enumerated, 16.78 million were found by the follow-up survey and 8.66 million were estimated.\"",
+      "source": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf; https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "South Africa's Population on 2 February 2022 62,027,503 / derived from an enumerated population of 36.59 million people ... to which is added 16.78 million people identified from the PES ... and an estimated 8.66 million people who were estimated to be missed in both",
+      "verdict": "SUPPORTED",
+      "notes": "Restates figures checked above."
+    },
+    {
+      "id": 28,
+      "claim": "Disclosure: \"The 1.4 million and the 25.44 million are arithmetic on the published figures.\" and \"The review was read in full.\"",
+      "source": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "passage": "to which is added 16.78 million people identified from the PES but not recorded in the census enumeration",
+      "verdict": "SUPPORTED",
+      "notes": "Both derived figures check (claims 7 and 13); this run read the whole 120,000-character PDF text in 2 parts (offset 0 and 100000)."
+    }
+  ]
+}
