@@ -39,6 +39,8 @@ const exhibits = defineCollection({
     ),
     disclosure: z.string(),
     madeNote: z.string().optional(),
+    madeModel: z.string().optional(),
+    madeCost: z.string().optional(),
     correctionNote: z.string().optional(),
   }),
 });

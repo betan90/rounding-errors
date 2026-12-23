@@ -53,7 +53,9 @@ const { Content } = await entry.render();
   {
     data.madeNote && (
       <div class="made-notice">
-        <b>Made by Claude Code, with minimal human input.</b> {data.madeNote}
+        <p><b>Made by Claude Code, with minimal human input.</b> {data.madeNote}</p>
+        {data.madeModel && <p><b>Model:</b> {data.madeModel}</p>}
+        {data.madeCost && <p><b>Estimated cost:</b> {data.madeCost}</p>}
       </div>
     )
   }

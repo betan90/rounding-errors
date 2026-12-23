@@ -1,7 +1,7 @@
 {
   "exhibit": "035",
-  "checkedAt": "2026-12-23T15:29:49.252Z",
-  "checkedAtTyped": "2026-12-23T15:31:00Z",
+  "checkedAt": "2026-12-23T23:57:47.685Z",
+  "checkedAtTyped": "2026-12-24T00:05:00Z",
   "claims": [
     {
       "id": 1,
@@ -95,9 +95,9 @@
       "id": 12,
       "claim": "ledgerNote: \"The UN's totals are as of 1 July of each year. The clock has moved since it was read.\"",
       "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
-      "passage": "the series TPopulation1July is \"Total Population, as of 1 July\". ... \"population\":8230006557",
+      "passage": "the series TPopulation1July is \"Total Population, as of 1 July\". ... \"population\":8230100082",
       "verdict": "SUPPORTED",
-      "notes": "The same address gave 8,230,006,557 at 03:43 UTC, so the clock had moved."
+      "notes": "The same address gave 8,230,100,082 at 15:36:23 UTC the same day, so the clock had moved."
     },
     {
       "id": 13,
@@ -199,9 +199,9 @@
       "id": 25,
       "claim": "The reading was checked against the address the clock uses, which also gave the total to a script that day.",
       "source": "US Census Bureau, the address the clock's counter gets its figure from; Rounding Errors, this museum's own record",
-      "passage": "asked at 01:07:19 UTC, gave 8,229,985,995 ... The address the counter uses also gave the total to a script that day. ... \"population\":8230006557 ... \"last_updated\":\"1797997437\"",
+      "passage": "asked at 01:07:19 UTC, gave 8,229,985,995 ... The address the counter uses also gave the total to a script that day. ... \"population\":8230100082 ... \"last_updated\":\"1798040183\"",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 2 and now right: the check used the address's answer at 01:07:19 UTC, the page's own config names that address, and a script got the total there, by then 8,230,006,557, at 03:43:57 UTC the same day (08.txt); the past tense holds whether or not the address still answers scripts."
+      "notes": "The check used the address's answer at 01:07:19 UTC, the page's own config names that address, and a script got the total there again, 8,230,100,082, at 15:36:23 UTC the same day (08.txt, fetched again since round 5); the past tense holds whether or not the address still answers scripts."
     },
     {
       "id": 26,
@@ -433,7 +433,7 @@
       "source": "US Census Bureau, America Counts",
       "passage": "Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart, and both imply similar overall trends.",
       "verdict": "SUPPORTED",
-      "notes": "All 4 quotations are word for word on the page; sources/manifest.json still holds the older wording of this source line and of the museum's own, which is a point about the record and not about the exhibit."
+      "notes": "All 4 quotations are word for word on the page, in the copy saved again at 15:36 UTC on 23 December 2026."
     },
     {
       "id": 55,
@@ -446,10 +446,10 @@
     {
       "id": 56,
       "claim": "disclosure: \"The fact-checker agent ran on 23 December 2026, before publication, and its findings were applied and checked again.\"",
-      "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round4.json)",
-      "passage": "\"checkedAt\": \"2026-12-23T03:55:34.481Z\" ... \"checkedAt\": \"2026-12-23T04:01:29.158Z\" ... \"checkedAt\": \"2026-12-23T09:23:25.277Z\" ... \"checkedAt\": \"2026-12-23T15:26:15.068Z\"",
+      "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round5.json)",
+      "passage": "\"checkedAt\": \"2026-12-23T03:55:34.481Z\" ... \"checkedAt\": \"2026-12-23T04:01:29.158Z\" ... \"checkedAt\": \"2026-12-23T09:23:25.277Z\" ... \"checkedAt\": \"2026-12-23T15:26:15.068Z\" ... \"checkedAt\": \"2026-12-23T15:29:49.252Z\"",
       "verdict": "SUPPORTED",
-      "notes": "All 4 archived runs carry a stamped time on that day, and every claim they left short of SUPPORTED was changed and passed in the next run: 5 from round 1, 1 from round 2, and 2 from round 4, which pass in this run (claims 66 and 68)."
+      "notes": "Rounds 1 to 5 carry a stamped time on that day, before the deploy that published the page finished at 15:33:38 UTC, and every claim they left short of SUPPORTED was changed and passed in the next run: 5 from round 1, 1 from round 2, and 2 from round 4 (claims 66 and 68); rounds 3 and 5 left none."
     },
     {
       "id": 57,
@@ -503,9 +503,9 @@
       "id": 63,
       "claim": "disclosure: \"The clock has moved since, so its page no longer shows the figure given here, and that figure was checked against the record.\"",
       "source": "US Census Bureau, the address the clock's counter gets its figure from; Rounding Errors, this museum's own record",
-      "passage": "\"population\":8230006557 ... \"last_updated\":\"1797997437\"",
+      "passage": "\"population\":8230100082 ... \"last_updated\":\"1798040183\"",
       "verdict": "SUPPORTED",
-      "notes": "By 03:43:57 UTC the total was already 20,566 higher than the reading, and I checked the reading against both screenshots and the saved response."
+      "notes": "By 15:36:23 UTC on 23 December 2026 the total was 114,091 higher than the reading, which is what the clock's own rate gives for the 52,146 seconds between, and I checked the reading against both screenshots and the saved response."
     },
     {
       "id": 64,
@@ -578,6 +578,190 @@
       "passage": "(not quoted: the session's transcript is not public)",
       "verdict": "SUPPORTED",
       "notes": "The human's request named no subject and Claude chose one without asking, so the choice was left by silence and not handed over in words, which the sentence does not claim; whether a human picked every other exhibit's topic, as the step says, was not checked here."
+    },
+    {
+      "id": 73,
+      "claim": "label (madeModel): \"Claude Opus 5.6.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"] ... \"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"] ... \"model\": \"claude-opus-5-6\"",
+      "verdict": "SUPPORTED",
+      "notes": "The main session, the drafter and this checker ran on Claude Opus 5.6: the public log names it for both agents, and every answer in the main session's transcript names it too; the small model that reads pages for the WebFetch tool is not named in the transcripts, and cost.json lists that work as not counted."
+    },
+    {
+      "id": 74,
+      "claim": "label (madeModel): \"Claude Sonnet 5.5 built the page\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"agent\":\"site-builder\",\"task\":\"Build exhibit 035 into the site\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-sonnet-5-5\"]",
+      "verdict": "SUPPORTED",
+      "notes": "The site-builder's transcript shows it putting the draft into the site, writing the chart, wiring it in and running the build; the later edits to the text and this label were the main session's, which the sentence before covers."
+    },
+    {
+      "id": 75,
+      "claim": "label (madeModel): \"Claude Haiku 5.5 made the commit\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
+      "verdict": "SUPPORTED",
+      "notes": "The committer's transcript shows it making commit 74faf9e, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then 9218b7d, which added a line to the site's history; \"the commit\" is the first."
+    },
+    {
+      "id": 76,
+      "claim": "label (madeCost): \"$20 to $23 at Anthropic's API list prices, from the request to publication.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing; the session's transcripts, not public",
+      "passage": "\"from\": \"2026-12-23T01:00:22Z, when the human asked for it\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\" ... \"agentsUsd\": 12.75 ... \"usd\": 7.71 ... \"usd\": 10.48 ... 20.46 ... 23.23",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand from the tokens of all 303 requests in the transcripts and the prices in source 11: $12.75 for the 4 agents plus $7.71 or $10.48 for the main session is $20.46 or $23.23. The window runs from the request to 48 seconds before the deploy finished, and the main session's only 2 requests in those 48 seconds began this estimate, which cost.json lists as not counted."
+    },
+    {
+      "id": 77,
+      "claim": "label (madeCost): \"It is an estimate, not a bill.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json)",
+      "passage": "\"what\": \"What the tokens spent on exhibit 035 would cost at API list prices. An estimate, not a bill.\"",
+      "verdict": "SUPPORTED",
+      "notes": "The layout puts the words Estimated cost before it, the main session's share is a split and not a measurement, and no bill is claimed; what the count leaves out (claims 91 to 93) can only push the figure up."
+    },
+    {
+      "id": 78,
+      "claim": "disclosure: \"The model and cost lines under the title were added after publication and checked by the same agent.\"",
+      "source": "the session's transcripts, not public",
+      "passage": "(not quoted: the session's transcripts are not public)",
+      "verdict": "SUPPORTED",
+      "notes": "The deploy that published the page finished at 15:33:38 UTC on 23 December 2026 and the 2 lines were first written into it at 15:36:15; the check of them is this run, by the agent that made the 5 checks before publication."
+    },
+    {
+      "id": 79,
+      "claim": "disclosure: \"The cost is this museum's estimate, not a bill: the tokens counted in the session's transcripts, which are not public, at Anthropic's list prices.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing",
+      "passage": "\"tokenCounts\": \"From the transcripts Claude Code keeps on the machine it ran on, 1 count per API request. The transcripts are not public.\"",
+      "verdict": "SUPPORTED",
+      "notes": "It tells a reader in plain words that the figure is the museum's own estimate and that its records cannot be checked from outside, which is clear enough; the sentence after it, added during this run, says where to find what is left out (claim 94)."
+    },
+    {
+      "id": 80,
+      "claim": "disclosure: \"The 4 agents' runs come to $12.75.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing; the session's transcripts, not public",
+      "passage": "\"usd\": 0.648 ... \"usd\": 0.175 ... \"usd\": 11.918 ... \"usd\": 0.007 ... \"agentsUsd\": 12.75",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from each agent's tokens at its own model's prices: $0.6483 for the drafter, $0.1751 for the site-builder, $11.9178 for this checker's 5 rounds and $0.0072 for the committer, which is $12.7484; the committer's run served all 8 exhibits and is counted here in full."
+    },
+    {
+      "id": 81,
+      "claim": "disclosure: \"The main session was working on 8 exhibits\"",
+      "source": "Rounding Errors, this museum's own record (commit 74faf9e and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"usdForAll8Exhibits\": 37.6",
+      "verdict": "SUPPORTED",
+      "notes": "035 and 024 to 030 are 8, the public commit names them all, and the transcript shows work on them inside the window."
+    },
+    {
+      "id": 82,
+      "claim": "disclosure: \"its share for this one comes to $7.71 split by judgement\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"usd\": 7.71 ... \"how\": \"By judgement: each request counted by what it worked on. 47 in full, 27 in part, 159 not at all.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand from the script's list of weights and each request's cost: $7.71, and 47, 27 and 159 make the 233. The weights are Claude's own judgement: set against the list of what each request did they look fair, but no record can prove them, and the words \"split by judgement\" tell the reader so."
+    },
+    {
+      "id": 83,
+      "claim": "disclosure: \"or $10.48 split by how often each request names it\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"usd\": 10.48 ... \"how\": \"By rule: each request that names this exhibit or its sources, times the share of its exhibit mentions that are this one.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand: 105 of the 233 requests name this exhibit or its sources, 45 of those name no other exhibit, and counting the mentions in the other 60 gives $10.48, the figure the script printed."
+    },
+    {
+      "id": 84,
+      "claim": "source line, Anthropic, Claude API pricing: \"Prices per million tokens, read on 23 December 2026. Claude Opus 5.6: input $4, output $20, cache writes $5 for 5 minutes or $8 for 1 hour, cache reads $0.20.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Opus 5.6 For long-running agentic coding and knowledge work ... $4 / MTok ... $20 / MTok ... $5 / MTok ... $8 / MTok ... $0.20 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "The saved page lists them in the order input, output, 5-minute writes, 1-hour writes, cache reads; the transcript shows the page read at 15:33 UTC on 23 December 2026, and I fetched it myself in this run and got the same 5 prices."
+    },
+    {
+      "id": 85,
+      "claim": "source line, Anthropic, Claude API pricing: \"Claude Sonnet 5.5: half of each.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Sonnet 5.5 ... $2 / MTok ... $10 / MTok ... $2.50 / MTok ... $4 / MTok ... $0.10 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "All 5 are half of the Claude Opus 5.6 prices: 2 of 4, 10 of 20, 2.50 of 5, 4 of 8 and 0.10 of 0.20."
+    },
+    {
+      "id": 86,
+      "claim": "source line, Anthropic, Claude API pricing: \"Claude Haiku 5.5, for prompts up to 100,000 tokens: input $0.10, output $0.50, 5-minute cache writes $0.125, cache reads $0.01.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing ... $0.10 / MTok for prompts up to 100,000 tokens ... $0.50 / MTok ... $0.125 / MTok ... $0.01 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 match the page; the committer's largest prompt was 32,453 tokens, so these are the prices that apply to it."
+    },
+    {
+      "id": 87,
+      "claim": "source line, this museum's own record: \"reports/035-world-population/cost.json: the token counts, prices and split behind the estimated cost.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json)",
+      "passage": "\"usdPerMillionTokens\" ... \"tokenCounts\" ... \"shareForThisExhibit\"",
+      "verdict": "SUPPORTED",
+      "notes": "The file holds all 3, and its prices are the ones in source 11."
+    },
+    {
+      "id": 88,
+      "claim": "cost.json: the token counts of the 4 agents (7, 7, 47 and 9 requests) and of the main session (233 requests)",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"requests\": 47 ... \"output\": 246849 ... \"cacheRead\": 7677900 ... \"cacheWrite5m\": 1088961 ... \"requests\": 233 ... \"output\": 439584 ... \"cacheRead\": 54924683 ... \"cacheWrite1h\": 2227656",
+      "verdict": "SUPPORTED",
+      "notes": "I could not run the script, so I read it and added up the 4 counts of every request by hand from the transcripts: all 5 rows match to the token. What I could not do is set them against anything else: they are what Claude Code wrote down from each answer, and there is no bill to compare them with."
+    },
+    {
+      "id": 89,
+      "claim": "cost.json: \"agentsUsd\" 12.75, \"usdForAll8Exhibits\" 37.6 and \"totalUsd\" 20.46 and 23.23",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing",
+      "passage": "\"agentsUsd\": 12.75 ... \"usdForAll8Exhibits\": 37.6 ... 20.46 ... 23.23",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 500 input, 439,584 output, 54,924,683 cache-read and 2,227,656 1-hour cache-write tokens at $4, $20, $0.20 and $8 a million are $37.5999; 12.75 + 7.71 = 20.46 and 12.75 + 10.48 = 23.23. No request in the transcripts used fast mode, batch or US-only processing, so the standard prices apply."
+    },
+    {
+      "id": 90,
+      "claim": "cost.json: the window, 01:00:22 to 15:32:50 UTC on 23 December 2026, and the prices read at 15:33",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"from\": \"2026-12-23T01:00:22Z, when the human asked for it\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\" ... \"readAt\": \"2026-12-23T15:33Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The transcripts give the request at 01:00:22, the push between 15:32:13 and 15:32:24, the start of the deploy between 15:32:26 and 15:32:44, its end at 15:33:38, and the reading of the price page between 15:33:38 and 15:33:47, all UTC. The draft of this report archived as round 6 gave the push the deploy's times."
+    },
+    {
+      "id": 91,
+      "claim": "cost.json, \"notCounted\": \"The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"WebFetch\":22,\"WebSearch\":8",
+      "verdict": "SUPPORTED",
+      "notes": "Counted call by call in this checker's transcript: 8 searches and 21 page reads in the 5 rounds before publication, and the 22nd page read in the public log is this run's own, of the price page. The line said 16 and 42 when this run first read it (the draft archived as round 6), because the script had counted each call twice, once where it was made and once in the copy kept with the next request; it was corrected during the run and is judged here as it now stands. The token counts and the dollars were not affected."
+    },
+    {
+      "id": 92,
+      "claim": "cost.json, \"notCounted\": \"Any request Claude Code makes without writing it to the transcript.\"",
+      "source": "the session's transcripts, not public",
+      "passage": "(not quoted: the session's transcripts are not public)",
+      "verdict": "SUPPORTED",
+      "notes": "There are such requests: the main session's context, about 370,000 tokens each time, was summarized 4 times inside the window, and no request for a summary is among the 233. Reading that much 4 times is about $0.30 at Claude Opus 5.6's cache-read price, for all 8 exhibits together and before the summaries themselves."
+    },
+    {
+      "id": 93,
+      "claim": "cost.json, \"notCounted\": \"Work after publication, including this estimate and its own check.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"agent\": \"fact-checker, 5 rounds\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\"",
+      "verdict": "SUPPORTED",
+      "notes": "The count stops at 15:32:50 UTC, before the estimate was made and before this sixth run, so neither is in it."
+    },
+    {
+      "id": 94,
+      "claim": "disclosure: \"cost.json lists what the count leaves out, all of which would add to it.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"notCounted\" ... The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21 ... Any request Claude Code makes without writing it to the transcript. ... Work after publication, including this estimate and its own check.",
+      "verdict": "SUPPORTED",
+      "notes": "Added during this run and checked as it now stands: all 3 lines name extra use, which could only raise the figure, and I found nothing left out that they do not cover. The sentence speaks of what is left out and not of the main session's split, which could be off in either direction."
+    },
+    {
+      "id": 95,
+      "claim": "disclosure: \"Every figure was checked against the linked primary source before publishing.\"",
+      "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round5.json)",
+      "passage": "\"checkedAt\": \"2026-12-23T15:29:49.252Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Not listed in the earlier rounds, and it now has to cover the cost figures too. Rounds 1 to 5 checked the page's figures before its deploy finished at 15:33:38 UTC, and this run checked the cost figures while they were still uncommitted, so not yet published; the 2 things no link shows, the clock's old reading and the token counts, are named as such in the same disclosure."
     }
   ]
 }
