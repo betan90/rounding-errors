@@ -66,7 +66,7 @@ The same test turned up 2 things nobody expected. Both are observations on 2.1.3
 
 First, the agent's copy of `CLAUDE.md` was the one from the start of the session. Its opening sentence was "This is a museum of statistical discrepancies", text rewritten earlier that day. An agent launched late in a long session was handed rules hours old. An agent that needs the current rules has to read the file, which 7 of the 8 agent files here tell it to do.
 
-Second, the agent reported a memory index in its context ("- [Docs-vs-schema drift lesson](rounding-errors-docs-vs-schema-drift.md)"). The documentation says of subagents that "the main conversation's auto memory isn't loaded". Lesson 001 quotes that line and records the same disagreement on 2.1.309.
+Second, the agent reported a memory index in its context (`- [Docs-vs-schema drift lesson](rounding-errors-docs-vs-schema-drift.md)`). The documentation says of subagents that "the main conversation's auto memory isn't loaded". Lesson 001 quotes that line and records the same disagreement on 2.1.309.
 
 ## Try it
 

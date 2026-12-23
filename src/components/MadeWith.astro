@@ -25,6 +25,9 @@ const r = exhibitRecord({ exhibit: n, slug: entry.slug, file: entry.id });
 const fileUrl = (f: string) => `${REPO}/blob/main/${f}`;
 const dirUrl = (d: string) => `${REPO}/tree/main/${d}`;
 const commitUrl = (h: string) => `${REPO}/commit/${h}`;
+// Screenshots kept beside an exhibit's browser readings, built into the site.
+const shots = import.meta.glob<{ default: ImageMetadata }>('/reports/*/browser/*.{jpg,png}', { eager: true });
+const shot = (file: string) => shots[`/${r.browser?.dir}/${file}`]?.default;
 const plural = (k: number, one: string, many = `${one}s`) => `${k} ${k === 1 ? one : many}`;
 
 // Each kind of tool links to the lesson that teaches it. A lesson renamed or
@@ -79,12 +82,14 @@ const checkLines = r.factChecks.map((f: any, i: number) => ({
   file: f.file,
   text: `${f.date}: ${plural(f.claims, 'claim')}, ${tallyLine(f.tally)}${
     f.unquoted ? `, ${f.unquoted === f.tally['NOT SUPPORTED'] ? (f.unquoted === 1 ? 'that 1' : `all ${f.unquoted}`) : `${f.unquoted} of them`} with nothing quoted from the listed sources` : ''
-  }`,
-  after: i === 0 && f.date > (entry.data.date.toISOString().slice(0, 10)),
+  }${f.accepted.length ? `. Let stand: ${f.accepted.join(' ').replace(/\.$/, '')}` : ''}`,
+  after: i === 0 && (r.checkedLate || f.date > entry.data.date.toISOString().slice(0, 10)),
+  // The laptop's hook dates every report made here (stamp-checked-at.mjs).
+  inDuet: duet && !f.stamped,
 }));
 const anyUnquoted = r.factChecks.some((f: any) => f.unquoted);
 
-const STATUS: Record<string, string> = { fetched: 'fetched in full', manual: 'saved by hand from a browser', failed: 'could not be fetched', 'no-url': 'have no link' };
+const STATUS: Record<string, string> = { fetched: 'fetched in full', manual: 'saved by hand', failed: 'could not be fetched', 'no-url': 'have no link' };
 const sourcesLine = r.sources
   ? `of ${plural(r.sources.total, 'source')}, ${Object.entries(r.sources.by)
       .map(([k, v]) => `${v} ${STATUS[k] ?? k}`)
@@ -154,7 +159,7 @@ const writeups = [
 
 const firstCommitted = r.published?.date;
 const beforeLog = r.logSince && firstCommitted && firstCommitted < r.logSince;
-const noRunsLine = `None in the model log for this exhibit. The log's earliest run is ${r.logSince}${
+const noRunsLine = duet ? claudeDuet.noRuns : `None in the model log for this exhibit. The log's earliest run is ${r.logSince}${
   beforeLog ? `, and this exhibit was first committed on ${firstCommitted}, before it` : ''
 }. Runs from before the log began were deleted with their transcripts.`;
 
@@ -163,6 +168,7 @@ const noRunsLine = `None in the model log for this exhibit. The log's earliest r
 const atLaunch = (agent: string) => runsOf(agent).filter((x: any) => !r.published || x.date <= r.published.date);
 const stepsDone = [
   runsOf('exhibit-researcher').length ? 'researched' : '',
+  r.browser ? 'read in a browser' : '',
   runsOf('exhibit-drafter').length ? 'drafted' : '',
   r.factChecks.length ? (r.factChecks.length > 1 ? `fact-checked in ${r.factChecks.length} rounds` : 'fact-checked') + (checkLines[0]?.after ? ' after it went live' : '') : '',
   r.reviews.length ? 'second opinion from DeepSeek' : '',
@@ -173,7 +179,7 @@ const summary = [
   duet ? 'Made in Claude Duet' : '',
   stepsDone.length ? stepsDone.join(', ').replace(/^./, (c) => c.toUpperCase()) : '',
   fixes.length ? plural(fixes.length, 'correction') : '',
-  duet || runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',
+  duet || r.browser || runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',
 ].filter(Boolean);
 // ---- Plain words: what each step did on this exhibit ----
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -204,10 +210,17 @@ const held = (t: Record<string, number>) => {
   return parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0] ?? 'no verdicts recorded';
 };
 const list = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}` : xs[0] ?? '');
-const noRun = (what: string) => `No ${what} run is on record for this exhibit.`;
+const noRun = (what: string) => (duet ? '' : `No ${what} run is on record for this exhibit.`);
 
 const here = {
   research: [ranLine('exhibit-researcher'), r.research ? 'Its prompt and its report are kept in the repo.' : ''].filter(Boolean).join(' '),
+  browser: r.browser
+    ? (() => {
+        const pages = new Set(r.browser.readings.map((x: any) => x.url.split(/[?#]/)[0])).size;
+        const days = [...new Set(r.browser.readings.map((x: any) => x.readAt.slice(0, 10)))].sort() as string[];
+        return `Claude read the figures below off ${plural(pages, 'page')} in ${r.browser.tool === 'Claude in Chrome' ? 'Chrome' : 'a browser'} on ${list(days.map((d) => day(d)))}.`;
+      })()
+    : '',
   draft: [
     ranLine('exhibit-drafter'),
     r.drafting
@@ -223,10 +236,11 @@ const here = {
     const f = r.factChecks;
     if (!f.length) return '';
     const first = f[0];
-    const last = f.at(-1);
+    const last = f[f.length - 1];
     const live = checkLines[0]?.after ? ' This check ran after the exhibit was already live.' : '';
     if (f.length === 1) return `It checked ${plural(first.claims, 'claim')}: ${held(first.tally)}.${live}`;
-    return `${f.length} rounds. The first checked ${plural(first.claims, 'claim')}: ${held(first.tally)}. After the fixes, the last checked ${first.claims === last.claims ? 'the same claims again' : plural(last.claims, 'claim')}: ${held(last.tally)}.${live}`;
+    const lastLive = !live && last.date > entry.data.date.toISOString().slice(0, 10) ? ` The last ran on ${day(last.date)}, after the exhibit went live.` : '';
+    return `${f.length} rounds. The first checked ${plural(first.claims, 'claim')}: ${held(first.tally)}. After the fixes, the last checked ${first.claims === last.claims ? 'the same claims again' : plural(last.claims, 'claim')}: ${held(last.tally)}.${live}${lastLive}`;
   })(),
   secondOpinion: (() => {
     const out: string[] = [];
@@ -235,7 +249,7 @@ const here = {
       const total = r.sources.total;
       const VERB: Record<string, string> = {
         fetched: 'downloaded in full',
-        manual: 'saved by hand from a browser',
+        manual: 'saved by hand',
         failed: 'could not be fetched',
       };
       const ORDER_S = ['fetched', 'manual', 'failed', 'no-url'];
@@ -265,7 +279,7 @@ const here = {
             : '';
       out.push(`${which}, DeepSeek checked ${plural(v.claims, 'claim')}${saw} and found support for ${sup}${part ? ` and part support for ${part}` : ''}.`);
       if (not) out.push(`It marked ${not} not supported. That is a reason for a person to look again, not a finding that the claim is wrong: DeepSeek misses exact sentences in long documents.`);
-    }
+    } else if (r.sources) out.push('DeepSeek has not reviewed this exhibit.');
     return out.join(' ');
   })(),
   build: atLaunch('site-builder').length
@@ -280,7 +294,7 @@ const here = {
         ? `No committer run is on record for its first publication. It ran ${times(runsOf('committer').length)}${when(runsOf('committer'))}, for a later change.`
         : noRun('committer'),
     r.published ? `It was first saved to the repo on ${day(r.published.date)}.` : 'It is not in the repo yet.',
-  ].join(' '),
+  ].filter(Boolean).join(' '),
   after: [
     fixes.length ? `${plural(fixes.length, 'correction')} since, the first on ${day(fixes[0])}.` : '',
     r.audits.length ? `The auditor named it in ${r.audits.length === 1 ? `its report of ${day(r.audits[0].date)}` : `${r.audits.length} reports`}.` : '',
@@ -316,14 +330,16 @@ const noRunsPlain = duet
 
   <dl class="correction-body method-list mw-list">
     {
-      agentsUsed.length === 0 && (
+      (agentsUsed.length === 0 || duet) && (
         <div class="correction-row">
           <dt>Agent runs</dt>
           <dd>
             <p class="mw-plain">{noRunsPlain}</p>
-            <ul class="mw-runs mw-record">
-              <li>{noRunsLine}</li>
-            </ul>
+            {agentsUsed.length === 0 && (
+              <ul class="mw-runs mw-record">
+                <li>{noRunsLine}</li>
+              </ul>
+            )}
           </dd>
         </div>
       )
@@ -350,6 +366,34 @@ const noRunsPlain = duet
                   The research run's prompt and report are kept in <a class="inline" href={dirUrl(r.research.dir)}>{r.research.dir}/</a>.
                 </li>
               )}
+            </ul>
+          </dd>
+        </div>
+      )
+    }
+
+    {
+      r.browser && (
+        <div class="correction-row">
+          <dt>Read in a browser · {r.browser.tool}</dt>
+          <dd>
+            <p class="mw-plain">{madeWith.browser.plain} <a class="inline" href={more('browser')}>More</a></p>
+            <p class="mw-here"><b>On this exhibit:</b> {here.browser}</p>
+            <ul class="mw-runs mw-record">
+              {r.browser.readings.map((x: any) => (
+                <li>
+                  {x.readAt.slice(0, 10)}, {x.readAt.slice(11, 16)} UTC: <a class="inline" href={x.url}>{x.page}</a>. {x.read}. {x.why} {x.check}
+                  {x.evidence?.map((e: any) => (
+                    <>
+                      {' '}<a class="inline" href={fileUrl(`${r.browser.dir}/${e.file}`)}>Screenshot</a>, showing {e.shows}.
+                      {shot(e.file) && <img class="mw-shot" src={shot(e.file).src} width={shot(e.file).width} height={shot(e.file).height} loading="lazy" alt={`Screenshot of ${x.page}, showing ${e.shows}`} />}
+                    </>
+                  ))}
+                </li>
+              ))}
+              <li>
+                The readings are kept in <a class="inline" href={dirUrl(r.browser.dir)}>{r.browser.dir}/</a>.
+              </li>
             </ul>
           </dd>
         </div>
@@ -401,7 +445,7 @@ const noRunsPlain = duet
               {runsOf('fact-checker').map((x: any) => <li>{runLine(x)}</li>)}
               {checkLines.map((c: any) => (
                 <li>
-                  <a class="inline" href={fileUrl(c.file)}>{c.label}</a> {c.text}.{c.after && ' Checked after the exhibit was published.'}
+                  <a class="inline" href={fileUrl(c.file)}>{c.label}</a> {c.text}.{c.after && ' Checked after the exhibit was published.'}{c.inDuet && ` ${claudeDuet.factCheck}`}
                 </li>
               ))}
               {anyUnquoted && (
@@ -452,11 +496,12 @@ const noRunsPlain = duet
         )}
       </dt>
       <dd>
-            <p class="mw-plain">{madeWith.build.plain} <a class="inline" href={more('build')}>More</a></p>
+            <p class="mw-plain">{duet ? claudeDuet.build : madeWith.build.plain} <a class="inline" href={more('build')}>More</a></p>
             {here.build && <p class="mw-here"><b>On this exhibit:</b> {here.build}</p>}
             <ul class="mw-runs mw-record">
           {runsOf('site-builder').map((x: any) => <li>{runLine(x)}</li>)}
-          {r.houseRules && (
+          {duet && <li>{claudeDuet.houseRules}</li>}
+          {!duet && r.houseRules && (
             <li>
               check-house-rules.mjs <a class="mw-kind" href={kinds.hook}>hook</a>{' '}
               {r.houseRules.inPlace
@@ -478,7 +523,7 @@ const noRunsPlain = duet
         )}
       </dt>
       <dd>
-            <p class="mw-plain">{madeWith.publish.plain} <a class="inline" href={more('publish')}>More</a></p>
+            <p class="mw-plain">{duet ? claudeDuet.publish : madeWith.publish.plain} <a class="inline" href={more('publish')}>More</a></p>
             {here.publish && <p class="mw-here"><b>On this exhibit:</b> {here.publish}</p>}
             <ul class="mw-runs mw-record">
           {runsOf('committer').map((x: any) => <li>{runLine(x)}</li>)}

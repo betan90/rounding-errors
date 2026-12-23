@@ -1,0 +1,36 @@
+{
+  "exhibit": "026",
+  "fetchedAt": "2026-12-23T03:36:34.740Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "INEGI (Instituto Nacional de Estadística y Geografía)",
+      "text": "Estadística de Defunciones Registradas (EDR) 2025, preliminary, Reporte de Resultados 29/26, 7 August 2026: \"En México, en 2025, se registraron 27 989 homicidios\"; the figures are preliminary, and for the definitive statistics (\"estadística definitiva\"), to be published in November 2026, INEGI would cross-check 4 groups of deaths with the Secretaría de Salud, homicides among them; 97.24% of the deaths registered in 2025 occurred in 2025.",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025_RR.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 113197,
+      "sha256": "000b6fcf8c03499e736c86b13a3b0074ecf7b83492533871855806263d05c911"
+    },
+    {
+      "id": "02",
+      "name": "INEGI",
+      "text": "Estadística de Defunciones Registradas 2025, Reporte de Resultados 52/26, which no longer marks the figures preliminary, 10 November 2026: \"En México, en 2025, se registraron 29 488 homicidios\"; a rate of 22.6 per 100,000, down from 25.8 in 2024; 11.3% women, 87.5% men.",
+      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/edr/EDR2025-def_RR.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 117095,
+      "sha256": "05803660e346364d97834dcf89d8893a6fdca934c9608cbe652b19f75e0472ba"
+    },
+    {
+      "id": "03",
+      "name": "SESNSP (Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública), Centro Nacional de Información",
+      "text": "Víctimas de Delitos del Fuero Común 2025, instrument CNSP/38/15, published 20 September 2026, cut-off 31 December 2025: victims registered in investigation files opened by the public prosecutors' offices and reported by the prosecutors of the 32 federal entities, the 31 states and Mexico City, \"instancias responsables de la veracidad y actualización de las cifras\" (cover); national table, page 1: homicidio doloso 23,612 victims (2,381 in January, 1,656 in December), feminicidio 736; footnotes: \"presuntas víctimas registradas en carpetas de investigación iniciadas\" and \"Datos preliminares al 20 de septiembre de 2026\".",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1009066/CNSP-V_ctimas-2025_ago26.pdf",
+      "status": "manual",
+      "error": "HTTP 403",
+      "chars": 508187,
+      "sha256": "757b70b73a552730ab137685d9c0bc6d74c67f98f9d5e98d75d720e1f4743a8b"
+    }
+  ]
+}

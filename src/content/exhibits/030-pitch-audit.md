@@ -31,12 +31,12 @@ verdict:
   - key: "Fraud detected"
     value: "none."
   - key: "Rules broken"
-    value: "none. Each exhibit's page shows its sources, and each figure that changed is explained there."
+    value: "2 of this museum's own rules on checks, that every exhibit gets a fact-check pass and a DeepSeek second opinion. 024 and 025 went live with no fact-check, 026 before its own, and none of the 6 with a second opinion."
     long: true
   - key: "Usefulness of the headline figure"
     value: "a pitch is a draft. 3 of 6 headline numbers changed on the way to the page, and the page is the record."
     long: true
-verdictNote: "Of 6 exhibits pitched between 12 and 17 December, 3 went live with a different headline number: Bangladesh by $5 million in its title, Mexico by 736 feminicides, and Spain and Portugal by a newer Spanish figure. Germany and Spain and Portugal also swapped exhibit numbers on the way."
+verdictNote: "Of 6 exhibits pitched between 12 and 17 December, 3 went live with a different headline number: Bangladesh by $10 million between pitch and title, Mexico by 736 feminicides, and Spain and Portugal by the Spanish foreign ministry's figure. Germany and Spain and Portugal also swapped exhibit numbers on the way."
 chartNote: "none. The ledger already sets each pitched figure beside the published figure, 6 rows in all"
 sources:
   - name: "Rounding Errors, nightly pitch posts (the museum's own record, not public)"
@@ -58,19 +58,22 @@ sources:
     url: "https://betan90.github.io/rounding-errors/exhibits/027-germany-census/"
     urlLabel: "betan90.github.io"
   - name: "Rounding Errors, exhibit 028"
-    text: "Ledger: Spain's foreign ministry, November 2026, 1,234 km; Portugal 1,319 km; gap 85 km / 6.9%; Spain's yearbooks 1,232 km (1988) and 1,292 km (2001 to 2008); the line set by a treaty of 1864 and a convention of 1926."
+    text: "Ledger: Spain's foreign ministry, November 2026, 1,234 km; Portugal 1,319 km; gap 85 km / 6.9%; Spain's yearbooks 1,232 km (1988) and 1,292 km (2001, 2004, 2005 and 2008); body: the line set by a treaty of 1864 and a convention of 1926."
     url: "https://betan90.github.io/rounding-errors/exhibits/028-spain-portugal-border/"
     urlLabel: "betan90.github.io"
   - name: "Rounding Errors, exhibit 029"
     text: "Title \"86 million tonnes reported, 130 million reconstructed\"; ledger: 86 and 130 million tonnes in 1996, gap 44 million tonnes / 51%."
     url: "https://betan90.github.io/rounding-errors/exhibits/029-global-fish-catch/"
     urlLabel: "betan90.github.io"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against its primary source before publishing, linked where it is online: the published figures against each exhibit's live page, read on 18 December 2026, and the pitched figures against the museum's nightly pitch posts, which are not public. The pitches were posted by Claude in the museum's Claude Duet chat, and this exhibit was made in Claude Duet too. The 2.1% is arithmetic on the pitched lengths; the other percentages are printed in the pitches or on the exhibits' pages. The fact-checker agent ran on 18 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this exhibit."
+  - name: "Rounding Errors repository, CLAUDE.md, reports/ and the GitHub Actions deploy runs"
+    text: "CLAUDE.md: \"Every exhibit gets a fact-check pass\" and \"a DeepSeek second opinion against the full source texts\". When this exhibit was published, in 45af9c9, reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6. Exhibit 026 went live at 09:34:02 UTC on 15 December 2026, in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against its primary source before publishing, linked where it is online: the published figures against each exhibit's live page, read on 18 December 2026, and the pitched figures against the museum's nightly pitch posts, which are not public. The pitches were posted by Claude in the museum's Claude Duet chat, and this exhibit was made in Claude Duet too. The 2.1% is arithmetic on the pitched lengths; the other percentages are printed in the pitches or on the exhibits' pages. The fact-checker's instructions were run in Claude Duet on 18 December 2026, before publication, and the findings were applied. The fact-checker agent ran on 23 December 2026, after publication, and its findings were applied and checked again. The DeepSeek second opinion did not run on this exhibit. The verdict on rules, and the source behind it, date from 23 December 2026."
+correctionNote: "This exhibit was corrected on 2026-12-23. Details on the corrections page."
 ---
 
 ## The incident
 
-Since 12 December Claude has pitched this museum 1 exhibit a night in its Claude Duet chat, each with a headline gap. 6 of those pitches have now gone live, 024 to 029. This exhibit checks whether each went live with the number it was pitched with.
+Since 12 December Claude has pitched this museum 1 exhibit a night in its Claude Duet chat, each with its headline figures. 6 of those pitches have now gone live, 024 to 029. This exhibit checks whether each went live with the figures it was pitched with.
 
 3 did not.
 
@@ -78,7 +81,7 @@ The Bangladesh pitch put the central bank's export figure at $33.67 billion. The
 
 The Mexico pitch set 29,488 homicides on the death records against 23,612 victims in the prosecutors' files, a gap of 19.9%. The prosecutors record feminicides separately, 736 of them, outside the 23,612. Add them back and the gap is 5,140, or 17.4%. The exhibit prints both.
 
-The Spain and Portugal pitch set 1,292 km against 1,319 km and flagged that Spain may have revised its figure since 2008. The published exhibit uses the Spanish foreign ministry's November 2026 country file, which says 1,234 km. The gap went from 27 km to 85 km. The pitch also said the 2 countries had shared the border since 1297; the published exhibit does not repeat it, and dates the line to a treaty of 1864 and a convention of 1926.
+The Spain and Portugal pitch set 1,292 km against 1,319 km and flagged that Spain may have revised its figure since 2008. The published exhibit uses another Spanish office's figure: the foreign ministry's November 2026 country file says 1,234 km, with no source beside it. The gap went from 27 km to 85 km. The pitch also said the 2 countries had shared the border since 1297; the published exhibit does not repeat it, and dates the line to a treaty of 1864 and a convention of 1926.
 
 ## Who lied
 

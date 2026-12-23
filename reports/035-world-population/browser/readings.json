@@ -1,0 +1,52 @@
+{
+  "exhibit": "035",
+  "tool": "Claude in Chrome",
+  "readings": [
+    {
+      "page": "US Census Bureau, U.S. and World Population Clock",
+      "url": "https://www.census.gov/popclock/world",
+      "readAt": "2026-12-23T01:07:17Z",
+      "read": "World population, off the counter: 8,229,985,991",
+      "why": "The counter's digits are drawn on the page, not written in it. The page's own text gives the total as 3 commas. The copy a script downloaded at 01:04 UTC, 75,345 bytes (popclock-page-script-0104utc.html), has no world total in it. The address the counter uses also gave the total to a script that day.",
+      "evidence": [
+        {
+          "file": "clock-page-0107utc.jpg",
+          "shows": "8,229,985,991"
+        },
+        {
+          "file": "clock-0107utc.png",
+          "shows": "the last digit turning from 0 to 1"
+        }
+      ],
+      "check": "The address the counter gets its figure from, asked at 01:07:19 UTC, gave 8,229,985,995 and a rate of 2.1879166 people a second (popclock-data-0107utc.json). Its 1 July 2026 figure, 8,196,895,859, plus that rate comes to 8,229,985,991 at 01:07:17."
+    },
+    {
+      "page": "US Census Bureau, U.S. and World Population Clock, Most Populous Countries",
+      "url": "https://www.census.gov/popclock/world",
+      "readAt": "2026-12-23T01:04:25Z",
+      "read": "Projected to 1 July 2026: India 1,429,700,205; China 1,405,918,803; United States 342,294,771; Indonesia 287,996,059; Pakistan 261,714,024",
+      "why": "On the same page as the counter."
+    },
+    {
+      "page": "UN Population Division, Data Portal, World Population Prospects 2024, total population, world, 2020 to 2028",
+      "url": "https://population.un.org/dataportal/data/indicators/49/locations/900/start/2020/end/2028/table/pivotbylocation",
+      "readAt": "2026-12-23T01:12:08Z",
+      "read": "2020: 7,887,001,292; 2021: 7,954,448,392; 2022: 8,021,407,192; 2023: 8,091,734,930; 2024: 8,161,972,573; 2025: 8,231,613,070; 2026: 8,300,678,396; 2027: 8,369,094,345; 2028: 8,436,618,886",
+      "why": "The table is built by the page as it loads. The copy a script downloads has the page's title and no figures."
+    },
+    {
+      "page": "UN Population Division, Data Portal, World Population Prospects 2024, total population, 5 countries and the world, 2026",
+      "url": "https://population.un.org/dataportal/data/indicators/49/locations/900,356,156,840,360,586/start/2026/end/2026/table/pivotbylocation",
+      "readAt": "2026-12-23T01:06:48Z",
+      "read": "India 1,476,625,577; China 1,412,914,089; United States of America 349,035,494; Indonesia 287,886,783; Pakistan 259,299,792; World 8,300,678,396",
+      "why": "As above."
+    },
+    {
+      "page": "Government of India, Press Information Bureau, Ministry of Home Affairs, 4 June 2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133845",
+      "readAt": "2026-12-23T01:09:45Z",
+      "read": "The last census was conducted in 2011. The reference date of the next is 1 March 2027",
+      "why": "The page refused the script (HTTP 403)."
+    }
+  ]
+}

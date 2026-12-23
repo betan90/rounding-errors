@@ -6,7 +6,8 @@
 //                                    (scripts/log-models.mjs, a SubagentStop hook)
 //   reports/NNN-slug/                the fact-check reports, the DeepSeek
 //                                    reviews, the sources manifest, the
-//                                    drafting archive
+//                                    drafting archive, the figures Claude
+//                                    read off a page in Chrome (browser/)
 //   reports/comparisons/*/           benchmark runs drafted from the brief
 //   reports/audits/*.md              audit findings that name the exhibit
 //   .claude/settings.json, git       when each hook arrived, against the
@@ -30,6 +31,12 @@ const RETAG = { a960a03fda1e7a171: '013' };
 // Exhibits 001 and 002 went live as HTML pages on 2026-07-11, before the site
 // moved to Astro in 639a858, so git first adds their markdown files a day late.
 const FIRST_FILE = { '001': 'index.html', '002': 'exhibit-002-argentina.html' };
+
+// First fact-checked on the day they went live, but after it, so the dates
+// alone don't show it. 011: live 09:54 UTC on 2026-10-04, checked in 59a0e0a
+// at 10:04. 026: live 09:34 UTC on 2026-12-15, the check applied in bf3624c at
+// 09:49. A later day is caught from the dates in MadeWith.astro.
+const CHECKED_LATE = ['011', '026'];
 
 let cache;
 function shared() {
@@ -124,7 +131,10 @@ export function exhibitRecord({ exhibit, slug, file }) {
       // quote in the exhibit's own sources (fact-checker.md: no fetch, no
       // passage). The claim may still be true; the claim's notes say which.
       const unquoted = j.claims.filter((c) => c.verdict === 'NOT SUPPORTED' && !(c.passage ?? '').trim()).length;
-      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims), unquoted };
+      // Short of SUPPORTED and let stand, with the reason (the final
+      // fact-check rule in CLAUDE.md).
+      const accepted = j.claims.filter((c) => c.verdict !== 'SUPPORTED' && c.accepted).map((c) => c.accepted);
+      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims), unquoted, accepted, stamped: Boolean(j.checkedAtTyped) };
     });
 
   const reviews = list(dir)
@@ -170,6 +180,12 @@ export function exhibitRecord({ exhibit, slug, file }) {
 
   const research = list(`${dir}/research`);
 
+  // Pages Claude opened in the human's Chrome (Claude in Chrome) and what it
+  // read there, with screenshots beside the file.
+  const browser = existsSync(abs(`${dir}/browser/readings.json`))
+    ? { dir: `${dir}/browser`, ...readJson(`${dir}/browser/readings.json`) }
+    : null;
+
   const comparisons = s.comparisons.filter((c) => c.exhibit === exhibit);
 
   // A finding is about this exhibit when its heading opens with it:
@@ -183,10 +199,12 @@ export function exhibitRecord({ exhibit, slug, file }) {
     published,
     runs,
     factChecks,
+    checkedLate: CHECKED_LATE.includes(exhibit),
     reviews,
     sources,
     drafting: drafting.length ? { dir: `${dir}/drafting`, runs: drafting, recovered: !before(s.hooks.archive) } : null,
     research: research.length ? { dir: `${dir}/research`, runs: research.length } : null,
+    browser,
     comparisons,
     audits,
     houseRules: s.hooks.houseRules ? { ...s.hooks.houseRules, inPlace: before(s.hooks.houseRules) } : null,

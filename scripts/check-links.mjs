@@ -14,7 +14,9 @@
 //             you've confirmed the destination is the same document)
 //   refused   401/403/406/429/503 from a server that answers the site's
 //             homepage the same way: a bot wall (Cloudflare, Wordfence) or a
-//             rate limit, not a dead page (WARNING: open it in a browser)
+//             rate limit, not a dead page (WARNING: open it in a browser).
+//             Also a server that leaves out part of its certificate chain,
+//             which browsers fill in and Node does not (epb.gov.bd, 024)
 //   suspect   refused, but the homepage loads: the wall may be page-specific,
 //             or the page may be gone behind it (WARNING: check it first)
 //   broken    404/410, any other 4xx/5xx, unknown host, or no answer after a
@@ -85,6 +87,7 @@ async function check(url) {
     r = await probe(url);
   }
   const { status, finalUrl, error } = r;
+  if (error === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') return ['refused', 'incomplete certificate chain; a browser may still open it'];
   if (status >= 200 && status < 300) {
     const strip = (u) => u.hostname.replace(/^www\./, '') + u.pathname.replace(/\/$/, '');
     return strip(new URL(url)) === strip(new URL(finalUrl)) ? ['ok', ''] : ['moved', `-> ${finalUrl}`];

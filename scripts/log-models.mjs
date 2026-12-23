@@ -90,9 +90,24 @@ function row(sessionDir, file) {
   const asked = launched(`${sessionDir}.jsonl`, info.toolUseId);
   // How long the run took, launch to its last model response, and what it spent
   // its turns on. Not to the last line: a stalled run's transcript keeps logging
-  // retried requests for hours after its last response.
+  // retried requests for hours after its last response. Less the time it sat
+  // finished before the main session sent it back in: exhibit 035's checker
+  // worked for 19 minutes and waited 5 hours between its second and third rounds.
   const launch = Math.min(...lines.map((x) => Date.parse(x.timestamp)).filter(Number.isFinite));
   const lastResponse = Math.max(...turns.map((x) => Date.parse(x.timestamp)).filter(Number.isFinite));
+  const isResult = (x) => x.type === 'user' && Array.isArray(x.message?.content) && x.message.content.some((c) => c.type === 'tool_result');
+  const served = new Set(turns);
+  let waited = 0;
+  let worked = null; // when it last answered or got a tool's result
+  for (const x of lines) {
+    const t = Date.parse(x.timestamp);
+    if (!Number.isFinite(t)) continue;
+    if (served.has(x) || isResult(x)) worked = t;
+    else if (x.type === 'user' && worked !== null && t <= lastResponse) {
+      waited += Math.max(0, t - worked);
+      worked = null;
+    }
+  }
   const tools = {};
   const seen = new Set();
   for (const x of turns) {
@@ -121,7 +136,7 @@ function row(sessionDir, file) {
     requested: asked.model ?? null,
     requestedEffort: asked.effort ?? null,
     claudeCode: turns[0].version ?? null,
-    seconds: Math.round((lastResponse - launch) / 1000),
+    seconds: Math.round((lastResponse - launch - waited) / 1000),
     tools,
     run: turns[0].agentId ?? file.replace(/^agent-|\.jsonl$/g, ''),
     ...(ended ? { ended } : {}),

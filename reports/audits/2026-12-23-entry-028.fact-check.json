@@ -1,0 +1,326 @@
+{
+  "exhibit": "corrections-entry-028",
+  "checkedAt": "2026-12-23T10:35:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Entry, what it said: 'For Portugal's land frontier his D came to 1.14, which Benoit Mandelbrot later read as a dimension', with a ledger row for 'Richardson's D'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "For Portugal's land frontier his D came to 1.14, which Benoit Mandelbrot later read as a dimension. ... label: \"Richardson's D for Portugal's land frontier\"",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, lines 95 and 29."
+    },
+    {
+      "id": 2,
+      "claim": "Entry, what it said: the last section, 'Spain has published 3 lengths for the border'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "Spain has published 3 lengths for the border: 1,232 km, 1,292 km and 1,234 km.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 103, cut at the colon."
+    },
+    {
+      "id": 3,
+      "claim": "Entry, what it said: the verdict, '4 official lengths for 1 border, 87 km apart'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "fine for a textbook. 4 official lengths for 1 border, 87 km apart.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 39."
+    },
+    {
+      "id": 4,
+      "claim": "Entry, what it said: the 1926 convention 'left the lands of Olivenza unmarked, because Portugal does not recognise Spanish sovereignty there'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "A 2022 study of its markers records that the 1926 convention left the lands of Olivenza unmarked, because Portugal does not recognise Spanish sovereignty there.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 85."
+    },
+    {
+      "id": 5,
+      "claim": "Entry, what it said: the ministry's file gives 1,234 km 'and names no source'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "It gives the border as 1,234 km and names no source.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 89."
+    },
+    {
+      "id": 6,
+      "claim": "Entry, what it said: Portugal's figure is 85 km 'more than Spain's newest figure', and 'the old yearbooks' gave 2,013 km",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "That is 85 km, about 6.9%, more than Spain's newest figure. ... 51 km below the 2,013 km the old yearbooks gave the peninsula's land borders alone.",
+      "verdict": "SUPPORTED",
+      "notes": "Both verbatim, line 91."
+    },
+    {
+      "id": 7,
+      "claim": "Entry, what it said: of the 20%, the book 'gives no source'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "It gives no source for the 20%. ... The book gives no source for the 20 percent.",
+      "verdict": "SUPPORTED",
+      "notes": "The words are in the body, line 97, and in the source line, line 77."
+    },
+    {
+      "id": 8,
+      "claim": "Entry, what it said: the chart note, 'the ledger already gives all of them', and the 2,013 km in the '2001 to 2008 yearbooks'",
+      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "passage": "There are 4 official lengths for 1 border, and the ledger already gives all of them ... Spain, peninsula land borders only, 2001 to 2008 yearbooks",
+      "verdict": "SUPPORTED",
+      "notes": "Both verbatim, lines 42 and 27."
+    },
+    {
+      "id": 9,
+      "claim": "Entry, what was wrong: \"Richardson's figure was the slope of a line, -0.14. The 1.14 is what Mandelbrot made of it in 1967.\"",
+      "source": "The 2 archived Yale pages in the exhibit's list",
+      "passage": "s = -0.14 for the land frontier of Portugal, ... In 1967 Mandelbrot interpreted the slope in Richardson's measurements. ... D = 1.14 for the land frontier of Portugal,",
+      "verdict": "SUPPORTED",
+      "notes": "The slope is on Yale's Richardson page and the dimension on its Mandelbrot page."
+    },
+    {
+      "id": 10,
+      "claim": "Entry, what was wrong: \"The ministry's own file said 1,215 km in all 10 editions read from April 2015 to February 2025.\"",
+      "source": "11 captures of the ministry's file from web.archive.org, read as converted text",
+      "passage": "Límites: Portugal colinda al norte y este con España (1.215 km.) y al oeste y sur con el océano Atlántico (832 km.).",
+      "verdict": "SUPPORTED",
+      "notes": "The 11 captures carry 10 printed edition dates, February 2019 twice, and all give 1.215."
+    },
+    {
+      "id": 11,
+      "claim": "Entry, what was wrong: \"Spain's yearbook gave 987 km in 1912, 1930 and 1950, and 1,075 km in 1960 and 1965.\"",
+      "source": "The 5 scans at https://www.ine.es/inebaseweb/pdfDispacher.do, td=29316 (1912), 43610 (1930), 30282 (1950), 173943 (1960) and 176395 (1965)",
+      "passage": "Frontera portuguesa, al O. (4) 98 7 ... Anuario 1912 // Frontera portuguesa, al O 98 7 ... Anuario 1930 // Frontera portuguesa ... 67 7 98 7 ... Anuario 1950 // Frontera portuguesa 1 .07 5 ... Anuario 1960 // Frontera portuguesa 1 .075 ... Anuario 1965",
+      "verdict": "SUPPORTED",
+      "notes": "I read all 5 images again and every total closes: 1,481 + 1,663 + 677 + 987 = 4,808 in 1912 and 1930, 677 + 987 + 1.5 = 1,665.5, 663 + 1,075 + 1.5 = 1,739.5 and 912 + 1,075 + 1.5 = 1,988.5."
+    },
+    {
+      "id": 12,
+      "claim": "Entry, what was wrong: \"So there are at least 7 official lengths, 332 km apart.\"",
+      "source": "The 7 yearbooks, the ministry's file and ine.es pin2022/7, all in the exhibit's list",
+      "passage": "98 7 // 1 .075 // España (1.215 km) // 1 .232 // España (1.234 km) // 1.292 // 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "987, 1,075, 1,215, 1,232, 1,234, 1,292 and 1,319 km are 7 lengths, and 1,319 - 987 = 332."
+    },
+    {
+      "id": 13,
+      "claim": "Entry, what was wrong: \"The 1858 yearbook gives another, 798 km, 6 years before the treaty that drew the line.\"",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=191997&L=0 and https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "Las frontera s de Portugal comprenden 798 kilómetros, y 430 las de Francia . ... El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864",
+      "verdict": "SUPPORTED",
+      "notes": "1864 is 6 years after 1858; the southern stretch had to wait for the 1926 convention, which the exhibit says and the entry does not need."
+    },
+    {
+      "id": 14,
+      "claim": "Entry, what was wrong: \"The study gives the reason Olivenza has no markers as its being left out of the agreements, and mentions the sovereignty without calling it the cause.\"",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "dejando fuera de los acuerdos y, por lo tanto, sin amojonar las tierras de Olivenza, donde el gobierno portugués no reconoce la soberanía española.",
+      "verdict": "SUPPORTED",
+      "notes": "\"Por lo tanto\" ties the missing markers to the agreements, and \"donde\" only locates the dispute."
+    },
+    {
+      "id": 15,
+      "claim": "Entry, what was wrong: \"The ministry's section ends with a source line, though none sits beside the length.\"",
+      "source": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "Nº de Residentes Españoles:18.341. (Fuente: Instituto Nacional de Estadística). 1.2. Geografía",
+      "verdict": "SUPPORTED",
+      "notes": "Those are the last words of section 1.1 in the November 2026 file, the edition the published version cited."
+    },
+    {
+      "id": 16,
+      "claim": "Entry, what was wrong: \"November 2026 is the date of the file, not of a measurement.\"",
+      "source": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "NOVIEMBRE 2026",
+      "verdict": "SUPPORTED",
+      "notes": "The date heads the file and no measurement is dated; the exhibit no longer calls the 1,234 km the newest."
+    },
+    {
+      "id": 17,
+      "claim": "Entry, what was wrong: \"The 1988 yearbook's total was 1,945 km, and the 2,013 km was read in 4 yearbooks, not in every one from 2001 to 2008.\"",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0 and the 2001, 2004, 2005 and 2008 yearbooks",
+      "passage": "1 .945 71 2 1 .232 1 ... 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "The 4 yearbooks on disk each give 2,013, and 1988's total is 1,945."
+    },
+    {
+      "id": 18,
+      "claim": "Entry, what was wrong: \"Of the book, 1 chapter was read, not its references.\"",
+      "source": "reports/028-spain-portugal-border/sources/13.txt, the browser reading note",
+      "passage": "George G. Szpiro, The Secret Life of Numbers (Joseph Henry Press, 2006), chapter 40, \"The Fractal Dimension of Israel's Security Barrier (Geography)\", pages 161 to 163.",
+      "verdict": "SUPPORTED",
+      "notes": "The note covers 1 chapter, and round 3's claim 36 records a References section from page 195 that nobody opened."
+    },
+    {
+      "id": 19,
+      "claim": "Entry, how it got here: \"All of it was in the first version, d788904, on 2026-12-18.\"",
+      "source": "The git log saved by the main session on 2026-12-22 (evidence.txt, section 3), and the published version itself",
+      "passage": "d788904 | Claude | 2026-12-18T13:59:15Z | Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
+      "verdict": "SUPPORTED",
+      "notes": "I read that version through, and every line quoted under what it said is in it."
+    },
+    {
+      "id": 20,
+      "claim": "Entry, how it got here: \"The first round of fact-checking that day passed the 1.14 as Richardson's.\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round1.json, claim 19",
+      "passage": "For Portugal's land frontier he got 1.14 (ledger: Richardson's fractal dimension for Portugal's land frontier: 1.14)",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 marked that claim SUPPORTED, and its report carries 18 December."
+    },
+    {
+      "id": 21,
+      "claim": "Entry, how it got here: \"The second called it 'Richardson's D', and the exhibit took the phrase.\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round2.json, claim 26, and the published version, git d788904",
+      "passage": "1.14 is right, but it is Richardson's D in L(d) = M * d^(1-D), not a rate ... label: \"Richardson's D for Portugal's land frontier\"",
+      "verdict": "SUPPORTED",
+      "notes": "Round 2 read \"the rate came to 1.14\" and \"Richardson's dimension\", and the published version has \"his D\" and \"Richardson's D\" in their place."
+    },
+    {
+      "id": 22,
+      "claim": "Entry, how it got here: \"The page it was read on gives both men's work.\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round1.json (claims 18 to 20), quoting gauss.math.yale.edu",
+      "passage": "An early quantitative assessment of this effect was done by Lewis Richardson in 1961. ... D = 1.14 for the land frontier of Portugal ... In 1967 Mandelbrot interpreted D as a dimension and described these geological features as statistically self-similar.",
+      "verdict": "SUPPORTED",
+      "notes": "The page itself no longer opens, but round 1 quoted all 3 sentences from that 1 address."
+    },
+    {
+      "id": 23,
+      "claim": "Entry, what it says now: 'For Portugal's land frontier his slope came to -0.14. In 1967 Benoit Mandelbrot read such slopes as a dimension, which makes Portugal's 1.14.'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "For Portugal's land frontier his slope came to -0.14. In 1967 Benoit Mandelbrot read such slopes as a dimension, which makes Portugal's 1.14.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 138."
+    },
+    {
+      "id": 24,
+      "claim": "Entry, what it says now: 'At least 7 official lengths for 1 border, 332 km apart.'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "fine for a textbook. At least 7 official lengths for 1 border, 332 km apart.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 45."
+    },
+    {
+      "id": 25,
+      "claim": "Entry, what it says now: 'Since the treaty, the Spanish editions linked here give 6 lengths'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "Since the treaty, the Spanish editions linked here give 6 lengths.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 146."
+    },
+    {
+      "id": 26,
+      "claim": "Entry, what it says now: \"the ledger and the body have the 987, the 1,075 and the 1,215 km, and a new last paragraph gives the 798 km and why it is not counted\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "value: \"987 km\" ... value: \"1,075 km\" ... value: \"1,215 km\" ... In 1950 it was 987 km. In 1965 it was 1,075 km ... give the border as 1,215 km. ... Spain's yearbook for 1858 said 798 km, the sum of 6 stretches measured in straight lines. The treaty came 6 years later, so that figure is not counted here.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 13, 15, 21, 130, 132 and 148."
+    },
+    {
+      "id": 27,
+      "claim": "Entry, what it says now: Olivenza was left 'out, and so unmarked. Portugal does not recognise Spanish sovereignty there.'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "left the lands of Olivenza out, and so unmarked. Portugal does not recognise Spanish sovereignty there.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 128."
+    },
+    {
+      "id": 28,
+      "claim": "Entry, what it says now: 'None of the 12 gives a source beside it', the 85 km is 'more than the ministry gives now', the 2,013 km is the 2008 yearbook's, and the book 'names no textbook'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "None of the 12 gives a source beside it ... That is 85 km, about 6.9%, more than the ministry gives now. ... the 2,013 km the 2008 yearbook gave the peninsula's land borders alone. ... It names no textbook.",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 are in the body, lines 132, 134 and 140; the ledger row for the 2,013 km names all 4 yearbooks, as the entry's account of what was wrong implies."
+    },
+    {
+      "id": 29,
+      "claim": "Entry, what it says now: \"The yearbooks 'from 2009 to 2020 leave the table out', where the body said that later yearbooks dropped it.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "passage": "The yearbooks from 2009 to 2020 leave the table out. // Later yearbooks dropped the table.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 130 now and line 87 then; this was round 3's claim 11, missing from the entry last time."
+    },
+    {
+      "id": 30,
+      "claim": "Entry, what it says now: \"The closing note adds that neither agreement covers Olivenza.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "passage": "The line was drawn by a treaty in 1864 and a convention in 1926. Neither covers Olivenza. // The treaties that drew the line date from 1864 and 1926.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 47 now and line 41 then; this was round 3's claim 28, missing from the entry last time."
+    },
+    {
+      "id": 31,
+      "claim": "Entry, what it says now: \"The ledger is 'by source', no longer 'by who measured it'.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "passage": "The numbers: the land border between Spain and Portugal, by source // The numbers: the land border between Spain and Portugal, by who measured it",
+      "verdict": "SUPPORTED",
+      "notes": "Both verbatim, line 10 in each version."
+    },
+    {
+      "id": 32,
+      "claim": "Entry, what it says now: \"A new line says that none of the official lengths is published with the scale it was measured at.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "None of the 7 official lengths above is published with the scale it was measured at.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 138, and not in the published version."
+    },
+    {
+      "id": 33,
+      "claim": "Entry, what it says now: \"The yearbooks for 1858, 1950, 1965, 2001, 2004 and 2005, 2 archived editions of the ministry's file and 2 archived pages from Yale are linked.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md",
+      "passage": "urlLabel: \"ine.es, 2001 (PDF)\" ... urlLabel: \"ine.es, 2004 (PDF)\" ... urlLabel: \"ine.es, 2005 (PDF)\" ... urlLabel: \"ine.es, 1858 (scanned PDF)\" ... urlLabel: \"web.archive.org, February 2025 edition (PDF)\" ... urlLabel: \"web.archive.org, February 2026 edition (PDF)\" ... urlLabel: \"ine.es, 1950 (scanned PDF)\" ... urlLabel: \"ine.es, 1965 (scanned PDF)\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 10 links are in the sources, with 2 labelled \"web.archive.org (Yale, 2010)\", and none was in the published version."
+    },
+    {
+      "id": 34,
+      "claim": "Entry, what it says now: \"The gap between the 2 current figures is still 85 km, 6.9%.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, against git d788904",
+      "passage": "value: \"85 km / 6.9%\"",
+      "verdict": "SUPPORTED",
+      "notes": "The value is the same in both versions, line 27 now and line 21 then; Portugal's figure was last readable in the 2023 edition, as the ledger label shows."
+    },
+    {
+      "id": 35,
+      "claim": "Entry, caught by: \"The repo-wide consistency audit of 2026-12-22 (findings 8 and 11, reports/audits/2026-12-22.md), for the 2,013 km's yearbooks and for the 1.14, whose source would not open\"",
+      "source": "reports/audits/2026-12-22.md",
+      "passage": "**028's only source for Richardson's 1.14 is a page whose certificate expired on 24 August 2026.** ... the page would not open even with the certificate check off ... **028's 2,013 km row says \"2001 to 2008 yearbooks\"; 4 of them were read.**",
+      "verdict": "SUPPORTED",
+      "notes": "Finding 8 is the 1.14's source and finding 11 the 2,013 km row."
+    },
+    {
+      "id": 36,
+      "claim": "Entry, caught by: \"the main session, which read that source in an archived copy the next day\"",
+      "source": "The main session's reading note (scratchpad, final/old028/06.txt)",
+      "passage": "Read on 23 December 2026 from the Internet Archive's 2015 copy of the same Yale course pages at their earlier address, classes.yale.edu/fractals/Panorama/Nature/Coastlines/",
+      "verdict": "SUPPORTED",
+      "notes": "The audit is dated 22 December and the reading 23 December."
+    },
+    {
+      "id": 37,
+      "claim": "Entry, caught by: \"the fact-checker on 2026-12-23 (claims 11, 13, 20, 23 to 25, 28, 29, 32, 36 and 38, reports/028-spain-portugal-border/fact-check-output.round3.json), for the rest\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round3.json",
+      "passage": "\"id\": 11 ... \"id\": 13 ... \"id\": 20 ... \"id\": 23 ... \"id\": 24 ... \"id\": 25 ... \"id\": 28 ... \"id\": 29 ... \"id\": 32 ... \"id\": 36 ... \"id\": 38",
+      "verdict": "SUPPORTED",
+      "notes": "I listed that report again: these 11 are exactly its claims short of SUPPORTED, and the entry now covers what each was about."
+    },
+    {
+      "id": 38,
+      "claim": "Entry, caught by: \"Its next run (round4.json) found a search engine's copy of the ministry's file with 1,215 km, and the main session read the editions in the Internet Archive.\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round4.json (claim 39)",
+      "passage": "a search engine's text of this same link in its May 2022 edition, and of older copies of the file, reads \"Portugal colinda al norte y este con España (1.215 km.)\", which I could not open (binary PDF)",
+      "verdict": "SUPPORTED",
+      "notes": "The 12 captures the main session read are on disk."
+    },
+    {
+      "id": 39,
+      "claim": "Entry, caught by: \"The run after that (round5.json) found the 987 km and the 1,075 km in the statistics office's scans of its old yearbooks.\"",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round5.json (claim 3)",
+      "passage": "the same table in the same INE collection as the linked 1988 scan gives 2 more, both still printed after the 1864 treaty and the 1926 convention: 987 km in 1912 (td=29316), 1930 (td=43610) and 1950, and 1,075 km in 1960 (td=173943) and 1965",
+      "verdict": "SUPPORTED",
+      "notes": "The pages come from INE's own historical collection, as each one's footer says."
+    },
+    {
+      "id": 40,
+      "claim": "The page's own rule, applied to this entry: \"every fix made to a published exhibit, note or page is logged here, not folded quietly into an edit\"",
+      "source": "src/pages/corrections.astro, line 39, and the published version, git d788904, line 80",
+      "passage": "The percentages are arithmetic on the published figures.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Comparing the 2 versions line by line leaves 1 unlogged fix: the published disclosure called both percentages arithmetic, but the 20% is the book's own; the exhibit says so since today (line 122), 029's entry logs the same slip, and I found it in round 5 (claim 56) without saying then that the log needed it. Suggested wording: at the end of line 120, \"The disclosure: 'The percentages are arithmetic on the published figures.'\"; at the end of line 122, \"The 20% is the book's own, not arithmetic.\"; in line 126, before its last sentence, \"The disclosure says the 20% is the book's.\"; and at the end of line 128, \"in the statistics office's scans of its old yearbooks, and the slip in the disclosure.\""
+    }
+  ]
+}

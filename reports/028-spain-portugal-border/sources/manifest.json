@@ -1,0 +1,184 @@
+{
+  "exhibit": "028",
+  "fetchedAt": "2026-12-23T09:43:07.242Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Instituto Nacional de Estadística (Spain), from the Dirección General del Instituto Geográfico Nacional",
+      "text": "Anuario Estadístico de España 2008, chapter 1, table 1.1.2 \"Longitud de las costas y fronteras\" (page 8): total peninsula land borders 2,013 km; Frontera con Francia y Andorra 720; Frontera con Portugal 1,292; Límite con Gibraltar 1, in the next row; Ceuta 8 and Melilla 11. The table is absent from the same chapter of the yearbooks for 2009 to 2020.",
+      "url": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 78691,
+      "sha256": "e4e3c735a9921d445c84f5f4a79b0fe5cc6066fad8c83cd72842e62fef9c8500"
+    },
+    {
+      "id": "02",
+      "name": "Instituto Nacional de Estadística (Spain), 2001 yearbook, from the same institute",
+      "text": "Anuario Estadístico de España 2001, chapter 1, table 1.1.3 \"Longitud de las costas y fronteras\" (page 7): the same peninsula land-border rows, 2,013 km in total; Frontera con Francia y Andorra 720; Frontera con Portugal 1,292; Límite con Gibraltar 1.",
+      "url": "https://www.ine.es/prodyser/pubweb/anuario01/01territ.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 126664,
+      "sha256": "651d400fff841ad27bbf106550c13c13e36a4642bf726aed8bb86d195b7287d2"
+    },
+    {
+      "id": "03",
+      "name": "Instituto Nacional de Estadística (Spain), 2004 yearbook, from the same institute",
+      "text": "Anuario Estadístico de España 2004, chapter 1, table 1.1.2 \"Longitud de las costas y fronteras\" (page 10): the same peninsula land-border rows, 2,013 km in total; Frontera con Francia y Andorra 720; Frontera con Portugal 1,292; Límite con Gibraltar 1.",
+      "url": "https://www.ine.es/prodyser/pubweb/anuario04/anu04_1entorno.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 81355,
+      "sha256": "2f97f42b36d63729f9155497296cb9dfed5f0e7dec3c1131f2e58097cd0b08c4"
+    },
+    {
+      "id": "04",
+      "name": "Instituto Nacional de Estadística (Spain), 2005 yearbook, from the same institute",
+      "text": "Anuario Estadístico de España 2005, chapter 1, table 1.1.2 \"Longitud de las costas y fronteras\" (page 10): the same peninsula land-border rows, 2,013 km in total; Frontera con Francia y Andorra 720; Frontera con Portugal 1,292; Límite con Gibraltar 1.",
+      "url": "https://www.ine.es/prodyser/pubweb/anuario05/anu05_1entorno.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 83933,
+      "sha256": "42fba70394a455807aa71fadf3a093cb3ea6daf4ad90e645bc401b7f3f94017d"
+    },
+    {
+      "id": "05",
+      "name": "Instituto Nacional de Estadística (Spain), historical collection",
+      "text": "Anuario 1988, chapter 1, 1.2.1 \"Desarrollo de costas y fronteras\" (scanned page): Total de las fronteras terrestres 1,945; Frontera con Francia y Andorra 712; Frontera con Portugal 1,232; Límite con Gibraltar 1; the table notes that its figures were corrected to the latest measurements of the Dirección General del Instituto Geográfico Nacional.",
+      "url": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 1956,
+      "sha256": "7b28988a3898f4156f5766a2d11d8642dfa73a65df6c7af0f725ce624d955194"
+    },
+    {
+      "id": "06",
+      "name": "Oficina de Información Diplomática, Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (Spain)",
+      "text": "Ficha país Portugal, November 2026, section 1.1: \"Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).\" No source is given beside the figure.",
+      "url": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 40629,
+      "sha256": "1412adf2e876cf8be193bee49279510d710b3cb944435d82ccf4be03222433d0"
+    },
+    {
+      "id": "07",
+      "name": "Instituto Nacional de Estadística (Spain) and Instituto Nacional de Estatística (Portugal), co-editors",
+      "text": "Península Ibérica en cifras 2022, \"Características del territorio, 2021\": Portugal, international land border 1,319 km; Spain, international land border 1,962 km; source \"Datos nacionales\". The 2018, 2019, 2020, 2021 and 2023 editions give the same land borders, at the same address with the year changed. The 2024 edition names both institutes as co-editors.",
+      "url": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 1907,
+      "sha256": "1601a4bbdd56d10766983d7adc9db94c696d3c539ca323de1cb011f781b8380e"
+    },
+    {
+      "id": "08",
+      "name": "Heriberto Cairo, Dulce Simões and Sergio González, Scripta Nova",
+      "text": "\"Microgeopolítica de las fronteras\", Scripta Nova 26(1), 2022, pages 53 to 76: \"El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864\"; the Convenio de Límites signed on 29 June 1926 settled the southern section and left \"sin amojonar las tierras de Olivenza, donde el gobierno portugués no reconoce la soberanía española\".",
+      "url": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 75311,
+      "sha256": "3f49623e9c21d6b5e3cb3642256e2ef0185ec4c1f04a48c9b5024599a708ffd1"
+    },
+    {
+      "id": "09",
+      "name": "Yale University, Fractal Geometry notes, on Richardson",
+      "text": "\"Richardson's observations\": dated 1961; he measured coasts and the land frontiers of Germany and Portugal at different scales, found that \"as the scale is reduced, the length increases rapidly\", and found the points well fit by a straight line, with a slope of -0.14 for the land frontier of Portugal. Linked to the Internet Archive's 2010 copy, because the certificate on Yale's current address expired in August 2026.",
+      "url": "https://web.archive.org/web/20100628054259/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesRichardson.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 1229,
+      "sha256": "cc45f07348f0adab7df13264ffa0fbf4ad04b51f18713ac6392e19a39d087f90"
+    },
+    {
+      "id": "10",
+      "name": "Yale University, Fractal Geometry notes, on Mandelbrot",
+      "text": "\"Mandelbrot's interpretation of the slope\": in 1967 Mandelbrot interpreted the slope in Richardson's measurements as 1 - D, with D the dimension; \"D = 1.14 for the land frontier of Portugal\". Linked to the Internet Archive's 2010 copy, as above.",
+      "url": "https://web.archive.org/web/20100628055153/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesMandelbrot.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 1609,
+      "sha256": "1504aa615b019916cd1e07f9278fbf2316208439a421a839b7b333608c8f4858"
+    },
+    {
+      "id": "11",
+      "name": "MacTutor History of Mathematics, University of St Andrews",
+      "text": "Biography of Lewis Fry Richardson: born 11 October 1881, died 30 September 1953.",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Richardson.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 12522,
+      "sha256": "9c067229a9a870359738e9d3bdffd9c6b878c93b0030319741e67fb58b735f6e"
+    },
+    {
+      "id": "12",
+      "name": "Benoit Mandelbrot, Science",
+      "text": "\"How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension\", Science 156(3775), pages 636 to 638, 5 May 1967, DOI 10.1126/science.156.3775.636. Checked against the Scilit bibliographic record; the publisher's page did not open.",
+      "url": "https://scilit.com/publications/dae5f51d7b8a10039b5ece846c7e47a9",
+      "status": "manual",
+      "chars": 541,
+      "sha256": "45f5302d02c37b8bf60a4d6d63f71f033710145564d0cdd6f9034effc4d5b1d0"
+    },
+    {
+      "id": "13",
+      "name": "George G. Szpiro, The Secret Life of Numbers (Joseph Henry Press, National Academies Press, 2006)",
+      "text": "\"In Spanish and Portuguese textbooks, for example, the lengths of the common border deviate by up to 20 percent\", because the smaller state uses larger-scale maps to depict itself, which results in longer borders. The chapter names no textbook.",
+      "url": "https://www.nationalacademies.org/read/11543/chapter/41",
+      "status": "manual",
+      "chars": 654,
+      "sha256": "9cfca9a76b85f47b81c1ec4842e21db8a439b4e42df2f062e157c04152093a5a"
+    },
+    {
+      "id": "14",
+      "name": "Instituto Nacional de Estadística (Spain), historical collection, 1858 yearbook",
+      "text": "Anuario 1858, \"Reseña geográfica\" (scanned pages): \"Las fronteras de Portugal comprenden 798 kilómetros, y 430 las de Francia\", with a land total of 1,228. The Portuguese border is described in 6 stretches, 226 + 87 + 148 + 46 + 100 + 191 km, in a text that says it measures its stretches \"en línea recta\".",
+      "url": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=191997&L=0",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 39133,
+      "sha256": "6e0e068eeb7817754480bdcc4e955e46f2043ae37e00a7d2fb431c22d97e15c1"
+    },
+    {
+      "id": "15",
+      "name": "Oficina de Información Diplomática (Spain), the same country file, February 2025 edition",
+      "text": "Ficha país Portugal, February 2025, section 1.1: \"España (1.215 km)\", with no source beside the figure. 9 earlier editions read in the Internet Archive give the same length: April 2015, March and November 2016, June 2018, February 2019, February 2021, May 2022, May 2023 and June 2024. Linked to the archive's copy of 22 October 2025.",
+      "url": "https://web.archive.org/web/20251022083502/https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 47579,
+      "sha256": "e49fa1fdf532e76739a5551a2f9f23ca4e9f64b2d5b3f239fa00f7629fa9e96f"
+    },
+    {
+      "id": "16",
+      "name": "Oficina de Información Diplomática (Spain), the same country file, February 2026 edition",
+      "text": "Ficha país Portugal, February 2026, section 1.1: \"España (1.234 km)\", with no source beside the figure and no note of the change. Linked to the archive's copy of 10 July 2026.",
+      "url": "https://web.archive.org/web/20260710193412/https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 47201,
+      "sha256": "d5dfe192d925b1f445cd8343d9419f6ab7bb1351fc7796b033cda92348fdb133"
+    },
+    {
+      "id": "17",
+      "name": "Instituto Nacional de Estadística (Spain), historical collection, 1950 yearbook",
+      "text": "Anuario 1950, \"Desarrollo de costas y fronteras\" (scanned page): Fronteras francesa y andorrana 677; Frontera portuguesa 987; Frontera de Gibraltar 1.5; Total de fronteras terrestres 1,665.5.",
+      "url": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=30282&L=0",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 1355,
+      "sha256": "052b2249b5d208254530c6c10cfef98be34e9812105e6a5292ecdd491f569e71"
+    },
+    {
+      "id": "18",
+      "name": "Instituto Nacional de Estadística (Spain), historical collection, 1965 yearbook",
+      "text": "Anuario 1965, 1.2.1 \"Desarrollo de costas y fronteras\" (scanned page): land borders, total 1,988.5; Fronteras francesa y andorrana 912; Frontera portuguesa 1,075; Frontera de Gibraltar 1.5; the table notes that its figures were corrected to the latest measurements of the Instituto Geográfico y Catastral.",
+      "url": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=176395&L=0",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 1450,
+      "sha256": "a4657e7405ca53150c7dd973254415fae4ba91f5aea5f81711e1ceebf6c2156f"
+    }
+  ]
+}

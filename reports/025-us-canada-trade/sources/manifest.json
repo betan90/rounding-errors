@@ -1,0 +1,46 @@
+{
+  "exhibit": "025",
+  "fetchedAt": "2026-12-23T03:36:28.676Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Bruce C. Walter, US Bureau of the Census",
+      "text": "\"Quality Issues Affecting the Compilation of the U.S. Merchandise Trade Statistics\", in Peter Hooper and J. David Richardson (eds.), International Economic Transactions: Issues in Measurement and Empirical Research, NBER and University of Chicago Press, 1991. The author is assistant chief for methodology and quality assurance in the Census Bureau's Foreign Trade Division (p. 89). A 1971 agreement between the Census Bureau and Statistics Canada to reconcile discrepancies every year; the northbound gap of $400 million, about 4.5%, in 1970 and 1971, $2.3 billion, just over 7%, in 1978, and $11.5 billion, over 20% of trade, in 1986; nonreceipt of US export documents estimated at about $10.2 billion in 1986, \"one in every five dollars of U.S. exports to Canada\"; a meeting of the heads of both countries' customs and statistical agencies in Washington in March 1987 (p. 93). Supplements for undocumented exports added to aggregate totals for 1987 and back to 1970; the July 1987 Memorandum of Understanding; the exchange from the release of January 1990 statistics; the elimination of approximately 2.5 million US export documents annually (p. 94).",
+      "url": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "status": "manual",
+      "error": "HTTP 403",
+      "chars": 49657,
+      "sha256": "fbb9fbff5a7b36f889f728d4933756d0e083012b409b9b03a91bd1e400974633"
+    },
+    {
+      "id": "02",
+      "name": "US General Accounting Office",
+      "text": "Measuring U.S.-Canada Trade, GGD-94-4, January 1994: a 1971 reconciliation discrepancy of $400 million; \"by 1986, the discrepancy was up to $11.5 billion, accounting for more than 20 percent of total trade\" (p. 23); $10.2 billion, 87 percent, of the 1986 discrepancy attributed to Customs' nonreceipt of export documents, which Census \"attributed ... mainly to exporters failing to properly file export documents\"; the memorandum of understanding agreed by the agency heads at a meeting in Montreal on 29 July 1987 (p. 24); substitution of each other's import data from January 1990 (p. 25).",
+      "url": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 200726,
+      "sha256": "9b05bddcd425019480470839fd5c6b5cc1bf700d980acb0d65848cfc7e2467ed"
+    },
+    {
+      "id": "03",
+      "name": "US Census Bureau",
+      "text": "Kristen Nespoli, \"Successfully Sharing Foreign Trade Data\", Global Reach blog, 11 July 2013: the July 1987 decision to exchange data; implementation from the January 1990 statistics; the understatement of US exports to Canada estimated at over 20 percent; US exports to Canada of $291.8 billion in 2012; US exporters saving an estimated 574,644 hours of work, worth $10.3 million, in 2012 by not filing export documents that did not require licences.",
+      "url": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 3729,
+      "sha256": "81b262e0c22fb1b0bdb3e2dc1273e85d11dc314c16283f6c6cbc788c986d90aa"
+    },
+    {
+      "id": "04",
+      "name": "US Census Bureau, Foreign Trade Division",
+      "text": "\"Comparison studies with partner countries, port audits and information from those involved in the export process\" (export underreporting note, with figures to 1995): since 1990 the United States and Canada have each based their export statistics on the partner country's import data; before the agreement the understatement of US exports to Canada was estimated as high as 20 percent, \"in large part\" reflecting the difficulty of collecting data on overland shipments across an open border; \"There is virtually no underreporting of exports to Canada.\"",
+      "url": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 20371,
+      "sha256": "e4acd2f0db40d8e187388784899651e3d5b53e52fb50e4766c64e0af79318b54"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "exhibit": "029",
+  "fetchedAt": "2026-12-23T03:36:22.126Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Daniel Pauly and Dirk Zeller, Nature Communications",
+      "text": "\"Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining\", Nature Communications 7, 10244, 19 January 2016, DOI 10.1038/ncomms10244: the FAO world catch \"increased fairly steadily to 86 million tonnes (mt) in 1996\", followed by a \"gradual decline (−0.38 mt·per year)\"; \"the reconstructed catch peaked at 130 mt in 1996\" and \"declined strongly at a mean rate of −1.22 mt·per year\"; \"the reconstructed catches are overall 53% higher than the reported data\"; the introduction gives reconstructed catches between 1950 and 2010 as \"50% higher than data reported to FAO suggest\"; discarded catches \"are explicitly excluded from the global FAO data set\"; \"countries may sometimes send to FAO a stripped down version of the national catch data\"; 247 catch reconstructions \"had 103 unique first authors and 279 unique co-authors\".",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 69292,
+      "sha256": "25c4089e4b074c95fe3fd6aed6a5d61eb7818344b7535159180d8806cc9e7e69"
+    },
+    {
+      "id": "02",
+      "name": "D. Cressey, Nature News",
+      "text": "\"Independent study tallies 'true catch' of global fishing\", 2016, reporting the FAO's statement: the FAO said \"the idea of catch reconstructions has merit\", had some \"technical reservations\" about the trends, but \"agrees with the basic conclusions of the paper\", that catch statistics \"can and should be improved, and this requires additional funding and international collaboration and country commitment\".",
+      "url": "https://www.nature.com/doifinder/10.1038/nature.2016.19197",
+      "status": "manual",
+      "error": "bot check page",
+      "chars": 8288,
+      "sha256": "c297099e04cadb3ebda6238bcab1846a9c1234d948a4b2e979afb1e63a9e66e6"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "exhibit": "029",
+  "checkedAt": "2026-12-23T09:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the closing note, 'The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 37",
+      "passage": "The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim from the only version published before today."
+    },
+    {
+      "id": 2,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the body, 'It had \"technical reservations\" about the trends, agreed with the paper's basic conclusions, and said better statistics would need additional funding, international collaboration and country commitment.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 65",
+      "passage": "It had \"technical reservations\" about the trends, agreed with the paper's basic conclusions, and said better statistics would need additional funding, international collaboration and country commitment.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 3,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the status, '2 counts of the same catch'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 5",
+      "passage": "unreconciled: 2 counts of the same catch, 44 million tonnes apart at the 1996 peak",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim as a fragment."
+    },
+    {
+      "id": 4,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the ledger's 2 rates, 'average decline a year after 1996'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, lines 19 and 21",
+      "passage": "Reported catch, average decline a year after 1996 | Reconstructed catch, average decline a year after 1996",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in both labels."
+    },
+    {
+      "id": 5,
+      "claim": "029 entry of 2026-12-23, whatItSaid: in the closing note, 'falling about 3 times as fast since'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 37",
+      "passage": "puts it at 130 million, falling about 3 times as fast since.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 6,
+      "claim": "029 entry of 2026-12-23, whatItSaid: Rules broken, 'none. Discards are excluded from the FAO data by definition.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 32",
+      "passage": "none. Discards are excluded from the FAO data by definition.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 7,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the body, 'published a different count' and 'Add it all back and the 1996 peak becomes 130 million tonnes'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, lines 55 and 59",
+      "passage": "published a different count in Nature Communications | Add it all back and the 1996 peak becomes 130 million tonnes, 44 million more than reported.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are verbatim as fragments."
+    },
+    {
+      "id": 8,
+      "claim": "029 entry of 2026-12-23, whatItSaid: the disclosure, 'The FAO has revised its series since 2016' and 'The percentages and the 44 million tonnes are arithmetic on the published figures.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 48",
+      "passage": "The FAO has revised its series since 2016, and the current FAO figure for 1996 was not checked | The percentages and the 44 million tonnes are arithmetic on the published figures.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are verbatim, the first as a fragment."
+    },
+    {
+      "id": 9,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: What the FAO called the basic conclusions were that catch statistics can and should be improved, and that this needs funding, collaboration and commitment. The closing note stopped before that.",
+      "source": "https://www.nature.com/doifinder/10.1038/nature.2016.19197 (reports/029-global-fish-catch/sources/02.txt); the exhibit at d788904, line 37",
+      "passage": "agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment",
+      "verdict": "SUPPORTED",
+      "notes": "It follows the statement as Nature quotes it, and the old closing note ended at 'basic conclusions'."
+    },
+    {
+      "id": 10,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: Coming straight after 130 million tonnes 'falling about 3 times as fast since', it read as the FAO agreeing with the trend it had reservations about.",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 37; https://www.nature.com/doifinder/10.1038/nature.2016.19197 (reports/029-global-fish-catch/sources/02.txt)",
+      "passage": "falling about 3 times as fast since. The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions. | The FAO adds that it has some \"technical reservations\" about the trends identified",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 sentences stood side by side, and the trend is what the FAO had reservations about; it is also what audit finding 21 says."
+    },
+    {
+      "id": 11,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: The FAO's figure is landings. The other is reported catch plus estimates of what was not reported, so these are not 2 counts of the same catch.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634 (reports/029-global-fish-catch/sources/01.txt); fact-check-output.round2.json, claim 2",
+      "passage": "the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) | (‘reconstructed'=‘reported'+estimates of ‘unreported')",
+      "verdict": "SUPPORTED",
+      "notes": "1 figure leaves discards out and the other adds discards and other unreported catch as estimates, which is round 2's reason."
+    },
+    {
+      "id": 12,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: the paper attaches high uncertainty to many of them (the estimates of what was not reported)",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634 (reports/029-global-fish-catch/sources/01.txt)",
+      "passage": "Note that many reconstructions are associated with high uncertainty | We do recognize that any estimates of unreported catches implies a certain degree of uncertainty, but so do officially reported data.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The paper says 'high uncertainty' of many reconstructions, which are reported catch and estimates together, and only 'a certain degree of uncertainty' of the estimates; at line 136 of corrections.ts, change 'to many of them' to 'to many of the reconstructions', which is how the exhibit has it at line 60."
+    },
+    {
+      "id": 13,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: The paper's data end in 2010, so its 2 rates, slopes fitted to 1996 to 2010, say nothing of the years since.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634 (reports/029-global-fish-catch/sources/01.txt)",
+      "passage": "Thus, all reconstructions are brought to 2010 to ensure identical time coverage | The second breakpoint is in 1996 (the year of peak catch), with a subsequently decreasing trend (that is, slope) of −1.22 mt·per year for reconstructed catches and −0.38 mt per·year for reported catches",
+      "verdict": "SUPPORTED",
+      "notes": "Both rates are slopes from the 1996 breakpoint on a series that stops in 2010."
+    },
+    {
+      "id": 14,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: Some of the catch added back was caught illegally.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634 (reports/029-global-fish-catch/sources/01.txt)",
+      "passage": "However, for around two dozen countries (mainly in West Africa) where the number of illegally operating vessels could be inferred, the fleet size can be multiplied by appropriate catch per unit of effort rates, leading to an estimate of illegal catch in these EEZs.",
+      "verdict": "SUPPORTED",
+      "notes": "True as an estimate for around 2 dozen countries, it is round 2's reason for claim 14, and no country is named."
+    },
+    {
+      "id": 15,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: The 50% and the 53% are the paper's own, not arithmetic.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4735634 (reports/029-global-fish-catch/sources/01.txt)",
+      "passage": "We find that reconstructed global catches between 1950 and 2010 were 50% higher than data reported to FAO suggest | Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "verdict": "SUPPORTED",
+      "notes": "The paper prints both, and the 51%, which it does not print, is rightly left out."
+    },
+    {
+      "id": 16,
+      "claim": "029 entry of 2026-12-23, whatWasWrong: No listed source shows the FAO revising its series.",
+      "source": "reports/029-global-fish-catch/fact-check-output.round2.json, claim 43; reports/029-global-fish-catch/sources/01.txt and 02.txt",
+      "passage": "Neither listed source says the series was revised; an FAO page I fetched confirms 1 revision, to China's 2009 to 2016 catches.",
+      "verdict": "SUPPORTED",
+      "notes": "Both sources are from January 2016, so neither could show a revision since; round 2 found 1 on an FAO page the exhibit does not list, so the old line was unsourced and not shown false, and the entry claims no more than that."
+    },
+    {
+      "id": 17,
+      "claim": "029 entry of 2026-12-23, howItGotHere: All of it was in the first version, d788904, on 2026-12-18.",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, lines 5, 19, 21, 32, 37, 48, 55, 59 and 65; the live page saved in reports/030-pitch-audit/sources/07.txt, line 215",
+      "passage": "First committed in d788904 on 2026-12-18.",
+      "verdict": "SUPPORTED",
+      "notes": "An exact search finds all 10 phrases the entry quotes as old wording in the first version."
+    },
+    {
+      "id": 18,
+      "claim": "029 entry of 2026-12-23, howItGotHere: The exhibit's own source entry said what the FAO agreed with.",
+      "source": "src/content/exhibits/029-global-fish-catch.md at d788904, line 45",
+      "passage": "but \"agrees with the basic conclusions of the paper\", that catch statistics \"can and should be improved, and this requires additional funding and international collaboration and country commitment\".",
+      "verdict": "SUPPORTED",
+      "notes": "The source line went on past 'basic conclusions' to what they were."
+    },
+    {
+      "id": 19,
+      "claim": "029 entry of 2026-12-23, howItGotHere: So did the passage quoted in the fact-check of the same day, which marked the 2 lines on it supported (claim 21).",
+      "source": "reports/029-global-fish-catch/fact-check-output.round1.json, claim 21",
+      "passage": "The FAO adds that it has some \"technical reservations\" about the trends identified, but \"agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment\"",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 21 takes the body line and the closing note together, is marked SUPPORTED, and the report is dated 18 December 2026."
+    },
+    {
+      "id": 20,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: the closing note, 'The FAO, in a statement reported by Nature, had reservations about the trends and agreed that catch statistics should be improved.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 37",
+      "passage": "The FAO, in a statement reported by Nature, had reservations about the trends and agreed that catch statistics should be improved.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 21,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: the body, 'It had \"technical reservations\" about the trends. The basic conclusions it agreed with were that catch statistics can and should be improved, and that this needs additional funding, international collaboration and country commitment.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 66",
+      "passage": "It had \"technical reservations\" about the trends. The basic conclusions it agreed with were that catch statistics can and should be improved, and that this needs additional funding, international collaboration and country commitment.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 22,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: the status, 'reported landings and an estimate of the full catch'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 5",
+      "passage": "unreconciled: reported landings and an estimate of the full catch, 44 million tonnes apart at the 1996 peak",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim as a fragment."
+    },
+    {
+      "id": 23,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: the 2 rates, 'fitted decline a year, 1996 to 2010', 'falling about 3 times as fast from then to 2010'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, lines 19, 21 and 37",
+      "passage": "Reported catch, fitted decline a year, 1996 to 2010 | Reconstructed catch, fitted decline a year, 1996 to 2010 | puts it at 130 million, falling about 3 times as fast from then to 2010.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are verbatim; what the entry leaves out about the body's 2 rates is in claim 29."
+    },
+    {
+      "id": 24,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: Rules broken, 'none in the count: discards are excluded from the FAO data by definition. Some of the catch added back was illegal.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 32",
+      "passage": "none in the count: discards are excluded from the FAO data by definition. Some of the catch added back was illegal.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim."
+    },
+    {
+      "id": 25,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: the body, 'published a different figure', and 'Add estimates of all 4 kinds back and the 1996 peak becomes 130 million tonnes, 44 million more than reported. The paper attaches high uncertainty to many of the reconstructions.'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, lines 56 and 60",
+      "passage": "published a different figure in Nature Communications | Add estimates of all 4 kinds back and the 1996 peak becomes 130 million tonnes, 44 million more than reported. The paper attaches high uncertainty to many of the reconstructions.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are verbatim, the first as a fragment."
+    },
+    {
+      "id": 26,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: The disclosure says which percentages are the paper's.",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 48, against d788904",
+      "passage": "The current FAO figure for 1996 was not checked; the reported figures here are the ones the paper used, and its data end in 2010. The 44 million tonnes and the 51% are arithmetic on the published figures; the 50% and the 53% are the paper's own.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True of the percentages, but the entry quotes 'The FAO has revised its series since 2016' as old wording and never says that line was cut; at line 140 of corrections.ts use 'The disclosure says which percentages are the paper's, and the line on the FAO's revisions is gone.'; the disclosure's reworded line on the check of 18 December is in no entry either, which audit finding 10 counted as wording and not as a correction."
+    },
+    {
+      "id": 27,
+      "claim": "029 entry of 2026-12-23, whatItSaysNow: No figure changed.",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, against d788904",
+      "passage": "86 million tonnes | 130 million tonnes | 44 million tonnes / 51% | 0.38 million tonnes | 1.22 million tonnes | 50% | 53%",
+      "verdict": "SUPPORTED",
+      "notes": "All 7 ledger values are the same in both versions, and so are the 247, 103 and 279 in the body; the end year 2010 and the 4 kinds are additions."
+    },
+    {
+      "id": 28,
+      "claim": "029 entry of 2026-12-23, caughtBy: The repo-wide consistency audit of 2026-12-22 (finding 21, reports/audits/2026-12-22.md), for the FAO",
+      "source": "reports/audits/2026-12-22.md, finding 21",
+      "passage": "029's closing note has the FAO agreeing with a trend it had reservations about.",
+      "verdict": "SUPPORTED",
+      "notes": "Finding 21 covers the closing note and the body line, and nothing else that was changed."
+    },
+    {
+      "id": 29,
+      "claim": "029 entry of 2026-12-23, caughtBy: the fact-checker on 2026-12-23 (claims 2, 7, 8, 14, 18, 28, 29, 34, 35, 42 and 43, reports/029-global-fish-catch/fact-check-output.round2.json), for the rest",
+      "source": "reports/029-global-fish-catch/fact-check-output.round2.json, claims 28 and 35; src/content/exhibits/029-global-fish-catch.md at d788904, lines 53 and 59, and in the working tree, lines 54 and 60",
+      "passage": "then eased off by about 0.38 million tonnes a year. | The reconstructed catch fell by 1.22 million tonnes a year, about 3 times the reported rate. | then eased off by about 0.38 million tonnes a year to 2010. | From 1996 to 2010 the reconstructed catch fell by 1.22 million tonnes a year, about 3 times the reported rate.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The date and the 11 numbers are right, and claim 25 is rightly left out because it needed no change, but the changes made for 28 and 35, an end year in 2 body sentences, are described nowhere in the entry; in corrections.ts, at line 134, after 'falling about 3 times as fast since'., add 'The body gave both rates with no end year.', and at line 140, after 'falling about 3 times as fast from then to 2010'., add 'The body ends both in 2010.'"
+    },
+    {
+      "id": 30,
+      "claim": "029 entry of 2026-12-23, dateCorrected: 2026-12-23",
+      "source": "src/content/exhibits/029-global-fish-catch.md, working tree, line 49",
+      "passage": "This exhibit was corrected on 2026-12-23. Details on the corrections page.",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit's own notice gives the same date."
+    }
+  ]
+}

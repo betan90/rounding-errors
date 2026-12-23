@@ -1,0 +1,319 @@
+{
+  "exhibit": "025",
+  "checkedAt": "2026-12-23T01:22:34.306Z",
+  "checkedAtTyped": "2026-12-23T01:30:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title: \"$11.5 billion going north, 1 in 5 dollars with no paperwork\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade. The 1986 reconciliation study also revealed that, as in previous years, the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Both figures trace, but side by side they say that $11.5 billion of goods went north and a fifth of it was undocumented; $11.5 billion is the gap, and the 1 in 5 is of all US exports to Canada ($10.2 billion). Fix: \"$11.5 billion apart going north, export papers missing on 1 in 5 dollars\"."
+    },
+    {
+      "id": 2,
+      "claim": "Status: \"settled: since the January 1990 statistics, each country has compiled its exports to the other from the other's import records\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "Since 1990, under a bilateral agreement, the United States and Canada have each based their export statistics upon the partner country's import data.",
+      "verdict": "SUPPORTED",
+      "notes": "Walter p. 94 and GAO p. 25 give January 1990 as the start; the newest listed source is from 2013, and the Census Bureau's export guide (census.gov/foreign-trade/guide/sec2.html, not listed) still describes the exchange in the present tense."
+    },
+    {
+      "id": 3,
+      "claim": "Teaser: \"the same goods counted leaving 1 country and entering the other, $11.5 billion apart in 1986\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "The 1971 reconciliation showed a discrepancy of $400 million between reported U.S. exports and recorded Canadian imports. The difference rose steadily over the years, and by 1986, the discrepancy was up to $11.5 billion, accounting for more than 20 percent of total trade between the two countries.",
+      "verdict": "SUPPORTED",
+      "notes": "Right year, right pair of counts, and the teaser says \"apart\", which the title does not."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger and body: gap, 1970 and 1971, \"$400 million / about 4.5%\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent.",
+      "verdict": "SUPPORTED",
+      "notes": "Years, amount, percentage and northbound direction all match p. 93."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger and body: gap, 1978, \"$2.3 billion / just over 7%\" of northbound trade",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches p. 93."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger and body: gap, 1986, \"$11.5 billion / over 20%\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: the Census Bureau's web table has US exports to Canada of $45,332.5 million in 1986, so $11.5 billion is 20.2% of the implied Canadian count of $56.8 billion. 1986 is not the peak: GAO p. 29 gives $16 billion for 1989 (claim 27)."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger and body: Census Bureau estimate of US export documents never received, 1986, \"about $10.2 billion / 1 in 5 dollars\" of US exports to Canada",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "verdict": "SUPPORTED",
+      "notes": "Walter p. 93 has both figures, and GAO p. 24 calls the $10.2 billion \"a Census estimate\", so the credit to the Bureau holds."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: \"US export documents expected to be dropped each year under the exchange\", \"about 2.5 million\"; body: \"The United States expected to drop about 2.5 million export documents a year.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In the United States this would result in the elimination of approximately 2.5 million export documents annually.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches p. 94, and GAO p. 29 reports 5 million fewer declarations in 1990 for the 2 countries together, which fits."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger and body: US exports to Canada, 2012, \"$291.8 billion\"",
+      "source": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html",
+      "passage": "For 2012, U.S. exports to Canada totaled $291.8 billion and Canadian exports to the United States totaled $329.9 billion",
+      "verdict": "SUPPORTED",
+      "notes": "Right year and direction, as reported in July 2013; the Bureau's web table (census.gov/foreign-trade/balance/c1220.html, not listed) now shows $292,650.5 million for 2012."
+    },
+    {
+      "id": 10,
+      "claim": "ledgerNote: \"the Census Bureau's 1991 paper\"; chartNote: \"The Census Bureau's 1991 paper\"; body: \"its own 1991 write-up\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In this paper I will discuss these changes and their impact on the quality of the trade statistics. ... Bruce C. Walter is assistant chief for methodology and quality assurance in the Foreign Trade Division of the U.S. Bureau of the Census.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The author is a Bureau official, but this is his signed, first-person chapter in an NBER conference volume, and nothing in it presents it as a Census Bureau publication. Fix in all 3 places: \"a 1991 paper by the Census Bureau's Bruce C. Walter\"."
+    },
+    {
+      "id": 11,
+      "claim": "ledgerNote: the gaps are for northbound trade, and \"the paper does not print either side's total for those years\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade.",
+      "verdict": "SUPPORTED",
+      "notes": "Read pp. 89 to 105 in full: the only trade totals are for US trade with the world, 1969 and 1989 (p. 91)."
+    },
+    {
+      "id": 12,
+      "claim": "chartNote: the paper \"gives the gap for 4 years, 1970, 1971, 1978 and 1986, and neither side's total, and a line drawn through 4 points 16 years apart would invent the years in between\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade. By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 4 years are right, but only the first and last are 16 years apart, and the listed GAO report holds a fifth point, $16 billion in 1989 (p. 29). Fix: \"a line drawn through 4 points over 16 years would invent the years in between\"."
+    },
+    {
+      "id": 13,
+      "claim": "Verdict: \"Fraud detected: none shown.\"; body: \"Nobody is shown to have.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "For years, U.S. and Canadian government officials were aware of a serious undercount of U.S. exports to Canada, mainly because of the failure of exporters to file export documents with U.S. Customs.",
+      "verdict": "SUPPORTED",
+      "notes": "None of the 4 sources alleges fraud in the Canadian gap; the 1997 Census report's \"intentional fraud\" is about US exports in general, and its example is Miami shipments to Central and South America."
+    },
+    {
+      "id": 14,
+      "claim": "Verdict: \"Rules broken: the filing requirement, by the Census Bureau's account. GAO reports that Census attributed the undercount mainly to exporters failing to properly file export documents.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "Census has attributed the undercount mainly to exporters failing to properly file export documents with U.S. Customs.",
+      "verdict": "SUPPORTED",
+      "notes": "Close paraphrase of p. 24, correctly layered as GAO reporting what Census said."
+    },
+    {
+      "id": 15,
+      "claim": "Verdict: usefulness \"low before 1990, when US exports to Canada were understated by up to a fifth\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "Before this agreement, however, the understatement of U.S. exports to Canada was estimated to be as high as 20 percent.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Only this 1997 report caps it at 20 percent: the Bureau's 2013 post says the understatement \"had reached over 20 percent\", Walter p. 93 and GAO p. 23 put the 1986 gap at over 20 percent, and GAO p. 3 has US exports \"20 percent lower\" than Canada's count in 1986, so the exhibit contradicts its own ledger and body. \"About a fifth\" on its own would misstate 1970, 1971 and 1978 (4.5% and 7%), and \"before 1990\" skips the estimate the published totals carried from 1987 (Walter p. 94; the exhibit's own fix section). Fix: \"low by 1986, when US exports to Canada were understated by about a fifth. From 1987 the totals carried an estimate for the missing documents. Since January 1990 the figure is Canada's import count, with \\\"virtually no underreporting\\\" by the Census Bureau's account.\""
+    },
+    {
+      "id": 16,
+      "claim": "Verdict: \"Since then the figure is Canada's import count, with \\\"virtually no underreporting\\\" by the Census Bureau's account.\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "There is virtually no underreporting of exports to Canada.",
+      "verdict": "SUPPORTED",
+      "notes": "The quoted words are verbatim, in a report by the Bureau's Foreign Trade Division dated January 1997."
+    },
+    {
+      "id": 17,
+      "claim": "verdictNote: \"The goods reached Canada and were counted on the way in. The record of them leaving the United States mostly did not exist.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True only of the goods in the gap: about 4 in 5 dollars of exports had a US record, so the sentence on its own says the reverse of the source. The documents were not received, which is not the same as not existing (the 1997 report describes papers prepared but never handed in by the driver). Fix: \"The goods in the gap reached Canada and were counted on the way in. For most of them the US government never received the export document.\""
+    },
+    {
+      "id": 18,
+      "claim": "verdictNote: \"The 2 governments closed the gap by agreeing that the importing country's count would be the only count. It closed to virtually nothing once the United States let Canada do the counting.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "By defmition, the MOUhas virtually eliminated the discrepancy between the amount of goods that Canada was reporting as imported from the United States and the amount the United States said it had exported to Canada",
+      "verdict": "SUPPORTED",
+      "notes": "Rests on GAO p. 29, which the exhibit's source line does not cite; it stops at p. 25, so p. 29 should be added."
+    },
+    {
+      "id": 19,
+      "claim": "Body: \"Every shipment that crosses a border is counted twice. ... In theory the 2 numbers match, give or take freight and an exchange rate.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "Since exports from one country are mirrored by imports in another and vice versa, reconciliations are an excellent tool for analyzing trade statistics and for judging their validity.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The mirror principle holds, but \"is counted twice\" as a flat fact is contradicted by the exhibit itself: 1 in 5 dollars was not, and since 1990 no US-Canada shipment is. GAO p. 25 adds that conceptual and definitional differences also keep the 2 numbers apart. Fix: \"Every shipment that crosses a border is meant to be counted twice.\""
+    },
+    {
+      "id": 20,
+      "claim": "Body: \"In 1971 the US Census Bureau and Statistics Canada agreed to reconcile their numbers every year.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "This concern was precipitated by a 1971 agreement between the Census Bureau and Statistics Canada to conduct an annual reconciliation of discrepancies in the trade data of the two countries and to reach a mutually agreed-upon estimate of the U.S.-Canada trade balance.",
+      "verdict": "SUPPORTED",
+      "notes": "Both agencies and the year match p. 93, and GAO p. 23 gives the same year."
+    },
+    {
+      "id": 21,
+      "claim": "Body: \"The Census Bureau worked out where most of the gap went.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "The potential effect of this reporting problem is illustrated by a Census estimate that $10.2 billion (87 percent) of the $11.5 billion discrepancy in exports to Canada in 1986were caused by Customs’nonreceipt of export documents.",
+      "verdict": "SUPPORTED",
+      "notes": "GAO credits the estimate to Census. The audit's open question is settled: GAO does print 87 percent, though $10.2 billion over $11.5 billion is 88.7%, so the mismatch is GAO's and \"most\" holds either way."
+    },
+    {
+      "id": 22,
+      "claim": "Body: \"Each US export shipment was meant to come with a document, and a great many of those documents never reached the government.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "Export shipments valued from $1 to $2,500 require no documentation.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The missing documents are right, but \"each\" is wrong: low-value shipments were exempt and estimated (Walter p. 90; the 1997 Census report says the same). Fix: \"US export shipments above a low-value cutoff were meant to come with a document, and a great many of those documents never reached the government.\""
+    },
+    {
+      "id": 23,
+      "claim": "Body: \"The goods reached Canada, where customs counted them on the way in.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "reported U.S. exports were 20 percent lower than ... Canada’s recorded imports from the United States. The undercount was primarily due to the failure of exporters to report exports to Customs.",
+      "verdict": "SUPPORTED",
+      "notes": "GAO pp. 3 to 4 sets Canada's recorded imports above the US export count; the ellipsis marks a page break in the text."
+    },
+    {
+      "id": 24,
+      "claim": "Body: \"The Bureau later put the undercount down \\\"in large part\\\" to the difficulty of collecting data on overland shipments across an open border.\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "This high undercount, in large part, reflected the difficulties of collecting data on overland shipments moving across this open border.",
+      "verdict": "SUPPORTED",
+      "notes": "The quote is verbatim, the speaker is the Bureau, and January 1997 is later than the 1991 paper."
+    },
+    {
+      "id": 25,
+      "claim": "Body: \"In March 1987 the heads of both countries' customs and statistical agencies met in Washington.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In March 1987 the heads of the U.S. and Canadian customs and statistical agencies met in Washington to discuss ways of improving the accuracy of the trade statistics reported by the two countries.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches p. 93, and GAO p. 24 has the same meeting early in 1987."
+    },
+    {
+      "id": 26,
+      "claim": "Body: \"The Census Bureau added an estimate for the missing documents to its totals, back to 1970.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "These initial supplements for undocumented U.S. exports to Canada included adjustments to published totals for all months in 1987 and annual adjustments back to 1970.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches p. 94, which adds that the supplements were made only at the aggregate level; this is the sentence the verdict's \"low before 1990\" overlooks."
+    },
+    {
+      "id": 27,
+      "claim": "Body: \"In a Memorandum of Understanding signed in Montreal on 29 July 1987, the 2 governments fixed the discrepancy by agreeing to stop having it.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "On July 29,1987, at a meeting in Montreal, the agency heads formally agreed in a memorandum of understanding (Mou)-a formal negotiated information-sharing arrangement-to exchange data",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Date and city match p. 24, but no listed source says \"signed\" (the Bureau's export guide and a 2011 post do, unlisted). The gap also kept growing: GAO p. 29, citing the National Research Council, says it \"had reached a high of $16 billion in unrecorded U.S. exports to Canada in 1989\", which the exhibit never mentions. Fix: \"In a Memorandum of Understanding agreed in Montreal on 29 July 1987, the 2 governments undertook to stop having the discrepancy. In 1989, by the National Research Council's count, it reached $16 billion.\" Add p. 29 to the GAO source line."
+    },
+    {
+      "id": 28,
+      "claim": "Body: \"From the January 1990 statistics onward, each country compiled its exports to the other from the other's import records.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "this proposal finally become reality with the release of January 1990 statistics, when both countries began full use of counterpart import data to compile their export statistics.",
+      "verdict": "SUPPORTED",
+      "notes": "Walter p. 94, GAO p. 25 and the 2013 post agree on January 1990; GAO p. 4 says the exchange \"began in 1989\", which its own p. 25 does not bear out."
+    },
+    {
+      "id": 29,
+      "claim": "Body: \"The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million.\"",
+      "source": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html",
+      "passage": "It is estimated that in 2012, U.S. exporters saved 574,644 hours of work worth $10.3 million by not having to fill out export documentation that did not require licenses",
+      "verdict": "SUPPORTED",
+      "notes": "Figures and year match; the post says \"It is estimated\" without naming who did it and cites Labor Department wage data, but it is the Bureau's own post, so the credit is fair."
+    },
+    {
+      "id": 30,
+      "claim": "Body: \"That year the United States reported $291.8 billion of exports to Canada. It is a Canadian import figure.\"",
+      "source": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html",
+      "passage": "Canada would use U.S. imports from Canada as their export data, and the U.S. would use Canadian imports from the U.S. as their export data.",
+      "verdict": "SUPPORTED",
+      "notes": "The US export figure is built from Canadian import data; the Bureau's export guide (not listed) says some adjustments are made to make the two comparable."
+    },
+    {
+      "id": 31,
+      "claim": "Source line 1: chapter title, editors Peter Hooper and J. David Richardson, NBER and University of Chicago Press, 1991; the author is assistant chief for methodology and quality assurance in the Census Bureau's Foreign Trade Division (p. 89)",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "Bruce C. Walter is assistant chief for methodology and quality assurance in the Foreign Trade Division of the U.S. Bureau of the Census.",
+      "verdict": "SUPPORTED",
+      "notes": "The PDF's cover page gives the same volume title, editors and publisher, and a publication date of January 1991."
+    },
+    {
+      "id": 32,
+      "claim": "Source line 1: the reconciliation, the gaps, the $10.2 billion with \"one in every five dollars of U.S. exports to Canada\" and the March 1987 meeting on p. 93; the supplements, the July 1987 memorandum, January 1990 and the 2.5 million documents on p. 94",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "verdict": "SUPPORTED",
+      "notes": "The quote is verbatim, and every item sits between the printed page heads the source line names."
+    },
+    {
+      "id": 33,
+      "claim": "Source line 2: \"by 1986, the discrepancy was up to $11.5 billion, accounting for more than 20 percent of total trade\" (p. 23), and a 1971 reconciliation discrepancy of $400 million",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "The difference rose steadily over the years, and by 1986, the discrepancy was up to $11.5 billion, accounting for more than 20 percent of total trade between the two countries.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, but it stops before \"between the two countries\": on the Census Bureau's 1986 totals 2-way trade was $113.6 billion, of which $11.5 billion is 10%, so the 20 percent holds only for northbound trade. GAO p. 3 (\"20 percent lower than\" Canada's recorded imports) is the better passage to cite."
+    },
+    {
+      "id": 34,
+      "claim": "Source line 2: $10.2 billion, 87 percent, from Customs' nonreceipt of export documents; Census \"attributed ... mainly to exporters failing to properly file export documents\"; the memorandum agreed by the agency heads in Montreal on 29 July 1987 (p. 24); substitution from January 1990 (p. 25)",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "In January 1990, they began substituting each other’s import data for their export data",
+      "verdict": "SUPPORTED",
+      "notes": "Each item is on the page named, and this line says \"agreed\" where the body says \"signed\"."
+    },
+    {
+      "id": 35,
+      "claim": "Source line 3: Kristen Nespoli, \"Successfully Sharing Foreign Trade Data\", 11 July 2013: July 1987 decision, January 1990 statistics, understatement over 20 percent, $291.8 billion in 2012, 574,644 hours worth $10.3 million",
+      "source": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html",
+      "passage": "It was estimated the understatement of U.S. exports to Canada had reached over 20 percent.",
+      "verdict": "SUPPORTED",
+      "notes": "Author, title, date and every figure match the post."
+    },
+    {
+      "id": 36,
+      "claim": "Source line 4, given as the title: \"Comparison studies with partner countries, port audits and information from those involved in the export process\" (export underreporting note, with figures to 1995)",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "Comparison studies with partner countries, port audits and information from those involved in exports have raised two significant questions regarding the U.S. merchandise export statistics",
+      "verdict": "NOT SUPPORTED",
+      "notes": "A misquote: the page never says \"the export process\", the sentence is not its title, and its Mexico figures run to July 1996. The report is titled \"Understatement of Export Merchandise Trade Data\" and dated January 1997. Fix: \"\\\"Understatement of Export Merchandise Trade Data\\\", January 1997:\"."
+    },
+    {
+      "id": 37,
+      "claim": "Source line 4: both countries' exports based on the partner's import data since 1990; understatement estimated \"as high as 20 percent\", \"in large part\" overland shipments; \"There is virtually no underreporting of exports to Canada.\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "There is virtually no underreporting of exports to Canada. Since 1990, under a bilateral agreement, the United States and Canada have each based their export statistics upon the partner country's import data. Before this agreement, however, the understatement of U.S. exports to Canada was estimated to be as high as 20 percent. This high undercount, in large part, reflected the difficulties of collecting data on overland shipments moving across this open border.",
+      "verdict": "SUPPORTED",
+      "notes": "Everything after the title is accurate, and both quotes are verbatim."
+    },
+    {
+      "id": 38,
+      "claim": "Disclosure: the 1991 paper's text prints the 1986 gap as \"$1 1.5 billion\", a scanning artefact, and the GAO's 1994 report gives the same gap as $11.5 billion",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "verdict": "SUPPORTED",
+      "notes": "The stray space is in the text as described, and GAO p. 23 has $11.5 billion."
+    },
+    {
+      "id": 39,
+      "claim": "Disclosure: \"Neither side's published total for 1986 could be found at a primary source, so the exhibit gives only the gap.\"",
+      "source": "https://www.census.gov/foreign-trade/balance/c1220.html (not in the exhibit's sources list)",
+      "passage": "TOTAL 1986 | 45,332.5 | 68,252.7 | -22,920.2",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The Census Bureau's \"Trade in Goods with Canada\" page prints 1 side's total, US exports to Canada of $45,332.5 million in 1986, and its 12 monthly rows add to the same figure; Canada's own total was not looked for. Fix: \"The 1991 paper prints neither side's total, so the exhibit gives only the gap.\""
+    }
+  ]
+}

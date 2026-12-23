@@ -30,6 +30,8 @@ updates:
     lesson: "011"
   - date: 2026-12-03
     text: "The repo has 9 hooks on 5 events: a SessionStart hook that backfills the model log (15 November) and a SubagentStop hook that dates each fact-check report from Claude Code's own clock (3 December) were added."
+  - date: 2026-12-23
+    text: "Exhibits 024 to 030 and note 006 were written in Claude Duet, a Claude app, and not in Claude Code, which is where the rule-check hook runs; the build checked them."
 changed:
   - version: "2.1.311"
     text: "Fixed `SubagentStop` hooks running about twice a minute for each running subagent instead of once when it finishes"

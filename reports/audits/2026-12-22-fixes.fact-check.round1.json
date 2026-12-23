@@ -1,0 +1,535 @@
+{
+  "exhibit": "audit-fixes-2026-12-22",
+  "checkedAt": "2026-12-23T00:36:59.709Z",
+  "checkedAtTyped": "2026-12-23T00:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "024, The incident: 'Bangladesh Bank, the central bank, compiles the balance of payments, and takes its exports from customs data.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, table 18, p. 31 (024-june.txt)",
+      "passage": "Note:- Both exports and imports are compiled on the basis of customs data. P=Provisional; R = Revised.",
+      "verdict": "SUPPORTED",
+      "notes": "The note is printed under the bank's own balance of payments, and no saved source says the same of the bureau, so dropping it for the bureau is right."
+    },
+    {
+      "id": 2,
+      "claim": "024, The incident: 'The bank's June 2024 report put exports for the same 10 months at $33.675 billion in the balance of payments, down 6.8% on a year earlier.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, table 18, p. 31 (024-june.txt)",
+      "passage": "Exports f.o.b(including EPZ)                   49245                           52332           -23601      of FY24P | Services                                           -3987                           -4384           36139       -18698 | Debit                                          12518                           11355            -2358      33675",
+      "verdict": "SUPPORTED",
+      "notes": "The extract's columns are out of line, but the trade balances fix them (36,139 - 59,740 = -23,601 and 33,675 - 52,373 = -18,698), and 33,675 against 36,139 is a fall of 6.82%."
+    },
+    {
+      "id": 3,
+      "claim": "024, The incident: 'The gap is $13.8 billion, 29% of the bureau's figure.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, May 2024, table 12b, p. 23 (024-may.txt), and June 2024, table 18",
+      "passage": "May                                        4070.93                                           4849.62 | July-M ay                                  51542.70                                          50527.23",
+      "verdict": "SUPPORTED",
+      "notes": "51,542.70 - 4,070.93 = 47,471.77, which the 10 monthly figures also add up to; less 33,675 is 13,796.77, or 29.06%."
+    },
+    {
+      "id": 4,
+      "claim": "024, The incident: 'Its table of exports by category, from the National Board of Revenue, gives $36.64 billion for the 10 months, down 5.43%.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, table 12, p. 22 (024-june.txt)",
+      "passage": "TOTAL                            36637.38  38742.24                                      -2104.86 | Source: National Baord of Revenue, compiled by Statistics Department, Bangladesh Bank .",
+      "verdict": "SUPPORTED",
+      "notes": "36,637.38 against 38,742.24 is a fall of 5.43% and the printed difference checks; the misspelling is the report's."
+    },
+    {
+      "id": 5,
+      "claim": "024, The incident: 'A footnote says the revenue board revised the data.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, pp. 2 and 22 (024-june.txt)",
+      "passage": "1 Data is revised by National Board of Revenue, compiled by Statistics Department, Bangladesh Bank.",
+      "verdict": "SUPPORTED",
+      "notes": "The footnote hangs on the 5.43% in the summary and is printed again under table 12, so it now sits beside the total it belongs to."
+    },
+    {
+      "id": 6,
+      "claim": "024, The incident: 'Against that total, the gap is $10.8 billion.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, May 2024, table 12b, and June 2024, table 12",
+      "passage": "TOTAL                            36637.38  38742.24                                      -2104.86 | July-M ay                                  51542.70                                          50527.23",
+      "verdict": "SUPPORTED",
+      "notes": "47,471.77 - 36,637.38 = 10,834.39."
+    },
+    {
+      "id": 7,
+      "claim": "024, The incident, unchanged opening: 'Bangladesh publishes its exports twice.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, tables 12 and 18",
+      "passage": "TOTAL                            36637.38  38742.24                                      -2104.86 | Debit                                          12518                           11355            -2358      33675",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The line did not change, but the new paragraph adds a third total for the same 10 months, so the exhibit now shows 3 totals under an opening that says twice; '2 offices publish Bangladesh's exports' would hold."
+    },
+    {
+      "id": 8,
+      "claim": "024, The fix: 'An IMF staff report completed on 6 January 2026 said the work was under way.'",
+      "source": "IMF Country Report No. 26/24, cover and p. 36 (024-imf2026.txt)",
+      "passage": "Work is underway for BB to assume full responsibility for compiling BOP | following discussions that ended on November 13, | on information available at the time of these discussions, the staff report was",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True word for word, but it follows 'set end-December 2025 as the benchmark' and so reads as a missed deadline, while the report rests on talks that ended on 13 November 2025, before the deadline."
+    },
+    {
+      "id": 9,
+      "claim": "024, verdictNote: 'Over 10 months, 2 offices of 1 government were $13.8 billion apart, and by the IMF's account the difference was between what was shipped and what was paid for.'",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3 (024-imf.txt)",
+      "passage": "The downward revision stemmed from discrepancies between export shipment data from the Export Promotion | Bureau and the actual export receipts.",
+      "verdict": "SUPPORTED",
+      "notes": "The figure is claim 3's arithmetic and the explanation stays attributed to the IMF."
+    },
+    {
+      "id": 10,
+      "claim": "024, sources: the June and July 2024 reports are credited to 'Bangladesh Bank, Monetary Policy Department'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June and July 2024 (024-june.txt, 024-july.txt)",
+      "passage": "Major Economic Indicators: Monthly Update (June, 2024) | Monetary Policy Department, Bangladesh Bank",
+      "verdict": "SUPPORTED",
+      "notes": "The department's name heads the pages of both reports; the Statistics Department is credited inside them for tables and data it compiled."
+    },
+    {
+      "id": 11,
+      "claim": "024, sources, July 2024: 'exports down 4.34% in 2023-24, with the same footnote (p. 2), measured on table 12, 44,474.90 against 46,494.60 (p. 22); table 17, balance of payments'",
+      "source": "Bangladesh Bank, Major Economic Indicators, July 2024 (024-july.txt)",
+      "passage": "TOTAL                            44474.90  46494.60                                      -2019.70    -4.34 | 17. Balance of payments (BOP)",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 totals give a fall of 4.34% and the balance of payments is table 17, on the page printed 31."
+    },
+    {
+      "id": 12,
+      "claim": "024, sources, IMF 26/24: 'work was under way for Bangladesh Bank to take full responsibility for compiling balance of payments statistics, previously divided between the bank and the Export Promotion Bureau (p. 36); the structural benchmark is still written about as one to be met (p. 54)'",
+      "source": "IMF Country Report No. 26/24, pp. 36 and 54 (024-imf2026.txt)",
+      "passage": "statistics, which were previously divided between BB and the Export | Meeting the Structural Benchmark on BOP statistics so that | the BB assumes full responsibility for compiling trade statistics would strengthen ownership and improve data quality.",
+      "verdict": "SUPPORTED",
+      "notes": "Both pages say so; the entry gives the completion date and not the 13 November cut-off that claim 8 turns on."
+    },
+    {
+      "id": 13,
+      "claim": "024, disclosure: 'The IMF's January 2026 report and the June report's table 12 were read on 22 December 2026.'",
+      "source": "Bangladesh Bank, Major Economic Indicators, July 2024, table 12, p. 22 (024-july.txt)",
+      "passage": "TOTAL                            44474.90  46494.60                                      -2019.70    -4.34",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The July report's table 12 was added in the same correction and is not named, so the sentence before it dates that reading to 12 and 13 December."
+    },
+    {
+      "id": 14,
+      "claim": "024, disclosure: 'The fact-checker agent did not run on this exhibit before it went live. On 23 December 2026 it checked the lines corrected that day, and no others.'",
+      "source": "src/content/notes/006-claude-duet-pipeline.md; evidence.txt section 5; this run",
+      "passage": "From 026 onward the session also ran the fact-checker agent's instructions as a subagent of its own.",
+      "verdict": "SUPPORTED",
+      "notes": "reports/ holds no fact-check for 024 and this run covered each of its changed lines; wording changed after this run is outside it."
+    },
+    {
+      "id": 15,
+      "claim": "026, usefulness verdict: 'For victims in the prosecutors' investigation files, the SESNSP's 24,348.'",
+      "source": "SESNSP, Víctimas de Delitos del Fuero Común 2025 (026-sesnsp.txt)",
+      "passage": "1/ Se refiere al número de presuntas víctimas registradas en carpetas de investigación iniciadas.",
+      "verdict": "SUPPORTED",
+      "notes": "23,612 + 736 = 24,348 and the unit is right, though the line leaves out 'presumed', the word claim 16 of the 15 December check asked for."
+    },
+    {
+      "id": 16,
+      "claim": "026, correctionNote, and the 2026-12-15 entry in corrections.ts: live at 09:34:02 UTC, fixes live at 10:11:22 UTC, 37 minutes later",
+      "source": "evidence.txt section 1 (GitHub Actions deploy runs)",
+      "passage": "49515679477\t7ae379b\t2026-12-15T10:10:49Z\t2026-12-15T10:11:22Z\tsuccess | 49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 runs finished 37 minutes 20 seconds apart; the check itself had been applied by 09:49:44 UTC, so 37 minutes is the fix going live and not the check running."
+    },
+    {
+      "id": 17,
+      "claim": "029, verdictNote: 'The FAO, in a statement reported by Nature, had reservations about the trends and agreed that catch statistics should be improved.'",
+      "source": "Nature News, as reprinted by Scientific American (029-sciam.txt)",
+      "passage": "The FAO adds that it has some \"technical reservations\" about the trends identified, but \"agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved",
+      "verdict": "SUPPORTED",
+      "notes": "Both halves are in the statement and the line no longer has the FAO agreeing with the trend."
+    },
+    {
+      "id": 18,
+      "claim": "029, Who lied: 'The basic conclusions it agreed with were that catch statistics can and should be improved, and that this needs additional funding, international collaboration and country commitment.'",
+      "source": "Nature News, as reprinted by Scientific American (029-sciam.txt)",
+      "passage": "can and should be improved, and this requires additional funding and international collaboration and country commitment\"",
+      "verdict": "SUPPORTED",
+      "notes": "A close paraphrase of what the FAO itself put after the colon."
+    },
+    {
+      "id": 19,
+      "claim": "030, Rules broken: '2 of this museum's own, that every exhibit gets a fact-check pass and a DeepSeek second opinion.'",
+      "source": "CLAUDE.md, Notes and the review pipeline",
+      "passage": "Every exhibit gets a fact-check pass | a DeepSeek second opinion against the full source texts",
+      "verdict": "SUPPORTED",
+      "notes": "Both requirements are in 1 sentence of the house rules, and the 2 phrases quoted in the exhibit's new source entry are verbatim."
+    },
+    {
+      "id": 20,
+      "claim": "030, Rules broken: '024 and 025 went live with no fact-check, 026 before its own, and none of the 6 with a second opinion.'",
+      "source": "Disclosures of 025 and 026; evidence.txt sections 3 and 5",
+      "passage": "The fact-checker agent and the DeepSeek second opinion did not run on this exhibit. | The fact-checker agent ran on 15 December 2026, after publication, and its findings were applied the same day.",
+      "verdict": "SUPPORTED",
+      "notes": "reports/ at 45af9c9 has no fact-check for 024 or 025 and no DeepSeek file; that 026's check came after it went live rests on its disclosure, note 006 and the fix at 09:49:44 UTC, because the report's own typed time, 06:30 UTC, is earlier than the exhibit."
+    },
+    {
+      "id": 21,
+      "claim": "030, verdictNote: 'Bangladesh by $10 million between pitch and title'",
+      "source": "030's ledger, first row; the nightly pitch post itself is not public and was not retrieved",
+      "passage": "$33.67 billion / $33.68 billion / $33.675 billion",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The arithmetic holds and the title is public, but the pitched $33.67 billion could only be read from the exhibit's own ledger; the exhibit already labels the pitch posts as not public, so nothing needs to change."
+    },
+    {
+      "id": 22,
+      "claim": "030, source entry for 028: '1,292 km (2001, 2004, 2005 and 2008)'",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, line 14",
+      "passage": "Spain, National Geographic Institute, 2001, 2004, 2005 and 2008 statistical yearbooks",
+      "verdict": "SUPPORTED",
+      "notes": "It now matches 028's ledger; 028's own 2,013 km row, line 27, still says '2001 to 2008 yearbooks'."
+    },
+    {
+      "id": 23,
+      "claim": "030, new source entry: in 45af9c9 reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6; runs 49508877163 and 49515679477",
+      "source": "evidence.txt sections 1 and 5",
+      "passage": "reports/026-mexico-homicides/fact-check-output.round1.json | reports/027-germany-census/fact-check-output.round1.json | reports/028-spain-portugal-border/fact-check-output.round1.json | reports/028-spain-portugal-border/fact-check-output.round2.json | reports/029-global-fish-catch/fact-check-output.round1.json",
+      "verdict": "SUPPORTED",
+      "notes": "The file list and both run numbers, commits and times match."
+    },
+    {
+      "id": 24,
+      "claim": "corrections.ts, '/' entry, whatItSaid: 5 quotes from the About sidebar and the homepage",
+      "source": "old/AboutMe-before-fix.astro and old/index-before-fix.astro",
+      "passage": "Exhibits get made in Claude Code, by a small set of agents with 1 job each. | The deploy starts only when I say \"commit and push\", and a hook refuses a push to main from anything but the committer agent.",
+      "verdict": "SUPPORTED",
+      "notes": "All 5 quoted fragments are in the earlier files."
+    },
+    {
+      "id": 25,
+      "claim": "corrections.ts, '/' entry, whatWasWrong: 7 exhibits by 2026-12-22; 024 and 025 with no fact-check, 026 before its own, none of the 7 with DeepSeek; 'published on a yes in the Claude Duet chat, with no committer run'",
+      "source": "evidence.txt sections 5, 13 and 14; note 006",
+      "passage": "2026-12-10 | committer | Commit the history row, push, deploy | exhibit - | 2026-12-22 | auditor | Full repo audit of the published commit | exhibit -",
+      "verdict": "SUPPORTED",
+      "notes": "The log has no committer run after 2026-12-10; that each deploy followed a yes rests on note 006 alone, because the chat is not public."
+    },
+    {
+      "id": 26,
+      "claim": "corrections.ts, '/' entry, howItGotHere: 'The lines described the only route there was until 2026-12-13.'",
+      "source": "evidence.txt section 3; reports/audits/2026-12-22.md",
+      "passage": "93a4705 | Claude | 2026-12-11T13:51:32Z | Explain each step of \"How this exhibit was made\" in plain words | 17 were made in Claude Duet (93a4705 to 863eec3)",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "2026-12-13 is right for exhibits, but the quoted push and deploy line was already untrue on 2026-12-11, the date the '/methodology/' entry gives for the first of the 17 commits that reached main from elsewhere."
+    },
+    {
+      "id": 27,
+      "claim": "corrections.ts, '/' entry, howItGotHere: 'None of them touched the sidebar or the homepage.'",
+      "source": "evidence.txt section 4",
+      "passage": "== 4. Which of those 17 touched the About copy, the homepage, the archive page, BaseLayout, stack.mjs or corrections | (end of list)",
+      "verdict": "SUPPORTED",
+      "notes": "The list is empty."
+    },
+    {
+      "id": 28,
+      "claim": "corrections.ts, '/' entry, whatItSaysNow: the new wording, and 'Note 001, which says every exhibit gets checked twice, and lesson 003, which says the rule check has run on every content file Claude has written, each carry a dated line.'",
+      "source": "src/content/notes/001-second-opinion.md, line 10; src/content/lessons/003-hooks.md, line 7; src/components/AboutMe.astro",
+      "passage": "Every exhibit gets checked twice. | The rule check has run on every content file Claude has written since 10 October 2026",
+      "verdict": "SUPPORTED",
+      "notes": "Both descriptions fit, both files carry a line dated 23 December 2026, and the quoted deploy paragraph and homepage line match the files."
+    },
+    {
+      "id": 29,
+      "claim": "corrections.ts, '/methodology/' entry, whatItSaid: 'The pipeline was given as the route for every exhibit'",
+      "source": "old/methodology-before-fix.mjs, last eras row",
+      "passage": "None of the agents above made them, so the model log has no runs for them, and neither got a fact-checker run or a DeepSeek review.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The pipeline section named no exception, but the last history row on the same page already excepted 024 and 025, so 'for every exhibit' overstates the old page's error."
+    },
+    {
+      "id": 30,
+      "claim": "corrections.ts, '/methodology/' entry: the guard 'stopped none of the 17 commits that reached main from elsewhere between 2026-12-11 and 2026-12-21'",
+      "source": "evidence.txt section 3",
+      "passage": "93a4705 | Claude | 2026-12-11T13:51:32Z | 863eec3 | Claude | 2026-12-21T15:39:53Z",
+      "verdict": "SUPPORTED",
+      "notes": "17 commits are listed, all by Claude, and those are the first and last dates."
+    },
+    {
+      "id": 31,
+      "claim": "corrections.ts, '/methodology/' entry: 'The log's first run is from 2026-10-04, 2 months before 024, so no run of theirs was deleted'",
+      "source": "evidence.txt section 13",
+      "passage": "first: 2026-10-04 exhibit-researcher | Re-run exhibit 012 research",
+      "verdict": "SUPPORTED",
+      "notes": "024 went live on 2026-12-13, 2 months and 9 days later."
+    },
+    {
+      "id": 32,
+      "claim": "corrections.ts, '/methodology/' entry, and the CHECKED_LATE comment in exhibitRecord.mjs: 011 and 026 were checked on the day they went live, after they were live (011 live 09:54, checked 10:04; 026 live 09:34, check applied 09:49 UTC)",
+      "source": "evidence.txt sections 1, 2, 3 and 15",
+      "passage": "37193592917\t84eae87\t2026-10-04T09:53:28Z\t2026-10-04T09:54:00Z\tsuccess | 59a0e0a | 2026-10-04T18:04:36+08:00 | Fact-check exhibit 011, fix 3 findings, log the correction | bf3624c | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
+      "verdict": "SUPPORTED",
+      "notes": "18:04:36+08:00 is 10:04:36 UTC, and all 4 times match."
+    },
+    {
+      "id": 33,
+      "claim": "corrections.ts, '/methodology/' entry, howItGotHere: the history row was written in cee895e on 2026-12-14; 91aa9cd, the same day, taught the panel about Claude Duet 'in its summary and its first line, and not in the rest'",
+      "source": "evidence.txt sections 8 and 9",
+      "passage": "91aa9cd 2026-12-14T15:15:54Z Tag exhibits made in Claude Duet: 024 and 025, and new ones by default | cee895e | Claude | 2026-12-14T15:16:00Z | Add the Claude Duet exhibits to /methodology's history",
+      "verdict": "SUPPORTED",
+      "notes": "The only visible lines the diff of 91aa9cd changes are the summary and noRunsPlain."
+    },
+    {
+      "id": 34,
+      "claim": "corrections.ts, '/methodology/' entry, whatItSaysNow: 'The sections of 024 to 030 no longer carry the 2 lines, and those of 011 and 026 say the check ran after the exhibit was already live.'",
+      "source": "src/components/MadeWith.astro, lines 83, 157, 227 and 463",
+      "passage": "after: i === 0 && (r.checkedLate || f.date > entry.data.date.toISOString().slice(0, 10)), | const noRunsLine = duet ? claudeDuet.noRuns : | {!duet && r.houseRules && (",
+      "verdict": "SUPPORTED",
+      "notes": "Read from the code, since this agent cannot run the build; both quoted old lines were in the component and are now skipped on tagged exhibits."
+    },
+    {
+      "id": 35,
+      "claim": "corrections.ts, '/stack/' entry: 3 SubagentStop hooks since 4c3fc68 on 2026-12-03, 2 when the rows were written in 75d32a6 on 2026-11-14, and no drafting folder for 024 to 030",
+      "source": "evidence.txt sections 6, 10, 11 and 12",
+      "passage": "-- 75d32a6 (2026-11-14) | -- HEAD (2026-12-21) | fact-checker | node \"$CLAUDE_PROJECT_DIR/scripts/stamp-checked-at.mjs\" --hook",
+      "verdict": "SUPPORTED",
+      "notes": "Hooks, dates, folders and the quoted old rows all match."
+    },
+    {
+      "id": 36,
+      "claim": "corrections.ts, 024 entry, whatItSaid: the quoted lines, the Statistics Department credit, table 18, and a disclosure that did not mention the fact-checker",
+      "source": "old/024-before-fix.md and old/024-first-version-dc4a3ef.md",
+      "passage": "Both start from customs records. | The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.",
+      "verdict": "SUPPORTED",
+      "notes": "Each quote and each described line is in the earlier versions."
+    },
+    {
+      "id": 37,
+      "claim": "corrections.ts, 024 entry, whatWasWrong: 'The exhibit's sources say customs data only of the bank's figures'; the 5.43% belongs to $36.64 billion; the $33.675 billion fell 6.8%, from $36.139 billion",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, tables 12 and 18 (024-june.txt)",
+      "passage": "TOTAL                            36637.38  38742.24                                      -2104.86 | Note:- Both exports and imports are compiled on the basis of customs data. P=Provisional; R = Revised.",
+      "verdict": "SUPPORTED",
+      "notes": "Same arithmetic as claims 2 and 4, and no saved source ties the bureau to customs records."
+    },
+    {
+      "id": 38,
+      "claim": "corrections.ts, 024 entry, howItGotHere: 'The June report's summary gives the 5.43% with no total beside it'",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024, p. 2 (024-june.txt)",
+      "passage": "Merchandise commodity exports fell by 5.43 percent (y-o-y) during July-April of FY24.1",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence carries no dollar figure; the trailing 1 is the footnote mark."
+    },
+    {
+      "id": 39,
+      "claim": "corrections.ts, 024 entry, whatItSaysNow: 'The last section adds that an IMF staff report completed on 2026-01-06 said the handover was under way.'",
+      "source": "IMF Country Report No. 26/24, cover (024-imf2026.txt)",
+      "passage": "following discussions that ended on November 13, | on information available at the time of these discussions, the staff report was | completed on January 6, 2026.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "It repeats claim 8's date without the cut-off; the rest of the field matches the exhibit."
+    },
+    {
+      "id": 40,
+      "claim": "corrections.ts, 026 entry of 2026-12-23: 24,348 is presumed victims, not investigations opened, and 'None of the 29 claims in that day's fact-check covered it.'",
+      "source": "reports/026-mexico-homicides/fact-check-output.round1.json",
+      "passage": "Both are official. Both cover 2025.",
+      "verdict": "SUPPORTED",
+      "notes": "The passage is claim 29, the last; none of the 29 quotes or describes the usefulness verdict."
+    },
+    {
+      "id": 41,
+      "claim": "corrections.ts, 029 entry, whatWasWrong: the closing note stopped before what the FAO called the basic conclusions, and 'read as the FAO agreeing with the trend it had reservations about'",
+      "source": "old/029-first-version-d788904.md; 029-sciam.txt",
+      "passage": "The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions.",
+      "verdict": "SUPPORTED",
+      "notes": "The old line followed 'falling about 3 times as fast since' and gave none of the FAO's own definition."
+    },
+    {
+      "id": 42,
+      "claim": "corrections.ts, 029 entry, howItGotHere: 'The exhibit's own source entry had the whole sentence, and so did the fact-check of the same day, which marked the 2 lines supported (claim 21).'",
+      "source": "src/content/exhibits/029-global-fish-catch.md, line 45; reports/029-global-fish-catch/fact-check-output.round1.json, claim 21",
+      "passage": "but \"agrees with the basic conclusions of the paper\", that catch statistics \"can and should be improved, and this requires additional funding and international collaboration and country commitment\".",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The fact-check quoted the whole sentence, but the source entry leaves out '(including estimates of additional sources of removals)'."
+    },
+    {
+      "id": 43,
+      "claim": "corrections.ts, 030 entry, whatWasWrong: 'Exhibit 020 had already counted a late fact-check, on 011, as a broken rule.'",
+      "source": "src/content/exhibits/020-second-self-audit.md, line 30",
+      "passage": "It went live before the fact-check pass every exhibit requires",
+      "verdict": "SUPPORTED",
+      "notes": "The line is in 020's Rules broken verdict."
+    },
+    {
+      "id": 44,
+      "claim": "corrections.ts, 030 entry, howItGotHere: claim 11 marked 'Every change was made before publication' partly supported, and claim 12 passed the $5 million by setting the title against the ledger; no later round checked the replacement",
+      "source": "reports/030-pitch-audit/fact-check-output.round1.json, claims 11 and 12",
+      "passage": "Rules broken: none. Every change was made before publication, and each exhibit's page shows its sources. | 33.68 - 33.675 = 0.005 billion",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 11 is PARTIALLY SUPPORTED, claim 12 is SUPPORTED, and round 1 is the only round on file."
+    },
+    {
+      "id": 45,
+      "claim": "corrections.ts, 026 entry of 2026-12-15, whatItSaid: the quoted opening, status, chart note and body lines, and 'INEGI's November figure was labelled final'",
+      "source": "old/026-first-version-105d72d.md",
+      "passage": "Mexico counts its murders twice. | INEGI, the same, final (10 November 2026)",
+      "verdict": "SUPPORTED",
+      "notes": "All 6 quotes and the label are in the first version."
+    },
+    {
+      "id": 46,
+      "claim": "corrections.ts, 026 entry of 2026-12-15, whatWasWrong: INEGI said in August that final figures would come in November after a cross-check of homicides; its November release drops 'preliminary', 'does not call its homicide figure final and says nothing of a cross-check on homicides'",
+      "source": "026-inegi-aug.txt; 026-inegi-nov.txt",
+      "passage": "la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS | El INEGI da a conocer las cifras de las Estadísticas de Defunciones Registradas (EDR) 2025.",
+      "verdict": "SUPPORTED",
+      "notes": "In the November text 'definitiva' and 'confronta' occur once each, both about causes under epidemiological surveillance; 'preliminar' does not occur, and 8 months and 20 days is right."
+    },
+    {
+      "id": 47,
+      "claim": "corrections.ts, 026 entry of 2026-12-15, whatItSaysNow: the 7 quoted new lines",
+      "source": "src/content/exhibits/026-mexico-homicides.md, lines 5, 14, 38, 58, 60, 64 and 74",
+      "passage": "Mexico has 2 official murder counts. | The year it describes ended on 31 December 2025.",
+      "verdict": "SUPPORTED",
+      "notes": "Each quote matches the live file and no count changed."
+    },
+    {
+      "id": 48,
+      "claim": "corrections.ts, 026 entry of 2026-12-15, caughtBy: 'claims 3, 16 and 24 to 27', given for the whole list of fixes",
+      "source": "evidence.txt section 7 (message of bf3624c); reports/026-mexico-homicides/fact-check-output.round1.json",
+      "passage": "Opening line no longer reads as double-counting; INEGI's November figure is | (the SESNSP publishes monthly figures); presumed victims, 31 states and",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 6 claims cover everything listed except the opening line, which no numbered claim mentions, and the entry omits that 'victims' became 'presumed victims', the other half of claim 16."
+    },
+    {
+      "id": 49,
+      "claim": "AboutMe.astro: 'Since August, every fact-checker verdict on the laptop also goes to DeepSeek for an independent second opinion'",
+      "source": "File listing of reports/",
+      "passage": "reports\\020-second-self-audit\\second-opinion.json | reports\\020-second-self-audit\\fact-check-output.round1.json | reports\\020-second-self-audit\\fact-check-output.round2.json | reports\\020-second-self-audit\\fact-check-output.round3.json | reports\\020-second-self-audit\\fact-check-output.json",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Every exhibit from 001 to 023 has a DeepSeek review, but not every fact-check round does: 020 has 4 rounds and 1 review."
+    },
+    {
+      "id": 50,
+      "claim": "AboutMe.astro: 'By 22 December there were 7, 024 to 030: 2 went live with no fact-check, 1 before its own, and none with DeepSeek's opinion. Each page says so'",
+      "source": "Disclosures of 024 to 030",
+      "passage": "The fact-checker agent and the DeepSeek second opinion did not run on this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "The passage is 025's; 024 now says the same of itself, 026 says its check came after publication, and all 7 say DeepSeek did not run."
+    },
+    {
+      "id": 51,
+      "claim": "AboutMe.astro: 'The deploy starts only on my word. On the laptop that is \"commit and push\", and a hook there refuses a push to main from anything but the committer agent. In Claude Duet it is a yes in the chat.'",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, line 31; CLAUDE.md",
+      "passage": "Claude Duet waits for my yes before anything goes public",
+      "verdict": "SUPPORTED",
+      "notes": "The laptop half is in CLAUDE.md and the Claude Duet half rests on note 006."
+    },
+    {
+      "id": 52,
+      "claim": "AboutBlog.astro, BaseLayout.astro, index.astro, exhibits/index.astro and AboutMe.astro: each exhibit ends with how it was made, read from the repo's records, and those made in Claude Duet say so",
+      "source": "src/components/MadeWith.astro, lines 173 and 313",
+      "passage": "The record is read from files in the repo when the site is built, never written by hand, so a tool that left no record is not shown as having run.",
+      "verdict": "SUPPORTED",
+      "notes": "The panel is on every exhibit page and opens 'Made in Claude Duet' on tagged ones."
+    },
+    {
+      "id": 53,
+      "claim": "methodology.astro: 'The first 7 went live without a second opinion, and 2 of them without a fact-check.'",
+      "source": "evidence.txt sections 1 and 3",
+      "passage": "49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess | bf3624c | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "3 went live without one, because 026's came after it was live, and AboutMe, 030 and the '/' entry all count 026 separately."
+    },
+    {
+      "id": 54,
+      "claim": "corrections.astro: fixes made to 026 on 15 December 2026 'reached this page only when later checks found them missing, and each such entry says so'",
+      "source": "reports/audits/2026-12-22.md, finding 2",
+      "passage": "src/data/corrections.ts has no entry for 026, and 026 has no correctionNote.",
+      "verdict": "SUPPORTED",
+      "notes": "The 026 entry says it was added on 2026-12-23 and names the audit that caught it."
+    },
+    {
+      "id": 55,
+      "claim": "methodology.mjs, last eras row: 'Each night a routine there writes a draft and posts a pitch for it. When the human answers, a separate session checks the figures, builds the exhibit and publishes it on the human's word.'",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, lines 10 and 12",
+      "passage": "writes the full draft as a document, and posts a pitch of about 60 words in the chat. | When I answer a pitch, a separate Claude session takes the draft.",
+      "verdict": "SUPPORTED",
+      "notes": "The rewording now follows note 006."
+    },
+    {
+      "id": 56,
+      "claim": "methodology.mjs, last eras row: '024 and 025 got no fact-check.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md, disclosure",
+      "passage": "On 23 December 2026 it checked the lines corrected that day, and no others.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True of both when they went live, but 024's new disclosure records a partial check, so the 2 changed places disagree; 'went live with no fact-check' would hold."
+    },
+    {
+      "id": 57,
+      "claim": "methodology.mjs, last eras row: 'None of the agents above make them, so the model log has no runs for them.'",
+      "source": "evidence.txt section 13; scripts/log-models.mjs, line 114",
+      "passage": "2026-12-22 | auditor | Full repo audit of the published commit | exhibit -",
+      "verdict": "SUPPORTED",
+      "notes": "True of the log as supplied, but the log tags a run to the first exhibit number its task description names, so it stops being true if this run's description names one of the 7."
+    },
+    {
+      "id": 58,
+      "claim": "methodology.mjs, claudeDuet.record, shown on every tagged exhibit: 'This exhibit was made in a Claude Duet session'",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, line 12",
+      "passage": "When I answer a pitch, a separate Claude session takes the draft.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "It keeps the single session that the last eras row was reworded to drop; the unchanged claudeDuet.disclosure (line 273) and the offRepo row (line 322) do too."
+    },
+    {
+      "id": 59,
+      "claim": "methodology.mjs, claudeDuet.factCheck, noRuns, build and houseRules, as they apply to the reports on file for 026 to 030",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, line 24; package.json",
+      "passage": "In Claude Duet the check runs under another name, so its reports keep the time the session typed. | \"prebuild\": \"node scripts/check-house-rules.mjs --all && node scripts/check-methodology.mjs\"",
+      "verdict": "SUPPORTED",
+      "notes": "Right for the reports there now; the factCheck line would be false on a page where this run's report was filed."
+    },
+    {
+      "id": 60,
+      "claim": "methodology.mjs, claudeDuet.publish: 'Nothing goes live until a person says yes, here in the Claude Duet chat. The session that made the exhibit then saves it to the repo and starts the deploy.'",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, line 12; evidence.txt sections 1 and 3",
+      "passage": "commits to a cloud copy of this repo, and publishes when I say so. | 1b914bb | Claude | 2026-12-18T01:35:28Z | 50221505751\t1b914bb\t2026-12-18T04:01:29Z",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The yes is sourced, but saving after it is not: note 006 has the commit first, and 027's is dated 2 hours 26 minutes before its deploy."
+    },
+    {
+      "id": 61,
+      "claim": "methodology.mjs, guard-push entry: 'It covers Claude Code on the laptop, not Claude Duet.'",
+      "source": "reports/audits/2026-12-22.md, finding 1",
+      "passage": "All 17 commits reached main with no pull request and no committer run",
+      "verdict": "SUPPORTED",
+      "notes": "The guard denies any push to main that is not the committer's, and none of the 17 was stopped."
+    },
+    {
+      "id": 62,
+      "claim": "stack.mjs, 3 rows: each hook named by script; '1 folder per exhibit made in Claude Code from 012 on'",
+      "source": "evidence.txt sections 6 and 10",
+      "passage": "reports/012-reinhart-rogoff/drafting | reports/023-india-back-series/drafting",
+      "verdict": "SUPPORTED",
+      "notes": "12 folders, 012 to 023, and none for 024 to 030."
+    },
+    {
+      "id": 63,
+      "claim": "Note 001, disclosure: 'when this was written, every exhibit had been through both checks'",
+      "source": "Note 001's own disclosure; reports/001-ireland to reports/007-10000-steps; exhibit dates",
+      "passage": "from the repository's own fact-checker and second-opinion JSON reports (reports/*, generated 2026-08-01)",
+      "verdict": "SUPPORTED",
+      "notes": "Only 001 to 007 existed on 3 August 2026, and each has both reports."
+    },
+    {
+      "id": 64,
+      "claim": "Note 001, disclosure: 'The first 7 made in Claude Duet, 024 to 030, went live without the DeepSeek one, and 024 and 025 without either.'",
+      "source": "026's disclosure; evidence.txt sections 1 and 3",
+      "passage": "The fact-checker agent ran on 15 December 2026, after publication, and its findings were applied the same day.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "026 also went live without either, so the line implies it had been checked first."
+    },
+    {
+      "id": 65,
+      "claim": "Lesson 003, update: 'Exhibits 024 to 030 and note 006 were written in Claude Duet, a Claude app, and not in Claude Code, which is where the rule-check hook runs; the build checked them.'",
+      "source": "CLAUDE.md; package.json",
+      "passage": "\"prebuild\": \"node scripts/check-house-rules.mjs --all && node scripts/check-methodology.mjs\"",
+      "verdict": "SUPPORTED",
+      "notes": "The build runs the rule check over every exhibit, note and lesson, and each of the deploys succeeded."
+    },
+    {
+      "id": 66,
+      "claim": "Note 006, line 16, unchanged: '3 of the 6 pitched headline figures changed before publication. ... 1 was the museum's own $5 million rounding.'",
+      "source": "src/content/exhibits/030-pitch-audit.md, corrected verdictNote",
+      "passage": "Bangladesh by $10 million between pitch and title",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "It describes a change between pitch and page, which 030 now puts at $10 million; $5 million is each figure's distance from the bank's, and the note has no correction."
+    }
+  ]
+}

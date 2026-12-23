@@ -2,7 +2,7 @@
 title: "23 exhibits in 5 months, then 7 in 6 days"
 date: 2026-12-22
 teaser: "Method · since 11 December a Claude Duet chat pitches, checks and builds the exhibits, and publishes each on my yes. What it does each night, what broke, and what still waits for me"
-disclosure: "Built with Claude Duet, because free credits. Drafted with AI (Claude, in Claude Duet), from this repository's git history, exhibits 024 to 030 as published, the fact-check reports in reports/026-mexico-homicides/ to reports/030-pitch-audit/, and CLAUDE.md. The nightly routine's stored instructions, its pitch posts and the chat's task notes are in the Claude Duet chat and are not public. Every date and figure in this note was checked against those records on 21 December 2026. The fact-checker agent's instructions were run on this note on 21 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this note. Editorial voice and errors are mine."
+disclosure: "Built with Claude Duet, because free credits. Drafted with AI (Claude, in Claude Duet), from this repository's git history, exhibits 024 to 030 as published, the fact-check reports in reports/026-mexico-homicides/ to reports/030-pitch-audit/, and CLAUDE.md. The nightly routine's stored instructions, its pitch posts and the chat's task notes are in the Claude Duet chat and are not public. Every date and figure in this note was checked against those records on 21 December 2026. The fact-checker agent's instructions were run on this note on 21 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this note. Editorial voice and errors are mine. Corrected on 23 December 2026: it said the ministry's length for the Spain and Portugal border was newer than the yearbooks', which nothing shows."
 ---
 
 ## The setup
@@ -13,7 +13,7 @@ When I answer a pitch, a separate Claude session takes the draft. It checks each
 
 ## What the checking changed
 
-3 of the 6 pitched headline figures changed before publication. Exhibit 030 lists them. 1 was the museum's own $5 million rounding. The largest was the Spain and Portugal border gap, pitched at 27 km and published at 85 km, because Spain's foreign ministry had a newer length than the national statistics yearbooks.
+3 of the 6 pitched headline figures changed before publication. Exhibit 030 lists them. 1 was the museum's own $5 million rounding. The largest was the Spain and Portugal border gap, pitched at 27 km and published at 85 km, because the published exhibit uses the Spanish foreign ministry's length, not the one in the statistics office's yearbooks.
 
 From 026 onward the session also ran the fact-checker agent's instructions as a subagent of its own. Every exhibit it checked had wording fixed. On 026 it ran after the page was live, and its fixes went up the same day.
 

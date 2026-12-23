@@ -123,6 +123,9 @@ svg{display:block;width:100%;height:auto;}
   display:inline-block;flex:0 0 auto;transform:translateY(1px);
 }
 p{margin:0 0 16px;}
+/* A long file path breaks rather than widening the page on a phone. break-word,
+   not anywhere: anywhere would also squeeze the columns of a scrolling table. */
+code{overflow-wrap:break-word;}
 p:last-child{margin-bottom:0;}
 .lede{font-size:19px;}
 
@@ -157,6 +160,7 @@ ol.src li{
   counter-increment:s;font-family:var(--mono);font-size:12px;
   line-height:1.55;color:var(--ink-soft);
   padding:8px 0 8px 30px;position:relative;border-bottom:1px dotted var(--rule);
+  overflow-wrap:anywhere;
 }
 ol.src li::before{
   content:counter(s,decimal-leading-zero);position:absolute;left:0;top:8px;
@@ -179,7 +183,7 @@ a.inline:hover{border-color:var(--red);}
   .masthead{flex-direction:column;align-items:flex-start;gap:4px;}
   .row{flex-wrap:wrap;}
   .row .dots{display:none;}
-  .row .val{margin-left:auto;}
+  .row .val{flex-shrink:1;margin-left:auto;text-align:right;overflow-wrap:anywhere;}
 }
 @media (prefers-reduced-motion:no-preference){
   .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);
@@ -355,6 +359,14 @@ a.inline:hover{border-color:var(--red);}
 }
 .correction-notice b{color:var(--red);}
 
+/* ---- made with minimal human input (under the title, where `madeNote` is set) ---- */
+.made-notice{
+  font-family:var(--mono);font-size:13px;line-height:1.55;color:var(--ink);
+  border:1px solid var(--rule-strong);border-left:4px solid var(--red);
+  padding:12px 16px;margin:-10px 0 34px;
+}
+.made-notice b{color:var(--red);}
+
 /* ---- how an exhibit was made (foot of the exhibit page, closed by default) ---- */
 .made-with{border-top:2px solid var(--ink);margin-top:44px;padding-top:16px;}
 .made-with > summary{cursor:pointer;list-style:none;}
@@ -376,6 +388,7 @@ a.inline:hover{border-color:var(--red);}
 .mw-runs li{padding:3px 0;overflow-wrap:anywhere;}
 .mw-plain{font-size:14px;line-height:1.55;margin:0 0 6px;}
 .mw-here{font-size:14px;line-height:1.55;margin:0 0 8px;}
+.mw-shot{display:block;max-width:100%;height:auto;margin:6px 0 8px;border:1px solid rgba(0,0,0,.2);}
 .mw-record{border-left:2px solid rgba(0,0,0,.12);padding-left:10px;color:var(--ink-soft);}
 .mw-record::before{
   content:"Record";display:block;font-family:var(--mono);font-size:10px;

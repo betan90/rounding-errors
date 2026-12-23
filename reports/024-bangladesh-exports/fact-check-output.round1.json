@@ -1,0 +1,383 @@
+{
+  "exhibit": "024",
+  "checkedAt": "2026-12-23T01:21:42.925Z",
+  "checkedAtTyped": "2026-12-23T03:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title: \"$47.47 billion from 1 office, $33.68 billion from the other\"",
+      "source": "Bangladesh Bank, Major Economic Indicators, May 2024 (p. 23) and June 2024 (p. 31)",
+      "passage": "Source : Export Promotion Bureau (EPB), Bangladesh. [...] b. Monthly exports [...] 4592.92 [...] 4782.19 [...] 4310.33 [...] 3762.03 [...] 4784.81 [...] 5308.09 [...] 5724.34 [...] 5187.50 [...] 5102.57 [...] 3916.99 || July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Line 2: the 10 monthly figures sum to 47,471.77, and 33,675 rounds up to 33.68."
+    },
+    {
+      "id": 2,
+      "claim": "Status: \"settled: Bangladesh Bank's revised figures are the ones in the balance of payments\"",
+      "source": "Bangladesh Bank, July 2024 (p. 31); IMF Country Report No. 25/150 (Table 2, p. 38)",
+      "passage": "43364 70748 -3131 6971 10102 -3407 [...] 40810 63242 -3808 6289 10097 -4817 || -6,512 -26,240 40,810 36,130 -63,242",
+      "verdict": "SUPPORTED",
+      "notes": "Line 5: the bank's July table and the IMF's own balance of payments table both carry the revised 43,364 and 40,810; \"settled\" covers the figures, not the handover, which was still under way in January 2026."
+    },
+    {
+      "id": 3,
+      "claim": "Status: \"the IMF recommended in June 2025 that the bank take full responsibility for trade statistics\"",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35",
+      "passage": "In consultation with an STA TA mission, the mission recommended that BB assumes full responsibility for trade statistics (new end-December 2025 SB).",
+      "verdict": "SUPPORTED",
+      "notes": "Line 5: the staff report was completed on June 10, 2025 and carries the recommendation."
+    },
+    {
+      "id": 4,
+      "claim": "Teaser: \"2 offices of 1 government, the same 10 months of exports, $13.8 billion apart\"",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31)",
+      "passage": "Source : Export Promotion Bureau (EPB), Bangladesh. || July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599 || Source :Statistics Department, Bangladesh Bank.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 9: 47,471.77 minus 33,675 is 13,796.77, for July to April in both; calling the central bank an office of the government is the exhibit's wording, not a source's."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger: Export Promotion Bureau, as Bangladesh Bank's May 2024 report reprints it, $47.47 billion",
+      "source": "Bangladesh Bank, May 2024, table 12b, p. 23",
+      "passage": "b. Monthly exports [...] (USD in million) [...] 4592.92 [...] 4782.19 [...] 4310.33 [...] 3762.03 [...] 4784.81 [...] 5308.09 [...] 5724.34 [...] 5187.50 [...] 5102.57 [...] 3916.99",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 12-13: recomputed sum for July 2023 to April 2024 is 47,471.77."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger: Bangladesh Bank, balance of payments, June 2024 report, $33.675 billion",
+      "source": "Bangladesh Bank, June 2024, table 18, p. 31",
+      "passage": "Exports f.o.b(including EPZ) [...] July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 14-15: right table, right period, provisional column."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: gap, and share of the bureau's figure, $13.8 billion / 29%",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31)",
+      "passage": "3916.99 [...] 51542.70 || 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 16-18: 13,796.77 divided by 47,471.77 is 29.06%."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: same 10 months of 2022-23, bureau / bank, $45.68 billion / $36.139 billion",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31)",
+      "passage": "3984.81 [...] 4607.00 [...] 3905.07 [...] 4356.62 [...] 5092.56 [...] 5365.19 [...] 5136.24 [...] 4630.18 [...] 4643.94 [...] 3956.00 || July-April [...] of FY23R [...] 36139 59740 -2358 5892 8250 -2492",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 19-20: the bureau's months sum to 45,677.61, and 36,139 is the bank's revised figure for the same 10 months."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger: Bangladesh Bank, current account, July to March (May report) / July to April (June report), +$5.80 billion / -$5.73 billion",
+      "source": "Bangladesh Bank, May 2024 (p. 2) and June 2024 (p. 2)",
+      "passage": "Current account balance recorded a surplus of USD 5.80 billion during July-March of FY24 || Current account balance recorded a deficit of USD 5.73 billion during July-April of FY24",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 21-22: signs and both periods match."
+    },
+    {
+      "id": 10,
+      "claim": "Ledger: Bangladesh Bank, financial account, July to March (May report) / July to April (June report), -$9.26 billion / +$2.23 billion",
+      "source": "Bangladesh Bank, May 2024 (p. 2) and June 2024 (p. 2)",
+      "passage": "The financial account recorded a deficit of USD 9.26 billion during July-March of FY24 || The financial account recorded a surplus of USD 2.23 billion during July-April of FY24",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 23-24: signs and both periods match."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger: Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report, $52.332 billion / $43.364 billion",
+      "source": "Bangladesh Bank, June 2024 (table 18, p. 31) and July 2024 (table 17, p. 31)",
+      "passage": "52332 69495 -4384 6971 11355 -3407 || FY23R [...] 43364 70748 -3131 6971 10102 -3407",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 25-26: both are the full-year 2022-23 column, marked revised in each report."
+    },
+    {
+      "id": 12,
+      "claim": "Ledger note: \"Both report in millions of US dollars; the bureau's 10-month totals are sums of its monthly figures, and the gap is arithmetic on the published figures. The fiscal year runs July to June.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31); IMF Country Report No. 25/150",
+      "passage": "(USD in million) || (USD in million) || 2 The fiscal year in Bangladesh runs from July through June.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 27: units, sums and fiscal year all hold."
+    },
+    {
+      "id": 13,
+      "claim": "Verdict: \"Fraud detected: none shown.\"",
+      "source": "IMF Country Reports No. 25/150 and No. 26/24",
+      "passage": "The downward revision stemmed from discrepancies between export shipment data from the Export Promotion Bureau and the actual export receipts.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 29-30: every use of \"fraud\" in the 2 IMF reports is about banks, and none is about the export data."
+    },
+    {
+      "id": 14,
+      "claim": "Verdict: \"Rules broken: none found. The IMF said the revisions revealed \\\"several institutional weaknesses in the collection and compilation of data\\\".\"",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35",
+      "passage": "The substantial revisions to export data for FY23 and FY24 have revealed several institutional weaknesses in the collection and compilation of data.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 31-32: the quoted words are verbatim and are said of the revisions."
+    },
+    {
+      "id": 15,
+      "claim": "Verdict: \"The bureau's $47.47 billion counted shipments; the IMF says the receipts did not match, and the central bank's $33.68 billion is the one in the balance of payments.\"",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3; Bangladesh Bank, June 2024, p. 31",
+      "passage": "The downward revision stemmed from discrepancies between export shipment data from the Export Promotion Bureau and the actual export receipts. || 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Line 35: the IMF calls the bureau's figures shipment data and says they did not match receipts, and this row does not say the IMF explains the whole gap."
+    },
+    {
+      "id": 16,
+      "claim": "Closing note: \"Over 10 months, 2 offices of 1 government were $13.8 billion apart, and by the IMF's account the difference was between what was shipped and what was paid for.\"",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3; Bangladesh Bank, May 2024, pp. 23 and 33",
+      "passage": "3 Export growth data for both FY23 (-11.9 percent) and FY24 (-5.9 percent) include a revision of about 2 percent of GDP each year, which also contributed to a downward revision of the trade credit in the financial account for FY24. The downward revision stemmed from discrepancies between export shipment data from the Export Promotion Bureau and the actual export receipts. || July-March [...] of FY24P [...] 40875 45620 -3755 4635 8390 -3242",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Line 37, BLOCKING: the $13.8 billion holds, but the IMF explains the bank's revision, about 2% of GDP a year (about $9 billion on its FY24 GDP of $451,096 million), not the gap between the offices, $2.7 billion of which was already there for July to March in the May report (43,554.78 against 40,875), and it speaks of discrepancies in shipment data, not of goods shipped and not paid for."
+    },
+    {
+      "id": 17,
+      "claim": "Closing note: \"Between 2 monthly reports of the same central bank, the current account went from surplus to deficit and the financial account from deficit to surplus.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 2) and June 2024 (p. 2); IMF Country Report No. 25/150, Debt Sustainability Analysis, p. 10, footnote 12",
+      "passage": "Current account balance recorded a surplus of USD 5.80 billion during July-March of FY24 [...] The financial account recorded a deficit of USD 9.26 billion during July-March of FY24 || Current account balance recorded a deficit of USD 5.73 billion during July-April of FY24 [...] The financial account recorded a surplus of USD 2.23 billion during July-April of FY24 || The resulting revision caused the financial account to be in surplus for the two years, rather than in a deficit as BB data previously showed.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 37: true of the 2 reports, which cover 9 and 10 months; the ledger and the body give both periods, this sentence does not."
+    },
+    {
+      "id": 18,
+      "claim": "Closing note: \"The IMF's fix was to make 1 office responsible.\"",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35, and Table 4, p. 89",
+      "passage": "the mission recommended that BB assumes full responsibility for trade statistics (new end-December 2025 SB). || The government issues a circular that BB [...] assumes full responsibility for compiling trade 2025 [...] statistics",
+      "verdict": "SUPPORTED",
+      "notes": "Line 37: a fair short form of the recommendation."
+    },
+    {
+      "id": 19,
+      "claim": "Chart note: \"the balance of payments month by month before and after the revision, which the bank's reports give only as running totals\"",
+      "source": "Bangladesh Bank, May 2024 (p. 33), June 2024 (p. 31) and July 2024 (p. 31)",
+      "passage": "July-March [...] of FY24P || July-April [...] of FY24P || July-June FY24P",
+      "verdict": "SUPPORTED",
+      "notes": "Line 38: every part-year column in the 3 balance of payments tables is cumulative from July, and the note gives a reason."
+    },
+    {
+      "id": 20,
+      "claim": "Source line, May 2024 report: the 22 monthly figures, the July to May total of 51,542.70, exports up 2.01%, the target of USD 62,000 million, the 2 account balances, pages 2 and 23, and the sums 47,471.77 and 45,677.61",
+      "source": "Bangladesh Bank, May 2024 (Volume 05/2024), pp. 2 and 23",
+      "passage": "Volume 05/2024 [...] 4070.93 [...] 4849.62 [...] 51542.70 [...] 50527.23 [...] (+2.01) [...] Export target is set at USD 62000.00 million for FY24. || Merchandise commodity exports grew by 2.01 percent (y-o-y) during July-May of FY24.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 41: all 22 monthly figures match, both years' July to May sums reproduce the printed totals, and the page numbers are right."
+    },
+    {
+      "id": 21,
+      "claim": "Source line, June 2024 report: down 5.43% with the footnote, the 2 account balances (p. 2); table 12, 36,637.38 against 38,742.24 (p. 22); table 18, 52,332, 36,139, 33,675, financial account 2,233, trade credit -1,680, and the customs note (p. 31)",
+      "source": "Bangladesh Bank, June 2024, pp. 2, 22 and 31",
+      "passage": "Merchandise commodity exports fell by 5.43 percent (y-o-y) during July-April of FY24.1 || 36637.38 [...] 38742.24 [...] -2104.86 [...] Source: National Baord of Revenue, compiled by Statistics Department, Bangladesh Bank . [...] +12.51 -5.43 || 295 295 2233 [...] 79 965 6115 1696 557 -1795 -1680 -537 -400 -937 -2364 || Note:- Both exports and imports are compiled on the basis of customs data. P=Provisional; R = Revised.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 45: every figure, table number, page and quoted note matches."
+    },
+    {
+      "id": 22,
+      "claim": "Source line, July 2024 report: down 4.34% in 2023-24 (p. 2), on 44,474.90 against 46,494.60 (p. 22); table 17, 43,364 for 2022-23 and 40,810 for 2023-24 (p. 31)",
+      "source": "Bangladesh Bank, July 2024, pp. 2, 22 and 31",
+      "passage": "Merchandise commodity exports fell by 4.34 percent (y-o-y) during FY24.1 || 44474.90 [...] 46494.60 [...] -2019.70 [...] -4.34 || 17. Balance of payments (BOP) [...] FY23R [...] 43364 70748 -3131 6971 10102 -3407 [...] July-June FY24P [...] 40810 63242 -3808 6289 10097 -4817",
+      "verdict": "SUPPORTED",
+      "notes": "Line 49: the corrected table number, 17, is right."
+    },
+    {
+      "id": 23,
+      "claim": "Source line, IMF Country Report No. 25/150: June 2025, staff report dated 10 June 2025; export growth of -11.9% and -5.9% includes a revision of about 2% of GDP each year (p. 8, footnote 3)",
+      "source": "IMF Country Report No. 25/150, cover pages and p. 8",
+      "passage": "IMF Country Report No. 25/150 [...] the staff report was completed on June 10, 2025. || Export growth data for both FY23 (-11.9 percent) and FY24 (-5.9 percent) include a revision of about 2 percent of GDP each year",
+      "verdict": "SUPPORTED",
+      "notes": "Line 53: the report number on the cover is 25/150, as the exhibit says; the trade credit clause in the same line is claim 38."
+    },
+    {
+      "id": 24,
+      "claim": "Source line, IMF Country Report No. 25/150: the weaknesses quote, the recommendation after an IMF statistics mission, and a structural benchmark for end-December 2025 (p. 24, para 35)",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35",
+      "passage": "35. Enhancing data quality will support evidence-based policy making. The substantial revisions to export data for FY23 and FY24 have revealed several institutional weaknesses in the collection and compilation of data. In consultation with an STA TA mission, the mission recommended that BB assumes full responsibility for trade statistics (new end-December 2025 SB).",
+      "verdict": "SUPPORTED",
+      "notes": "Line 53: page and paragraph are right; the benchmark table (p. 89) also says end-December 2025, while the authorities' memorandum in the same report (para 47, p. 83) says end-September."
+    },
+    {
+      "id": 25,
+      "claim": "Source line, IMF Country Report No. 26/24: January 2026, completed on 6 January 2026 after discussions that ended on 13 November 2025; work under way (p. 36); benchmark still to be met (p. 54)",
+      "source": "IMF Country Report No. 26/24, cover pages, pp. 36 and 54",
+      "passage": "following discussions that ended on November 13, 2025 with the officials of Bangladesh on economic developments and policies. Based on information available at the time of these discussions, the staff report was completed on January 6, 2026. || Work is underway for BB to assume full responsibility for compiling BOP statistics, which were previously divided between BB and the Export Promotion Bureau. || Meeting the Structural Benchmark on BOP statistics so that the BB assumes full responsibility for compiling trade statistics would strengthen ownership and improve data quality.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 57: number, dates and both pages match."
+    },
+    {
+      "id": 26,
+      "claim": "\"2 offices publish Bangladesh's exports. The Export Promotion Bureau, under the commerce ministry, releases monthly figures.\"",
+      "source": "Bangladesh Bank, May 2024, p. 23; IMF Country Report No. 25/150, data-reporting table",
+      "passage": "Source : Export Promotion Bureau (EPB), Bangladesh. [...] b. Monthly exports || Export data by goods [...] BB/Export Promotion Bureau [...] Monthly, within four weeks of the end of each month",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Line 66, ADVISORY: the monthly figures are supported, but no listed source says which ministry the bureau is under; a web search summary of the bureau's own site agrees with the exhibit, and I could not open the page to quote it."
+    },
+    {
+      "id": 27,
+      "claim": "\"Bangladesh Bank, the central bank, compiles the balance of payments, and takes its exports from customs data.\"",
+      "source": "Bangladesh Bank, June 2024, table 18, p. 31",
+      "passage": "Source :Statistics Department, Bangladesh Bank. [...] Note:- Both exports and imports are compiled on the basis of customs data. P=Provisional; R = Revised.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 66: the May report prints the same note under its unrevised table (p. 33), so the customs basis does not explain the gap, and the exhibit does not say it does."
+    },
+    {
+      "id": 28,
+      "claim": "\"Bangladesh Bank's May 2024 report reprints the bureau's monthly figures. For July to April of fiscal year 2023-24 they add up to $47.47 billion.\"",
+      "source": "Bangladesh Bank, May 2024, table 12b, p. 23",
+      "passage": "Source : Export Promotion Bureau (EPB), Bangladesh. [...] b. Monthly exports [...] 4592.92 [...] 4782.19 [...] 4310.33 [...] 3762.03 [...] 4784.81 [...] 5308.09 [...] 5724.34 [...] 5187.50 [...] 5102.57 [...] 3916.99",
+      "verdict": "SUPPORTED",
+      "notes": "Line 68: the sum is 47,471.77."
+    },
+    {
+      "id": 29,
+      "claim": "\"Through May they had exports up 2.01% on a year earlier, against a target of $62 billion for the year.\"",
+      "source": "Bangladesh Bank, May 2024, p. 23",
+      "passage": "51542.70 [...] 50527.23 [...] (+2.01) [...] Export target is set at USD 62000.00 million for FY24.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 68: 51,542.70 over 50,527.23 is up 2.01%, and the target is for the full year."
+    },
+    {
+      "id": 30,
+      "claim": "\"The bank's June 2024 report put exports for the same 10 months at $33.675 billion in the balance of payments, down 6.8% on a year earlier.\"",
+      "source": "Bangladesh Bank, June 2024, table 18, p. 31",
+      "passage": "July-April [...] of FY23R [...] 36139 59740 -2358 5892 8250 -2492 || July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Line 70: 33,675 over 36,139 is down 6.82%, on the same table and months."
+    },
+    {
+      "id": 31,
+      "claim": "\"The gap is $13.8 billion, 29% of the bureau's figure.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31)",
+      "passage": "3916.99 [...] 51542.70 || 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "Line 70: 13,796.77, or 29.06% of 47,471.77."
+    },
+    {
+      "id": 32,
+      "claim": "\"The same report has a second total. Its table of exports by category, from the National Board of Revenue, gives $36.64 billion for the 10 months, down 5.43%. A footnote says the revenue board revised the data.\"",
+      "source": "Bangladesh Bank, June 2024, table 12, p. 22",
+      "passage": "12. Category-wise breakdown of exports1 [...] July-April, FY24 July-April, FY23 [...] 36637.38 [...] 38742.24 [...] -2104.86 [...] Source: National Baord of Revenue, compiled by Statistics Department, Bangladesh Bank . [...] +12.51 -5.43 [...] 1 Data is revised by National Board of Revenue, compiled by Statistics Department, Bangladesh Bank.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 72: the 5.43% is now attached to the total it belongs to."
+    },
+    {
+      "id": 33,
+      "claim": "\"Against that total, the gap is $10.8 billion.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 22)",
+      "passage": "3916.99 [...] 51542.70 || 36637.38 [...] 38742.24",
+      "verdict": "SUPPORTED",
+      "notes": "Line 72: 47,471.77 minus 36,637.38 is 10,834.39."
+    },
+    {
+      "id": 34,
+      "claim": "\"The rest of the balance of payments moved too.\"",
+      "source": "Bangladesh Bank, June 2024 (table 18, p. 31) and July 2024 (table 17, p. 31), 2022-23 columns",
+      "passage": "-3697 8704 1745 434 -1883 -6436 -2771 799 -1973 -3954 [...] -8222 || 5271 8704 1745 434 -1883 2532 -2771 799 -1973 -3954 [...] -8222",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Line 74, BLOCKING: the current and financial accounts moved, but in the one year both reports print in full the overall balance (-8,222), errors and omissions (-3,954) and the capital account (475) did not, because net trade credit rose by the same 8,968 that exports fell."
+    },
+    {
+      "id": 35,
+      "claim": "\"In the May report, for July to March, the current account was $5.80 billion in surplus and the financial account $9.26 billion in deficit. In the June report, for July to April, the current account was $5.73 billion in deficit and the financial account $2.23 billion in surplus.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 2) and June 2024 (p. 2)",
+      "passage": "Current account balance recorded a surplus of USD 5.80 billion during July-March of FY24 [...] The financial account recorded a deficit of USD 9.26 billion during July-March of FY24 || Current account balance recorded a deficit of USD 5.73 billion during July-April of FY24 [...] The financial account recorded a surplus of USD 2.23 billion during July-April of FY24",
+      "verdict": "SUPPORTED",
+      "notes": "Line 74: all 4 figures, signs and periods match."
+    },
+    {
+      "id": 36,
+      "claim": "\"The revision reached back a year. The June report gives exports for all of 2022-23 as $52.332 billion. The July report gives $43.364 billion for the same year.\"",
+      "source": "Bangladesh Bank, June 2024 (table 18, p. 31) and July 2024 (table 17, p. 31)",
+      "passage": "52332 69495 -4384 6971 11355 -3407 || FY23R [...] 43364 70748 -3131 6971 10102 -3407",
+      "verdict": "SUPPORTED",
+      "notes": "Line 76: 2021-22 stays at 49,245 in all 3 reports, so the revision did stop at 1 year back."
+    },
+    {
+      "id": 37,
+      "claim": "\"The IMF's staff report of June 2025 puts the revision at about 2% of GDP in each of the 2 years\"",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3",
+      "passage": "Export growth data for both FY23 (-11.9 percent) and FY24 (-5.9 percent) include a revision of about 2 percent of GDP each year",
+      "verdict": "SUPPORTED",
+      "notes": "Line 80: the bank's own tables agree for 2022-23, 8,968 on a GDP of 451,534."
+    },
+    {
+      "id": 38,
+      "claim": "\"and says it also lowered trade credit in the financial account\" (body, and the same clause in the IMF source line)",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3, and p. 56; Bangladesh Bank, June and July 2024, p. 31",
+      "passage": "which also contributed to a downward revision of the trade credit in the financial account for FY24 || The downward revision in exports for both FY23 and FY24 was coupled with a downward revision of trade credit outflows. || -1883 -6436 -2771 || -1883 2532 -2771",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Lines 53 and 80, ADVISORY: what was lowered is trade credit outflows, as the IMF says on p. 56, and the bank's net trade credit for 2022-23 rose from -6,436 to 2,532, so without that word the sentence points the opposite way from the financial account's move into surplus."
+    },
+    {
+      "id": 39,
+      "claim": "\"It says the revision \\\"stemmed from discrepancies between export shipment data from the Export Promotion Bureau\\\" and actual export receipts.\"",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3",
+      "passage": "The downward revision stemmed from discrepancies between export shipment data from the Export Promotion Bureau and the actual export receipts.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 80: verbatim, and attached to the revision, which is what the IMF says it of."
+    },
+    {
+      "id": 40,
+      "claim": "\"Bangladesh Bank's own report gives no reason beyond its footnote: the revenue board revised the data, and the bank compiled it.\"",
+      "source": "Bangladesh Bank, June 2024 (pp. 2 and 22) and July 2024 (pp. 2 and 22)",
+      "passage": "1 Data is revised by National Board of Revenue, compiled by Statistics Department, Bangladesh Bank.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 82: I read every use of \"revis\" in both reports and searched for discrepancy, mismatch, reconcile and double counting, and found no other reason."
+    },
+    {
+      "id": 41,
+      "claim": "\"The IMF wrote that the revisions \\\"revealed several institutional weaknesses in the collection and compilation of data.\\\"\"",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35",
+      "passage": "The substantial revisions to export data for FY23 and FY24 have revealed several institutional weaknesses in the collection and compilation of data.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 86: verbatim."
+    },
+    {
+      "id": 42,
+      "claim": "\"After a mission from its statistics department, it recommended that Bangladesh Bank assume full responsibility for trade statistics, and set end-December 2025 as the benchmark.\"",
+      "source": "IMF Country Report No. 25/150, p. 24, para 35, and Table 4, p. 89",
+      "passage": "In consultation with an STA TA mission, the mission recommended that BB assumes full responsibility for trade statistics (new end-December 2025 SB).",
+      "verdict": "SUPPORTED",
+      "notes": "Line 86: STA is the IMF's abbreviation for its Statistics Department, and the end-September date in the authorities' memorandum (para 47) does not override the staff report and the benchmark table."
+    },
+    {
+      "id": 43,
+      "claim": "\"An IMF staff report completed on 6 January 2026, after talks that ended on 13 November 2025, said the work was under way.\"",
+      "source": "IMF Country Report No. 26/24, cover pages and p. 36",
+      "passage": "following discussions that ended on November 13, 2025 [...] the staff report was completed on January 6, 2026. || Work is underway for BB to assume full responsibility for compiling BOP statistics, which were previously divided between BB and the Export Promotion Bureau.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 86: this passage says balance of payments statistics where the 2025 report says trade statistics, and p. 54 of the same report treats them as 1 benchmark."
+    },
+    {
+      "id": 44,
+      "claim": "Disclosure: \"The 10-month totals are sums of those monthly figures; the July to May sums match the totals printed in the same table. The gaps, the 29% and the 6.8% fall are arithmetic on the published figures.\"",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (pp. 22 and 31)",
+      "passage": "51542.70 [...] 50527.23",
+      "verdict": "SUPPORTED",
+      "notes": "Line 60: both July to May sums reproduce the printed totals to the cent, and every derived figure recomputes."
+    },
+    {
+      "id": 45,
+      "claim": "Disclosure: \"The bureau's own website no longer serves its releases from 2024\"",
+      "source": "none listed; epb.gov.bd tried directly",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Line 60, ADVISORY: not retrieved, since epb.gov.bd failed twice on its certificate and epb.portal.gov.bd does not resolve, while a search index still lists a July 2024 release page on epb.gov.bd, so this needs a look in a browser."
+    },
+    {
+      "id": 46,
+      "claim": "Disclosure: \"Newspapers in July 2024 quoted officials, and reported a central bank note, putting the gap down to exports recorded more than once\"",
+      "source": "none listed",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Line 60: no newspaper is in the source list, and the exhibit already says it could not be traced to a primary document and is not used, so no change is needed."
+    },
+    {
+      "id": 47,
+      "claim": "Correction note: \"This exhibit was corrected on 2026-12-23. Details on the corrections page.\"",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '024', [...] dateCorrected: new Date('2026-12-23'),",
+      "verdict": "SUPPORTED",
+      "notes": "Line 61: the entry exists with that date."
+    }
+  ]
+}

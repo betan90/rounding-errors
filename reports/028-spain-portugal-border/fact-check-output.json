@@ -1,0 +1,511 @@
+{
+  "exhibit": "028",
+  "checkedAt": "2026-12-23T15:00:52.637Z",
+  "checkedAtTyped": "2026-12-23T10:30:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Spain's foreign ministry says 1,234 km (title, status, ledger, verdictNote)",
+      "source": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "verdict": "SUPPORTED",
+      "notes": "The figure, section 1.1 and the source line's quotation all match the November 2026 file on disk."
+    },
+    {
+      "id": 2,
+      "claim": "Portugal's national figure is 1,319 km (title, status, ledger, verdictNote, body: \"Portugal's figure is 1,319 km\")",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "92 225 3 911 2 612 1 319 506 010 9 841 7 879 1 962 Fonte Fuente Source: Dados nacionais Datos nacionales National data Portugal España",
+      "verdict": "SUPPORTED",
+      "notes": "The fourth Portuguese value is the international land border; the 2022 edition's printed total of 3,911 is a misprint, since the 2023 edition prints 3 931 for the same parts, 2,612 + 1,319."
+    },
+    {
+      "id": 3,
+      "claim": "\"1 land border, at least 7 official lengths, 332 km apart\" (teaser, line 9), \"Spread across the 7 official lengths: 332 km\" (ledger, lines 29 and 30), \"At least 7 official lengths for 1 border, 332 km apart\" (verdict, line 45)",
+      "source": "The 1950, 1965, 1988, 2001, 2004, 2005 and 2008 yearbooks, the ministry's file in 12 editions and ine.es pin2022/7, all in the exhibit's list or its source lines",
+      "passage": "Frontera portuguesa ... 98 7 ... Anuario 1950 // Frontera portuguesa ... 1 .075 ... Anuario 1965 // España (1.215 km) // Frontera con Portugal ... 1 .232 // España (1.234 km) // Frontera con Portugal ... 1.292 // 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "987, 1,075, 1,215, 1,232, 1,234, 1,292 and 1,319 km are 7 different lengths, each traced below, and 1,319 - 987 = 332; the other 9 scanned yearbooks I read, 1912 to 1992, add no eighth."
+    },
+    {
+      "id": 4,
+      "claim": "ledgerTitle: \"The numbers: the land border between Spain and Portugal, by source\"",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Fuente de información: Dirección General del Instituto Geográfico Nacional.",
+      "verdict": "SUPPORTED",
+      "notes": "Each row names the publication or the office its length comes from, which \"by source\" covers."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger: Spain, 1950 statistical yearbook: 987 km (body: \"In 1950 it was 987 km\"; sources: 677, 987, 1.5, total 1,665.5)",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=30282&L=0",
+      "passage": "Fronteras francesa y andorrana Frontera portuguesa Frontera de Gibraltar Total de fronteras terrestres ... 67 7 98 7 1 .5 1 .665, 5 4 .809, 5 ... Anuario 1950",
+      "verdict": "SUPPORTED",
+      "notes": "The scan's image reads 677, 987 and 1,5 beside those 3 labels, and 677 + 987 + 1.5 = 1,665.5, the printed total."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger: Spain, 1965 statistical yearbook: 1,075 km (body: \"In 1965 it was 1,075 km\"; sources: table 1.2.1, 912, 1,075, 1.5, total 1,988.5)",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=176395&L=0",
+      "passage": "Fronteras francesa y andorrana Frontera portuguesa Frontera de Gibraltar ... 1 .988, 5 91 2 1 .075 1,5 ... Anuario 1965",
+      "verdict": "SUPPORTED",
+      "notes": "The image reads 912, 1.075 and 1,5 beside those labels, and 912 + 1,075 + 1.5 = 1,988.5, the printed total."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: Spain, National Geographic Institute, 1988 statistical yearbook: 1,232 km (body: \"in 1988 it was 1,232 km\"; sources: 712, 1,232, 1, total 1,945)",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "Frontera con Portugal ... 1 .945 71 2 1 .232 1",
+      "verdict": "SUPPORTED",
+      "notes": "The 4 values follow the 4 row labels, so 1.232 is Portugal's; 1988 is a year it was printed, not the year it was measured, and the body claims no more."
+    },
+    {
+      "id": 8,
+      "claim": "In 1965 and in 1988, \"both times with a note that the figures had been corrected to the national mapping institute's latest measurements\"",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=176395&L=0 and https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "Las cifras de este cuadro han sido rectificadas de acuerdo con las últimas mediciones realizadas por el Instituto Geográfico y Catastral . // Las cifras de este cuadro han sido rectificadas de acuerdo con las últimas mediciones realizadas por la Dirección General de l Instituto Geográfico Nacional.",
+      "verdict": "SUPPORTED",
+      "notes": "Both pages carry the note under the institute's name of the time, which the body's plain description covers, and the 1950 page has none, which is why the sentence starts at 1965."
+    },
+    {
+      "id": 9,
+      "claim": "By 2001 it was 1,292 km (ledger; sources: table 1.1.3, page 7, 2,013 in total, 720, 1,292, 1)",
+      "source": "https://www.ine.es/prodyser/pubweb/anuario01/01territ.pdf",
+      "passage": "Kilómetros 6.878 4.865 1.075 1.682 2.108 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "The 9 values follow the 9 peninsula rows in order, so 1.292 is Portugal's; the 1.075 in this row is the Cantabrian coast, not the 1965 border."
+    },
+    {
+      "id": 10,
+      "claim": "2004 yearbook: 1,292 km (ledger; sources: table 1.1.2, page 10, 2,013 in total, 720, 1,292, 1)",
+      "source": "https://www.ine.es/prodyser/pubweb/anuario04/anu04_1entorno.pdf",
+      "passage": "Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "Same row order as 2001; the table number and the page match."
+    },
+    {
+      "id": 11,
+      "claim": "2005 yearbook: 1,292 km (ledger; sources: table 1.1.2, page 10, 2,013 in total, 720, 1,292, 1)",
+      "source": "https://www.ine.es/prodyser/pubweb/anuario05/anu05_1entorno.pdf",
+      "passage": "Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "Same row order as 2001; the table number and the page match."
+    },
+    {
+      "id": 12,
+      "claim": "Each new figure made the border longer.",
+      "source": "The 1950, 1965, 1988 and 2001 yearbooks, https://www.ine.es/inebaseweb/pdfDispacher.do?td=30282&L=0 and the 3 others in the exhibit's list",
+      "passage": "Frontera portuguesa ... 98 7 // Frontera portuguesa ... 1 .075 // Frontera con Portugal ... 1 .232 // Frontera con Portugal ... 1.292",
+      "verdict": "SUPPORTED",
+      "notes": "987 < 1,075 < 1,232 < 1,292, and the 8 other scanned yearbooks I read with a Portuguese row (1912, 1930, 1960, 1970, 1984, 1985, 1986 and 1992) repeat 1 of these lengths in the same order; the disclosure says not every yearbook was read."
+    },
+    {
+      "id": 13,
+      "claim": "The 2008 yearbook still said 1,292, in the row above the border with Gibraltar, which gets 1 (sources: table 1.1.2, page 8, 2,013 in total, 720, Ceuta 8, Melilla 11)",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar ... 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "Gibraltar is the next row with 1; Ceuta 8 and Melilla 11 stand under Fronteras terrestres in the North Africa block, on page 8."
+    },
+    {
+      "id": 14,
+      "claim": "The yearbooks from 2009 to 2020 leave the table out (sources: absent from the same chapter of the yearbooks for 2009 to 2020; disclosure: searched on ine.es and not linked)",
+      "source": "Chapter 1 of each yearbook, https://www.ine.es/prodyser/pubweb/anuarioYY/anuYY_01entor.pdf, 09 to 20, read as converted text",
+      "passage": "1.1.1. Temperaturas medias. 2006-2007 ... 1.1.1. Temperaturas medias. 2017-2018",
+      "verdict": "SUPPORTED",
+      "notes": "I searched all 12 again for the table's title, its headings and a border row and found none, while the same search finds them in the 2001, 2004, 2005 and 2008 texts."
+    },
+    {
+      "id": 15,
+      "claim": "Spain's statistics office used to print the border's length in its yearbook",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=30282&L=0 and https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf",
+      "passage": "Desarrollo de costas y fronteras Anuario 1950 Fondo documental del Instituto Nacional de Estadística // 1.1.2. Longitud de las costas y fronteras",
+      "verdict": "SUPPORTED",
+      "notes": "The table is in the yearbooks linked from 1950 to 2008 and gone from 2009, so \"used to\" fits; the sentence no longer says who supplied it, which the 1950 page does not state."
+    },
+    {
+      "id": 16,
+      "claim": "10 editions from April 2015 to February 2025 give the border as 1,215 km (body; ledger label, line 20; sources: February 2025, plus April 2015, March and November 2016, June 2018, February 2019, February 2021, May 2022, May 2023 and June 2024)",
+      "source": "https://web.archive.org/web/20251022083502/https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf and 10 other captures of the same address",
+      "passage": "FEBRERO 2025 ... Límites: Portugal colinda al norte y este con España (1.215 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "verdict": "SUPPORTED",
+      "notes": "All 11 captures from August 2015 to October 2025 have 1.215, and they carry exactly the 10 edition dates listed, February 2019 twice."
+    },
+    {
+      "id": 17,
+      "claim": "The February 2026 edition gives 1,234 km, and so does November's (body; ledger label, line 22)",
+      "source": "https://web.archive.org/web/20260710193412/https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf and https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "FEBRERO 2026 ... España (1.234 km) ... NOVIEMBRE 2026 ... España (1.234 km)",
+      "verdict": "SUPPORTED",
+      "notes": "Both dates are printed on the first page of the file they head, and the label names exactly the 2 editions read."
+    },
+    {
+      "id": 18,
+      "claim": "None of the 12 gives a source beside it (sources: \"No source is given beside the figure\", \"with no source beside the figure\")",
+      "source": "The 11 captures dated April 2015 to February 2025, the February 2026 capture and the November 2026 file",
+      "passage": "España (1.234 km) y al oeste y sur con el océano Atlántico (832 km). Forman parte de su territorio también las islas de Azores y Madeira, en el Océano Atlántico.",
+      "verdict": "SUPPORTED",
+      "notes": "10 editions and 2 make 12, and in each the words after the length go straight on to the islands; the section's source lines come later, after the city populations and, in the 2026 editions, after the count of Spanish residents."
+    },
+    {
+      "id": 19,
+      "claim": "neither of the last 2 says why it changed (sources, February 2026: \"no note of the change\")",
+      "source": "reports/028-spain-portugal-border/sources/16.txt (February 2026) and 06.txt (November 2026)",
+      "passage": "Superficie: 92.225,20 kms². Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "verdict": "SUPPORTED",
+      "notes": "Neither text has the old length or a word on a new measurement, a correction or an update of it."
+    },
+    {
+      "id": 20,
+      "claim": "Sources: linked to the archive's copy of 22 October 2025 (February 2025 edition) and of 10 July 2026 (February 2026 edition)",
+      "source": "The 2 web.archive.org addresses in the exhibit's list, read as sources/15.txt and 16.txt",
+      "passage": "FEBRERO 2025 ... FEBRERO 2026",
+      "verdict": "SUPPORTED",
+      "notes": "The capture times in the addresses, 20251022083502 and 20260710193412, are those days, and each text prints the edition its entry names."
+    },
+    {
+      "id": 21,
+      "claim": "Gap, Portugal's figure over the Spanish ministry's 1,234 km: 85 km / 6.9% (body: \"That is 85 km, about 6.9%, more than the ministry gives now\")",
+      "source": "exteriores.gob.es country file and ine.es pin2022/7",
+      "passage": "España (1.234 km) ... 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "1,319 - 1,234 = 85 and 85 / 1,234 = 6.89%, which rounds to 6.9%; \"now\" is the November 2026 file."
+    },
+    {
+      "id": 22,
+      "claim": "The same pocketbook puts Spain's international land border at 1,962 km (ledger 1,962 km)",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "506 010 9 841 7 879 1 962",
+      "verdict": "SUPPORTED",
+      "notes": "7,879 + 1,962 = 9,841, the printed total perimeter, so the last value is the land border."
+    },
+    {
+      "id": 23,
+      "claim": "Ledger: Spain, peninsula land borders only, 2001, 2004, 2005 and 2008 statistical yearbooks: 2,013 km",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf and the 2001, 2004 and 2005 yearbooks",
+      "passage": "2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "720 + 1,292 + 1 = 2,013 in all 4 yearbooks, with Ceuta and Melilla listed apart."
+    },
+    {
+      "id": 24,
+      "claim": "1,962 km, 51 km below the 2,013 km the 2008 yearbook gave the peninsula's land borders alone",
+      "source": "https://ine.es/prodyser/pubweb/anuario08/anu08_01entor.pdf and https://www.ine.es/prodyser/pubweb/pin/pin2022/7/",
+      "passage": "2.013 720 1.292 1 ... 506 010 9 841 7 879 1 962",
+      "verdict": "SUPPORTED",
+      "notes": "2,013 - 1,962 = 51, and the sentence names the yearbook."
+    },
+    {
+      "id": 25,
+      "claim": "Península Ibérica en cifras, a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\" (sources: the 2024 edition names both institutes as co-editors)",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/2/ and https://www.ine.es/prodyser/pubweb/pin/pin2024/2/",
+      "passage": "Instituto Nacional de Estatística, I. P., Portugal ... Instituto Nacional de Estadística, España",
+      "verdict": "SUPPORTED",
+      "notes": "Both editions name both co-editors, and the table on page 7 is labelled in Portuguese, Spanish and English, with \"National data\" as its source."
+    },
+    {
+      "id": 26,
+      "claim": "Portugal's stayed at 1,319 km in every edition of the joint pocketbook from 2018 to 2023 (ledger label; sources: the other editions give the same land borders at the same address with the year changed)",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2018/7/ and the same address for 2019, 2020, 2021 and 2023, read from the saved pages",
+      "passage": "92 226 3 920 2 601 1 319 505 973 9 841 7 879 1 962 // 92 226 3 919 2 601 1 319 505 979 9 841 7 879 1 962 // 92 226 3 920 2 601 1 319 506 002 9 841 7 879 1 962 // 92 225 3 920 2 601 1 319 505 983 9 841 7 879 1 962 // 92 225 3 931 2 612 1 319 506 010 9 841 7 879 1 962",
+      "verdict": "SUPPORTED",
+      "notes": "The 5 rows are 2018, 2019, 2020, 2021 and 2023, and with 2022 that is every edition in the range, each with 1 319 and 1 962."
+    },
+    {
+      "id": 27,
+      "claim": "Ledger: Portugal's land frontier as a dimension, Mandelbrot's reading of Richardson's slope: 1.14",
+      "source": "https://web.archive.org/web/20100628055153/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesMandelbrot.html",
+      "passage": "D = 1.14 for the land frontier of Portugal,",
+      "verdict": "SUPPORTED",
+      "notes": "The slope is Richardson's and the dimension Mandelbrot's, as the page has it."
+    },
+    {
+      "id": 28,
+      "claim": "Spain's foreign ministry describes Portugal as bordered by Spain to the north and east and by the Atlantic everywhere else, so it is the only land border Portugal has to measure (body and ledgerNote)",
+      "source": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "verdict": "SUPPORTED",
+      "notes": "North and east plus west and south leaves no other neighbour, so the inference holds."
+    },
+    {
+      "id": 29,
+      "claim": "ledgerNote: \"The figures for 1950, 1965 and 1988 are read from scanned pages; on each, the border rows add up to the printed total.\"",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=30282&L=0, https://www.ine.es/inebaseweb/pdfDispacher.do?td=176395&L=0 and https://www.ine.es/inebaseweb/pdfDispacher.do?td=134504&L=0",
+      "passage": "67 7 98 7 1 .5 1 .665, 5 // 1 .988, 5 91 2 1 .075 1,5 // 1 .945 71 2 1 .232 1",
+      "verdict": "SUPPORTED",
+      "notes": "677 + 987 + 1.5 = 1,665.5, 912 + 1,075 + 1.5 = 1,988.5 and 712 + 1,232 + 1 = 1,945, which also settles the digits the scans split."
+    },
+    {
+      "id": 30,
+      "claim": "Verdict: \"none. Each office printed the length it had.\"",
+      "source": "The 7 yearbooks, the ministry's file in 12 editions and ine.es pin2022/7",
+      "passage": "98 7 ... 1 .075 ... 1 .232 ... 1.292 ... España (1.215 km) ... España (1.234 km) ... 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "Each length traces to the publication of the office named, and the line accuses nobody."
+    },
+    {
+      "id": 31,
+      "claim": "verdictNote: \"Spain's yearbooks have put the border at 987, 1,075, 1,232 and 1,292 km.\"",
+      "source": "The 1950, 1965, 1988, 2001, 2004, 2005 and 2008 yearbooks",
+      "passage": "98 7 ... Anuario 1950 // 1 .075 ... Anuario 1965 // 1 .232 ... Anuario 1988 // 2.013 720 1.292 1",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 trace, and the 1858 yearbook's 798 km is left out for the reason the body's last paragraph gives; optional, for reading only: \"987 km, 1,075 km, 1,232 km and 1,292 km\" keeps the list's commas apart from the thousands commas."
+    },
+    {
+      "id": 32,
+      "claim": "verdictNote: Spain's foreign ministry said 1,215 km until 2025 and says 1,234 km now",
+      "source": "https://web.archive.org/web/20251022083502/https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf and https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf",
+      "passage": "FEBRERO 2025 ... España (1.215 km) ... NOVIEMBRE 2026 ... España (1.234 km)",
+      "verdict": "SUPPORTED",
+      "notes": "The February 2025 edition was still the one online on 22 October 2025, and the next edition read, February 2026, has the new length, so \"until 2025\" fits."
+    },
+    {
+      "id": 33,
+      "claim": "verdictNote: The line was drawn by a treaty in 1864 and a convention in 1926. Neither covers Olivenza.",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "La zona entre la confluencia del río Cava con el río Guadiana y la confluencia de éste con el arroyo Cuncos, donde se encuentra Olivenza, queda reglada por el Tratado de Paz de 1801, al margen de los acuerdos fronterizos.",
+      "verdict": "SUPPORTED",
+      "notes": "The study puts the Olivenza stretch outside both border agreements, so both halves hold."
+    },
+    {
+      "id": 34,
+      "claim": "chartNote: none. The ledger already gives the 7 official lengths compared here",
+      "source": "The exhibit's ledger, lines 12 to 25, with the sources of claims 1, 2, 5, 6, 7, 9 and 16",
+      "passage": "98 7 ... 1 .075 ... 1 .232 ... 1.292 ... España (1.215 km) ... España (1.234 km) ... 1 319",
+      "verdict": "SUPPORTED",
+      "notes": "The ledger has 7 rows with 7 different lengths for the border, and \"compared here\" limits the count to them."
+    },
+    {
+      "id": 35,
+      "claim": "The line comes from a treaty signed in Lisbon in 1864",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864 y ratificado en Madrid el 19 de mayo de 1866",
+      "verdict": "SUPPORTED",
+      "notes": "Date and place match; volume, year and pages in the source line match too."
+    },
+    {
+      "id": 36,
+      "claim": "and a 1926 convention for the southern stretch",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "El 29 de Junio de 1926 fue firmado el Convenio de Limites que ratificó la frontera sur, hasta Castro Marim / Ayamonte (marco 1048B)",
+      "verdict": "SUPPORTED",
+      "notes": "The study adds that the 1926 convention runs from the Cuncos stream to the mouth of the Guadiana."
+    },
+    {
+      "id": 37,
+      "claim": "A 2022 study of its markers records that the 1926 convention left the lands of Olivenza out, and so unmarked. Portugal does not recognise Spanish sovereignty there.",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "dejando fuera de los acuerdos y, por lo tanto, sin amojonar las tierras de Olivenza, donde el gobierno portugués no reconoce la soberanía española.",
+      "verdict": "SUPPORTED",
+      "notes": "\"Por lo tanto\" is the exhibit's \"and so\", and the sovereignty stands as a separate fact."
+    },
+    {
+      "id": 38,
+      "claim": "A study by Lewis Fry Richardson, dated 1961, measured frontiers and coasts at different scales and found the lines got longer as the scale got finer",
+      "source": "https://web.archive.org/web/20100628054259/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesRichardson.html",
+      "passage": "An early quantitative assessment of this effect was done by Lewis Richardson in 1961. ... Richardson observed that as the scale is reduced, the length increases rapidly.",
+      "verdict": "SUPPORTED",
+      "notes": "The page names the land frontiers of Germany and Portugal among the lines he measured."
+    },
+    {
+      "id": 39,
+      "claim": "though he died in 1953 (sources: born 11 October 1881, died 30 September 1953)",
+      "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Richardson.html",
+      "passage": "Born 11 October 1881 ... Died 30 September 1953",
+      "verdict": "SUPPORTED",
+      "notes": "Both dates match the biography."
+    },
+    {
+      "id": 40,
+      "claim": "For Portugal's land frontier his slope came to -0.14",
+      "source": "https://web.archive.org/web/20100628054259/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesRichardson.html",
+      "passage": "s = -0.14 for the land frontier of Portugal,",
+      "verdict": "SUPPORTED",
+      "notes": "Sign, frontier and man match the page."
+    },
+    {
+      "id": 41,
+      "claim": "In 1967 Benoit Mandelbrot read such slopes as a dimension, which makes Portugal's 1.14",
+      "source": "https://web.archive.org/web/20100628055153/http://classes.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesMandelbrot.html",
+      "passage": "In 1967 Mandelbrot interpreted the slope in Richardson's measurements. ... the equation of a straight line with slope 1 - D .",
+      "verdict": "SUPPORTED",
+      "notes": "1 - D = -0.14 gives D = 1.14, the value the page prints for Portugal."
+    },
+    {
+      "id": 42,
+      "claim": "His paper in Science was titled \"How Long Is the Coast of Britain?\" (sources: 156(3775), pages 636 to 638, 5 May 1967)",
+      "source": "https://scilit.com/publications/dae5f51d7b8a10039b5ece846c7e47a9",
+      "passage": "Title: How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+      "verdict": "SUPPORTED",
+      "notes": "Checked against the browser reading note of the record, which refuses scripts; the body gives the main title and the source line adds the subtitle."
+    },
+    {
+      "id": 43,
+      "claim": "None of the 7 official lengths above is published with the scale it was measured at",
+      "source": "The 7 yearbooks, the ministry's file in 12 editions, and ine.es pin2018 to pin2023, page 7",
+      "passage": "Desarrollo de costas y fronteras Anuario 1965 Fondo documental del Instituto Nacional de Estadística",
+      "verdict": "SUPPORTED",
+      "notes": "A search for escala and for map ratios finds nothing in these texts, though it does find escala in the study, and the 1950, 1965 and 1988 images show no scale; for those 3 years I read the page with the table, not the whole yearbook."
+    },
+    {
+      "id": 44,
+      "claim": "A 2006 book from the US National Academies' press says Spanish and Portuguese textbooks differ on the shared border by up to 20%, because the smaller country draws itself on larger-scale maps, which give longer borders",
+      "source": "https://www.nationalacademies.org/read/11543/chapter/41",
+      "passage": "the lengths of the common border deviate by up to 20 percent",
+      "verdict": "SUPPORTED",
+      "notes": "Checked against the browser reading note, which also records the reason; round 2 quoted the sentence that larger-scale maps result in longer borders."
+    },
+    {
+      "id": 45,
+      "claim": "It names no textbook (sources: \"The chapter names no textbook.\")",
+      "source": "https://www.nationalacademies.org/read/11543/chapter/41",
+      "passage": "It names no textbook and gives no length for the border.",
+      "verdict": "SUPPORTED",
+      "notes": "This is the reading note's own statement about the chapter."
+    },
+    {
+      "id": 46,
+      "claim": "By that standard, 6.9% is a reconciliation",
+      "source": "exteriores.gob.es country file, ine.es pin2022/7 and nationalacademies.org",
+      "passage": "deviate by up to 20 percent",
+      "verdict": "SUPPORTED",
+      "notes": "6.9% is about a third of the book's 20%, and the line claims no more."
+    },
+    {
+      "id": 47,
+      "claim": "Since the treaty, the Spanish editions linked here give 6 lengths.",
+      "source": "The 7 yearbooks from 1950 to 2008 and the 3 editions of the ministry's file in the exhibit's list",
+      "passage": "98 7 ... Anuario 1950 // 1 .075 ... Anuario 1965 // 1 .232 ... Anuario 1988 // 1.292 // España (1.215 km) // España (1.234 km)",
+      "verdict": "SUPPORTED",
+      "notes": "987, 1,075, 1,232, 1,292, 1,215 and 1,234 are 6, each in an edition the exhibit links, and the linked 1858 yearbook comes before the treaty."
+    },
+    {
+      "id": 48,
+      "claim": "The ministry's current one is 2 km off the 1988 figure and 58 km below the 2008 figure.",
+      "source": "https://www.exteriores.gob.es/Documents/FichasPais/PORTUGAL_FICHA%20PAIS.pdf, with the 1988 and 2008 yearbooks",
+      "passage": "NOVIEMBRE 2026 ... España (1.234 km) // 1 .232 // 1.292",
+      "verdict": "SUPPORTED",
+      "notes": "1,234 - 1,232 = 2 and 1,292 - 1,234 = 58, and \"current\" is the edition online, not a claim about when anyone measured."
+    },
+    {
+      "id": 49,
+      "claim": "Spain's yearbook for 1858 said 798 km, the sum of 6 stretches measured in straight lines (sources: 226 + 87 + 148 + 46 + 100 + 191 km, in a text that says it measures its stretches \"en línea recta\"; land total 1,228)",
+      "source": "https://www.ine.es/inebaseweb/pdfDispacher.do?td=191997&L=0",
+      "passage": "contados tambien en línea recta, como lo haremos en los trozos succesivos ... se cuentan 226 kilómetros en línea recta ... 87 kilómetros, contados en línea recta ... la extension de esta parte es de 148 kilómetros . Por espacio de 46 kilómetros mas ... á los 100 kilómetros del Tajo ... es de 191 kilómetros ... Las frontera s de Portugal comprenden 798 kilómetros, y 430 las de Francia .",
+      "verdict": "SUPPORTED",
+      "notes": "226 + 87 + 148 + 46 + 100 + 191 = 798, and 798 + 430 = 1,228, the printed land total."
+    },
+    {
+      "id": 50,
+      "claim": "The treaty came 6 years later, so that figure is not counted here",
+      "source": "https://revistes.ub.edu/index.php/ScriptaNova/article/download/33901/37857/101625",
+      "passage": "El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864",
+      "verdict": "SUPPORTED",
+      "notes": "1864 is 6 years after 1858, and by the same rule the 1950 and 1965 lengths now count."
+    },
+    {
+      "id": 51,
+      "claim": "Sources: linked to the Internet Archive's 2010 copy, because the certificate on Yale's current address expired in August 2026",
+      "source": "reports/audits/2026-12-22.md, finding 8, and https://gauss.math.yale.edu/fractals/Panorama/Nature/Coastlines/CoastlinesRichardson.html",
+      "passage": "`openssl` gives notAfter=Aug 24 10:15:23 2026 GMT",
+      "verdict": "SUPPORTED",
+      "notes": "The audit has the date, and the address answered me with \"certificate has expired\" earlier today."
+    },
+    {
+      "id": 52,
+      "claim": "Disclosure: \"Every figure was checked against the linked primary source, read from the text of each linked page or PDF on 18 December 2026, before publishing, or on 23 December 2026 for the 987 km, the 1,075 km, the 1,215 km, the 798 km and the -0.14, which were added then.\"",
+      "source": "The version published on 2026-12-18 (git d788904, saved as 028-d788904.md)",
+      "passage": "Every figure was checked against the linked primary source before publishing, read from the text of each linked page or PDF on 18 December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "I read the published version through: none of the 5 figures is in it and the other sourced figures are, so the split by date is right."
+    },
+    {
+      "id": 53,
+      "claim": "Disclosure: \"The yearbooks for 1858, 1950, 1965 and 1988 are scanned pages, so their figures were read from the scans and checked by adding them up.\"",
+      "source": "The 4 scans at ine.es, td=191997, 30282, 176395 and 134504",
+      "passage": "798 kilómetros, y 430 las de Francia . Total del perímetro marítimo, 2 .125 kilómetros . Idem del terrestre, 1 .228 . // 67 7 98 7 1 .5 1 .665, 5 // 1 .988, 5 91 2 1 .075 1,5 // 1 .945 71 2 1 .232 1",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 sets of figures add up to the totals printed with them."
+    },
+    {
+      "id": 54,
+      "claim": "Disclosure: \"Not every yearbook in between was read.\"",
+      "source": "The scans of other years at ine.es, read as images: 1912, 1930, 1960, 1970, 1980, 1984, 1985, 1986 and 1992",
+      "passage": "Frontera portuguesa, al O 98 7 ... Anuario 1930",
+      "verdict": "SUPPORTED",
+      "notes": "Between 1858 and 2008 only these years and the 7 linked ones were read, so the limit is stated fairly, and it is why the count says \"at least\"."
+    },
+    {
+      "id": 55,
+      "claim": "Disclosure: The 2024 and 2025 editions of Península Ibérica en cifras do not show their figures as text, so the 2018 to 2023 editions are used",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2024/7/ and https://www.ine.es/prodyser/pubweb/pin/pin2025/7/",
+      "passage": "Fronteira / frontera terrestre internacional / international terrestrial border",
+      "verdict": "SUPPORTED",
+      "notes": "Both pages, read earlier today, give the label for the land border and no length as text."
+    },
+    {
+      "id": 56,
+      "claim": "Disclosure: Richardson's study was not opened; his slope and the 1.14 are taken from Yale's fractal geometry notes, read in the Internet Archive's copy",
+      "source": "The 2 archived Yale pages in the exhibit's list",
+      "passage": "s = -0.14 for the land frontier of Portugal, ... D = 1.14 for the land frontier of Portugal,",
+      "verdict": "SUPPORTED",
+      "notes": "Both numbers are on the archived pages, and the exhibit cites nothing from the study itself."
+    },
+    {
+      "id": 57,
+      "claim": "Disclosure: \"The ministry's older editions were read in the Internet Archive too. Those links and the links to the yearbooks for 1858, 1950, 1965, 2001, 2004 and 2005 were added on 23 December 2026.\"",
+      "source": "The version published on 2026-12-18 (git d788904, saved as 028-d788904.md)",
+      "passage": "The 2001, 2004 and 2005 yearbooks, the other editions of Península Ibérica en cifras and the later yearbooks without the table were read on ine.es and are not linked.",
+      "verdict": "SUPPORTED",
+      "notes": "The published version has no web.archive.org link and none to these 6 yearbooks, and the 12 archive captures are on disk."
+    },
+    {
+      "id": 58,
+      "claim": "Disclosure: Mandelbrot's paper was checked against its bibliographic record, not the paper",
+      "source": "reports/028-spain-portugal-border/sources/12.txt, the browser reading note",
+      "passage": "The page carries the abstract, not the article.",
+      "verdict": "SUPPORTED",
+      "notes": "The source line says the same, and the exhibit quotes only the title."
+    },
+    {
+      "id": 59,
+      "claim": "Disclosure: \"The 6.9% is arithmetic on the published figures; the 20% is the book's.\"",
+      "source": "https://www.nationalacademies.org/read/11543/chapter/41, with the 2 current lengths",
+      "passage": "the lengths of the common border deviate by up to 20 percent",
+      "verdict": "SUPPORTED",
+      "notes": "85 / 1,234 = 6.89% is ours and the 20 percent is printed in the book; the published version called both arithmetic, and the corrections entry does not yet say so (its own report, claim 40)."
+    },
+    {
+      "id": 60,
+      "claim": "Disclosure: The fact-checker's instructions were run in Claude Duet on 18 December 2026, before publication, and the findings were applied",
+      "source": "src/content/notes/006-claude-duet-pipeline.md, with fact-check-output.round1.json and round2.json",
+      "passage": "From 026 onward the session also ran the fact-checker agent's instructions as a subagent of its own. Every exhibit it checked had wording fixed. On 026 it ran after the page was live, and its fixes went up the same day.",
+      "verdict": "SUPPORTED",
+      "notes": "Only 026's run came after publication, and both reports carry 18 December."
+    },
+    {
+      "id": 61,
+      "claim": "Disclosure: The fact-checker agent ran on 23 December 2026, after publication, and its findings were applied and checked again",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round3.json, round4.json and round5.json",
+      "passage": "\"checkedAt\": \"2026-12-23T03:45:48.811Z\" ... \"checkedAt\": \"2026-12-23T04:01:03.115Z\" ... \"checkedAt\": \"2026-12-23T09:40:17.497Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Each round checked the fixes made after the one before, and this one checked round 5's."
+    },
+    {
+      "id": 62,
+      "claim": "Disclosure: The DeepSeek second opinion did not run on this exhibit",
+      "source": "reports/audits/2026-12-22.md, finding 1",
+      "passage": "| 028 | 2 rounds: 24 claims, 15, 7 and 2; then 33, 29, 4 and 0 | no | none | no DeepSeek |",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit's report folder holds no second-opinion file today either."
+    },
+    {
+      "id": 63,
+      "claim": "correctionNote: This exhibit was corrected on 2026-12-23. Details on the corrections page.",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '028', dateCorrected: new Date('2026-12-23'),",
+      "verdict": "SUPPORTED",
+      "notes": "The entry is on lines 116 to 129 and its quotations match the exhibit as it stands."
+    }
+  ]
+}

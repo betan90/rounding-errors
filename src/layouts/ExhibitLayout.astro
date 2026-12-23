@@ -24,6 +24,7 @@ import WageGapChart from '../components/WageGapChart.astro';
 import EverestChart from '../components/EverestChart.astro';
 import HurricaneMariaChart from '../components/HurricaneMariaChart.astro';
 import IndiaBackSeriesChart from '../components/IndiaBackSeriesChart.astro';
+import WorldPopulationChart from '../components/WorldPopulationChart.astro';
 import ChartPending from '../components/ChartPending.astro';
 import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
@@ -49,6 +50,14 @@ const { Content } = await entry.render();
   <h1>{data.title}</h1>
   <div class="dek">{data.teaser}</div>
 
+  {
+    data.madeNote && (
+      <div class="made-notice">
+        <b>Made by Claude Code, with minimal human input.</b> {data.madeNote}
+      </div>
+    )
+  }
+
   {data.exhibit === '001' && <IrelandChart />}
   {data.exhibit === '002' && <ArgentinaChart />}
   {data.exhibit === '004' && <IceCreamChart />}
@@ -69,6 +78,7 @@ const { Content } = await entry.render();
   {data.exhibit === '021' && <EverestChart />}
   {data.exhibit === '022' && <HurricaneMariaChart />}
   {data.exhibit === '023' && <IndiaBackSeriesChart />}
+  {data.exhibit === '035' && <WorldPopulationChart />}
   {data.chartNote && <ChartPending note={data.chartNote} />}
 
   <Ledger title={data.ledgerTitle} rows={data.ledger} note={data.ledgerNote} />
