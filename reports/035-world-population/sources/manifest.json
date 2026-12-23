@@ -1,6 +1,6 @@
 {
   "exhibit": "035",
-  "fetchedAt": "2026-12-23T03:43:58.460Z",
+  "fetchedAt": "2026-12-23T15:36:24.991Z",
   "sources": [
     {
       "id": "01",
@@ -34,7 +34,7 @@
     {
       "id": "04",
       "name": "US Census Bureau, America Counts",
-      "text": "\"World Population Estimated at 8 Billion\", 9 November 2023: the bureau's date of September 26; \"Emphasis on the word estimates.\"; \"it's unlikely this population milestone was reached on that exact date\"; the UN's date of 15 November 2022; \"Why the discrepancy?\" and the bureau's answer, naming India and Nigeria; \"the U.N. and Census Bureau estimates are not that far apart\".",
+      "text": "\"World Population Estimated at 8 Billion\", 9 November 2023: the bureau's date of September 26; \"Emphasis on the word estimates.\"; \"it's unlikely this population milestone was reached on that exact date\"; the UN's date of 15 November 2022; \"Why the discrepancy?\" and the bureau's answer, naming India and Nigeria; \"Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart\".",
       "url": "https://www.census.gov/library/stories/2023/11/world-population-estimated-eight-billion.html",
       "status": "fetched",
       "kind": "html",
@@ -67,8 +67,8 @@
       "text": "Read in Chrome on 23 December 2026: the counter at 8,229,985,991 at 01:07:17 UTC; the most populous countries, projected to 1 July 2026: India 1,429,700,205; China 1,405,918,803; United States 342,294,771; Indonesia 287,996,059; Pakistan 261,714,024. The page is live, so the counter no longer shows this figure.",
       "url": "https://www.census.gov/popclock/world",
       "status": "manual",
-      "chars": 1165,
-      "sha256": "6c4464657ebf0d1cffca7e7419e5027af4e3a01d8941142a6077a5ffd5688282"
+      "chars": 1209,
+      "sha256": "1fe4d9c3af1dac2e94096eccb105e7a4ab230f70fee2b4099f8899d44c9cfcda"
     },
     {
       "id": "08",
@@ -78,7 +78,7 @@
       "status": "fetched",
       "kind": "text",
       "chars": 1104,
-      "sha256": "cf447be7216ccd2c9e8ecabc932d76837f690de184112503e301d62f0f8e20bd"
+      "sha256": "2ca879dbdcd240468efd9635f6d0a3d3fb35e89eb0bb43f3d68cb157c95a88e7"
     },
     {
       "id": "09",
@@ -92,9 +92,19 @@
     {
       "id": "10",
       "name": "Rounding Errors, this museum's own record",
-      "text": "reports/035-world-population/browser/: what Claude read in Chrome on 23 December 2026, the time of each reading, the screenshots of the clock, and the data the clock's address returned.",
+      "text": "reports/035-world-population/browser/: what Claude read in Chrome on 23 December 2026, the time of each reading, the screenshots of the clock, the copy of its page a script downloaded at 01:04 UTC, and the data the clock's address returned. reports/035-world-population/cost.json: the token counts, prices and split behind the estimated cost.",
       "url": null,
       "status": "no-url"
+    },
+    {
+      "id": "11",
+      "name": "Anthropic, Claude API pricing",
+      "text": "Prices per million tokens, read on 23 December 2026. Claude Opus 5.6: input $4, output $20, cache writes $5 for 5 minutes or $8 for 1 hour, cache reads $0.20. Claude Sonnet 5.5: half of each. Claude Haiku 5.5, for prompts up to 100,000 tokens: input $0.10, output $0.50, 5-minute cache writes $0.125, cache reads $0.01.",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 30067,
+      "sha256": "3afc5a7e72f85af6be66d23c672d47b2e5a88d8b51d2b25d7e9de46773f1e5f1"
     }
   ]
 }

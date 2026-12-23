@@ -1,0 +1,120 @@
+{
+  "exhibit": "035",
+  "what": "What the tokens spent on exhibit 035 would cost at API list prices. An estimate, not a bill.",
+  "from": "2026-12-23T01:00:22Z, when the human asked for it",
+  "to": "2026-12-23T15:32:50Z, just after it was pushed and its deploy started",
+  "prices": {
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "readAt": "2026-12-23T15:33Z",
+    "usdPerMillionTokens": {
+      "claude-opus-5-6": {
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "cacheWrite5m": 5,
+        "cacheWrite1h": 8
+      },
+      "claude-sonnet-5-5": {
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "cacheWrite5m": 2.5,
+        "cacheWrite1h": 4
+      },
+      "claude-haiku-5-5": {
+        "input": 0.1,
+        "output": 0.5,
+        "cacheRead": 0.01,
+        "cacheWrite5m": 0.125,
+        "cacheWrite1h": 0.2
+      }
+    }
+  },
+  "tokenCounts": "From the transcripts Claude Code keeps on the machine it ran on, 1 count per API request. The transcripts are not public.",
+  "agents": [
+    {
+      "agent": "exhibit-drafter",
+      "model": "claude-opus-5-6",
+      "tokens": {
+        "requests": 7,
+        "input": 14,
+        "output": 14592,
+        "cacheRead": 267385,
+        "cacheWrite5m": 60592,
+        "cacheWrite1h": 0
+      },
+      "usd": 0.648
+    },
+    {
+      "agent": "site-builder",
+      "model": "claude-sonnet-5-5",
+      "tokens": {
+        "requests": 7,
+        "input": 14,
+        "output": 5020,
+        "cacheRead": 204293,
+        "cacheWrite5m": 41763,
+        "cacheWrite1h": 0
+      },
+      "usd": 0.175
+    },
+    {
+      "agent": "fact-checker, 5 rounds",
+      "model": "claude-opus-5-6",
+      "tokens": {
+        "requests": 47,
+        "input": 106,
+        "output": 246849,
+        "cacheRead": 7677900,
+        "cacheWrite5m": 1088961,
+        "cacheWrite1h": 0
+      },
+      "usd": 11.918
+    },
+    {
+      "agent": "committer, for all 8 exhibits",
+      "model": "claude-haiku-5-5",
+      "tokens": {
+        "requests": 9,
+        "input": 20,
+        "output": 2980,
+        "cacheRead": 199202,
+        "cacheWrite5m": 29912,
+        "cacheWrite1h": 0
+      },
+      "usd": 0.007
+    }
+  ],
+  "agentsUsd": 12.75,
+  "mainSession": {
+    "model": "claude-opus-5-6",
+    "tokensForAll8Exhibits": {
+      "requests": 233,
+      "input": 500,
+      "output": 439584,
+      "cacheRead": 54924683,
+      "cacheWrite5m": 0,
+      "cacheWrite1h": 2227656
+    },
+    "usdForAll8Exhibits": 37.6,
+    "shareForThisExhibit": [
+      {
+        "usd": 7.71,
+        "how": "By judgement: each request counted by what it worked on. 47 in full, 27 in part, 159 not at all."
+      },
+      {
+        "usd": 10.48,
+        "how": "By rule: each request that names this exhibit or its sources, times the share of its exhibit mentions that are this one."
+      }
+    ]
+  },
+  "totalUsd": [
+    20.46,
+    23.23
+  ],
+  "notCounted": [
+    "The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.",
+    "Any request Claude Code makes without writing it to the transcript.",
+    "Work after publication, including this estimate and its own check."
+  ]
+}
