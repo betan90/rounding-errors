@@ -18,6 +18,12 @@
 //      site-builder writes the exhibit before it wires the chart)
 //  10. tags come from the vocabulary in .claude/rules/exhibits.md (WARNING: new tags are allowed,
 //      near-duplicates are not, and only a human can tell which this is)
+//  18. from exhibit 031 on, the fact-check made after the last fix is archived
+//      as reports/NNN-slug/fact-check-output.json, and every claim it leaves
+//      short of SUPPORTED says why it stands in an `accepted` line (BLOCKING in
+//      the deploy's build on GitHub, whichever route made the exhibit; a
+//      WARNING in a local build, because the site-builder test-builds an
+//      exhibit before its last check; not run by the hook)
 // And the lesson-template rules (src/content/lessons/), all BLOCKING:
 //  11. lesson is 3 digits and matches the file name
 //  12. every livesIn path exists in the repo, or is marked tracked: false: a
@@ -63,6 +69,29 @@ const TAGS = new Set([
   'europe', 'asia', 'latin-america', 'africa', 'north-america',
   'self-audit', 'claude-duet',
 ]);
+
+// Rule 18, agreed on 23 December 2026: 024 and 025 had gone live from Claude
+// Duet with no fact-check and 026 before its own, and nothing in the repo could
+// tell. Every deploy runs this script on GitHub, so it holds for both routes.
+const FINAL_CHECK_FROM = 31;
+const IN_DEPLOY = process.env.GITHUB_ACTIONS === 'true';
+
+function finalCheckProblem(exhibit, file) {
+  const rel = `reports/${path.basename(file, '.md')}/fact-check-output.json`;
+  const report = path.join(ROOT, rel);
+  if (!existsSync(report)) {
+    const dir = path.dirname(report);
+    const rounds = existsSync(dir) ? readdirSync(dir).filter((f) => /^fact-check-output\.round\d+\.json$/.test(f)).length : 0;
+    return `exhibit ${exhibit} has no final fact-check: ${rel} is missing${rounds ? ` (earlier rounds there: ${rounds})` : ''}. Run the fact-checker on the text as it now stands and archive its report under that name`;
+  }
+  let j;
+  try { j = JSON.parse(readFileSync(report, 'utf8')); } catch (e) { return `${rel} is not valid JSON: ${e.message.split('\n')[0]}`; }
+  if (j.exhibit !== exhibit) return `${rel} is a report on ${JSON.stringify(j.exhibit)}, not on exhibit ${exhibit}`;
+  if (!Array.isArray(j.claims) || !j.claims.length) return `${rel} checks no claims`;
+  const open = j.claims.filter((c) => c.verdict !== 'SUPPORTED' && !(typeof c.accepted === 'string' && c.accepted.trim()));
+  if (!open.length) return null;
+  return `${rel} leaves ${open.length === 1 ? 'claim' : 'claims'} ${open.map((c) => c.id).join(', ')} short of SUPPORTED. Fix the text and check it again, or say why each one stands in an "accepted" line beside its verdict`;
+}
 
 function wiredCharts() {
   if (!existsSync(LAYOUT)) return new Set();
@@ -225,7 +254,7 @@ function bodyWordCount(body) {
     .filter((w) => /[A-Za-z0-9]/.test(w)).length;
 }
 
-export function checkFile(file, { strictChart = true } = {}) {
+export function checkFile(file, { strictChart = true, finalCheck = true } = {}) {
   file = path.resolve(file);
   const text = readFileSync(file, 'utf8');
   const blocking = [];
@@ -248,6 +277,10 @@ export function checkFile(file, { strictChart = true } = {}) {
       const s = checkSchema(data, file, { strictChart });
       blocking.push(...s.blocking);
       warnings.push(...s.warnings);
+      if (finalCheck && CONTENT.test(file) && /^\d{3}$/.test(data.exhibit ?? '') && Number(data.exhibit) >= FINAL_CHECK_FROM) {
+        const problem = finalCheckProblem(data.exhibit, file);
+        if (problem) IN_DEPLOY ? blocking.push(problem) : warnings.push(`the deploy will refuse this: ${problem}`);
+      }
     }
   }
 
@@ -322,7 +355,7 @@ if (args.length) {
   // drains, and Claude would see nothing.
   const input = JSON.parse((await readStdin()) || '{}');
   const file = input.tool_input?.file_path ?? input.tool_response?.filePath ?? '';
-  const r = (CONTENT.test(file) || isDraft(file)) && existsSync(file) ? checkFile(file, { strictChart: false }) : null;
+  const r = (CONTENT.test(file) || isDraft(file)) && existsSync(file) ? checkFile(file, { strictChart: false, finalCheck: false }) : null;
   const msg = r ? format(r) : '';
 
   if (msg) {

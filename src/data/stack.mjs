@@ -57,17 +57,17 @@ export const places = [
   {
     feature: 'Hooks',
     path: 'reports/model-log.jsonl',
-    what: 'What the SubagentStop hook writes: 1 line per agent run, with the model that answered.',
+    what: 'What the log-models.mjs hook writes: 1 line per agent run in Claude Code, with the model that answered.',
   },
   {
     feature: 'Hooks',
     path: 'reports/017-illegal-gdp/drafting',
-    what: 'What the other SubagentStop hook writes: each exhibit-drafter run\'s prompt, brief and drafts. 1 folder per exhibit from 012 on.',
+    what: 'What the archive-drafts.mjs hook writes: each exhibit-drafter run\'s prompt, brief and drafts. 1 folder per exhibit made in Claude Code from 012 on.',
   },
   {
     feature: 'Subagents',
     path: '~/.claude/projects/<this-project>/',
-    what: 'Transcripts of every session and agent run, as JSONL. Claude Code deletes them after 30 days by default; the 2 hooks above copy out what the site cites.',
+    what: 'Transcripts of every session and agent run, as JSONL. Claude Code deletes them after 30 days by default; the 2 hooks above copy out what the site cites, and stamp-checked-at.mjs reads the time of each fact-check report from them.',
   },
   {
     feature: 'Headless mode',

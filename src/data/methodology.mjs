@@ -96,11 +96,11 @@ export const entries = {
   },
 
   'script:check-house-rules.mjs': {
-    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
+    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. In the deploy, from exhibit 031 on: a fact-check made after the last fix, with nothing left open unless the report says why. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
     why: 'Runs twice: in the hook at write time, and before every build, which catches files that arrived some other way.',
   },
   'script:guard-push.mjs': {
-    role: 'Denies a git push that would reach main unless the committer agent is the one pushing, and denies any force push. Pushes of other branches pass.',
+    role: 'Denies a git push that would reach main unless the committer agent is the one pushing, and denies any force push. Pushes of other branches pass. It covers Claude Code on the laptop, not Claude Duet.',
     why: 'The rule that publishing goes through the committer was a sentence in CLAUDE.md, and on 14 November 2026 the main session pushed commit 8eaf5c5 itself to fix a failed deploy. It reads the text of the command, so it is a guard rail and not a lock: the deploy workflow starting only by hand is what gates the site.',
   },
   'script:stop-check.mjs': {
@@ -195,12 +195,13 @@ export const entries = {
   },
 };
 
-// How an exhibit gets made, in order. `uses` names ids from `entries`.
+// How an exhibit gets made in Claude Code, in order. `uses` names ids from
+// `entries`. Claude Duet takes another route (claudeDuet below).
 export const pipeline = [
-  { step: 'Pick', text: 'A human picks the topic. Claude can propose one; the decision is the human\'s.', uses: [] },
+  { step: 'Pick', text: 'A human picks the topic. Claude can propose one; the decision is the human\'s. For exhibit 035 the human left the choice to Claude.', uses: [] },
   { step: 'Research', text: 'The researcher finds primary sources and checks each figure. It reads a PDF through the pdf-text MCP server once a human has approved the server; until then it lists PDFs for conversion with pdftotext.', uses: ['agent:exhibit-researcher', 'mcp:pdf-text'] },
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
-  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
+  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends. The last run comes after the last fix: from exhibit 031 on, the deploy refuses an exhibit without it.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
   { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
   { step: 'Decide', text: 'A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
@@ -220,6 +221,12 @@ export const madeWith = {
     plain: 'An AI agent (Claude, made by Anthropic) looks for the primary sources: the statistics office, the court record, the original study. It checks each figure against them before any sentence is written. It can read the web. It cannot edit the site.',
     pipeline: 'Research',
     uses: ['agent:exhibit-researcher'],
+  },
+  browser: {
+    title: 'Read in a browser',
+    plain: 'Some pages draw their figures on the screen, build them as the page loads, or refuse a script. For those, Claude opens the page in the human\'s own Chrome, through a browser extension, and reads it the way a person would. Here it only reads: it signs in to nothing and fills in no forms.',
+    pipeline: 'Research',
+    uses: [],
   },
   draft: {
     title: 'Draft',
@@ -269,8 +276,15 @@ export const claudeDuet = {
   tag: 'claude-duet',
   // The human's own words, 15 December 2026.
   lead: 'Built with Claude Duet, because free credits.',
-  disclosure: 'Claude researched, drafted and built this exhibit in a Claude Duet session, not in Claude Code on my laptop, so the agent pipeline on the methodology page did not make it.',
-  record: 'This exhibit was made in a Claude Duet session, not with this repo\'s agents, so no logged run names it. What the record does show is below.',
+  disclosure: 'Claude researched, drafted and built this exhibit in Claude Duet, not in Claude Code on my laptop, so the agent pipeline on the methodology page did not make it.',
+  record: 'This exhibit was made in Claude Duet, not with this repo\'s agents, so the model log has no run for its research, its draft or its build. What the record does show is below.',
+  // The lines below replace, on a tagged exhibit's page, the ones about the
+  // laptop's agents and hooks. Source: note 006 and the commits it names.
+  noRuns: 'None in the model log for this exhibit. A hook in Claude Code writes that log, and this exhibit was made elsewhere.',
+  factCheck: 'Run in Claude Duet, from this repo\'s fact-checker instructions; the date is the one the session typed.',
+  build: 'The Claude Duet session that made this exhibit also placed it on the site. Before the site can be built, a script checks the house rules a machine can judge: no em dashes, 500 words at most, the 3-row verdict.',
+  houseRules: 'check-house-rules.mjs runs over this exhibit in the build, before every deploy. It is also a hook on every write in Claude Code, which is not where this exhibit was written.',
+  publish: 'Nothing goes live until a person says yes in the Claude Duet chat. The session that built the exhibit then starts the deploy.',
 };
 
 // Services and programs the repo depends on but can't discover as files.
@@ -311,7 +325,8 @@ export const offRepo = [
   { name: 'Claude Code transcripts', role: 'Every session and agent run, saved by Claude Code under ~/.claude/projects/ and deleted after 30 days by default. 2 scripts copy parts of them into the repo. scripts/log-models.mjs copies each agent run\'s served model id, the effort each turn ran at, any model or effort named at launch, the task description, the Claude Code version, the run\'s duration and its tool calls by type into reports/model-log.jsonl. scripts/archive-drafts.mjs copies each drafter run\'s prompt, the brief as it read it, every version of the draft and its report into reports/NNN-slug/drafting/. Nothing else is copied out. Runs before 4 October 2026 were already deleted when logging began.' },
   { name: 'Source texts', role: 'The full source texts the second opinion reads, in reports/*/sources/. Gitignored as other publishers\' work; each folder\'s manifest.json records what was fetched, its size and its sha256.' },
   { name: '.claude/settings.local.json', role: 'Per-machine permission settings. Never committed, so never read for this page.' },
-  { name: 'Claude Duet', role: 'A Claude app in which a Claude session works on a cloud copy of this repo and pushes to it. Exhibits made there are researched, drafted and built by that session, not by the agents above, so the model log has no runs for them and their transcripts stay in the app. Each carries the claude-duet tag, which says so on its page.' },
+  { name: 'Claude Duet', role: 'A Claude app in which Claude works on a cloud copy of this repo and pushes to it. Exhibits made there are researched, drafted and built there, not by the agents above, so the model log has no run for that work and its transcripts stay in the app. Each carries the claude-duet tag, which says so on its page.' },
+  { name: 'Claude in Chrome', role: 'A browser extension through which Claude opens pages in the human\'s own Chrome and reads them off the screen. First used for exhibit 035, whose main source is a clock that draws its digits. Each page, the time and what was read are kept in reports/NNN-slug/browser/.' },
   { name: 'curl and headless Chrome', role: 'Used by hand when needed: curl for sites that block the other fetchers, Chrome to check layouts. Not part of the scripted pipeline.' },
 ];
 
@@ -446,9 +461,10 @@ export const eras = [
   },
   {
     name: 'Exhibits made in Claude Duet',
-    changed: 'Exhibits 024 and 025 were researched, drafted and built by Claude in Claude Duet, a Claude app, working on a cloud copy of this repo, and published on the human\'s word there. None of the agents above made them, so the model log has no runs for them, and neither got a fact-checker run or a DeepSeek review. Each exhibit made there now carries the claude-duet tag, which says so in its disclosure and its record and lists it at /tag/claude-duet/.',
-    why: 'The human asked for every exhibit made in Claude Duet to be marked as made there, the published ones and every new one, so a reader can tell which exhibits went through the pipeline on this page and which did not. The 2 were found from git: they are the only exhibits whose first commit was not authored by the human.',
-    commits: ['dc4a3ef', '91aa9cd'],
+    changed: 'Some exhibits come from Claude Duet, a Claude app working on a cloud copy of this repo. Each night a routine there writes a draft and posts a pitch for it. When the human answers, a separate session checks the figures, builds the exhibit and publishes it on the human\'s word. None of the agents above make them, so the model log has no run for their research, their drafts or their builds. The first 7 are 024 to 030. 024 and 025 went live with no fact-check. From 026 on the session runs the fact-checker\'s instructions in a subagent of its own: on 026 after it went live, on 027 to 030 before. None of the 7 went live with a DeepSeek review, which needs a key kept on the laptop. Each carries the claude-duet tag, which says so in its disclosure and its record and lists it at /tag/claude-duet/.',
+    why: 'The human asked for every exhibit made in Claude Duet to be marked as made there, the published ones and every new one, so a reader can tell which exhibits went through the pipeline on this page and which did not. The first 2 were found from git: they were then the only exhibits whose first commit was not authored by the human.',
+    commits: ['dc4a3ef', '91aa9cd', 'bf3624c', '1b914bb'],
+    note: '006-claude-duet-pipeline',
   },
 ];
 

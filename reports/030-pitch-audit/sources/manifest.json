@@ -1,0 +1,80 @@
+{
+  "exhibit": "030",
+  "fetchedAt": "2026-12-23T01:05:45.382Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Rounding Errors, nightly pitch posts (the museum's own record, not public)",
+      "text": "Posted in the museum's Claude Duet chat at about 20:40 SGT each night: 12 December, exhibit 024, Bangladesh, $47.47B against $33.67B; 13 December, exhibit 025, US-recorded exports to Canada $11.5 billion short in 1986, over 20 percent; 14 December, exhibit 026, 29,488 homicides against 23,612 victims, a 19.9% gap; 15 December, exhibit 027, Spain and Portugal, 1,292 km against 1,319 km, with the border said to be shared since 1297; 16 December, exhibit 028, Germany, 80.2 million counted against about 81.7 million registered in 2011, 82.7 million against about 84.1 million in 2022; 17 December, exhibit 029, 86 million tonnes against 130 million for 1996.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "02",
+      "name": "Rounding Errors, exhibit 024",
+      "text": "Title \"$47.47 billion from 1 office, $33.68 billion from the other\"; ledger: Bangladesh Bank, June 2024 report, $33.675 billion; gap $13.8 billion / 29%.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/024-bangladesh-exports/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 20220,
+      "sha256": "94c78b9fa96b8ba0f7b21ac18aebfea2c8622d4fbcb60d6f38bb2018e96a8397"
+    },
+    {
+      "id": "03",
+      "name": "Rounding Errors, exhibit 025",
+      "text": "Ledger: gap, 1986, $11.5 billion / over 20%.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/025-us-canada-trade/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 19168,
+      "sha256": "5acc8a45840bc837799d5e345c489c0159e4199f108b83dd2feeac8b2bf3eae4"
+    },
+    {
+      "id": "04",
+      "name": "Rounding Errors, exhibit 026",
+      "text": "Ledger: SESNSP feminicidio 736; homicidio doloso and feminicidio together 24,348; gap 5,140 / 17.4% of INEGI's count; gap against homicidio doloso alone 5,876 / 19.9%.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/026-mexico-homicides/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 18612,
+      "sha256": "8fc1ecc0b1ea1a75d16038f078a6f7aa2fb71735aacbef587ef0c6cb1093893d"
+    },
+    {
+      "id": "05",
+      "name": "Rounding Errors, exhibit 027",
+      "text": "Ledger: census 2011 80,219,695; running total 81,729,155; gap 1,509,460; 2022 census about 82.7 million; running total about 84.1 million / about 84 million; gap about 1.4 million / about 1.3 million.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/027-germany-census/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 19745,
+      "sha256": "643afcdb80c957c7c60bb75f59d6574e878166127e5da915258fbff0c00487ff"
+    },
+    {
+      "id": "06",
+      "name": "Rounding Errors, exhibit 028",
+      "text": "Ledger: Spain's foreign ministry, November 2026, 1,234 km; Portugal 1,319 km; gap 85 km / 6.9%; Spain's yearbooks 1,232 km (1988) and 1,292 km (2001, 2004, 2005 and 2008); the line set by a treaty of 1864 and a convention of 1926.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/028-spain-portugal-border/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 21386,
+      "sha256": "fdf18f3c394a19a11c5e5672eca5ceabcf8899fd3df308c47cc11dd4e2280fc4"
+    },
+    {
+      "id": "07",
+      "name": "Rounding Errors, exhibit 029",
+      "text": "Title \"86 million tonnes reported, 130 million reconstructed\"; ledger: 86 and 130 million tonnes in 1996, gap 44 million tonnes / 51%.",
+      "url": "https://betan90.github.io/rounding-errors/exhibits/029-global-fish-catch/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 18001,
+      "sha256": "98103d27e18900c1929a62eea418aedb3a849953ec3daa23286f0a97be2222fc"
+    },
+    {
+      "id": "08",
+      "name": "Rounding Errors repository, CLAUDE.md, reports/ and the GitHub Actions deploy runs",
+      "text": "CLAUDE.md: \"Every exhibit gets a fact-check pass\" and \"a DeepSeek second opinion against the full source texts\". When this exhibit was published, in 45af9c9, reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6. Exhibit 026 went live at 09:34:02 UTC on 15 December 2026, in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477.",
+      "url": null,
+      "status": "no-url"
+    }
+  ]
+}

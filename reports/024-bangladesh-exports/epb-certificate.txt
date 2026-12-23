@@ -1,0 +1,18 @@
+What the Export Promotion Bureau's server sends, and who accepts it.
+Checked 2026-12-23T09:19:19Z with openssl, Node.js and curl on Windows; opened in Chrome earlier the same day.
+
+openssl s_client -connect epb.gov.bd:443 -servername epb.gov.bd -showcerts
+  1 certificate sent, the site's own:
+    0 s:CN=afccl.gov.bd
+      i:C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV R36
+  The issuer's certificate, which links it to a root a client already trusts, is not sent.
+  Verify return code: 21 (unable to verify the first certificate)
+
+Node.js fetch, which this site's scripts use
+  fetch failed, UNABLE_TO_VERIFY_LEAF_SIGNATURE: unable to verify the first certificate
+
+curl on Windows, which uses Windows' own certificate checks
+  HTTP 200
+
+Chrome
+  opens the site

@@ -12,7 +12,9 @@
 //
 // A source that can't be fetched (a bot wall, a dead link) is recorded as
 // failed. If a text file for it is already there, placed by hand from a copy
-// a human fetched in a browser, it is kept and recorded as "manual".
+// a human fetched in a browser, it is kept and recorded as "manual". So is a
+// text whose first line starts "[Read ", even if the page opens: that note says
+// who read the page, how and when, because a script gets no figures from it.
 //
 // Usage: node scripts/fetch-sources.mjs 017        (or 017-illegal-gdp, or --all)
 
@@ -141,6 +143,16 @@ async function run(file) {
     if (!s.url) {
       entries.push({ ...entry, status: 'no-url' });
       continue;
+    }
+    // The UN's data portal and the US population clock open for a script and
+    // give it no figures (exhibit 035); Bangladesh's export bureau has its
+    // figures in a file the page links to (024).
+    if (existsSync(out)) {
+      const saved = readFileSync(out, 'utf8');
+      if (saved.startsWith('[Read ')) {
+        entries.push({ ...entry, status: 'manual', chars: saved.length, sha256: sha256(saved) });
+        continue;
+      }
     }
     try {
       let { kind, text } = await fetchText(s.url);

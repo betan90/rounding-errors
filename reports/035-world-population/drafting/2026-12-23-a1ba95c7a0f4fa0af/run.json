@@ -1,0 +1,36 @@
+{
+  "run": "a1ba95c7a0f4fa0af",
+  "date": "2026-12-23",
+  "task": "Draft exhibit 035",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.341",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\492128378830\\scratchpad\\final\\exhibit-035-brief.md",
+    "whole": true
+  },
+  "drafts": 3,
+  "editsNotApplied": [],
+  "opened": [
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\492128378830\\scratchpad\\final\\exhibit-035-brief.md",
+    "CLAUDE.md",
+    ".claude/rules/exhibits.md",
+    "src/content/exhibits/022-hurricane-maria.md",
+    "src/content/exhibits/021-everest.md"
+  ],
+  "searched": [
+    "Grep ^(status|teaser|title):",
+    "Glob reports/035-world-population/**/*",
+    "Grep .",
+    "Grep \"[a-z_]*(rate|date|updated|population|time)[a-z_]*\"\\s*:\\s*[^,}]{1,60}"
+  ],
+  "wrote": [
+    "Write exhibit-035-world-population.md",
+    "Edit exhibit-035-world-population.md",
+    "Write exhibit-035-world-population.md"
+  ]
+}

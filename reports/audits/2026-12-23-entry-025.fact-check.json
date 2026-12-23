@@ -1,0 +1,238 @@
+{
+  "exhibit": "corrections-entry-025",
+  "checkedAt": "2026-12-23T04:15:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Entry, what it said: the title, '$11.5 billion going north, 1 in 5 dollars with no paperwork'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "title: \"$11.5 billion going north, 1 in 5 dollars with no paperwork\"",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 2."
+    },
+    {
+      "id": 2,
+      "claim": "Entry, what it said: the body, 'Every shipment that crosses a border is counted twice'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "Every shipment that crosses a border is counted twice.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 59. The entry never says why this line was wrong; the replacement in claim 12 covers it."
+    },
+    {
+      "id": 3,
+      "claim": "Entry, what it said: the body, 'Each US export shipment was meant to come with a document'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "Each US export shipment was meant to come with a document, and a great many of those documents never reached the government.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 67, cut at the comma."
+    },
+    {
+      "id": 4,
+      "claim": "Entry, what it said: the body, 'In a Memorandum of Understanding signed in Montreal on 29 July 1987, the 2 governments fixed the discrepancy by agreeing to stop having it.'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "In a Memorandum of Understanding signed in Montreal on 29 July 1987, the 2 governments fixed the discrepancy by agreeing to stop having it.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 73."
+    },
+    {
+      "id": 5,
+      "claim": "Entry, what it said: the usefulness verdict, 'low before 1990, when US exports to Canada were understated by up to a fifth'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "low before 1990, when US exports to Canada were understated by up to a fifth.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 33."
+    },
+    {
+      "id": 6,
+      "claim": "Entry, what it said: the closing note, 'The record of them leaving the United States mostly did not exist.'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "The goods reached Canada and were counted on the way in. The record of them leaving the United States mostly did not exist.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 35."
+    },
+    {
+      "id": 7,
+      "claim": "Entry, what it said: the ledger note and the chart note gave the 4 gaps to 'the Census Bureau's 1991 paper'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "The gaps are for northbound trade as the Census Bureau's 1991 paper gives them ... none. The Census Bureau's 1991 paper gives the gap for 4 years, 1970, 1971, 1978 and 1986",
+      "verdict": "SUPPORTED",
+      "notes": "Both notes had the phrase, lines 25 and 36. Advisory: the body made the same slip, \"its own 1991 write-up\" (line 67), which was changed too and is not in the entry."
+    },
+    {
+      "id": 8,
+      "claim": "Entry, what it said: the chart note put its points '16 years apart'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "a line drawn through 4 points 16 years apart would invent the years in between",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 36."
+    },
+    {
+      "id": 9,
+      "claim": "Entry, what it said: the sources gave a sentence as the title of the Bureau's 1997 report",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "\\\"Comparison studies with partner countries, port audits and information from those involved in the export process\\\" (export underreporting note, with figures to 1995)",
+      "verdict": "SUPPORTED",
+      "notes": "Line 51 put the opening words of the report's summary where its title belongs; they were also misquoted (\"the export process\" for \"exports\"), which the entry could add."
+    },
+    {
+      "id": 10,
+      "claim": "Entry, what it said: the disclosure, 'Neither side's published total for 1986 could be found at a primary source'",
+      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "passage": "Neither side's published total for 1986 could be found at a primary source, so the exhibit gives only the gap.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 54, cut at the comma."
+    },
+    {
+      "id": 11,
+      "claim": "Entry, what was wrong: \"The $11.5 billion is the gap between 2 counts of the goods going north, not the goods, and the 1 in 5 is a share of all US exports to Canada, not of the gap.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade. ... about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "verdict": "SUPPORTED",
+      "notes": "Matches p. 93 and round 1's claim 1."
+    },
+    {
+      "id": 12,
+      "claim": "Entry, what was wrong: \"Shipments of $2,500 or less needed no document, and 4 in 5 export dollars had their record.\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "Exporters are not required to report transactions valued less than $2,500. ... Information on transactions valued between $1,500 and $2,500 have not been reported since October 1989.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 4 in 5 follows from Walter's 1 in 5, but the line being corrected is about 1986, and by the exhibit's own fourth source shipments of $1,500 to $2,500 were still being reported until October 1989; the $2,500 is the cutoff when Walter wrote. It also leaves out why 'Every shipment that crosses a border is counted twice' was wrong. Fix: \"Low-value shipments needed no document, 1 export dollar in 5 was recorded only by Canada, and the other 4 had their US record.\""
+    },
+    {
+      "id": 13,
+      "claim": "Entry, what was wrong: \"The GAO says the memorandum was agreed at a meeting in Montreal, not that it was signed there.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "On July 29,1987, at a meeting in Montreal, the agency heads formally agreed in a memorandum of understanding (Mou)-a formal negotiated information-sharing arrangement-to exchange data",
+      "verdict": "SUPPORTED",
+      "notes": "P. 24. The word \"signed\" was searched for in the whole report: it is used of NAFTA and of a 1993 memorandum between Canada's customs and Statistics Canada, never of this one. The Census Bureau's 2011 post (not listed) says it was signed in July 1987 and names no city, so \"there\" is the right limit."
+    },
+    {
+      "id": 14,
+      "claim": "Entry, what was wrong: \"The 1986 gap was over a fifth, and from 1987 the Bureau's totals carried an estimate for the missing documents.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade. ... These initial supplements for undocumented U.S. exports to Canada included adjustments to published totals for all months in 1987 and annual adjustments back to 1970.",
+      "verdict": "SUPPORTED",
+      "notes": "Pp. 93 and 94, and round 1's claim 15."
+    },
+    {
+      "id": 15,
+      "claim": "Entry, what was wrong: \"The exhibit left out the largest figure in its own sources: unrecorded exports of $16 billion in 1989, about 20% of the recorded ones, by the National Research Council's account as the GAO gives it.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf",
+      "passage": "According to NRC,this discrepancy had reached a high of $16 billion in unrecorded U.S. exports to Canada in 1989,which was about 20 percent of total recorded U.S. exports to Canada",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The $16 billion, the year, the 20% and the credit match p. 29, but it is not the largest figure in the sources: the exhibit's own ledger has $291.8 billion from one of them, and Walter p. 91 has $837 billion. It is the highest they give for the undercount of exports to Canada. Fix: \"The exhibit left out the undercount's high in its own sources: unrecorded exports to Canada of $16 billion in 1989, about 20% of the recorded ones, by the National Research Council's account as the GAO gives it.\""
+    },
+    {
+      "id": 16,
+      "claim": "Entry, what was wrong: \"The paper is signed by a Bureau official, Bruce C. Walter, and does not say it speaks for the Bureau.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In this paper I will discuss these changes and their impact on the quality of the trade statistics. ... Bruce C. Walter is assistant chief for methodology and quality assurance in the Foreign Trade Division of the U.S. Bureau of the Census.",
+      "verdict": "SUPPORTED",
+      "notes": "Pp. 89 to 105 read in full: a first-person chapter, with nothing that presents it as the Bureau's own."
+    },
+    {
+      "id": 17,
+      "claim": "Entry, what was wrong: \"Its 4 years run from 1970 to 1986, so only the first and the last are 16 years apart.\"",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf",
+      "passage": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade. By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "verdict": "SUPPORTED",
+      "notes": "1970, 1971, 1978 and 1986, and 1986 less 1970 is 16."
+    },
+    {
+      "id": 18,
+      "claim": "Entry, what was wrong: \"The 1997 report is called 'Understatement of Export Merchandise Trade Data'.\"",
+      "source": "https://www2.census.gov/programs-surveys/trade/aip/expunder.html",
+      "passage": "Understatement of Export Merchandise Trade Data Prepared by Foreign Trade Division U.S. Bureau of the Census January 1997",
+      "verdict": "SUPPORTED",
+      "notes": "Title and year match the report's title page."
+    },
+    {
+      "id": 19,
+      "claim": "Entry, what was wrong: \"The Bureau's website prints a US total for 1986.\"",
+      "source": "https://www.census.gov/foreign-trade/balance/c1220.html (not in the exhibit's sources list)",
+      "passage": "TOTAL 1986 45,332.5 68,252.7 -22,920.2",
+      "verdict": "SUPPORTED",
+      "notes": "US exports to Canada of $45,332.5 million, on the Bureau's page for trade in goods with Canada, fetched in round 2 and read again in the saved copy."
+    },
+    {
+      "id": 20,
+      "claim": "Entry, how it got here: \"All of it was in the first version, da148c4, on 2026-12-13, except the Montreal line, which came that day in 81c2f17.\"",
+      "source": "The git log saved by the main session on 2026-12-22 (evidence.txt, sections 3 and 16)",
+      "passage": "da148c4 | Claude | 2026-12-13T13:00:24Z | Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 81c2f17 | Claude | 2026-12-13T20:10:25Z | Exhibit 025: confirm the 1986 gap in GAO GGD-94-4, add it as a source",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Both commits and the date hold (UTC), but the entry also lists the missing $16 billion, a figure \"in its own sources\" that only the GAO report has, and 81c2f17 is the commit that made the GAO report a source, so that omission cannot date from da148c4. The text of the first version was not available to this run, so the rest of \"all of it\" rests on the main session's git. Fix: \"All of it was in the first version, da148c4, on 2026-12-13, except the Montreal line and the missing $16 billion, which came that day in 81c2f17, the commit that added the GAO report as a source.\""
+    },
+    {
+      "id": 21,
+      "claim": "Entry, how it got here: \"The exhibit was published from Claude Duet with no fact-check, and had none until 2026-12-23.\"",
+      "source": "reports/audits/2026-12-22.md (finding 1) and reports/025-us-canada-trade/fact-check-output.round1.json",
+      "passage": "| 025 | none | no | none | both | ... \"checkedAt\": \"2026-12-23T01:22:34.306Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The audit's table has no fact-check report for 025, and round 1 is stamped 2026-12-23."
+    },
+    {
+      "id": 22,
+      "claim": "Entry, what it says now: the title, '$11.5 billion apart, with the papers missing on 1 export dollar in 5'",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "title: \"$11.5 billion apart, with the papers missing on 1 export dollar in 5\"",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 2."
+    },
+    {
+      "id": 23,
+      "claim": "Entry, what it says now: the body, 'Every shipment that crosses a border is meant to be counted twice', 'US export shipments above a low-value cutoff were meant to come with a document', and 'In a Memorandum of Understanding, at a meeting in Montreal on 29 July 1987, the 2 governments agreed to stop having the discrepancy.'",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "Every shipment that crosses a border is meant to be counted twice. ... US export shipments above a low-value cutoff were meant to come with a document, and a great many of those documents never reached the government. ... In a Memorandum of Understanding, at a meeting in Montreal on 29 July 1987, the 2 governments agreed to stop having the discrepancy.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 are verbatim, lines 62, 70 and 76."
+    },
+    {
+      "id": 24,
+      "claim": "Entry, what it says now: the usefulness verdict, 'low by 1986, when US exports to Canada were understated by about a fifth. From 1987 the totals carried an estimate for the missing documents.'",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "low by 1986, when US exports to Canada were understated by about a fifth. From 1987 the totals carried an estimate for the missing documents.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 35."
+    },
+    {
+      "id": 25,
+      "claim": "Entry, what it says now: the closing note, 'For most of them the US government never received the export document.'",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "The goods in the gap reached Canada and were counted on the way in. For most of them the US government never received the export document.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, line 37."
+    },
+    {
+      "id": 26,
+      "claim": "Entry, what it says now: \"The $16 billion is in the ledger, the sources and the body.\"",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "value: \"$16 billion / about 20% of recorded exports\" ... In 1989, the last year before the agreement took effect, unrecorded US exports to Canada reached $16 billion, by the National Research Council's account.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 20 and 76, and the GAO source on line 45."
+    },
+    {
+      "id": 27,
+      "claim": "Entry, what it says now: \"The paper is Walter's, the report has its title, and the disclosure says only that the 1991 paper prints neither side's total.\"",
+      "source": "src/content/exhibits/025-us-canada-trade.md",
+      "passage": "from a 1991 paper by the Census Bureau's Bruce C. Walter ... \\\"Understatement of Export Merchandise Trade Data\\\", January 1997 ... The 1991 paper prints neither side's total, so the exhibit gives only the gap.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 27, 53 and 56, and the body on line 70. The disclosure is to be rewritten after this run, so that sentence has to stay in it."
+    },
+    {
+      "id": 28,
+      "claim": "Entry, what it says now: \"The 4 gaps did not change.\"",
+      "source": "src/content/exhibits/025-us-canada-trade.md, against git 863eec3",
+      "passage": "\"$400 million / about 4.5%\" ... \"$2.3 billion / just over 7%\" ... \"$11.5 billion / over 20%\"",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 rows, for 4 years, are the same in both versions, lines 12 to 17."
+    },
+    {
+      "id": 29,
+      "claim": "Entry, caught by: \"The exhibit's first fact-check, on 2026-12-23 (claims 1, 10, 12, 15, 17, 19, 22, 27, 36 and 39, reports/025-us-canada-trade/fact-check-output.round1.json).\"",
+      "source": "reports/audits/2026-12-22.md (finding 13)",
+      "passage": "**025's verdict says \"up to a fifth\"; its ledger and body say over 20%.** 025-us-canada-trade.md:33 against :17 and :63. Its sources say both: over 20 percent (:39, :43, :47) and as high as 20 percent (:51). Also, :73 has the memorandum \"signed in Montreal\", where the source line has it agreed there (:43).",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 10 claim numbers are exactly the ones round 1 left short of supported, but the audit of 2026-12-22 had found 2 of them the day before, the usefulness verdict and the Montreal line, and the log's other entries credit it where it did. Fix: \"The repo-wide consistency audit of 2026-12-22 (finding 13, reports/audits/2026-12-22.md), for the usefulness verdict and the Montreal line, and the exhibit's first fact-check, on 2026-12-23 (claims 1, 10, 12, 15, 17, 19, 22, 27, 36 and 39, reports/025-us-canada-trade/fact-check-output.round1.json), for those and the rest.\""
+    }
+  ]
+}

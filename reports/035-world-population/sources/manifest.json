@@ -1,0 +1,100 @@
+{
+  "exhibit": "035",
+  "fetchedAt": "2026-12-23T03:43:58.460Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "United Nations Department of Economic and Social Affairs",
+      "text": "\"World population to reach 8 billion on 15 November 2022\", released on World Population Day, 11 July 2022: \"The global population is projected to reach 8 billion on 15 November 2022\"; the projection is from World Population Prospects 2022.",
+      "url": "https://www.un.org/en/desa/world-population-reach-8-billion-15-november-2022",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 6413,
+      "sha256": "e9278148c4a6077bcac17eab792b88efc3a1dbeeac0849f74ffc241fd9c614df"
+    },
+    {
+      "id": "02",
+      "name": "United Nations",
+      "text": "\"Day of 8 Billion\": the world's population projected to reach 8 billion people on 15 November 2022; approximately 15 years, until 2037, for it to reach 9 billion.",
+      "url": "https://www.un.org/en/dayof8billion",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 3496,
+      "sha256": "f0b5912affe79f91c459e30988d82ce0c9a5ed395525d55850eb0fded5b0f561"
+    },
+    {
+      "id": "03",
+      "name": "United Nations Population Division, Data Portal",
+      "text": "World Population Prospects 2024, total population as of 1 July, read in Chrome on 23 December 2026. The linked table, world by year: 8,021,407,192 in 2022; 8,231,613,070 in 2025; 8,300,678,396 in 2026. A second table on the same portal, 5 countries and the world for 2026: India 1,476,625,577; China 1,412,914,089; United States of America 349,035,494; Indonesia 287,886,783; Pakistan 259,299,792.",
+      "url": "https://population.un.org/dataportal/data/indicators/49/locations/900/start/2020/end/2028/table/pivotbylocation",
+      "status": "manual",
+      "chars": 1293,
+      "sha256": "bd9dadc1d88ac96da236114d479ae906a2794cb77012e77d2adbc00edbc2782a"
+    },
+    {
+      "id": "04",
+      "name": "US Census Bureau, America Counts",
+      "text": "\"World Population Estimated at 8 Billion\", 9 November 2023: the bureau's date of September 26; \"Emphasis on the word estimates.\"; \"it's unlikely this population milestone was reached on that exact date\"; the UN's date of 15 November 2022; \"Why the discrepancy?\" and the bureau's answer, naming India and Nigeria; \"the U.N. and Census Bureau estimates are not that far apart\".",
+      "url": "https://www.census.gov/library/stories/2023/11/world-population-estimated-eight-billion.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 10546,
+      "sha256": "17b1c27ef9be1b14f9438ee34f2145daf9cb7d35ca0ee29025fff245fd1aa5af"
+    },
+    {
+      "id": "05",
+      "name": "US Census Bureau, Notes on the World Population Clock",
+      "text": "The clock's estimates \"are not meant to imply that these data are precisely known\"; the clock is \"a linear interpolation between successive midyear population data\" from the bureau's International Database; by the database's 2026 release the world \"reached 7 billion in 2011 and 8 billion in 2023\" and is projected to reach 9 billion in 2038.",
+      "url": "https://www.census.gov/data/data-tools/population-clock/world-notes.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 2613,
+      "sha256": "13c7dcf7e751149921772a49a4609bdd346c9a0122dc8265d600e098c6a46fc1"
+    },
+    {
+      "id": "06",
+      "name": "US Census Bureau, International Database release notes",
+      "text": "Release of November 2026: revised estimates and projections for 25 countries or areas.",
+      "url": "https://www.census.gov/programs-surveys/international-programs/data/tools/international-data-base/idb-release-notes/2026.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 1662,
+      "sha256": "b21e4750888e905ec7d621c4452ba1fe9d88b42e3f189b28d10933e4f656b3fe"
+    },
+    {
+      "id": "07",
+      "name": "US Census Bureau, U.S. and World Population Clock",
+      "text": "Read in Chrome on 23 December 2026: the counter at 8,229,985,991 at 01:07:17 UTC; the most populous countries, projected to 1 July 2026: India 1,429,700,205; China 1,405,918,803; United States 342,294,771; Indonesia 287,996,059; Pakistan 261,714,024. The page is live, so the counter no longer shows this figure.",
+      "url": "https://www.census.gov/popclock/world",
+      "status": "manual",
+      "chars": 1165,
+      "sha256": "6c4464657ebf0d1cffca7e7419e5027af4e3a01d8941142a6077a5ffd5688282"
+    },
+    {
+      "id": "08",
+      "name": "US Census Bureau, the address the clock's counter gets its figure from",
+      "text": "World population on 1 July 2026, 8,196,895,859, and the rate the clock adds at, 2.1879166 people a second. The first plus the second, for the seconds between, gives the counter's reading to the last digit.",
+      "url": "https://www.census.gov/popclock/data/population.php/world",
+      "status": "fetched",
+      "kind": "text",
+      "chars": 1104,
+      "sha256": "cf447be7216ccd2c9e8ecabc932d76837f690de184112503e301d62f0f8e20bd"
+    },
+    {
+      "id": "09",
+      "name": "Government of India, Ministry of Home Affairs, via the Press Information Bureau",
+      "text": "Press release of 4 June 2025, read in Chrome on 23 December 2026: \"The last Census of India was conducted in 2011\"; the reference date of the next is 1 March 2027 for most of the country.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133845",
+      "status": "manual",
+      "chars": 663,
+      "sha256": "72855eedae18c57e669c6c28be3fc77d98dce2af85efb26f4325f1b8b2615975"
+    },
+    {
+      "id": "10",
+      "name": "Rounding Errors, this museum's own record",
+      "text": "reports/035-world-population/browser/: what Claude read in Chrome on 23 December 2026, the time of each reading, the screenshots of the clock, and the data the clock's address returned.",
+      "url": null,
+      "status": "no-url"
+    }
+  ]
+}

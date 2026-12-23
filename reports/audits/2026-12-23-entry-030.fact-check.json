@@ -1,0 +1,158 @@
+{
+  "exhibit": "corrections-entry-030-2026-12-23",
+  "checkedAt": "2026-12-23T09:05:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "whatItSaid: Rules broken: 'none. Each exhibit's page shows its sources, and each figure that changed is explained there.' The closing note: 'Bangladesh by $5 million in its title'. The source entry for 028: '1,292 km (2001 to 2008)'.",
+      "source": "030-45af9c9.md (the version committed on 18 December), lines 34, 39 and 61",
+      "passage": "none. Each exhibit's page shows its sources, and each figure that changed is explained there. | Bangladesh by $5 million in its title | 1,292 km (2001 to 2008)",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 quotes are verbatim in the committed version."
+    },
+    {
+      "id": 2,
+      "claim": "whatItSaid: The opening: 'each with a headline gap', and whether each 'went live with the number it was pitched with'.",
+      "source": "030-45af9c9.md, line 73",
+      "passage": "each with a headline gap. | This exhibit checks whether each went live with the number it was pitched with.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are verbatim in the opening paragraph."
+    },
+    {
+      "id": 3,
+      "claim": "whatItSaid: Of 028: 'by a newer Spanish figure', and 'The published exhibit uses the Spanish foreign ministry's November 2026 country file, which says 1,234 km.'",
+      "source": "030-45af9c9.md, lines 39 and 81",
+      "passage": "and Spain and Portugal by a newer Spanish figure. | The published exhibit uses the Spanish foreign ministry's November 2026 country file, which says 1,234 km.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are verbatim, the first in the closing note and the second in the body."
+    },
+    {
+      "id": 4,
+      "claim": "whatWasWrong: CLAUDE.md says every exhibit gets a fact-check pass and a DeepSeek second opinion.",
+      "source": "CLAUDE.md, line 30",
+      "passage": "Every exhibit gets a fact-check pass | and a DeepSeek second opinion against the full source texts",
+      "verdict": "SUPPORTED",
+      "notes": "Both are in 1 sentence of the house rules."
+    },
+    {
+      "id": 5,
+      "claim": "whatWasWrong: 024 and 025 went live with no fact-check, 026 before its own, and none of the 6 with a second opinion.",
+      "source": "reports/audits/2026-12-22.md, finding 3; disclosures of 024 to 029",
+      "passage": "024 and 025 had no fact-check, 026's came after it went live, and none of the 6 had DeepSeek.",
+      "verdict": "SUPPORTED",
+      "notes": "The 6 disclosures say the same, and reports/ has no second-opinion file for any of them."
+    },
+    {
+      "id": 6,
+      "claim": "whatWasWrong: Exhibit 020 had already counted a late fact-check, on 011, as a broken rule.",
+      "source": "src/content/exhibits/020-second-self-audit.md, line 30",
+      "passage": "2 of this museum's own fact-check rules, both in exhibit 011. It went live before the fact-check pass every exhibit requires",
+      "verdict": "SUPPORTED",
+      "notes": "The line is 020's Rules broken verdict."
+    },
+    {
+      "id": 7,
+      "claim": "whatWasWrong: 024's page explains neither the pitched $33.67 billion nor the $33.68 billion in its title, and those 2 are $10 million apart: $5 million is how far each is from the bank's $33.675 billion.",
+      "source": "src/content/exhibits/024-bangladesh-exports.md, lines 2, 15 and 37",
+      "passage": "title: \"$47.47 billion from 1 office, $33.68 billion from the other\" | value: \"$33.675 billion\" | the central bank's $33.68 billion is the one in the balance of payments.",
+      "verdict": "SUPPORTED",
+      "notes": "024 as it now stands never mentions $33.67 billion and nowhere says $33.68 billion is $33.675 billion rounded; 33.68 - 33.67 = 0.01 and each is 0.005 from 33.675."
+    },
+    {
+      "id": 8,
+      "claim": "whatWasWrong: 028 read the 1,292 km in 4 yearbooks, not in every one from 2001 to 2008.",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, line 14",
+      "passage": "Spain, National Geographic Institute, 2001, 2004, 2005 and 2008 statistical yearbooks",
+      "verdict": "SUPPORTED",
+      "notes": "4 years are named in the ledger and each has its own source entry."
+    },
+    {
+      "id": 9,
+      "claim": "whatWasWrong: On gaps, 2 of the 6 changed and not 3: Bangladesh's stayed at $13.8 billion",
+      "source": "Nightly pitch posts, as quoted in fact-check-output.round1.json, claims 2 to 7; ledgers of 024 to 029; reports/audits/2026-12-22.md, finding 7",
+      "passage": "Gap: $47.47B from the Export Promotion Bureau, $33.67B from the central bank, July to April of fiscal 2023-24. | value: \"$13.8 billion / 29%\" | so counted on gaps, the 3 in 030's title is 2.",
+      "verdict": "SUPPORTED",
+      "notes": "47.47 - 33.67 = 13.80 in the pitch and $13.8 billion on the page; only the gaps of 026 and 028 moved; the pitched side rests on round 1's passages."
+    },
+    {
+      "id": 10,
+      "claim": "whatWasWrong: \"and what moved was the central bank's figure.\"",
+      "source": "src/content/exhibits/030-pitch-audit.md, line 80; src/content/exhibits/024-bangladesh-exports.md, lines 15 and 47",
+      "passage": "The exhibit's ledger says $33.675 billion, which is the bank's own figure, and its title says $33.68 billion. The pitch dropped the last digit and the title rounded it up: a rounding error, made by the museum, worth $5 million either way.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "It is the right row, but the bank's figure stayed at $33.675 billion and only the museum's printing of it moved, and in an entry about 024, whose subject is the bank revising its exports, the line reads as the bank having changed its number; suggested wording: \"and what moved was the museum's rounding of the central bank's $33.675 billion.\""
+    },
+    {
+      "id": 11,
+      "claim": "whatWasWrong: The 1,234 km is another office's length, not a later one from the office behind the pitch's 1,292 km.",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, lines 14 to 19 and 43",
+      "passage": "Spain's mapping institute has put the border at 1,232 km and at 1,292 km. Spain's foreign ministry said 1,215 km until 2025 and says 1,234 km now.",
+      "verdict": "SUPPORTED",
+      "notes": "It holds with 028's new row: the ministry's 1,234 km follows its own 1,215 km, not the institute's 1,292 km, and the entry does not deny that the ministry's length changed."
+    },
+    {
+      "id": 12,
+      "claim": "howItGotHere: The draft's verdict went on 'Every change was made before publication'. The fact-check of 2026-12-18 marked that partly supported (claim 11), because 026 was changed after it went live.",
+      "source": "reports/030-pitch-audit/fact-check-output.round1.json, claim 11",
+      "passage": "Rules broken: none. Every change was made before publication, and each exhibit's page shows its sources. | 026's own disclosure records changes applied after publication, so 'every change' overclaims",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 11 of that round is PARTIALLY SUPPORTED for the reason given."
+    },
+    {
+      "id": 13,
+      "claim": "howItGotHere: The sentence was replaced, the 'none' stayed, and no later round checked it.",
+      "source": "030-45af9c9.md, line 34; reports/audits/2026-12-22.md, finding 3",
+      "passage": "none. Each exhibit's page shows its sources, and each figure that changed is explained there. | That sentence replaced one the fact-check had marked partly supported (claim 11), and no round checked the new one.",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 was the only report on file until the audit read the line."
+    },
+    {
+      "id": 14,
+      "claim": "howItGotHere: The $5 million passed the same fact-check (claim 12), which set the title against the ledger and not against the pitch.",
+      "source": "reports/030-pitch-audit/fact-check-output.round1.json, claim 12",
+      "passage": "33.68 - 33.675 = 0.005 billion; 5,876 - 5,140 = 736; Spain's 1,234 km replaced the pitched 1,292 km.",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 12 is SUPPORTED and its sum uses the title and the ledger only; the same claim also passed 'a newer Spanish figure', which the entry could add, since it does not say how the opening or the lines on 028 got there."
+    },
+    {
+      "id": 15,
+      "claim": "whatItSaysNow: Rules broken: '2 of this museum's own rules on checks, that every exhibit gets a fact-check pass and a DeepSeek second opinion. 024 and 025 went live with no fact-check, 026 before its own, and none of the 6 with a second opinion.' The closing note: 'Bangladesh by $10 million between pitch and title'. The source entry: '1,292 km (2001, 2004, 2005 and 2008)'.",
+      "source": "src/content/exhibits/030-pitch-audit.md, lines 34, 39 and 61",
+      "passage": "2 of this museum's own rules on checks, that every exhibit gets a fact-check pass and a DeepSeek second opinion. 024 and 025 went live with no fact-check, 026 before its own, and none of the 6 with a second opinion. | Bangladesh by $10 million between pitch and title | 1,292 km (2001, 2004, 2005 and 2008)",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 quotes are verbatim in the file."
+    },
+    {
+      "id": 16,
+      "claim": "whatItSaysNow: The opening: 'each with its headline figures', and whether each 'went live with the figures it was pitched with'. Of 028: 'by the Spanish foreign ministry's figure', and 'The published exhibit uses another Spanish office's figure'.",
+      "source": "src/content/exhibits/030-pitch-audit.md, lines 39, 76 and 84",
+      "passage": "each with its headline figures. | This exhibit checks whether each went live with the figures it was pitched with. | and Spain and Portugal by the Spanish foreign ministry's figure. | The published exhibit uses another Spanish office's figure: the foreign ministry's November 2026 country file says 1,234 km",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 quotes are verbatim in the file."
+    },
+    {
+      "id": 17,
+      "claim": "whatItSaysNow: A new source entry names the house rule, the reports and the 2 deploy runs behind the verdict.",
+      "source": "src/content/exhibits/030-pitch-audit.md, lines 68 and 69",
+      "passage": "Rounding Errors repository, CLAUDE.md, reports/ and the GitHub Actions deploy runs | in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477",
+      "verdict": "SUPPORTED",
+      "notes": "The committed version ends its source list at exhibit 029, so the entry is new and holds the 3 things named."
+    },
+    {
+      "id": 18,
+      "claim": "caughtBy: The repo-wide consistency audit of 2026-12-22 (findings 3, 7 and 11, reports/audits/2026-12-22.md)",
+      "source": "reports/audits/2026-12-22.md, findings 3, 7 and 11",
+      "passage": "030 says no rules were broken on the way to 024 to 029 | 030 says Bangladesh's headline moved by $5 million; from pitch to title it moved $10 million. | 030:61 repeats the old range for the 1,292 km.",
+      "verdict": "SUPPORTED",
+      "notes": "1 finding for each of the first 3 corrections; finding 7 also noted that the 3 is 2 when counted on gaps."
+    },
+    {
+      "id": 19,
+      "claim": "caughtBy: \"and the fact-checker on 2026-12-23 (claims 11, 15, 20, 24 and 31, reports/030-pitch-audit/fact-check-output.round2.json), for the opening and the lines on 028.\"",
+      "source": "reports/030-pitch-audit/fact-check-output.round2.json, claims 11, 15, 20, 24 and 31; 030-45af9c9.md, lines 34 and 61",
+      "passage": "verdict, Rules broken: \\\"2 of this museum's own, that every exhibit gets a fact-check pass and a DeepSeek second opinion.\\\" | the 2 treaty dates are in 028's body and closing note, not in the ledger the entry puts them in | none. Each exhibit's page shows its sources",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Claims 15, 20, 24 and 31 fit, but claim 11 is about the count of rules, neither the opening nor 028, and the wording it caught was never published, while claim 20's fix (the treaty dates moved from 028's ledger to its body) is described nowhere in the entry; suggested wording: \"(claims 15, 20, 24 and 31, ...)\", and in whatItSaysNow \"The source entry: '1,292 km (2001, 2004, 2005 and 2008)', with the treaty dates credited to 028's body and not its ledger.\""
+    }
+  ]
+}

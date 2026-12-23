@@ -6,7 +6,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../lib/paths';
 import { discover, modelHistory, servedModels, toolingTimeline, assertFullHistory } from '../../scripts/lib/inventory.mjs';
 import { taggedRuns } from '../lib/exhibitRecord.mjs';
-import { REPO, entries, pipeline, external, offRepo, eras, noneYet } from '../data/methodology.mjs';
+import { REPO, entries, pipeline, claudeDuet, external, offRepo, eras, noneYet } from '../data/methodology.mjs';
 
 assertFullHistory();
 
@@ -111,6 +111,9 @@ function facts(t: any): Array<[string, string]> {
   <p class="method-counts">{counts.join(' · ')}</p>
 
   <h2 class="method-h">The pipeline</h2>
+  <p class="method-none">
+    This is the route in Claude Code, on the laptop. An exhibit made in <a class="inline" href={withBase(`/tag/${claudeDuet.tag}/`)}>Claude Duet</a> takes another: Claude researches, drafts and builds it in the cloud, and publishes it on the human's yes, without the agents or hooks named here. The first 7 went live without a second opinion, 2 of them with no fact-check and 1 before its own. Each one's page says what it had. From exhibit 031 on, the deploy refuses an exhibit from either route until it has had a fact-check made after its last fix.
+  </p>
   <ol class="method-pipeline">
     {
       pipeline.map((s) => (

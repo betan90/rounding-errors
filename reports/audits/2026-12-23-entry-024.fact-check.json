@@ -1,0 +1,230 @@
+{
+  "exhibit": "corrections-entry-024",
+  "checkedAt": "2026-12-23T09:50:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Entry, what it said: 'Both start from customs records', and in the closing note 'Both offices started from customs records.'",
+      "source": "The first version, git dc4a3ef (saved as 024-dc4a3ef.md), and the published version, git 863eec3 (saved as head-024-bangladesh-exports.md)",
+      "passage": "Both start from customs records. || Both offices started from customs records.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in both versions, lines 61 and 37."
+    },
+    {
+      "id": 2,
+      "claim": "Entry, what it said: 'The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.'",
+      "source": "git dc4a3ef and 863eec3, as saved",
+      "passage": "The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in both versions, line 65."
+    },
+    {
+      "id": 3,
+      "claim": "Entry, what it said: 'The rest of the balance of payments moved with it', the IMF 'says it also lowered trade credit in the financial account', and 'by the IMF's account the difference was between what was shipped and what was paid for.'",
+      "source": "git dc4a3ef and 863eec3, as saved",
+      "passage": "The rest of the balance of payments moved with it. || and says it also lowered trade credit in the financial account. || by the IMF's account the difference was between what was shipped and what was paid for.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in both versions, lines 67, 73 and 37."
+    },
+    {
+      "id": 4,
+      "claim": "Entry, what it said: 'under the commerce ministry', and in the disclosure 'The bureau's own website no longer serves its releases from 2024'",
+      "source": "git dc4a3ef and 863eec3, as saved",
+      "passage": "The Export Promotion Bureau, under the commerce ministry, releases monthly figures. || The bureau's own website no longer serves its releases from 2024, so its figures are taken from the bank's May 2024 report, which reprints them with the bureau as the source.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim in both versions, lines 61 and 56."
+    },
+    {
+      "id": 5,
+      "claim": "Entry, what it said: 'The sources credited the June and July reports to the bank's Statistics Department and put the July balance of payments in table 18. The disclosure said the DeepSeek second opinion did not run, and did not mention the fact-checker.'",
+      "source": "git dc4a3ef and 863eec3, as saved",
+      "passage": "- name: \"Bangladesh Bank, Statistics Department\" || table 18, exports f.o.b. including EPZ of 43,364 for 2022-23 (revised) and 40,810 for 2023-24 (provisional) (p. 31). || The DeepSeek second opinion did not run on this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 44, 48, 49 and 56 in both versions, and a search of both finds no mention of a fact-check."
+    },
+    {
+      "id": 6,
+      "claim": "Entry, what was wrong: 'The exhibit's sources say customs data only of the bank's figures.'",
+      "source": "The 6 listed sources, searched for \"customs\"; Bangladesh Bank, June 2024, table 18, p. 31; IMF Country Report No. 25/150, balance of payments table; Export Promotion Bureau, Monthly Summary Sheet",
+      "passage": "Note:- Both exports and imports are compiled on the basis of customs data. P=Provisional; R = Revised. || 2/ Imports are based on customs data. || Data Source: NBR",
+      "verdict": "SUPPORTED",
+      "notes": "Every use of the words is about the bank's tables, the IMF's copy of the balance of payments or customs duty, and none is about the bureau's figures; the bureau's release names the revenue board, which collects customs duty, but does not say customs."
+    },
+    {
+      "id": 7,
+      "claim": "Entry, what was wrong: 'The 5.43% is the fall in another total in the same report, $36.64 billion, in its table of exports by category from the National Board of Revenue. The $33.675 billion fell 6.8%, from $36.139 billion, and the exhibit did not say that the report held both.'",
+      "source": "Bangladesh Bank, June 2024, table 12 (p. 22) and table 18 (p. 31); git 863eec3, as saved",
+      "passage": "12. Category-wise breakdown of exports1 [...] 36637.38 [...] 38742.24 [...] Source: National Baord of Revenue [...] +12.51 -5.43 || July-April [...] of FY23R [...] 36139 59740 -2358 5892 8250 -2492 || July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599",
+      "verdict": "SUPPORTED",
+      "notes": "36,637.38 over 38,742.24 is down 5.43% and 33,675 over 36,139 is down 6.82%, and the old text gives the first percentage beside the second total without naming another."
+    },
+    {
+      "id": 8,
+      "claim": "Entry, what was wrong: '2 accounts moved, not the rest of the balance of payments.'",
+      "source": "Bangladesh Bank, June 2024 (table 18, p. 31) and July 2024 (table 17, p. 31), 2022-23 columns",
+      "passage": "-2665 [...] 475 475 -2078 [...] -3697 8704 1745 434 -1883 -6436 -2771 799 -1973 -3954 [...] -8222 || -11633 [...] 475 475 6890 [...] 5271 8704 1745 434 -1883 2532 -2771 799 -1973 -3954 [...] -8222",
+      "verdict": "SUPPORTED",
+      "notes": "In the year both reports print in full, the current account went from -2,665 to -11,633 and the financial account from -2,078 to 6,890, while the capital account (475), errors and omissions (-3,954) and the overall balance (-8,222) stayed as they were."
+    },
+    {
+      "id": 9,
+      "claim": "Entry, what was wrong: 'The IMF puts the bank's revision, not the gap between the offices, down to discrepancies between the bureau's shipment data and the actual export receipts, and says trade credit outflows were what came down with it.'",
+      "source": "IMF Country Report No. 25/150, p. 8, footnote 3, and p. 56",
+      "passage": "The downward revision stemmed from discrepancies between export shipment data from the Export Promotion Bureau and the actual export receipts. || The downward revision in exports for both FY23 and FY24 was coupled with a downward revision of trade credit outflows.",
+      "verdict": "SUPPORTED",
+      "notes": "Both sentences have the revision as their subject, and neither mentions a gap between the 2 offices."
+    },
+    {
+      "id": 10,
+      "claim": "Entry, what was wrong: 'No listed source names the bureau's ministry.'",
+      "source": "The 6 listed sources, searched for \"commerce\" and \"ministry of\"",
+      "passage": "tobacco manufacturers, e-commerce firms, real estate, and private hospitals",
+      "verdict": "SUPPORTED",
+      "notes": "That is the only \"commerce\" in the 6 texts, and none of the ministries they name is given for the bureau; the bureau's home page, which is not listed, does name the Ministry of Commerce, so the old clause was unsourced and not shown to be wrong."
+    },
+    {
+      "id": 11,
+      "claim": "Entry, what was wrong: 'The bureau's website does serve its 2024 releases: the one for the same 10 months, on a page last updated on 25 November 2024, gives $36.61 billion, down 5.38%, and names the revenue board as its data source.'",
+      "source": "Export Promotion Bureau, Monthly Summary Sheet, July to April 2023-24, and the bureau's pages as saved from Chrome",
+      "passage": "All products | 46430.71 | 62000.00 | 50972.00  | 36608.42 | 38689.30 | -28.18 | -5.38 [...] Data Source: NBR || সোমবার, ২৫ নভেম্বর, ২০২৪ এ ০৬:৪১ PM",
+      "verdict": "SUPPORTED",
+      "notes": "Figure, change, date and data source match; the 8 saved pages for 2023-24 all carry that date, so they are the releases as updated then, which may not be as first issued."
+    },
+    {
+      "id": 12,
+      "claim": "Entry, what was wrong: 'The reports are the Monetary Policy Department's, the July table is number 17, and no fact-check had run on the exhibit.'",
+      "source": "Bangladesh Bank, June 2024 and July 2024, covers, and July 2024, p. 31; reports/audits/2026-12-22.md (the table under finding 1)",
+      "passage": "Monetary Policy Department BANGLADESH BANK || 17. Balance of payments (BOP) || | 024 | none | no | none | no DeepSeek, but not the missing fact-check (finding 4) |",
+      "verdict": "SUPPORTED",
+      "notes": "Both covers name that department, the July table carries that number, and the audit of 22 December found no fact-check report for 024."
+    },
+    {
+      "id": 13,
+      "claim": "Entry, how it got here: 'The June report's summary gives the 5.43% with no total beside it, and the exhibit set it against the balance of payments.'",
+      "source": "Bangladesh Bank, June 2024, p. 2; git 863eec3, as saved",
+      "passage": "Merchandise commodity exports fell by 5.43 percent (y-o-y) during July-April of FY24.1 Merchandise imports declined by 13.05 percent during July-April of FY24 compared to the same period of the previous fiscal year.",
+      "verdict": "SUPPORTED",
+      "notes": "The summary goes straight from the percentage to imports, and line 65 of the old text puts it beside the $33.675 billion."
+    },
+    {
+      "id": 14,
+      "claim": "Entry, how it got here: 'The bureau's server sends an incomplete certificate chain, so this site's Node.js scripts refuse it while Chrome opens it (reports/024-bangladesh-exports/epb-certificate.txt)'",
+      "source": "reports/024-bangladesh-exports/epb-certificate.txt; scripts/check-links.mjs and scripts/fetch-sources.mjs",
+      "passage": "1 certificate sent, the site's own: [...] The issuer's certificate, which links it to a root a client already trusts, is not sent. [...] Verify return code: 21 (unable to verify the first certificate) [...] fetch failed, UNABLE_TO_VERIFY_LEAF_SIGNATURE: unable to verify the first certificate [...] Chrome [...] opens the site",
+      "verdict": "SUPPORTED",
+      "notes": "This rests on the main session's recorded test, which I had no tool to rerun, though my own request to the site today failed with the same error; both scripts use Node's fetch, and the certificate is issued to afccl.gov.bd, which the file calls the site's own."
+    },
+    {
+      "id": 15,
+      "claim": "Entry, how it got here: 'whether that is why the releases were called gone is not recorded'",
+      "source": "git dc4a3ef, as saved; src/ and reports/, searched for the bureau's website",
+      "passage": "The bureau's own website no longer serves its releases from 2024, so its figures are taken from the bank's May 2024 report, which reprints them with the bureau as the source.",
+      "verdict": "SUPPORTED",
+      "notes": "The first version states it without a reason, and the search finds none anywhere else."
+    },
+    {
+      "id": 16,
+      "claim": "Entry, how it got here: 'All of it was in the first version, dc4a3ef, published from Claude Duet on 2026-12-13 with neither check.'",
+      "source": "git dc4a3ef, as saved; reports/audits/2026-12-22-fixes.fact-check.json; reports/audits/2026-12-22.md (the table under finding 1)",
+      "passage": "dc4a3ef author 2026-12-13T00:30:04Z committed 2026-12-13T00:30:04Z deployed 2026-12-13T00:31:22Z || | 024 | none | no | none | no DeepSeek, but not the missing fact-check (finding 4) |",
+      "verdict": "SUPPORTED",
+      "notes": "Every phrase in claims 1 to 5 is in the saved copy of dc4a3ef; the commit and deploy times are quoted from the audit-fixes check, since I have no tool for git."
+    },
+    {
+      "id": 17,
+      "claim": "Entry, what it says now: 'Bangladesh Bank, the central bank, compiles the balance of payments, and takes its exports from customs data.' and 'The bank's June 2024 report put exports for the same 10 months at $33.675 billion in the balance of payments, down 6.8% on a year earlier.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "Bangladesh Bank, the central bank, compiles the balance of payments, and takes its exports from customs data. || The bank's June 2024 report put exports for the same 10 months at $33.675 billion in the balance of payments, down 6.8% on a year earlier.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, lines 72 and 76."
+    },
+    {
+      "id": 18,
+      "claim": "Entry, what it says now: 'A new paragraph gives the second total, its 5.43%, and the gap measured against it, $10.8 billion.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "The same report has a second total. Its table of exports by category, from the National Board of Revenue, gives $36.64 billion for the 10 months, down 5.43%. A footnote says the revenue board revised the data. Against that total, the gap is $10.8 billion.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 78, and 47,471.77 minus 36,637.38 is 10,834.39."
+    },
+    {
+      "id": 19,
+      "claim": "Entry, what it says now: 'The current and financial accounts moved too.' and the IMF 'says it came with a downward revision of trade credit outflows'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "The current and financial accounts moved too. || and says it came with a downward revision of trade credit outflows.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, lines 80 and 86."
+    },
+    {
+      "id": 20,
+      "claim": "Entry, what it says now: the closing note opens 'Over 10 months, 2 offices of 1 government were $13.8 billion apart. The IMF put the central bank's revision down to discrepancies between the bureau's shipment data and the actual export receipts.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "Over 10 months, 2 offices of 1 government were $13.8 billion apart. The IMF put the central bank's revision down to discrepancies between the bureau's shipment data and the actual export receipts.",
+      "verdict": "SUPPORTED",
+      "notes": "Verbatim, the first 2 sentences of line 39."
+    },
+    {
+      "id": 21,
+      "claim": "Entry, what it says now: 'The ministry is gone. The bureau's own release is in the ledger, the sources and a new last paragraph, which begins 'The bureau has changed its number too.''",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "Export Promotion Bureau, its own release for the 10 months, page last updated 25 November 2024 || Monthly Summary Sheet, \"Export performance (Goods) for FY 2023-24 July-April (Provisional)\" || The bureau has changed its number too.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 19, 55 and 94, and a search of the file finds no ministry."
+    },
+    {
+      "id": 22,
+      "claim": "Entry, what it says now: 'The opening, 'Bangladesh publishes its exports twice', is now '2 offices publish Bangladesh's exports', since the exhibit gives 4 totals.'",
+      "source": "git 863eec3, as saved; src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "Bangladesh publishes its exports twice. || 2 offices publish Bangladesh's exports.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 61 then and line 72 now, and the 4 totals for the 10 months are $47.47 billion, $33.675 billion, $36.64 billion and $36.608 billion."
+    },
+    {
+      "id": 23,
+      "claim": "Entry, what it says now: 'The department, the table number and the disclosure are fixed.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "- name: \"Bangladesh Bank, Monetary Policy Department\" || table 17, balance of payments, exports f.o.b. including EPZ of 43,364 for 2022-23 (revised) and 40,810 for 2023-24 (provisional) (p. 31). || The fact-checker agent did not run on this exhibit before it went live. It ran on 23 December 2026, and its findings were applied and checked again.",
+      "verdict": "SUPPORTED",
+      "notes": "Lines 46, 50, 51 and 66, and the sentence about the bureau's website is gone from the disclosure."
+    },
+    {
+      "id": 24,
+      "claim": "Entry, what it says now: 'The last section adds that an IMF staff report completed on 2026-01-06, after talks that ended on 2025-11-13, said the handover was under way.'",
+      "source": "src/content/exhibits/024-bangladesh-exports.md; IMF Country Report No. 26/24, cover pages and p. 36",
+      "passage": "An IMF staff report completed on 6 January 2026, after talks that ended on 13 November 2025, said the work was under way. || following discussions that ended on November 13, 2025 [...] the staff report was completed on January 6, 2026. || Work is underway for BB to assume full responsibility for compiling BOP statistics, which were previously divided between BB and the Export Promotion Bureau.",
+      "verdict": "SUPPORTED",
+      "notes": "Line 92, and both dates and the substance match the IMF's report."
+    },
+    {
+      "id": 25,
+      "claim": "Entry, what it says now: 'The headline gap is still $13.8 billion, 29%, between the bureau's figure as the bank's May report reprinted it and the balance of payments.'",
+      "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31); src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "3916.99 [...] 51542.70 || 33675 52373 -3054 5182 8236 -3599 || $13.8 billion / 29%",
+      "verdict": "SUPPORTED",
+      "notes": "47,471.77 minus 33,675 is 13,796.77, or 29.06%, and the ledger row is the same as in 863eec3."
+    },
+    {
+      "id": 26,
+      "claim": "Entry, caught by: 'The repo-wide consistency audit of 2026-12-22 (findings 4, 6 and 25, reports/audits/2026-12-22.md), which read the bank's June and July 2024 reports'",
+      "source": "reports/audits/2026-12-22.md",
+      "passage": "4. **024's page never says that no fact-check ran on it.** || 6. **024 says exports fell 5.43% beside totals that fell 6.8%.** [...] Main session: settled against the bank's 2 PDFs, and the correction is likely. Both percentages are measured on table 12 (p. 22 in each report) || 25. **024 stops at June 2025, and the IMF has reported since.**",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 findings are the ones about 024, and finding 6 records the reading of both reports."
+    },
+    {
+      "id": 27,
+      "claim": "Entry, caught by: 'the exhibit's first fact-check, on 2026-12-23 (claims 16, 26, 34, 38 and 45, reports/024-bangladesh-exports/fact-check-output.round1.json); and the main session, which opened the bureau's site in Chrome that day'",
+      "source": "reports/024-bangladesh-exports/fact-check-output.round1.json; reports/024-bangladesh-exports/sources/04.txt",
+      "passage": "\"checkedAt\": \"2026-12-23T01:21:42.925Z\" || Read on 23 December 2026: the linked page in Chrome, its first file as a download from the bureau's own storage.",
+      "verdict": "SUPPORTED",
+      "notes": "Those 5 claims are the ones the text changed for, and the sixth short of SUPPORTED, 46 on the newspapers, needed no change."
+    },
+    {
+      "id": 28,
+      "claim": "Entry: exhibit '024', dateCorrected 2026-12-23",
+      "source": "src/data/corrections.ts; src/content/exhibits/024-bangladesh-exports.md",
+      "passage": "exhibit: '024', [...] dateCorrected: new Date('2026-12-23'), || This exhibit was corrected on 2026-12-23. Details on the corrections page.",
+      "verdict": "SUPPORTED",
+      "notes": "The entry's date and the exhibit's correction note agree."
+    }
+  ]
+}

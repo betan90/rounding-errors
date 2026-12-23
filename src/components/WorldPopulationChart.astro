@@ -1,0 +1,68 @@
+---
+// ---- DATA ----
+// World population on 1 July 2026, UN total and US Census Bureau total, people.
+// UN: United Nations Population Division, World Population Prospects 2024, Data Portal
+//   (total population as of 1 July; 2026 is a projection), read 23 December 2026.
+// Bureau: US Census Bureau, U.S. and World Population Clock, Most Populous Countries,
+//   "projected to July 1, 2026", read 23 December 2026. World total from the address
+//   the clock's counter gets its figure from, census.gov/popclock/data/population.php/world,
+//   read 23 December 2026.
+// The differences (UN less bureau) are computed below from these figures.
+// "Everyone else" is the world difference less the 5 countries' differences.
+const countries = [
+  { name: 'India',         un: 1476625577, bureau: 1429700205 },
+  { name: 'China',         un: 1412914089, bureau: 1405918803 },
+  { name: 'United States', un: 349035494,  bureau: 342294771 },
+  { name: 'Indonesia',     un: 287886783,  bureau: 287996059 },
+  { name: 'Pakistan',      un: 259299792,  bureau: 261714024 },
+];
+const world = { un: 8300678396, bureau: 8196895859 };
+
+const diffs = countries.map((c) => ({ name: c.name, d: c.un - c.bureau }));
+const worldDiff = world.un - world.bureau;
+const rest = worldDiff - diffs.reduce((s, r) => s + r.d, 0);
+const rows = [...diffs, { name: 'Everyone else', d: rest }];
+
+// The longest bar is 190 wide, which leaves room for its label.
+const W = 420, rowH = 30, barH = 18, top = 8, zeroX = 150, scale = 190 / Math.max(...rows.map((r) => Math.abs(r.d)));
+const H = top + rows.length * rowH + 4;
+const fmt = (d: number) => {
+  const m = (Math.abs(d) / 1e6).toFixed(1);
+  return (d < 0 ? '−' : '+') + m;
+};
+const bars = rows.map((r, i) => {
+  const y = top + i * rowH;
+  const w = Math.abs(r.d) * scale;
+  const x = r.d < 0 ? zeroX - w : zeroX;
+  const lx = r.d < 0 ? zeroX - w - 5 : zeroX + w + 5;
+  return { ...r, y, x, w, lx, anchor: r.d < 0 ? 'end' : 'start', label: fmt(r.d), neg: r.d < 0 };
+});
+const share = Math.round((diffs[0].d / worldDiff) * 100);
+const alt = `Horizontal bars from a zero line, UN total less US Census Bureau total for 1 July 2026, in millions: ${bars.map((b) => `${b.name} ${b.label}`).join(', ')}. World difference ${fmt(worldDiff)} million.`;
+---
+
+<div class="chart-block">
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:var(--ink);margin:0 0 4px;">Where the 103.8 million are</div>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin:0 0 14px;line-height:1.4;">World population on 1 July 2026: the UN's total less the US Census Bureau's, in millions</div>
+  <figure>
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={alt}>
+      <line x1={zeroX} y1={top - 4} x2={zeroX} y2={H - 2} stroke="#5A5C55" stroke-width="1" stroke-opacity="0.55" />
+      {bars.map((b) => (
+        <g>
+          <text x="4" y={b.y + barH / 2 + 4} font-family="'IBM Plex Mono',monospace" font-size="11" fill="#17181A" font-weight={b.name === 'Everyone else' ? 400 : 700}>{b.name}</text>
+          <rect x={b.x} y={b.y} width={b.w} height={barH} fill={b.neg ? '#C22B24' : b.name === 'Everyone else' ? '#5A5C55' : '#17181A'} fill-opacity={b.name === 'Everyone else' ? 0.42 : 1} />
+          <text x={b.lx} y={b.y + barH / 2 + 4} text-anchor={b.anchor} font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="700" fill={b.neg ? '#C22B24' : '#17181A'}>{b.label}</text>
+        </g>
+      ))}
+    </svg>
+    <figcaption class="cap">India is {share}% of the gap. In Indonesia and Pakistan the bureau has more people than the UN.</figcaption>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);margin-top:8px;line-height:1.5;">UN total less bureau total, so a negative bar is a country where the bureau has more people. The 5 countries are the 5 most populous on the bureau's list. UN: projections from World Population Prospects 2024, read 23 December 2026. Bureau: U.S. and World Population Clock, countries projected to 1 July 2026, world total an estimate, read 23 December 2026.</div>
+  </figure>
+</div>
+
+<style>
+  /* On a phone the drawing shrinks to about 3 quarters, so its letters grow. */
+  @media (max-width: 600px) {
+    svg text { font-size: 14px; }
+  }
+</style>
