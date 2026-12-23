@@ -466,6 +466,12 @@ export const eras = [
     commits: ['dc4a3ef', '91aa9cd', 'bf3624c', '1b914bb'],
     note: '006-claude-duet-pipeline',
   },
+  {
+    name: 'A last check the deploy asks for',
+    changed: 'From exhibit 031 on, the deploy refuses an exhibit with no fact-check made after its last fix, or with a claim that check left open and nobody explained. It covers Claude Code and Claude Duet alike, because every deploy runs the same script on GitHub. The fact-checker agent also went back over the 7 exhibits from Claude Duet on 23 December 2026. Its first runs left 68 of 279 claims short of supported. The texts were fixed and checked again, and the corrections page lists what had been wrong. Exhibit 035 is the first whose main source was read off the screen in Chrome; its page shows which pages, when, and the screenshots. Claude picked its story too, and a label under its title says so.',
+    why: 'The audit of 22 December 2026 found that 2 of the 7 had gone live with no fact-check and 1 before its own, and that nothing in the repo could tell. The human agreed to the rule, and asked for an exhibit made from something read in the browser and labelled as made with minimal human input.',
+    commits: ['74faf9e'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
