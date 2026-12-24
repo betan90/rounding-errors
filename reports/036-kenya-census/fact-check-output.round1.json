@@ -1,0 +1,318 @@
+{
+  "exhibit": "036",
+  "checkedAt": "2026-12-24T03:10:24Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title and ledger: Garissa 2009, as counted, 623,060",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Population-Distribution-by-Sex-Number-of-Households-Area-and-Density-by-County-and-District.pdf",
+      "passage": "GARISSA 334,941 288,119 623,060 98,590 44,175.02 14.10",
+      "verdict": "SUPPORTED",
+      "notes": "Read on page 2 of the county and district table; the 2012 report's Table 2.2 repeats it as Enumerated Population 2009."
+    },
+    {
+      "id": 2,
+      "claim": "Title and ledger: Garissa 2009, as adjusted, 375,968",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Garissa 262,694 375,968 841,235 43.1 123.8 3.6 8.1",
+      "verdict": "SUPPORTED",
+      "notes": "Table 2.3, page 18, prints it under the plain heading 2009; the word adjusted comes from the 2025 judgment, paragraphs 29 and 46."
+    },
+    {
+      "id": 3,
+      "claim": "Ledger: Removed by the adjustment, 247,092",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "Garissa County population dropped from the enumerated population of 623,060 to the adjusted population of 375,968 thus a reduction by 247,092",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 46 records this from a petitioner's affidavit; 623,060 minus 375,968 is 247,092 on the bureau's own figures."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger: Garissa's yearly growth 1999 to 2009, published in 2012 / in 2022: 8.6% / 3.6%",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "GARISSA 262,694 623,060 137.2 8.6",
+      "verdict": "SUPPORTED",
+      "notes": "8.6 is in Table 2.2, page 21, of the March 2012 report; 3.6 is in Table 2.3, page 18, of the July 2022 report; both recompute with the exponential method."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger: Garissa 2019, 841,353",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-1-Population-By-County-And-Sub-County.pdf",
+      "passage": "458,975 382,344 34 841,353",
+      "verdict": "SUPPORTED",
+      "notes": "Garissa row of Table 2.2 (page 7) and Table 2.5 (page 12), Volume I, November 2019."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger: Garissa 2009 to 2019, from the adjusted figure / from the count: up 465,385 / up 218,293",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "Garissa County in 2019 enumerated and published population was 841,353 reflecting an increase of 465,385 persons from 2009 adjusted and published results.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 29 gives 465,385; 841,353 minus 623,060 is 218,293, disclosed as a subtraction."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: Mandera 2009 to 2019, from the adjusted figure / from the count: up 248,491 / down 158,299",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "the enumerated and published population figures for Mandera in 2019 was 867,457 which was an increase of 248,491 persons from the 2009 census adjusted and published results",
+      "verdict": "SUPPORTED",
+      "notes": "867,457 minus 618,966 is 248,491; 1,025,756 minus 867,457 is 158,299, disclosed as a subtraction."
+    },
+    {
+      "id": 8,
+      "claim": "ledgerNote: Every population is the Kenya National Bureau of Statistics' own. The bureau's July 2022 report prints Garissa's 2019 population as 841,235; the ledger uses the census volume's 841,353.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Garissa 262,694 375,968 841,235 43.1 123.8 3.6 8.1",
+      "verdict": "SUPPORTED",
+      "notes": "Correct; the same report also prints Mandera 2019 as 867,319 against the census volume's 867,457, which the note does not mention."
+    },
+    {
+      "id": 9,
+      "claim": "status: live: the 2019 count is before the Court of Appeal, and both 2009 figures are still on the bureau's website",
+      "source": "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf",
+      "passage": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Both 2009 figures are online, but what is before the court is the cancelled 2019 results for 15 sub-counties in 3 counties, not Kenya's 2019 count."
+    },
+    {
+      "id": 10,
+      "claim": "teaser: 1 county, 1 census, 2 published populations",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Garissa 262,694 375,968 841,235 43.1 123.8 3.6 8.1",
+      "verdict": "SUPPORTED",
+      "notes": "623,060 is in the 2009 census table and 375,968 in the 2022 report, both on the bureau's site."
+    },
+    {
+      "id": 11,
+      "claim": "verdict, Fraud detected: none established. The High Court said it could not state the correct result.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "Therefore, this court is not in apposition to state which was the correct census result.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 172; the judgment makes no finding of fraud, though paragraph 156 finds the scrutiny deliberately frustrated."
+    },
+    {
+      "id": 12,
+      "claim": "verdict, Rules broken: 1 court order, by the High Court's finding: the bureau did not comply with a scrutiny of its census server and tablets.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "it is my finding that there was no scrutiny exercise conducted as per the court order and that the 1st respondent deliberately and willingly frustrated the process hence there was non-compliance.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 156; paragraph 183(v) also finds the order for preservation of the devices was not complied with, so the count of 1 is conservative."
+    },
+    {
+      "id": 13,
+      "claim": "verdict, Rules broken: The bureau says it did, and the case is on appeal.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "The 1st respondent did maintain that they fully complied with the order for scrutiny.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 67; the appeal is Civil Appeal No. 236 of 2025 in the IEBC release of 27 January 2026, and searches on 24 December 2026 found no ruling in it."
+    },
+    {
+      "id": 14,
+      "claim": "verdict, Usefulness: For constituency boundaries, the Court of Appeal requires the count. For other government work, it allows projections.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/keca/2016/581/eng@2016-05-13",
+      "passage": "The requirements could not be extended to other organs of Government or Constitutional Commissions or other organizations, nor justify preventing the Government and other bodies from using projected figures in appropriate circumstances.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraphs 48, 49, 54 and 55; the ruling concerns projections for 8 districts and never mentions 375,968, and the 2025 High Court order told the Treasury and 2 commissions to use the published 2009 results."
+    },
+    {
+      "id": 15,
+      "claim": "verdictNote: The first makes growth in the 2000s look implausible, and the bureau said so.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "It should be noted that Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible.",
+      "verdict": "SUPPORTED",
+      "notes": "Page 20 of the March 2012 report."
+    },
+    {
+      "id": 16,
+      "claim": "verdictNote: The second moves the jump to the 2010s, and the bureau put that one down to birth rates.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The jump does move to the 2010s, but the report says only that the increase could be attributed to birth rates; put down to drops the hedge."
+    },
+    {
+      "id": 17,
+      "claim": "verdictNote: 2 rounds of litigation later, both are still published.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "It is worth noting that the results of 2009 were a subject of litigation in 2010",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 is the 2010 case decided in 2012 and 2016, round 2 the 2020 petitions decided in 2025; both PDFs opened on knbs.or.ke on 24 December 2026."
+    },
+    {
+      "id": 18,
+      "claim": "In 2009 Kenya counted 623,060 people in Garissa County. The figure was then adjusted to 375,968, which removed 247,092 people who had already been counted.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "He stated that during the 2009 census, figures in North-Eastern region were inflated leading to adjustment by smoothening.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The arithmetic holds, but calling the 247,092 people who had already been counted asserts they existed, which is what the bureau disputes: it testified the figures were inflated and its 2012 report suggests over enumeration."
+    },
+    {
+      "id": 19,
+      "claim": "The Kenya National Bureau of Statistics has published both.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Garissa 262,694 375,968 841,235 43.1 123.8 3.6 8.1",
+      "verdict": "SUPPORTED",
+      "notes": "375,968 is in the 2022 report and 623,060 in the 2009 census table and the 2012 report."
+    },
+    {
+      "id": 20,
+      "claim": "In March 2012 the bureau noted that it made Garissa grow 8.6% a year from 1999. It put Garissa on a list of 4 counties with \"abnormal growth rates which are implausible.\"",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "It should be noted that Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible.",
+      "verdict": "SUPPORTED",
+      "notes": "Quote exact, page 20; 8.6 in Table 2.2, page 21; report dated March 2012."
+    },
+    {
+      "id": 21,
+      "claim": "Starting from 375,968, Garissa grew 3.6% a year up to 2009, then 8.1% a year up to 2019.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Garissa 262,694 375,968 841,235 43.1 123.8 3.6 8.1",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The rates are right but the start is wrong: the 3.6% runs from 262,694 in 1999 and ends at 375,968 in 2009; only the 8.1% starts from 375,968."
+    },
+    {
+      "id": 22,
+      "claim": "The report said the increase \"could be attributed to an increase in birth rates in the last ten years.\"",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years.",
+      "verdict": "SUPPORTED",
+      "notes": "Quote exact, page 17; cover dated July, 2022."
+    },
+    {
+      "id": 23,
+      "claim": "The bureau's director general testified that the 2009 figures for the region were, in the High Court's summary, \"inflated leading to adjustment by smoothening.\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "He stated that during the 2009 census, figures in North-Eastern region were inflated leading to adjustment by smoothening.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 75, the testimony of the Director General KNBS (RW-1), and labelled as the court's summary."
+    },
+    {
+      "id": 24,
+      "claim": "Who lied: Nobody has been found to.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "the inevitable consequence is to make an adverse inference against the 1st respondent for refusing the petitioners access to the server and enumeration devices thereby hiding the truth hence must suffer the consequences of their own disobedience.",
+      "verdict": "SUPPORTED",
+      "notes": "No finding that anyone lied appears in either judgment, but paragraph 160 says hiding the truth and the body never mentions the adverse inference."
+    },
+    {
+      "id": 25,
+      "claim": "The planning minister cancelled the 2009 results for 8 districts, 1 of them in Garissa.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/keca/2016/581/eng@2016-05-13",
+      "passage": "While releasing the results the 1st appellant announced that results from eight districts had been canceled. These included Lagdera, Mandera East, Mandera Central, Mandera West, Wajir East, Turkana North, Turkana South and Turkana Central.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 2; the 2009 county table lists Lagdera under Garissa and none of the other 7."
+    },
+    {
+      "id": 26,
+      "claim": "The High Court quashed that in February 2012.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/keca/2016/581/eng@2016-05-13",
+      "passage": "Being an appeal from the Judgment and Order of the of the High Court of Kenya at Nairobi (Hon Mr. Justice Mohamed Warsame) delivered on 7th February 2012",
+      "verdict": "SUPPORTED",
+      "notes": "Date in the heading; paragraphs 33 and 35 confirm the order quashing the cancellation and that it was not challenged on appeal."
+    },
+    {
+      "id": 27,
+      "claim": "In May 2016 the Court of Appeal split the difference: constituency boundaries had to use the count, and other government bodies could be given projections.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/keca/2016/581/eng@2016-05-13",
+      "passage": "We come to the conclusion that the learned judge was wrong in issuing a blanket order of prohibition restraining the publication and circulation of the projected results to bodies other than the1st respondent.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraphs 48 and 49 on boundaries, 54 and 55 on projections, judgment of 13 May 2016."
+    },
+    {
+      "id": 28,
+      "claim": "The 2019 census found 841,353 people in Garissa. The bureau told the court that was an increase of 465,385, which is growth measured from 375,968. Measured from 623,060, it is 218,293.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "Garissa County in 2019 enumerated and published population was 841,353 reflecting an increase of 465,385 persons from 2009 adjusted and published results.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 29, the bureau's affidavit; both subtractions check."
+    },
+    {
+      "id": 29,
+      "claim": "Mandera had 867,457 people in 2019. From the adjusted 2009 figure, that is 248,491 more. From the 2009 count, it is 158,299 fewer.",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Volume-1-Population-By-County-And-Sub-County.pdf",
+      "passage": "434,976 432,444 37 867,457",
+      "verdict": "SUPPORTED",
+      "notes": "Mandera row of Table 2.2; the 2009 count of 1,025,756 is in the 2009 table and the adjusted 618,966 in the 2022 report."
+    },
+    {
+      "id": 30,
+      "claim": "On 28 January 2025 the High Court at Garissa called the 2019 results for 15 sub-counties, spread over Garissa, Wajir and Mandera, \"incorrect and therefore not legitimate.\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "I am left with no choice but to find that 2019 enumerated results for affected areas was incorrect and therefore not legitimate hence not suitable for use by any government department",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 171; the orders in paragraph 185 name 6 in Mandera, 5 in Wajir and 4 in Garissa, 15 in all; the cited IEBC release says 14 out of 17 constituencies."
+    },
+    {
+      "id": 31,
+      "claim": "It cancelled them, ordered a mini-census within 1 year, and had the Treasury and 2 commissions use the published 2009 results until then.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "That before a fresh mini-census exercise as directed above is conducted, the 2nd, 3rd, and 4th respondents shall continue to apply the published census results of 2009 in executing their respective mandates in respect to the affected areas or constituencies.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 185(d), (e) and (g); those respondents are the National Treasury, the Commission on Revenue Allocation and the IEBC."
+    },
+    {
+      "id": 32,
+      "claim": "It added that it could not say \"which was the correct census result.\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "Therefore, this court is not in apposition to state which was the correct census result.",
+      "verdict": "SUPPORTED",
+      "notes": "Quote exact, paragraph 172."
+    },
+    {
+      "id": 33,
+      "claim": "On 27 January 2026, with 1 day of the year left, the electoral commission said that court had ordered the status quo kept until it rules, leaving the affected data \"unusable for official purposes.\"",
+      "source": "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf",
+      "passage": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
+      "verdict": "SUPPORTED",
+      "notes": "Page 2 of the release dated 27 January 2026; one year from 28 January 2025 ends on 28 January 2026."
+    },
+    {
+      "id": 34,
+      "claim": "This museum looked for the mini-census on 24 December 2026 and did not find one.",
+      "source": "the author's own web search, labelled as such in the disclosure",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Self-reported search result with no source to quote; the checker's own web searches on 24 December 2026 also found no mini-census held and no Court of Appeal ruling, so an accepted line is appropriate."
+    },
+    {
+      "id": 35,
+      "claim": "So Garissa has 2 populations for 2009, and a 2019 total in which 4 of the 7 sub-counties were cancelled by a court, pending appeal. All 3 are downloads on the bureau's website.",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "to quash the results published in volume 1 of the 2019 KPHC with respect to Balambala, Lagdera, dadaab and Garissa Township sub-counties(constituencies) be and is hereby issued.",
+      "verdict": "SUPPORTED",
+      "notes": "4 are named in paragraph 185(c) and Table 2.5 of Volume I lists 7 Garissa sub-counties; strictly it is the results that were cancelled, not the sub-counties."
+    },
+    {
+      "id": 36,
+      "claim": "Source text, 2009 county table: Garissa 623,060 (page 2), Mandera 1,025,756",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Population-Distribution-by-Sex-Number-of-Households-Area-and-Density-by-County-and-District.pdf",
+      "passage": "MANDERA 559,938 465,818 1,025,756 125,497 25,991.47 39.47",
+      "verdict": "SUPPORTED",
+      "notes": "Both rows found; Garissa is on page 2."
+    },
+    {
+      "id": 37,
+      "claim": "Source text, Volume VIII: Garissa 375,968 in 2009 and 841,235 in 2019, growth 3.6% then 8.1% a year; Mandera 618,966 in 2009 (Table 2.3, page 18)",
+      "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
+      "passage": "Mandera 246,063 618,966 867,319 151.5 40.1 9.2 3.4",
+      "verdict": "SUPPORTED",
+      "notes": "Read on printed page 18; the birth-rate sentence is on printed page 17."
+    },
+    {
+      "id": 38,
+      "claim": "Source text, 2025 judgment: the bureau's claim that it complied (paragraph 67); non-compliance (paragraph 156); 15 sub-counties, mini-census and use of 2009 (paragraph 185)",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "They contended that the tablets and or devices used in collecting raw data were not available for scrutiny as they had been reconfigured and disposed of",
+      "verdict": "SUPPORTED",
+      "notes": "Every paragraph number given in the source text was checked and holds: 29, 46, 67, 75, 156, 171, 172, 185."
+    },
+    {
+      "id": 39,
+      "claim": "disclosure: The Court of Appeal's status quo order was not found online, so it is given as the electoral commission describes it.",
+      "source": "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf",
+      "passage": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025",
+      "verdict": "SUPPORTED",
+      "notes": "The attribution matches the release; a Kenya Law search of the Court of Appeal on 24 December 2026 returned no 2025 or 2026 ruling in this case."
+    }
+  ]
+}
