@@ -51,6 +51,8 @@ const notes = defineCollection({
     title: z.string(),
     date: z.date(),
     teaser: z.string(),
+    // The exhibit this note is the full account of. Links the 2 pages to each other.
+    exhibit: z.string().regex(/^\d{3}$/).optional(),
     disclosure: z.string().optional(),
   }),
 });

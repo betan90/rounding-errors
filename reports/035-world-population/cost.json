@@ -113,7 +113,7 @@
     23.23
   ],
   "notCounted": [
-    "The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.",
+    "The web searches and page requests behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.",
     "Any request Claude Code makes without writing it to the transcript.",
     "Work after publication, including this estimate and its own check."
   ]

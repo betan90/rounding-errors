@@ -1,6 +1,7 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import { withBase } from '../lib/paths';
 
 interface Props {
   entry: CollectionEntry<'notes'>;
@@ -9,6 +10,8 @@ interface Props {
 const { entry } = Astro.props;
 const { data } = entry;
 const { Content } = await entry.render();
+const subject = data.exhibit ? (await getCollection('exhibits')).find((e) => e.data.exhibit === data.exhibit) : null;
+if (data.exhibit && !subject) throw new Error(`${entry.id}: there is no exhibit ${data.exhibit}`);
 
 const formattedDate = data.date.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -21,6 +24,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
   <div class="filing">
     <span>Notes</span>
     <span>Filed <b>{formattedDate}</b></span>
+    {subject && <span>On <b><a href={withBase(`/exhibits/${subject.slug}/`)}>exhibit {data.exhibit}</a></b></span>}
   </div>
 
   <h1>{data.title}</h1>
