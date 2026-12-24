@@ -176,7 +176,7 @@ const stepsDone = [
   atLaunch('committer').length ? 'published' : '',
 ].filter(Boolean);
 const summary = [
-  duet ? 'Made in Claude Duet' : '',
+  duet ? claudeDuet.summary : '',
   stepsDone.length ? stepsDone.join(', ').replace(/^./, (c) => c.toUpperCase()) : '',
   fixes.length ? plural(fixes.length, 'correction') : '',
   duet || r.browser || runsOf('exhibit-researcher').length || runsOf('exhibit-drafter').length ? '' : 'research and drafting not on record',

@@ -276,6 +276,9 @@ export const claudeDuet = {
   tag: 'claude-duet',
   // The human's own words, 15 December 2026.
   lead: 'Built with Claude Duet, because free credits.',
+  // Asked for on 24 December 2026: say plainly who pushed it.
+  pushed: 'Claude Duet also pushed it live, after I said yes in the chat.',
+  summary: 'Made and pushed live by Claude Duet',
   disclosure: 'Claude researched, drafted and built this exhibit in Claude Duet, not in Claude Code on my laptop, so the agent pipeline on the methodology page did not make it.',
   record: 'This exhibit was made in Claude Duet, not with this repo\'s agents, so the model log has no run for its research, its draft or its build. What the record does show is below.',
   // The lines below replace, on a tagged exhibit's page, the ones about the
@@ -284,7 +287,7 @@ export const claudeDuet = {
   factCheck: 'Run in Claude Duet, from this repo\'s fact-checker instructions; the date is the one the session typed.',
   build: 'The Claude Duet session that made this exhibit also placed it on the site. Before the site can be built, a script checks the house rules a machine can judge: no em dashes, 500 words at most, the 3-row verdict.',
   houseRules: 'check-house-rules.mjs runs over this exhibit in the build, before every deploy. It is also a hook on every write in Claude Code, which is not where this exhibit was written.',
-  publish: 'Nothing goes live until a person says yes in the Claude Duet chat. The session that built the exhibit then starts the deploy.',
+  publish: 'Nothing goes live until a person says yes in the Claude Duet chat. The session that built the exhibit then pushes it to this repo and starts the deploy.',
 };
 
 // Services and programs the repo depends on but can't discover as files.
