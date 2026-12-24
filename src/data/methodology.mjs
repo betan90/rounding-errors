@@ -482,6 +482,12 @@ export const eras = [
     why: 'A piece planned in Claude Code and one made in Claude Duet had both taken 036, and 3 drafts that never went live still held 031 to 033. The human agreed to a letter for each.',
     commits: ['92886d4'],
   },
+  {
+    name: 'An exhibit made under /goal',
+    changed: 'The human can type a condition once with Claude Code\'s /goal command. The main session then works until a separate model, which reads only the conversation, says the condition is met. Exhibit 037 is the first made that way: after setting the goal the human sent 1 request, to continue after a usage limit. The fact-checks, the DeepSeek review and the build ran without being asked for, and its reports folder lists the steps with their times. Publishing still waited for the human\'s word.',
+    why: 'The human asked what else Claude Code can do by itself, and for this exhibit to be made with /goal.',
+    commits: ['262882f'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
