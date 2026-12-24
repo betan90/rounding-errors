@@ -38,15 +38,15 @@ const { sources, disclosure, madeInDuet = false } = Astro.props;
     }
   </ol>
   <div class="disclosure">
-    <b>Disclosure.</b> {disclosure}
+    <b>Disclosure.</b>{' '}
     {
       madeInDuet && (
         <>
-          {' '}
-          <b>{claudeDuet.lead}</b> {claudeDuet.disclosure}{' '}
-          <a class="inline" href={withBase(`/tag/${claudeDuet.tag}/`)}>Every exhibit made there.</a>
+          <b>{claudeDuet.lead} {claudeDuet.pushed}</b> {claudeDuet.disclosure}{' '}
+          <a class="inline" href={withBase(`/tag/${claudeDuet.tag}/`)}>Every exhibit made there.</a>{' '}
         </>
       )
     }
+    {disclosure}
   </div>
 </div>
