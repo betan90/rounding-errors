@@ -125,9 +125,10 @@ function row(sessionDir, file) {
     // NNN" wins outright ("Draft exhibit 020 from the research notes").
     // Otherwise a task about a note or a lesson carries that number instead
     // ("Push and deploy note 003", "Check lesson 011"), so it names no exhibit.
+    // A piece not published yet goes by its draft name ("Draft exhibit C1").
     exhibit:
-      task.match(/\bexhibits?\s+(0\d\d)\b/i)?.[1] ??
-      (/\b(?:notes?|lessons?)\b/i.test(task) ? null : task.match(/\b(0\d\d)\b/)?.[1] ?? null),
+      task.match(/\bexhibits?\s+(0\d\d|[CD][1-9]\d*)\b/i)?.[1].toUpperCase() ??
+      (/\b(?:notes?|lessons?)\b/i.test(task) ? null : task.match(/\b(0\d\d|[CD][1-9]\d*)\b/)?.[1] ?? null),
     // A model-and-effort comparison run (scripts/compare-drafts.mjs), not part
     // of making the exhibit; /methodology leaves these out.
     comparison: task.startsWith('Compare:'),

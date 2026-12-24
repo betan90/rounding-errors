@@ -44,13 +44,21 @@ function shared() {
   // History is linear (no merges), so position in rev-list is ancestry.
   const order = git(['rev-list', '--reverse', 'HEAD']).split(/\r?\n/);
   const position = new Map(order.map((h, i) => [h, i]));
+  // Runs are logged under a piece's draft name (C1) until it is published. The
+  // `draft` line in its frontmatter says which number that name became.
+  const numberOf = new Map(
+    list('src/content/exhibits').flatMap((f) => {
+      const name = readFileSync(abs(`src/content/exhibits/${f}`), 'utf8').match(/^draft:\s*["']?([CD]\d+)/m)?.[1];
+      return name ? [[name, f.slice(0, 3)]] : [];
+    }),
+  );
   const runs = existsSync(abs('reports/model-log.jsonl'))
     ? readFileSync(abs('reports/model-log.jsonl'), 'utf8')
         .split(/\r?\n/)
         .filter(Boolean)
         .map((l) => JSON.parse(l))
         .filter((r) => !r.comparison)
-        .map((r) => ({ ...r, exhibit: RETAG[r.run] ?? r.exhibit }))
+        .map((r) => ({ ...r, exhibit: RETAG[r.run] ?? numberOf.get(r.exhibit) ?? r.exhibit }))
     : [];
   // The commit that first put each hook script into .claude/settings.json.
   const hookSince = (script) => {
@@ -92,9 +100,10 @@ function shared() {
   return cache;
 }
 
-// Every agent run the log ties to an exhibit, for /methodology's summary.
+// Every agent run the log ties to a published exhibit, for /methodology's
+// summary. A run on a piece still under its draft name waits for its number.
 export function taggedRuns() {
-  return shared().runs.filter((r) => r.exhibit);
+  return shared().runs.filter((r) => /^\d{3}$/.test(r.exhibit ?? ''));
 }
 
 const tally = (claims) =>

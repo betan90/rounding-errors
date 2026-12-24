@@ -9,7 +9,9 @@
 // (zod checks types; these check house conventions):
 //   4. verdict is exactly 3 rows: Fraud detected, Rules broken, Usefulness of ...
 //   5. exactly 1 ledger row has gap: true
-//   6. exhibit is 3 digits and matches the file name
+//   6. exhibit is 3 digits and matches the file name; a piece not published
+//      yet goes by its draft name instead (C1, D1), which a local build accepts
+//      with a WARNING and the deploy's build on GitHub refuses
 //   7. disclosure names Claude, the errors, and the figure check
 //   8. chartNote states a reason: no "pending"/TODO, no trailing period
 //      (ChartPending.astro appends one)
@@ -24,6 +26,10 @@
 //      the deploy's build on GitHub, whichever route made the exhibit; a
 //      WARNING in a local build, because the site-builder test-builds an
 //      exhibit before its last check; not run by the hook)
+//  19. no 2 exhibits share a number or a draft name (BLOCKING, --all only)
+//  20. from exhibit 037 on, `draft` keeps the name it was drafted under, and
+//      its letter fits the claude-duet tag the "Built by" label is read from
+//      (WARNING: a piece may start in 1 place and be built in the other)
 // And the lesson-template rules (src/content/lessons/), all BLOCKING:
 //  11. lesson is 3 digits and matches the file name
 //  12. every livesIn path exists in the repo, or is marked tracked: false: a
@@ -57,9 +63,14 @@ const MAX_BODY_WORDS = 500;
 const MAX_LESSON_WORDS = 700;
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
 const LAYOUT = path.join(ROOT, 'src', 'layouts', 'ExhibitLayout.astro');
+// What an exhibit is called: 3 digits once it is published, a draft name until
+// then ("Draft names and numbers" in .claude/rules/exhibits.md).
+const DRAFT_NAME = /^[CD][1-9]\d*$/;
+const NAMED = /^(\d{3}|[CD][1-9]\d*)-.+\.md$/;
+const ROOT_DRAFT = /^exhibit-(\d{3}|[CD][1-9]\d*)-.+\.md$/;
 const isDraft = (file) =>
   path.resolve(path.dirname(file)).toLowerCase() === ROOT.toLowerCase() &&
-  /^exhibit-\d{3}-.+\.md$/.test(path.basename(file));
+  ROOT_DRAFT.test(path.basename(file));
 
 // Live vocabulary from the Tags section of .claude/rules/exhibits.md. Update both together.
 const TAGS = new Set([
@@ -75,6 +86,10 @@ const TAGS = new Set([
 // tell. Every deploy runs this script on GitHub, so it holds for both routes.
 const FINAL_CHECK_FROM = 31;
 const IN_DEPLOY = process.env.GITHUB_ACTIONS === 'true';
+
+// Rules 6, 19 and 20, agreed on 24 December 2026: a piece planned on the laptop
+// and 1 made in Claude Duet had both taken 036, and 3 drafts held 031 to 033.
+const DRAFT_NAME_FROM = 37;
 
 function finalCheckProblem(exhibit, file) {
   const rel = `reports/${path.basename(file, '.md')}/fact-check-output.json`;
@@ -95,7 +110,7 @@ function finalCheckProblem(exhibit, file) {
 
 function wiredCharts() {
   if (!existsSync(LAYOUT)) return new Set();
-  return new Set([...readFileSync(LAYOUT, 'utf8').matchAll(/data\.exhibit === '(\d{3})'/g)].map((m) => m[1]));
+  return new Set([...readFileSync(LAYOUT, 'utf8').matchAll(/data\.exhibit === '(\w+)'/g)].map((m) => m[1]));
 }
 
 function checkSchema(data, file, { strictChart }) {
@@ -110,11 +125,23 @@ function checkSchema(data, file, { strictChart }) {
   const gaps = (data.ledger ?? []).filter((r) => r.gap === true).length;
   if (gaps !== 1) blocking.push(`ledger has ${gaps} rows with gap: true; need exactly 1`);
 
-  const num = path.basename(file).replace(/^exhibit-/, '').match(/^(\d{3})-/)?.[1];
-  if (typeof data.exhibit !== 'string' || !/^\d{3}$/.test(data.exhibit)) {
-    blocking.push(`exhibit is ${JSON.stringify(data.exhibit)}; need a 3-digit string like "006"`);
+  const num = path.basename(file).replace(/^exhibit-/, '').match(NAMED)?.[1];
+  const unnumbered = DRAFT_NAME.test(data.exhibit ?? '');
+  if (typeof data.exhibit !== 'string' || !(/^\d{3}$/.test(data.exhibit) || unnumbered)) {
+    blocking.push(`exhibit is ${JSON.stringify(data.exhibit)}; need a 3-digit string like "006", or a draft name like "C1" until it is published`);
   } else if (num && num !== data.exhibit) {
     blocking.push(`exhibit "${data.exhibit}" does not match the file name's "${num}"`);
+  } else if (unnumbered && CONTENT.test(file)) {
+    const problem = `exhibit ${data.exhibit} is still under its draft name. It takes the next free number just before the push: the steps are under "Draft names and numbers" in .claude/rules/exhibits.md`;
+    IN_DEPLOY ? blocking.push(problem) : warnings.push(`the deploy will refuse this: ${problem}`);
+  }
+
+  const draftName = unnumbered ? data.exhibit : data.draft;
+  if (typeof draftName === 'string') {
+    const duet = (data.tags ?? []).includes('claude-duet');
+    if (duet !== draftName.startsWith('D')) warnings.push(`${draftName} ${duet ? 'has' : 'lacks'} the claude-duet tag, so its page says "Built by Claude ${duet ? 'Duet' : 'Code'}". Right only if that is where it was built`);
+  } else if (CONTENT.test(file) && Number(data.exhibit) >= DRAFT_NAME_FROM) {
+    warnings.push(`exhibit ${data.exhibit} has no draft line (draft: "C1"), so any agent run logged under its draft name is missing from its page`);
   }
 
   const d = data.disclosure ?? '';
@@ -128,7 +155,7 @@ function checkSchema(data, file, { strictChart }) {
   }
 
   // Only published exhibits can be wired; a root draft isn't built yet.
-  if (CONTENT.test(file) && /^\d{3}$/.test(data.exhibit ?? '')) {
+  if (CONTENT.test(file) && (/^\d{3}$/.test(data.exhibit ?? '') || unnumbered)) {
     const wired = wiredCharts().has(data.exhibit);
     const noted = data.chartNote != null;
     const problem = wired && noted
@@ -321,7 +348,20 @@ async function readStdin() {
   return s;
 }
 
+// Rule 19. 2 files for 037 each pass every check on 1 file, and git takes both,
+// because their names differ after the number.
+function sharedNames(files) {
+  const users = new Map();
+  for (const f of files.filter((f) => /[\\/]exhibits[\\/]/.test(f))) {
+    let data = null;
+    try { data = yaml.load(splitFrontmatter(readFileSync(f, 'utf8')).fm); } catch { /* checkFile reports it */ }
+    for (const n of new Set([data?.exhibit, data?.draft])) if (n) users.set(n, [...(users.get(n) ?? []), path.basename(f)]);
+  }
+  return [...users].filter(([, fs]) => fs.length > 1).map(([n, fs]) => `${fs.join(' and ')} both use ${n}: the 1 that is not live yet takes the next free number, or its own draft name`);
+}
+
 let args = process.argv.slice(2);
+let clashes = [];
 if (args[0] === '--all') {
   args = ['exhibits', 'notes', 'lessons'].flatMap((dir) => {
     const d = path.join(ROOT, 'src', 'content', dir);
@@ -332,7 +372,8 @@ if (args[0] === '--all') {
   // it is gitignored, so it can't ship, and only a human or the main session
   // should decide it holds nothing the live copy lacks.
   const published = new Set(args.map((f) => path.basename(f)));
-  for (const f of readdirSync(ROOT).filter((f) => /^exhibit-\d{3}-.+\.md$/.test(f))) {
+  clashes = sharedNames(args);
+  for (const f of readdirSync(ROOT).filter((f) => ROOT_DRAFT.test(f))) {
     if (published.has(f.replace(/^exhibit-/, ''))) {
       console.log(`House-rule warnings in ${f}:\n  CHECK root draft of a published exhibit: settle any difference with src/content/exhibits/${f.replace(/^exhibit-/, '')}, then delete it`);
     }
@@ -341,7 +382,8 @@ if (args[0] === '--all') {
 
 if (args.length) {
   // CLI mode: audit the files given.
-  let failed = false;
+  let failed = clashes.length > 0;
+  if (failed) console.log(['House-rule violations in src/content/exhibits/ (CLAUDE.md and .claude/rules/):', ...clashes.map((c) => `  BLOCKING ${c}`)].join('\n'));
   for (const f of args) {
     const r = checkFile(f);
     if (r.blocking.length) failed = true;

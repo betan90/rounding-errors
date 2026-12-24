@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ExhibitCard from '../../components/ExhibitCard.astro';
 import { withBase } from '../../lib/paths';
 import { sortExhibits } from '../../lib/sortExhibits';
+import { builtBy } from '../../lib/builtBy';
 
 export async function getStaticPaths() {
   const exhibits = await getCollection('exhibits');
@@ -31,6 +32,7 @@ const { tag, exhibits } = Astro.props;
       exhibits.map((entry) => (
         <ExhibitCard
           exhibit={entry.data.exhibit}
+          built={builtBy(entry.data)}
           country={entry.data.country}
           title={entry.data.title}
           category={entry.data.category}

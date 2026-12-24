@@ -5,6 +5,9 @@ const exhibits = defineCollection({
   schema: z.object({
     title: z.string(),
     exhibit: z.string(),
+    // The name it was drafted under, C1 (Claude Code) or D1 (Claude Duet), kept
+    // once it takes its number: the model log's runs are filed under it.
+    draft: z.string().regex(/^[CD][1-9]\d*$/).optional(),
     country: z.string(),
     status: z.string(),
     category: z.string(),
@@ -52,7 +55,7 @@ const notes = defineCollection({
     date: z.date(),
     teaser: z.string(),
     // The exhibit this note is the full account of. Links the 2 pages to each other.
-    exhibit: z.string().regex(/^\d{3}$/).optional(),
+    exhibit: z.string().regex(/^(\d{3}|[CD][1-9]\d*)$/).optional(),
     disclosure: z.string().optional(),
   }),
 });

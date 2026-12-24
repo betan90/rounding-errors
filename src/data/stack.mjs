@@ -22,7 +22,7 @@ export const places = [
   {
     feature: 'CLAUDE.md and memory',
     path: '.claude/rules/exhibits.md',
-    what: 'The attribution rule, the exhibit template, the category vocabulary and the tags. Loads only when Claude opens an exhibit, a draft, a chart component or the corrections log.',
+    what: 'The attribution rule, how a draft gets its number, the exhibit template, the category vocabulary and the tags. Loads only when Claude opens an exhibit, a draft, a chart component or the corrections log.',
   },
   {
     feature: 'CLAUDE.md and memory',

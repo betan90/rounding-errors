@@ -5,6 +5,7 @@ import ExhibitCard from '../components/ExhibitCard.astro';
 import NoteCard from '../components/NoteCard.astro';
 import { withBase } from '../lib/paths';
 import { sortExhibits } from '../lib/sortExhibits';
+import { builtBy } from '../lib/builtBy';
 
 // The exhibits lead. Each exhibit page ends with the tools that made it
 // (src/components/MadeWith.astro); the lessons are linked, not listed.
@@ -41,6 +42,7 @@ for (let i = 0, j = 0; i < exhibits.length || j < notes.length; ) {
         item.kind === 'exhibit' ? (
           <ExhibitCard
             exhibit={item.entry.data.exhibit}
+            built={builtBy(item.entry.data)}
             country={item.entry.data.country}
             title={item.entry.data.title}
             category={item.entry.data.category}
