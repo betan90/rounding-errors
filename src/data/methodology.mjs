@@ -475,6 +475,12 @@ export const eras = [
     why: 'The audit of 22 December 2026 found that 2 of the 7 had gone live with no fact-check and 1 before its own, and that nothing in the repo could tell. The human agreed to the rule, and asked for an exhibit made from something read in the browser and labelled as made with minimal human input.',
     commits: ['74faf9e'],
   },
+  {
+    name: 'A draft name first, the number last',
+    changed: 'A piece that isn\'t live goes by a draft name: C1 for one started in Claude Code, D1 for one started in Claude Duet. It takes the next free number after the human says to publish, right before the push. The scripts read both kinds of name, the deploy refuses a draft name, and 2 exhibits with the same number stop the build. Each exhibit shows who built it beside its number, on its page and in every list.',
+    why: 'A piece planned in Claude Code and one made in Claude Duet had both taken 036, and 3 drafts that never went live still held 031 to 033. The human agreed to a letter for each.',
+    commits: ['92886d4'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
