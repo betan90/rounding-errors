@@ -330,6 +330,7 @@ export const offRepo = [
   { name: '.claude/settings.local.json', role: 'Per-machine permission settings. Never committed, so never read for this page.' },
   { name: 'Claude Duet', role: 'A Claude app in which Claude works on a cloud copy of this repo and pushes to it. Exhibits made there are researched, drafted and built there, not by the agents above, so the model log has no run for that work and its transcripts stay in the app. Each carries the claude-duet tag, which says so on its page.' },
   { name: 'Claude in Chrome', role: 'A browser extension through which Claude opens pages in the human\'s own Chrome and reads them off the screen. First used for exhibit 035, whose main source is a clock that draws its digits. Each page, the time and what was read are kept in reports/NNN-slug/browser/.' },
+  { name: "Claude Code's /goal command", role: "The human types a condition once. Each time Claude stops, a separate model that reads only the conversation says whether the condition is met, and if it isn't, Claude Code starts another turn. Used for exhibit 037, on Singapore's haze, whose reports folder lists what the human sent and when. It approves nothing: publishing still takes the human's word." },
   { name: 'curl and headless Chrome', role: 'Used by hand when needed: curl for sites that block the other fetchers, Chrome to check layouts. Not part of the scripted pipeline.' },
 ];
 

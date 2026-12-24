@@ -1,0 +1,117 @@
+{
+  "exhibit": "037",
+  "what": "What the tokens spent on exhibit 037 would cost at API list prices. An estimate, not a bill.",
+  "from": "2026-12-24T04:06:01Z, when the human asked for a suggestion",
+  "to": "2026-12-24T14:16:05Z, just before the fourth fact-check",
+  "prices": {
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "readAt": "2026-12-24T10:16Z",
+    "usdPerMillionTokens": {
+      "claude-opus-5-6": {
+        "input": 4,
+        "output": 20,
+        "cacheRead": 0.2,
+        "cacheWrite5m": 5,
+        "cacheWrite1h": 8
+      },
+      "claude-sonnet-5-5": {
+        "input": 2,
+        "output": 10,
+        "cacheRead": 0.1,
+        "cacheWrite5m": 2.5,
+        "cacheWrite1h": 4
+      }
+    }
+  },
+  "tokenCounts": "From the transcripts Claude Code keeps on the machine it ran on, 1 count per API request. The transcripts are not public.",
+  "agents": [
+    {
+      "agent": "exhibit-drafter",
+      "model": "claude-opus-5-6",
+      "tokens": {
+        "requests": 5,
+        "input": 10,
+        "output": 22734,
+        "cacheRead": 190974,
+        "cacheWrite5m": 74732,
+        "cacheWrite1h": 0
+      },
+      "usd": 0.867
+    },
+    {
+      "agent": "fact-checker, 3 rounds",
+      "model": "claude-opus-5-6",
+      "tokens": {
+        "requests": 122,
+        "input": 252,
+        "output": 542032,
+        "cacheRead": 23882925,
+        "cacheWrite5m": 1886739,
+        "cacheWrite1h": 0
+      },
+      "usd": 25.052
+    },
+    {
+      "agent": "site-builder",
+      "model": "claude-sonnet-5-5",
+      "tokens": {
+        "requests": 5,
+        "input": 10,
+        "output": 8973,
+        "cacheRead": 148411,
+        "cacheWrite5m": 49652,
+        "cacheWrite1h": 0
+      },
+      "usd": 0.229
+    }
+  ],
+  "agentsUsd": 26.15,
+  "mainSession": {
+    "model": "claude-opus-5-6",
+    "onlyThisExhibit": {
+      "from": "2026-12-24T09:00:54Z",
+      "tokens": {
+        "requests": 177,
+        "input": 370,
+        "output": 324340,
+        "cacheRead": 43464973,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 1465838
+      },
+      "usd": 26.91,
+      "leftOut": "19 requests between 10:20:47 and 10:25:40, $1.57, spent on exhibit 036 while the fact-checker worked"
+    },
+    "sharedWithOtherWork": {
+      "until": "2026-12-24T09:00:54Z",
+      "tokens": {
+        "requests": 81,
+        "input": 176,
+        "output": 174855,
+        "cacheRead": 18006933,
+        "cacheWrite5m": 0,
+        "cacheWrite1h": 880198
+      },
+      "usd": 14.14,
+      "shareForThisExhibit": [
+        {
+          "usd": 4.1,
+          "how": "By judgement: each request counted by what it worked on. 15 in full, 13 in part, 53 not at all."
+        },
+        {
+          "usd": 6.41,
+          "how": "By rule: each request that names this exhibit or its subject, times the share of its exhibit mentions that are this one."
+        }
+      ]
+    }
+  },
+  "totalUsd": [
+    57.15,
+    59.46
+  ],
+  "notCounted": [
+    "The fourth fact-check and everything after it: any changes it leads to, any later check, and the commit and deploy, if it is published.",
+    "The web searches and page requests behind the WebSearch and WebFetch tools: the transcripts give no token counts for them.",
+    "DeepSeek's review, which is billed by DeepSeek.",
+    "Any request Claude Code makes without writing it to the transcript."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "exhibit": "037",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T13:36:59.112Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of the second fact-check, fact-check-output.round2.json. The fact-checker then read all 52 against this list, and 3 of them were moved: 20, 78 and 90.",
+  "claims": 93,
+  "supported": 41,
+  "notFullySupported": 52,
+  "kinds": {
+    "own": {
+      "meaning": "A line of this museum's own: a sum, a label, a verdict, its records or the wording of the title. No outside source states it. The sums were done again and came out the same.",
+      "count": 40,
+      "claims": [
+        1,
+        4,
+        5,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        42,
+        47,
+        48,
+        49,
+        65,
+        66,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        85,
+        86,
+        87,
+        88,
+        89,
+        92,
+        93
+      ],
+      "notes": {
+        "1": "The title. Its 184 is in the 03:00 entry DeepSeek missed, as in claim 8, and the 312 is this museum's sum.",
+        "20": "Already reworded for the fact-checker before this review ran.",
+        "27": "The 135 on Taiwan's table. DeepSeek matched it to 0.135 parts per million of ozone.",
+        "28": "The 135 on India's table. DeepSeek wrote that India has no very poor category, then listed it.",
+        "42": "That all 8 tables take micrograms, so the 135 is the same on each. DeepSeek read it as a claim that the index numbers are the same.",
+        "78": "Already reworded for the fact-checker before this review ran.",
+        "86": "NEA's 1-hour readings, converted, against AQICN's figures. DeepSeek compared AQICN's figures with the micrograms."
+      }
+    },
+    "missed": {
+      "meaning": "A source has it, and DeepSeek got it wrong.",
+      "count": 8,
+      "claims": {
+        "8": "NEA's data for 18 October has a 03:00 entry, with 184 for central Singapore. DeepSeek wrote that it has none.",
+        "13": "DeepSeek called it a fragment. NEA's data gives fine particles the highest sub-index at both hours, equal to the index. On AQICN's saved page fine particles are the highest of its pollutants in all 144 hours; that part of the page was not in the text DeepSeek was sent.",
+        "14": "NEA's sheet and its FAQ both say the index is computed from 24-hour averages. DeepSeek said so too, and called the claim incomplete.",
+        "21": "The same 03:00 entry has 135 for the 24-hour average of fine particles.",
+        "36": "The same 03:00 entry has the 135, and the PM2.5 data has the 104. DeepSeek found the 104.",
+        "51": "The address of the copy carries the time, 20261017194248, which is 19:42 UTC on 17 October and 03:42 on 18 October in Singapore. DeepSeek worked that out and agreed with it.",
+        "59": "The claim says that 200 is reached at 125.4, and so did DeepSeek.",
+        "84": "NEA's data has the 154 at 15:00 on 14 October and the 184 at 03:00 on 18 October."
+      }
+    },
+    "changed": {
+      "meaning": "DeepSeek had a point, and the text was changed.",
+      "count": 4,
+      "claims": {
+        "52": "The linked list does not show the archive's copy of AQICN's map page. The page is not used, so the sentence was cut.",
+        "56": "NEA's table prints the band as 56 to 150, for 101 to 200. The source line now says so, and that the worked example joins the bands, which puts 100 at 55. The 184 is the same either way.",
+        "67": "Only 2 of the 7 days were linked. The source lines now say that the same addresses with other dates have the rest.",
+        "90": "The record said 9 governments' tables and the exhibit 8 scales. The record no longer gives a number, and the disclosure names the 3 scales that were read and left out."
+      }
+    }
+  }
+}

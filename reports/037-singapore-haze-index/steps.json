@@ -1,0 +1,104 @@
+{
+  "exhibit": "037",
+  "what": "The main steps that made this exhibit, in order, up to its last fact-check, whose report is in this folder.",
+  "source": "Times, tools and models taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on. The transcripts are not public. The human's messages are paraphrased.",
+  "times": "UTC, 24 December 2026.",
+  "leftOut": "Work the same session did on other exhibits in between, what the human sent about that work, the smaller checks and edits, and 1 message of 2 characters that asked for nothing.",
+  "steps": [
+    {
+      "at": "04:06:01",
+      "by": "the human",
+      "did": "Asks for a suggestion for the next exhibit, made the same way as 035: Claude pulls the figures from websites by itself."
+    },
+    {
+      "at": "04:07:43",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Names air quality as its lead candidate and starts looking up official scales. Its 2 backups were the number of islands in Japan and the warmest year on record."
+    },
+    {
+      "at": "04:08:49",
+      "by": "the human",
+      "did": "Picks air quality and points to Singapore, where the government had explained the same thing."
+    },
+    {
+      "at": "04:09:16",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Finds NEA's reply to a reader's letter, which names AQICN, and fetches NEA's October 2026 readings from data.gov.sg."
+    },
+    {
+      "at": "08:45:51",
+      "by": "the human",
+      "did": "Checks that the exhibit will be built with /goal."
+    },
+    {
+      "at": "08:46:06",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Reads NEA's haze page and AQICN's Singapore page in Chrome. AQICN's says no data."
+    },
+    {
+      "at": "08:49:15",
+      "by": "the human",
+      "did": "Sets the goal with /goal: an exhibit, made autonomously, on how NEA, AQICN and other countries differ. After this the human sends 1 request, at 13:34:14."
+    },
+    {
+      "at": "08:54:37",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Looks for archived copies of AQICN's page from the haze and finds 1, from 18 October. A later search finds 1 copy of AQICN's map page, from 8 October, which the exhibit doesn't use."
+    },
+    {
+      "at": "09:01:27",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Collects governments' official tables, with scripts, web searches and Chrome. Indonesia's regulation is read in Chrome. South Korea's, Hong Kong's and New South Wales's scales are read and don't fit. Thailand's page gives a script no table, and Vietnam's page and the European Union's index page don't open."
+    },
+    {
+      "at": "09:25:41",
+      "by": "exhibit-drafter (Claude Opus 5.6)",
+      "did": "Writes the first draft from the main session's brief."
+    },
+    {
+      "at": "09:44:20",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Rewrites the draft around 2 pairs of published numbers."
+    },
+    {
+      "at": "09:45:39",
+      "by": "fact-checker (Claude Opus 5.6)",
+      "did": "Round 1: 53 claims, 6 short of supported. It notices that AQICN's saved page holds 144 hours of AQICN's own figures."
+    },
+    {
+      "at": "10:07:00",
+      "by": "main session (Claude Opus 5.6)",
+      "did": "Decodes the 144 hours with a script, rebuilds the exhibit on them, drops South Korea's scale, and rereads China's table."
+    },
+    {
+      "at": "10:12:26",
+      "by": "site-builder (Claude Sonnet 5.5)",
+      "did": "Builds the page and the chart. The main session then looks at both, at desktop and phone width."
+    },
+    {
+      "at": "10:18:02",
+      "by": "fact-checker (Claude Opus 5.6)",
+      "did": "Round 2: 93 claims, 3 short of supported: 2 on wording, 1 on a source that wasn't listed. It decodes the 144 hours by hand and gets the same figures."
+    },
+    {
+      "at": "10:46:27",
+      "by": "Claude Code",
+      "did": "Pauses the goal: the account has reached a usage limit."
+    },
+    {
+      "at": "13:34:14",
+      "by": "the human",
+      "did": "Sends 1 message, to continue."
+    },
+    {
+      "at": "13:36:15",
+      "by": "DeepSeek",
+      "did": "Reviews the 93 claims, 70 against the source texts and 23 against the passage the fact-checker quoted from the museum's own record, and supports 41. Of the other 52, 40 are the museum's own lines, 8 it got wrong, and on 4 it had a point and the text has changed."
+    },
+    {
+      "at": "13:44:45",
+      "by": "fact-checker (Claude Opus 5.6)",
+      "did": "Round 3: 113 claims, 3 short of supported, all 3 in the disclosure. Its report comes back at 14:12, and the main session corrects them."
+    }
+  ]
+}
