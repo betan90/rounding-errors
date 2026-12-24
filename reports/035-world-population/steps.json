@@ -1,6 +1,6 @@
 {
   "exhibit": "035",
-  "what": "The steps that made exhibit 035, in order, from the request to the live page, then the lines added to the label afterwards and the request for the article. Note 007 is written from this file.",
+  "what": "The steps that made exhibit 035, in order, from the request to the live page, then the lines added to the label afterwards and the request for the article. The steps of 24 December, DeepSeek's review and what followed, are in nextDay. Note 007 is written from this file.",
   "source": "Times, tools, models and tool calls taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on. The transcripts are not public, and Claude Code deletes them after 30 days.",
   "times": "UTC, 23 December 2026. \"at\" is when the step was started and \"done\" when its result came back. For an agent, \"seconds\" is working time and leaves out pauses inside the run; for a stop, it is how long the stop lasted.",
   "leftOut": "What the same session did for exhibits 024 to 030 and for the deploy rule, the smaller checks and edits between these steps, and the wording of the human's messages.",
@@ -344,12 +344,118 @@
       "done": "23:58:17",
       "seconds": 2431,
       "toolCalls": 312,
-      "got": "93 claims, 1 not fully supported (fact-check-output.round6.json); after the fix, 95 claims, 0 not fully supported (fact-check-output.json)"
+      "got": "93 claims, 1 not fully supported (fact-check-output.round6.json); after the fix, 95 claims, 0 not fully supported (fact-check-output.round7.json)"
     },
     {
       "at": "15:48:10",
       "by": "the human",
       "did": "Asks for the article that became note 007."
     }
-  ]
+  ],
+  "nextDay": {
+    "times": "UTC, 24 December 2026.",
+    "steps": [
+      {
+        "at": "00:56:19",
+        "by": "the human",
+        "did": "Asks for DeepSeek's review of exhibit 035, in the message that approves publishing note 007."
+      },
+      {
+        "at": "00:56:28",
+        "by": "main session",
+        "with": "a script",
+        "did": "Sends DeepSeek 1 claim as a test.",
+        "done": "00:56:46",
+        "got": "Refused: no credit on the account (HTTP 402)"
+      },
+      {
+        "at": "02:10:36",
+        "by": "the human",
+        "did": "Says the account is topped up."
+      },
+      {
+        "at": "02:10:51",
+        "by": "main session",
+        "with": "a script",
+        "did": "Runs DeepSeek's review of all 95 claims.",
+        "done": "02:11:20",
+        "got": "55 supported, 6 in part, 34 not (second-opinion.json)"
+      },
+      {
+        "at": "02:53:26",
+        "by": "the human",
+        "did": "Tells Claude to continue."
+      },
+      {
+        "at": "02:54:09",
+        "by": "main session",
+        "with": "a script",
+        "did": "Starts on the 40 claims DeepSeek did not support: redoes the sums and goes back to the sources.",
+        "got": "1 line to reword (second-opinion-dissents.json)"
+      },
+      {
+        "at": "03:23:11",
+        "by": "the human",
+        "did": "Tells Claude to continue."
+      },
+      {
+        "at": "03:35:44",
+        "by": "main session",
+        "with": "a script",
+        "did": "Rewords the closing note and updates the disclosure.",
+        "done": "03:35:45"
+      },
+      {
+        "at": "03:37:19",
+        "by": "fact-checker",
+        "model": "claude-opus-5-6",
+        "did": "Round 8, on the changed lines.",
+        "done": "03:54:47",
+        "toolCalls": 89,
+        "got": "108 claims, 0 not fully supported (fact-check-output.round8.json)"
+      },
+      {
+        "at": "04:22:20",
+        "by": "main session",
+        "with": "a script",
+        "did": "Rewords the disclosure's line on DeepSeek, after round 8's remarks and the check of note 007.",
+        "done": "04:22:24"
+      },
+      {
+        "at": "04:23:04",
+        "by": "fact-checker",
+        "model": "claude-opus-5-6",
+        "did": "Round 9, on that line.",
+        "done": "04:30:09",
+        "toolCalls": 25,
+        "got": "108 claims, 1 not fully supported (fact-check-output.round9.json)"
+      },
+      {
+        "at": "04:30:30",
+        "by": "main session",
+        "with": "a script",
+        "did": "Rewords the line again, in the words round 9 gave.",
+        "done": "04:30:34"
+      },
+      {
+        "at": "04:30:34",
+        "by": "fact-checker",
+        "model": "claude-opus-5-6",
+        "did": "Round 10, on the same line. It stopped on a usage limit and was sent back in at 08:31:05.",
+        "done": "08:38:12",
+        "toolCalls": 53,
+        "got": "108 claims, 0 not fully supported (fact-check-output.json)"
+      },
+      {
+        "at": "08:30:32",
+        "by": "the human",
+        "did": "Tells Claude to finish the open checks."
+      },
+      {
+        "at": "08:33:50",
+        "by": "the human",
+        "did": "Tells Claude to publish."
+      }
+    ]
+  }
 }

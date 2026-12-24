@@ -1,0 +1,42 @@
+{
+  "exhibit": "025",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T02:55:37.791Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+  "claims": 46,
+  "supported": 37,
+  "notFullySupported": 9,
+  "kinds": {
+    "own": {
+      "meaning": "A label, a check or wording of this site's. No source states it.",
+      "count": 3,
+      "claims": [
+        4,
+        31,
+        45
+      ],
+      "notes": {
+        "31": "DeepSeek confirmed the memorandum, the date and Montreal. What it disputed, 'agreed to stop having the discrepancy', is this site's wording. The GAO says the memorandum virtually eliminated the discrepancy by definition."
+      }
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 5,
+      "claims": {
+        "12": "For 1970, 1971, 1978 and 1986 the 1991 paper prints gaps and percentages, not either side's total.",
+        "13": "The 1997 report's 'intentional fraud' is about US exports in general. Its example is air shipments from Miami to Central and South America.",
+        "18": "The GAO puts 87% of the 1986 gap down to export documents customs never received, for goods Canada had recorded as imports.",
+        "24": "The GAO gives it as a Census estimate: $10.2 billion of the $11.5 billion.",
+        "27": "The gap is measured against what Canada recorded as imported."
+      }
+    },
+    "changed": {
+      "meaning": "DeepSeek had a point, and the text was changed.",
+      "count": 2,
+      "claims": {
+        "22": "The GAO says such comparisons can also mislead because of differences of concept and definition. The body gave only freight and an exchange rate, and now names differences of definition.",
+        "34": "DeepSeek marked this one supported and noted that the source does not credit the Census Bureau with the estimate. The bureau's post says 'It is estimated' and cites Labor Department data. The body now says the bureau published the estimate."
+      }
+    }
+  }
+}

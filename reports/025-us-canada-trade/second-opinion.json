@@ -1,0 +1,839 @@
+{
+  "exhibit": "025",
+  "reviewedAt": "2026-12-24T02:55:37.791Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 274483,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade. The 1986 reconciliation study also revealed that, as in previous years, the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 gives the $11.5 billion 1986 discrepancy and the $10.2 billion nonreceipt of export documents, described as one in every five dollars of U.S. exports to Canada, which matches the claim's figures and \"1 export dollar in 5\" phrasing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "After two years of intensive work to align the two statistical systems, this proposal finally become reality with the release of January 1990 statistics, when both countries began full use of counterpart import data to compile their export statistics.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states that with the January 1990 statistics both countries began using counterpart import data to compile exports, and Sources 02 and 03 corroborate the January 1990 implementation of the exchange.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources state the 1986 U.S.-Canada discrepancy was $11.5 billion, and the GAO report explains it arose because the U.S. and Canada each count the same goods as exports from one country and imports into the other, with the gap due to unreported U.S. export documents.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a ledger title with no factual assertion to verify, and none of the sources contain this title or wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the 1970–1971 northbound U.S.-Canada trade discrepancy was $400 million, about 4.5 percent, matching the claim's figures and direction.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the 1978 U.S.-Canada northbound trade discrepancy was $2.3 billion, just over 7 percent, matching the claim's figure and date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources state the 1986 U.S.-Canada discrepancy was $11.5 billion and over 20 percent of trade, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to NRC,this discrepancy had reached a high of $16 billion in unrecorded U.S. exports to Canada in 1989,which was about 20 percent of total recorded U.S. exports to Canada",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GAO report attributes to the National Research Council a 1989 figure of $16 billion in unrecorded U.S. exports to Canada, about 20 percent of recorded exports, matching the claim's figures, year and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the 1986 estimate of nonreceived export documents was about $10.2 billion, or one in every five dollars of U.S. exports to Canada, matching the claim's figures and year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In the United States this would result in the elimination of approximately 2.5 million export documents annually.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the July 1987 U.S.-Canada agreement to use counterpart import data would eliminate approximately 2.5 million export documents annually in the United States, matching the claim's figure and expectation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "For 2012, U.S. exports to Canada totaled $291.8 billion and Canadian exports to the United States totaled $329.9 billion",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Census blog gives the 2012 U.S. exports to Canada figure of $291.8 billion and states that the U.S. uses Canadian imports from the U.S. as its export data, so the figure is compiled from Canada's import records.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade. By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Walter's paper does print figures for 1970, 1971, 1978 and 1986 northbound trade (differences and percentages), so the claim that it \"does not print either side's total for those years\" is contradicted by the source.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "In some cases there appears to be some intentional misreporting. The 1989 port audit of air shipments showed what appeared to be deliberate misclassification and undervaluation of a small percentage of export shipments out of Miami to Central and South America.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources do show indications of intentional misreporting (deliberate misclassification and undervaluation out of Miami, and \"intentional fraud\" as a cause of export understatement), so the claim that no fraud is shown is contradicted.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Census has attributed the undercount mainly to exporters failing to properly file export documents with U.S. Customs.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GAO source states verbatim that Census attributed the undercount mainly to exporters failing to properly file export documents, and the Census source confirms failure to file is a major cause of export understatement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the 1986 U.S.-Canada discrepancy was over 20 percent of trade (about a fifth), and Source 02 confirms reported U.S. exports were 20 percent lower than Canada's recorded imports in 1986.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "These initial supplements for undocumented U.S. exports to Canada included adjustments to published totals for all months in 1987 and annual adjustments back to 1970. Each subsequent month’s statistics (published prior to January 1990) included this adjustment.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states that adjustments for undocumented U.S. exports to Canada were applied to published totals for all months in 1987 and every subsequent month prior to January 1990, matching the claim that from 1987 the totals carried an estimate for the missing documents.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Exports to Canada and Mexico are special cases. There is virtually no underreporting of exports to Canada. Since 1990, under a bilateral agreement, the United States and Canada have each based their export statistics upon the partner country's import data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states that since 1990 U.S. export statistics to Canada are based on Canadian import data and that there is \"virtually no underreporting\" of exports to Canada, matching the claim's figure and quotation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a verdictNote rather than a factual assertion, and none of the sources contain this wording or state that goods in a gap reached Canada and were counted on entry while the US government never received the export document.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "There is virtually no underreporting of exports to Canada. Since 1990, under a bilateral agreement, the United States and Canada have each based their export statistics upon the partner country's import data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states that under the bilateral agreement each country bases its export statistics on the partner's import data and that underreporting of exports to Canada is now virtually nil, matching the claim's substance (though the claim's phrasing \"the importing country's count would be the only count\" is a loose paraphrase of using the partner's import data).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. In 1978 the difference rose to $2.3 billion, just over 7 percent of northbound trade. By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 1991 Walter paper reports the U.S.-Canada discrepancy only for 1970, 1971, 1978 and 1986, giving percentages rather than either country's total, so the claim's description of the data is accurate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Since exports from one country are mirrored by imports in another and vice versa, reconciliations are an excellent tool for analyzing trade statistics and for judging their validity.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states that exports from one country are mirrored by imports in another and vice versa, and Source 02 notes that \"since one country's exports are another country's imports,\" which supports the claim that each shipment is recorded as an export by the departing country and an import by the entering country.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources states that the two countries' figures match in theory apart from freight and an exchange rate; the sources instead describe conceptual and definitional differences, timing differences, and the need to convert values using exchange rates, without any such \"in theory\" matching statement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This concern was precipitated by a 1971 agreement between the Census Bureau and Statistics Canada to conduct an annual reconciliation of discrepancies in the trade data of the two countries and to reach a mutually agreed-upon estimate of the U.S.-Canada trade balance.",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states directly that a 1971 agreement between the Census Bureau and Statistics Canada provided for an annual reconciliation of trade data discrepancies, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains this statement or an equivalent finding that the Census Bureau identified where most of the discrepancy went; the sources describe the causes of the U.S.-Canada export undercount (mainly nonreceipt of export documents) but never phrase it as the Bureau working out where most of the gap went.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Export shipments valued from $1 to $2,500 require no documentation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states that export shipments valued from $1 to $2,500 require no documentation, implying that shipments above that cutoff do require documentation, and it documents widespread failure to file those documents (e.g., \"Failure to file the required export documentation has been a longstanding problem\").",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the major contributor to the discrepancy was the nonreceipt of U.S. export documents, in an amount that was estimated in 1986 to be about $10.2 billion, or one in every five dollars of U.S. exports to Canada.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Walter's 1991 chapter states the 1986 nonreceipt of export documents was estimated at about $10.2 billion, or one in every five dollars of U.S. exports to Canada, matching the claim's figures and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains this sentence or any statement that goods reached Canada and were counted by customs on entry; the sources describe the U.S.-Canada data exchange using import data, but not this wording or specific assertion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Before this agreement, however, the understatement of U.S. exports to Canada was estimated to be as high as 20 percent. This high undercount, in large part, reflected the difficulties of collecting data on overland shipments moving across this open border.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 (Census Bureau) states the high undercount of U.S. exports to Canada was \"in large part\" due to difficulties collecting data on overland shipments across the open border, matching the claim's wording and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In March 1987 the heads of the U.S. and Canadian customs and statistical agencies met in Washington to discuss ways of improving the accuracy of the trade statistics reported by the two countries.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states verbatim that in March 1987 the heads of the U.S. and Canadian customs and statistical agencies met in Washington, matching the claim's date, participants and location.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "These initial supplements for undocumented U.S. exports to Canada included adjustments to published totals for all months in 1987 and annual adjustments back to 1970.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states that the initial supplements for undocumented U.S. exports to Canada included adjustments to published totals for all months in 1987 and annual adjustments back to 1970, which matches the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "On July 29,1987, at a meeting in Montreal, the agency heads formally agreed in a memorandum of understanding (Mou)-a formal negotiated information-sharing arrangement-to exchange data",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources confirm the Montreal meeting date and the MOU to exchange import data, but they do not say the governments agreed to \"stop having the discrepancy\" — the MOU was an information-sharing arrangement, and the sources note some problems remained.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to NRC,this discrepancy had reached a high of $16 billion in unrecorded U.S. exports to Canada in 1989,which was about 20 percent of total recorded U.S. exports to Canada",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GAO report attributes to the NRC a $16 billion figure for unrecorded U.S. exports to Canada in 1989, and the same report and the Census blog confirm the data exchange took effect with the January 1990 statistics, making 1989 the last year before it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In January 1990, they began substituting each other’s import data for their export data",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both the GAO report and the Census blog state that from January 1990 the U.S. and Canada used each other's import data to compile their export statistics, matching the claim's wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "It is estimated that in 2012, U.S. exporters saved 574,644 hours of work worth $10.3 million by not having to fill out export documentation that did not require licenses( Department of Labor’s Occupational Employment Statistics ).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states the 2012 savings of 574,644 hours and $10.3 million from not filling out export documentation, though it attributes the estimate to the Department of Labor's Occupational Employment Statistics rather than explicitly to the Census Bureau.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "For 2012, U.S. exports to Canada totaled $291.8 billion and Canadian exports to the United States totaled $329.9 billion",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives the $291.8 billion figure for 2012 U.S. exports to Canada, and both Source 03 and Source 04 state that since the 1990 data exchange the U.S. export figure is derived from Canadian import data.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Volume Author/Editor: Peter Hooper and J. David Richardson, editors",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source gives the volume editors as Peter Hooper and J. David Richardson, the publisher as University of Chicago Press with NBER, the publication date as January 1991, and the author's title as assistant chief for methodology and quality assurance in the Foreign Trade Division of the U.S. Bureau of the Census on page 89.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In March 1987 the heads of the U.S. and Canadian customs and statistical agencies met in Washington to discuss ways of improving the accuracy of the trade statistics reported by the two countries.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 confirms the March 1987 meeting (p. 93), the $10.2 billion figure described as \"one in every five dollars of U.S. exports to Canada,\" the three reconciliation gaps ($400 million/4.5%, $2.3 billion/7%, $11.5 billion/20%), and on p. 94 the aggregate-level supplements, the July 1987 Memorandum of Understanding, the January 1990 start, and the elimination of approximately 2.5 million export documents annually.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The 1971 reconciliation showed a discrepancy of $400 million between reported U.S. exports and recorded Canadian imports. The difference rose steadily over the years, and by 1986, the discrepancy was up to $11.5 billion, accounting for more than 20 percent of total trade between the two countries.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states both figures verbatim, and Source 01 corroborates them ($400 million in 1970–71; $11.5 billion, over 20 percent, in 1986).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The potential effect of this reporting problem is illustrated by a Census estimate that $10.2 billion (87 percent) of the $11.5 billion discrepancy in exports to Canada in 1986were caused by Customs’nonreceipt of export documents.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GAO source gives the $10.2 billion/87 percent figure, states Census attributed the undercount mainly to exporters failing to file export documents, dates the MOU to July 29, 1987 in Montreal, and says substitution of import data for export data began in January 1990.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to NRC,this discrepancy had reached a high of $16 billion in unrecorded U.S. exports to Canada in 1989,which was about 20 percent of total recorded U.S. exports to Canada",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The GAO report (page 29) attributes to the NRC exactly the $16 billion 1989 figure and the roughly 20 percent share of recorded U.S. exports to Canada, matching the claim's wording and figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "For 2012, U.S. exports to Canada totaled $291.8 billion and Canadian exports to the United States totaled $329.9 billion – that is a lot of information to file! It is estimated that in 2012, U.S. exporters saved 574,644 hours of work worth $10.3 million by not having to fill out export documentation that did not require licenses",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The blog states the July 1987 decision, implementation with the January 1990 statistics, an estimated understatement of U.S. exports to Canada of over 20 percent, and the 2012 figures of $291.8 billion, 574,644 hours and $10.3 million, all matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Understatement of Export Merchandise Trade Data Prepared by Foreign Trade Division U.S. Bureau of the Census January 1997",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's title page gives exactly the title, the January 1997 date, and the Foreign Trade Division of the U.S. Bureau of the Census as author.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Exports to Canada and Mexico are special cases. There is virtually no underreporting of exports to Canada. Since 1990, under a bilateral agreement, the United States and Canada have each based their export statistics upon the partner country's import data. Before this agreement, however, the understatement of U.S. exports to Canada was estimated to be as high as 20 percent. This high undercount, in large part, reflected the difficulties of collecting data on overland shipments moving across this open border.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states all four elements of the claim verbatim, including the 1990 start date, the 20 percent figure, the \"in large part\" overland attribution, and the quoted sentence on virtually no underreporting.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "By 1986, the discrepancy had skyrocketed to $1 1.5 billion, over 20 percent of trade.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 1991 paper does print the 1986 gap as \"$1 1.5 billion\" (a scanning artefact) and gives no total for either side's trade, while the 1994 GAO report states the same 1986 discrepancy as $11.5 billion, so every element of the claim matches the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the three sources contains any correction note, exhibit, or reference to a corrections page dated 2026-12-23, so the claim is unsupported by the given texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Export shipments valued from $1 to $2,500 require no documentation.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states on page 90 that export shipments valued from $1 to $2,500 require no documentation, matching the claim's figure and page reference.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

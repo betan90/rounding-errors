@@ -157,7 +157,7 @@ export const entries = {
   },
   'script:compare-reviews.mjs': {
     role: 'Lines up the fact-checker\'s verdict and DeepSeek\'s verdict for each claim. Agreements print in 1 line, disagreements in full.',
-    why: 'A human reads only where the 2 reviewers disagree.',
+    why: 'The claims where the 2 reviewers disagree need a second look.',
   },
   'script:compare-reviews.sh': {
     role: 'Shell wrapper that runs compare-reviews.mjs on the 2 default report files.',
@@ -203,7 +203,7 @@ export const pipeline = [
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
   { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends. The last run comes after the last fix: from exhibit 031 on, the deploy refuses an exhibit without it.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
   { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
-  { step: 'Decide', text: 'A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
+  { step: 'Decide', text: 'Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
   { step: 'Publish', text: 'A human says "commit and push". The committer commits, checks links, pushes, and starts the deploy.', uses: ['agent:committer', 'script:check-links.mjs', 'workflow:deploy.yml'] },
   { step: 'Audit', text: 'Every 4 sessions, the whole repo is checked against itself. Findings go to a dated report; a human decides what gets fixed, and wrong published claims go to the corrections page.', uses: ['hook:SessionStart:audit-due.mjs', 'agent:auditor'] },
@@ -242,7 +242,7 @@ export const madeWith = {
   },
   secondOpinion: {
     title: 'Second opinion',
-    plain: 'DeepSeek is an AI model from a different company, there because 2 models from the same company can share a blind spot. A script downloads the full text of each source, then asks DeepSeek to check the same claims and quote the sentence it relied on. The script confirms the quote is really in the source. Where DeepSeek and the fact-checker disagree, a person reads both.',
+    plain: 'DeepSeek is an AI model from a different company, there because 2 models from the same company can share a blind spot. A script downloads the full text of each source, then asks DeepSeek to check the same claims and quote the sentence it relied on. The script confirms the quote is really in the source. Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.',
     pipeline: 'Second opinion',
     uses: ['script:fetch-sources.mjs', 'script:second-opinion.mjs', 'script:compare-reviews.mjs'],
   },

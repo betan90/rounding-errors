@@ -1,7 +1,7 @@
 {
   "exhibit": "note 007",
-  "checkedAt": "2026-12-24T00:47:07.969Z",
-  "checkedAtTyped": "2026-12-24T00:49:00Z",
+  "checkedAt": "2026-12-24T08:51:08.282Z",
+  "checkedAtTyped": "2026-12-24T09:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -9,7 +9,7 @@
       "source": "reports/035-world-population/steps.json",
       "passage": "Builds the page and the chart. ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
       "verdict": "SUPPORTED",
-      "notes": "The request came at 01:00:22 and the build ended at 01:21:09, 20 minutes 47 seconds later; the deploy ended 14 hours 12 minutes after that. The body now says where the 21 minutes ends."
+      "notes": "Carried over. The request came at 01:00:22 and the build ended at 01:21:09, 20 minutes 47 seconds later; the deploy ended 14 hours 12 minutes after that."
     },
     {
       "id": 2,
@@ -17,7 +17,7 @@
       "source": "reports/035-world-population/steps.json",
       "passage": "What the same session did for exhibits 024 to 030 and for the deploy rule, the smaller checks and edits between these steps, and the wording of the human's messages.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. It no longer says every step, and the record lists what it leaves out."
+      "notes": "Carried over. It does not promise every step, and the record lists what it leaves out."
     },
     {
       "id": 3,
@@ -25,7 +25,7 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Asks for the next exhibit: made with something fetched through a web browser, and saying so on the page.",
       "verdict": "SUPPORTED",
-      "notes": "The message is stamped 01:00:22 UTC, and the session gave the exhibit its number afterwards. The step in steps.json has the same new wording as the note."
+      "notes": "Carried over. The message is stamped 01:00:22 UTC, and the session gave the exhibit its number afterwards."
     },
     {
       "id": 4,
@@ -33,15 +33,15 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "No subject, source or figure is named.",
       "verdict": "SUPPORTED",
-      "notes": "Reworded since round 1 with the same meaning. The message asks for both things and names no subject, source or figure, and the sentence agrees with the exhibit's label."
+      "notes": "Carried over. The message asks for both things and names no subject, source or figure, and the sentence agrees with the exhibit's label."
     },
     {
       "id": 5,
-      "claim": "The same message approved a new check in the deploy, and a final fact-check and a DeepSeek review of 7 older exhibits. 1 session did all of it except the DeepSeek reviews.",
-      "source": "reports/035-world-population/steps.json; the session's transcript, not public",
-      "passage": "What the same session did for exhibits 024 to 030 and for the deploy rule ... The same message approves 2 other jobs.",
+      "claim": "The same message approved a new check in the deploy, and a final fact-check and a DeepSeek review of 7 older exhibits. 1 session did all of it, the DeepSeek reviews on 24 December.",
+      "source": "reports/035-world-population/steps.json; the second-opinion.json files of exhibits 024 to 030; the session's transcript, not public",
+      "passage": "The same message approves 2 other jobs. ... What the same session did for exhibits 024 to 030 and for the deploy rule ... \"reviewedAt\": \"2026-12-24T02:55:10.524Z\" ... \"reviewedAt\": \"2026-12-24T02:57:11.434Z\"",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The offer the message accepted covered the check, the final fact-checks and the DeepSeek reviews; 024 to 030 is 7 exhibits, and only the DeepSeek reviews did not run."
+      "notes": "Carried over. The 7 reviews are stamped between 02:55:10 and 02:57:11 UTC on 24 December, and the transcript shows the same session running them."
     },
     {
       "id": 6,
@@ -49,7 +49,7 @@
       "source": "reports/model-log.jsonl; reports/035-world-population/cost.json",
       "passage": "\"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"]",
       "verdict": "SUPPORTED",
-      "notes": "The main session, the drafter and the fact-checker all ran on claude-opus-5-6; the builder and the committer are named with theirs."
+      "notes": "Carried over. The main session, the drafter and the fact-checker all ran on claude-opus-5-6; the builder and the committer are named with theirs."
     },
     {
       "id": 7,
@@ -57,7 +57,7 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Opens the US Census Bureau's world population clock: the first trace of this story.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. Nothing readable before the first page load says why this story, and the message in which Claude says it picked the topic gives no reason either."
+      "notes": "Carried over. Nothing readable before the first page load says why this story, and the message in which Claude says it picked the topic gives no reason either."
     },
     {
       "id": 8,
@@ -134,10 +134,10 @@
     {
       "id": 17,
       "claim": "table, India's press release of 4 June 2025, 01:09:29: \"Last census in 2011, the next dated 1 March 2027 for most of the country\"",
-      "source": "reports/035-world-population/steps.json; reports/035-world-population/fact-check-output.json, claim 39",
+      "source": "reports/035-world-population/steps.json; reports/035-world-population/fact-check-output.round7.json, claim 39",
       "passage": "The last census was in 2011; the next is dated 1 March 2027 for most of the country ... For Ladakh and the snow-bound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand it is 1 October 2026.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1: the qualifier is in. The release refused me as well (HTTP 403), and a web search on 24 December gives the same year and the same dates."
+      "notes": "Carried over. The release refused me as well (HTTP 403), and a web search on 24 December gives the same year and the same dates."
     },
     {
       "id": 18,
@@ -161,7 +161,7 @@
       "source": "reports/035-world-population/browser/readings.json",
       "passage": "has no world total in it. ... The copy a script downloads has the page's title and no figures. ... The page refused the script (HTTP 403).",
       "verdict": "SUPPORTED",
-      "notes": "The new words \"from the same pages\" keep this in line with the sentence after it, on the UN's data file."
+      "notes": "Carried over. The words \"from the same pages\" keep this in line with the sentence after it, on the UN's data file."
     },
     {
       "id": 21,
@@ -169,7 +169,7 @@
       "source": "reports/035-world-population/sources/03.txt; the session's transcript, not public",
       "passage": "From the same edition's data notes (WPP2024_Demographic_Indicators_notes.csv, a plain download from population.un.org): the series TPopulation1July is \"Total Population, as of 1 July\". ... From the edition's key messages (WPP2024_Key-Messages.pdf): dated July 2024.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The 2 files and the clock's address are in, and the list no longer claims to be everything."
+      "notes": "Carried over. The 2 files and the clock's address are in, and the list does not claim to be everything."
     },
     {
       "id": 22,
@@ -181,7 +181,7 @@
     },
     {
       "id": 23,
-      "claim": "picture text: \"The US Census Bureau's clock at 01:07 UTC on 23 December 2026. The world population reads 8,229,985,99 and a last digit turning from 0 to 1.\"",
+      "claim": "picture text: \"The clock of the US Census Bureau at 01:07 UTC on 23 December 2026. The world population reads 8,229,985,99 and a last digit turning from 0 to 1.\"",
       "source": "reports/035-world-population/browser/clock-0107utc.png; reports/035-world-population/browser/readings.json",
       "passage": "the last digit turning from 0 to 1",
       "verdict": "SUPPORTED",
@@ -229,11 +229,11 @@
     },
     {
       "id": 29,
-      "claim": "The brief runs to 1,339 words: 8 sources, each with its address and the words or figures taken from it, then the sums, the chart, 5 lines to use where they fit, and a list headed \"CUT, do not use\".",
+      "claim": "The brief runs to 1,339 words: a summary of the story, 8 sources, each with its address and the words or figures taken from it, then the sums, the chart, 5 lines to use where they fit, and a list headed \"CUT, do not use\".",
       "source": "reports/035-world-population/drafting/2026-12-23-a1ba95c7a0f4fa0af/brief.md",
       "passage": "## The lines that carry it (use the ones that fit, all literal) ... ## CUT, do not use",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. I counted again: 8 numbered sources, each with an address, and 5 lines under that heading, in this order. Optional, because the brief opens with a summary the sentence leaves out: put \"a summary of the story, \" before \"8 sources\"."
+      "notes": "Carried over. The brief opens with a summary and has 8 numbered sources, each with an address, and 5 lines under that heading, in this order."
     },
     {
       "id": 30,
@@ -257,7 +257,7 @@
       "source": "reports/model-log.jsonl; reports/035-world-population/steps.json; src/components/WorldPopulationChart.astro",
       "passage": "\"models\":[\"claude-sonnet-5-5\"],\"effort\":[\"medium\"],\"requested\":null,\"requestedEffort\":null,\"claudeCode\":\"2.1.341\",\"seconds\":58 ... \"done\": \"01:21:09\" ... The differences (UN less bureau) are computed below from these figures.",
       "verdict": "SUPPORTED",
-      "notes": "The sentence on when it finished is new. From 01:00:22 to 01:21:09 is 20 minutes 47 seconds, which rounds to the 21 in the title."
+      "notes": "Carried over. From 01:00:22 to 01:21:09 is 20 minutes 47 seconds, which rounds to the 21 in the title."
     },
     {
       "id": 33,
@@ -297,7 +297,7 @@
       "source": "reports/035-world-population/sources/manifest.json; reports/035-world-population/fact-check-output.round1.json, claim 44; the checker's transcript, not public",
       "passage": "\"status\": \"manual\" ... All 5 figures match the browser note; the live page refused my fetcher (HTTP 403 twice), so the note is the only evidence I have for them.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. \"The sources it can open\" is what the record shows, and the note now says further down which ones it could not."
+      "notes": "Carried over. \"The sources it can open\" is what the record shows, and the note says further down which ones it could not."
     },
     {
       "id": 38,
@@ -305,7 +305,7 @@
       "source": "reports/model-log.jsonl; https://code.claude.com/docs/en/model-config; the session's transcript, not public",
       "passage": "\"effort\":[\"max\"] ... `max` is the deepest reasoning level.",
       "verdict": "SUPPORTED",
-      "notes": "The half on the main session is new. Its transcript records an effort on more than 1,500 lines, and every one says max. The documentation lists 5 levels for this model, with max last."
+      "notes": "Carried over. The main session's transcript records an effort on more than 1,500 lines, and every one says max. The documentation lists 5 levels for this model, with max last."
     },
     {
       "id": 39,
@@ -317,27 +317,28 @@
     },
     {
       "id": 40,
-      "claim": "This exhibit has 7 reports, all from 1 checker, 5 from before it went live and 2 from after.",
-      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round6.json, and fact-check-output.json; reports/model-log.jsonl",
-      "passage": "\"checkedAt\": \"2026-12-23T15:29:49.252Z\" ... \"checkedAt\": \"2026-12-23T23:47:27.441Z\" ... \"checkedAt\": \"2026-12-23T23:57:47.685Z\"",
+      "claim": "This exhibit has 10 reports, all from 1 checker, 5 from before it went live and 5 from after.",
+      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round9.json, and fact-check-output.json; reports/model-log.jsonl",
+      "passage": "\"checkedAt\": \"2026-12-23T15:29:49.252Z\" ... \"checkedAt\": \"2026-12-23T23:47:27.441Z\" ... \"checkedAt\": \"2026-12-24T03:54:01.829Z\" ... \"checkedAt\": \"2026-12-24T04:29:36.394Z\" ... \"checkedAt\": \"2026-12-24T08:34:33.858Z\"",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The log has a single fact-checker run for this exhibit, and the page went live between the fifth time stamp and the sixth."
+      "notes": "Changed since round 3: 10 and 5. The log has a single fact-checker run for this exhibit, and the page went live between the fifth time stamp and the sixth."
     },
     {
       "id": 41,
-      "claim": "table of rounds: 03:55, 52 claims, 5 open; 04:01, 55, 1; 09:23, 63, 0; 15:26, 72, 2; 15:29, 72, 0; 23:47, 93, 1; 23:57, 95, 0",
-      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round6.json, and fact-check-output.json",
-      "passage": "\"checkedAt\": \"2026-12-23T03:55:34.481Z\" ... \"checkedAt\": \"2026-12-23T04:01:29.158Z\" ... \"checkedAt\": \"2026-12-23T09:23:25.277Z\" ... \"checkedAt\": \"2026-12-23T15:26:15.068Z\"",
+      "claim": "table of rounds: 03:55, 52 claims, 5 open; 04:01, 55, 1; 09:23, 63, 0; 15:26, 72, 2; 15:29, 72, 0; 23:47, 93, 1; 23:57, 95, 0; and on 24 December 03:54, 108, 0; 04:29, 108, 1; 08:34, 108, 0",
+      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round9.json, and fact-check-output.json",
+      "passage": "\"checkedAt\": \"2026-12-23T03:55:34.481Z\" ... \"checkedAt\": \"2026-12-23T04:01:29.158Z\" ... \"checkedAt\": \"2026-12-23T09:23:25.277Z\" ... \"checkedAt\": \"2026-12-23T15:26:15.068Z\" ... \"checkedAt\": \"2026-12-23T15:29:49.252Z\" ... \"checkedAt\": \"2026-12-23T23:47:27.441Z\" ... \"checkedAt\": \"2026-12-23T23:57:47.685Z\" ... \"checkedAt\": \"2026-12-24T03:54:01.829Z\" ... \"checkedAt\": \"2026-12-24T04:29:36.394Z\" ... \"checkedAt\": \"2026-12-24T08:34:33.858Z\"",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. In round 1 I counted the claims and the open verdicts in each of the 7 files, and all 21 figures match."
+      "notes": "Rows 9 and 10 are new. I counted the claims and the open verdicts in each of the 10 files, and all 30 figures match. The labels of the 2 rows are right as well: the exhibit's line on DeepSeek was reworded at 04:22:20 and again at 04:30:30."
     },
     {
       "id": 42,
-      "claim": "No round found a wrong population figure. What they did find:",
-      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round6.json, and fact-check-output.json",
-      "passage": "The number is right, but the row above labels the UN's total a projection and this row has no label ... Both numbers are right, but labelling only the UN's as a projection implies the bureau's is something firmer",
-      "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. I went through the 9 open claims of the 7 reports: 3 on estimate and projection labels, 3 other wordings, 2 lines of the exhibit's label and 1 count of searches. None is a population figure."
+      "claim": "No round found a wrong population figure. What they did find: [rounds 1, 2, 4 and 6]",
+      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round9.json, and fact-check-output.json",
+      "passage": "37 of the 38 fit ... Claim 2, the status line, does not, because an outside source does state the date DeepSeek disputed there: the bureau's article gives September 26 and is dated 9 November 2023",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The first sentence is still true: none of the 10 open claims in the 10 rounds is a wrong population figure. But the list under it stops at round 6, while the table above it gives round 9 an open claim that nothing explains. It was a finding against Claude's own line on DeepSeek, so leaving it out is also less than fair to the checker. Add after the Round 6 bullet: - **Round 9.** The exhibit's line on DeepSeek's review counted the bureau's date for 8 billion among the lines no outside source states. The bureau's article gives it. I checked that wording against round 9's report and the article, and the other 5 rounds had no open claim, so with it the list is complete.",
+      "accepted": "Fixed after this run: the bullet went in word for word as given here, and the checker's last message said its wording was checked, so there was no round 5. The optional wordings on claims 55 and 95 went in with it."
     },
     {
       "id": 43,
@@ -353,7 +354,7 @@
       "source": "reports/035-world-population/fact-check-output.round2.json, claim 25",
       "passage": "a script got the total at 03:43:57 UTC (08.txt), and the address has refused my fetcher 3 times since (HTTP 403). The wording was mine in round 1, given after I had seen 2 of those refusals.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The checker's transcript shows it asking the address 3 times, twice in its first round and once in its second."
+      "notes": "Carried over. The checker's transcript shows it asking the address 3 times, twice in its first round and once in its second."
     },
     {
       "id": 45,
@@ -369,7 +370,7 @@
       "source": "reports/035-world-population/fact-check-output.round6.json, claim 91; reports/035-world-population/cost.json; the checker's transcript, not public",
       "passage": "this checker made 8 searches and 21 page reads in its 5 rounds. The transcript writes each call twice, once when it is made and once in the copy of the next request, and the script counted both",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1, and \"page requests\" is better than the wording I gave. I counted again: 8 searches and 21 requests, 9 of them answered with HTTP 403, several for the same address."
+      "notes": "Carried over. I counted this in round 2: 8 searches and 21 requests, 9 of them answered with HTTP 403, several for the same address."
     },
     {
       "id": 47,
@@ -385,7 +386,7 @@
       "source": "reports/035-world-population/fact-check-output.round4.json, claims 66 and 68; the session's transcript, not public",
       "passage": "The 4 is right for the pages figures were read off, as readings.json shows, and wrong as a count of pages opened ... The request, in the public brief and in the transcript, was for something fetched through the browser and for the page to say so",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. Both lines were changed at 15:27, 4 minutes before the commit. \"Something fetched through one\" agrees with the new wording under \"The request\"."
+      "notes": "Carried over. Both lines were changed at 15:27, 4 minutes before the commit."
     },
     {
       "id": 49,
@@ -409,7 +410,7 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "\"stoppedOnUsageLimits\": \"4 times, 12 h 21 min 53 s\"",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. Each of the 4 stops ends at a message from the human, and they add up to 44,513 seconds."
+      "notes": "Carried over. Each of the 4 stops ends at a message from the human, and they add up to 44,513 seconds. The section is on the hours before the page went live."
     },
     {
       "id": 52,
@@ -417,7 +418,7 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. 14:33:11 less 12:21:53 is 2:11:18, and from 15:06:39 to 15:14:33 is 7 minutes 54 seconds."
+      "notes": "Carried over. 14:33:11 less 12:21:53 is 2:11:18, and from 15:06:39 to 15:14:33 is 7 minutes 54 seconds."
     },
     {
       "id": 53,
@@ -437,11 +438,11 @@
     },
     {
       "id": 55,
-      "claim": "That is all 7 up to the page going live. None of them names a source or a figure, or comments on the draft. ... At 15:48 I asked for this article. At 23:41 I told Claude to continue once more.",
+      "claim": "That is all 7 up to the page going live. None of them names a source or a figure, or comments on the draft. ... At 15:48 I asked for this article. At 23:41 I told Claude to continue once more. On 24 December I approved this article, asked for the DeepSeek review, topped up the account and told Claude to continue twice.",
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
-      "passage": "A usage limit stopped it at 16:04 and it went on at 23:42. ... Asks for the article that became note 007.",
+      "passage": "Asks for the article that became note 007. ... Asks for DeepSeek's review of exhibit 035, in the message that approves publishing note 007. ... Says the account is topped up. ... Tells Claude to continue.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The transcript has no later message from the human as of this check, so the list is complete."
+      "notes": "Changed since round 3 to the wording I gave. The 4 messages are stamped 00:56:19, 02:10:36, 02:53:26 and 03:23:11. 2 later ones that day also bear on this article: 1 at 08:30:32, which among other things asks for the open checks to be completed, and 1 at 08:33:50, which asks for the work to go live. The line does not say it lists every message, so it stands. Optional, at the end: At 08:30 I told it to finish the checks, and at 08:33 to publish."
     },
     {
       "id": 56,
@@ -449,7 +450,7 @@
       "source": "reports/035-world-population/cost.json; https://platform.claude.com/docs/en/about-claude/pricing",
       "passage": "\"usd\": 0.648 ... \"usd\": 0.175 ... \"usd\": 11.918 ... \"usd\": 0.007 ... \"usd\": 7.71 ... \"usd\": 10.48",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. In round 1 I recomputed the 4 agents and the session's 37.60 from the token counts and prices in the file; the prices still match Anthropic's page."
+      "notes": "Carried over. In round 1 I recomputed the 4 agents and the session's 37.60 from the token counts and prices in the file; the prices matched Anthropic's page."
     },
     {
       "id": 57,
@@ -477,19 +478,19 @@
     },
     {
       "id": 60,
-      "claim": "Checking cost 18 times what drafting did. Work after publication is not counted, and this article is part of that.",
+      "claim": "Checking cost 18 times what drafting did. Work after publication is not counted, and this article and the DeepSeek review are part of that.",
       "source": "reports/035-world-population/cost.json",
       "passage": "Work after publication, including this estimate and its own check.",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. 11.918 divided by 0.648 is 18.4, and the article was asked for after the page went live."
+      "notes": "Carried over. The review ran more than 10 hours after the page went live, so the file does not count it. 11.918 divided by 0.648 is 18.4."
     },
     {
       "id": 61,
-      "claim": "The DeepSeek second opinion, which exhibits 001 to 023 have, did not run. Claude told me so at 15:06, before I told it to publish.",
-      "source": "src/content/exhibits/035-world-population.md; reports/035-world-population/steps.json; the second-opinion.json files under reports/",
-      "passage": "The DeepSeek second opinion did not run on this exhibit. ... says DeepSeek has not run, and asks whether to publish.",
+      "claim": "The DeepSeek review came 10 hours and 38 minutes after the page went live, not before.",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/steps.json",
+      "passage": "Deploy from 15:32:33 to 15:33:33: the exhibit is live ... \"reviewedAt\": \"2026-12-24T02:11:19.970Z\"",
       "verdict": "SUPPORTED",
-      "notes": "The second sentence is new. The message of 15:06:39 says so, and the answer came at 15:14:33."
+      "notes": "Carried over. From 15:33:33 to 02:11:19 is 10 hours, 37 minutes and 46 seconds, which rounds to 38 minutes."
     },
     {
       "id": 62,
@@ -502,10 +503,10 @@
     {
       "id": 63,
       "claim": "the list under \"What is missing\", as a whole",
-      "source": "reports/035-world-population/fact-check-output.json, claims 42 and 61; reports/model-log.jsonl; the checker's transcript, not public",
+      "source": "reports/035-world-population/fact-check-output.round7.json, claims 42 and 61; reports/model-log.jsonl; reports/035-world-population/second-opinion.json",
       "passage": "Date, quotation and reference date all match the note of the page, which refuses scripts.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. The 2 gaps I named are in: what the checker could not open (claims 78 and 81 here) and that 1 checker did every round (claim 82)."
+      "notes": "Read again with the 1 changed bullet, and each line is true. That DeepSeek, too, had only Claude's own notes of 3 pages is now said in the section on it."
     },
     {
       "id": 64,
@@ -513,7 +514,7 @@
       "source": "reports/035-world-population/steps.json",
       "passage": "The transcripts are not public, and Claude Code deletes them after 30 days.",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. True once steps.json is committed; it is not in git yet and has to go in the same commit as the note."
+      "notes": "Carried over. steps.json has been in git since commit 8c57508; its new part, nextDay, has to go in the same commit as this update."
     },
     {
       "id": 65,
@@ -525,11 +526,11 @@
     },
     {
       "id": 66,
-      "claim": "They are in reports/035-world-population/: what was read in the browser and the pictures of the clock, the comparison with the UN's file, the brief, the prompt and the 3 versions of the draft, every round of the fact-check, the token counts and prices, and the steps above with their times.",
-      "source": "reports/035-world-population/; src/content/exhibits/035-world-population.md",
-      "passage": "reports/035-world-population/browser/: what Claude read in Chrome on 23 December 2026, the time of each reading, the screenshots of the clock",
+      "claim": "They are in reports/035-world-population/: what was read in the browser and the pictures of the clock, the comparison with the UN's file, the brief, the prompt and the 3 versions of the draft, every round of the fact-check, DeepSeek's review and what became of each claim it did not support, the token counts and prices, and the steps above with their times.",
+      "source": "reports/035-world-population/, second-opinion-dissents.json among them",
+      "passage": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. I listed the folder and every item is there. The comparison, browser/un-file-check.json, is not in git yet and has to go in the same commit as the note."
+      "notes": "Carried over, and every item is in the folder. second-opinion.json, second-opinion-dissents.json and the reports of rounds 7, 8 and 9 are not in git yet. They have to go in the same commit as this update, with round 10 in fact-check-output.json."
     },
     {
       "id": 67,
@@ -537,7 +538,7 @@
       "source": ".claude/settings.json",
       "passage": "scripts/log-models.mjs\\\" --hook ... scripts/archive-drafts.mjs\\\" --hook ... scripts/stamp-checked-at.mjs\\\" --hook",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1: the log's address is in. The 3 run when an agent stops, and what each does is right."
+      "notes": "Carried over. The 3 run when an agent stops, and what each does is right."
     },
     {
       "id": 68,
@@ -545,15 +546,15 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Times, tools, models and tool calls taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on.",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. The exhibit and the note come from the same session."
+      "notes": "Carried over. The exhibit, the note and this update come from the same session."
     },
     {
       "id": 69,
       "claim": "disclosure: \"Every figure in this note was checked against those records. ... The DeepSeek second opinion did not run on it. Editorial voice and errors are mine.\"",
-      "source": "this report and reports/notes/007/fact-check-output.round1.json",
+      "source": "this report, and reports/notes/007/fact-check-output.round1.json to fact-check-output.round3.json",
       "passage": "(not quoted: the session's transcripts are not public)",
       "verdict": "SUPPORTED",
-      "notes": "Each figure was compared with those records over the 2 rounds. I did not open the UN's data portal, the bureau's clock or India's release, so the population figures were checked against the record, the 2 pictures and 2 outside copies of the UN's totals."
+      "notes": "Carried over. Each figure was compared with those records over the 4 rounds. \"It\" is this note and not the exhibit, so the sentence agrees with the update after it. I did not open the UN's data portal, the bureau's clock or India's release, so the population figures were checked against the record, the 2 pictures and 2 outside copies of the UN's totals."
     },
     {
       "id": 70,
@@ -561,7 +562,7 @@
       "source": "src/layouts/ExhibitLayout.astro",
       "passage": "<b>Step by step:</b> <a href={withBase(`/notes/${account.slug}/`)}>{account.data.title}</a>",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. It no longer promises every step."
+      "notes": "Carried over. It does not promise every step."
     },
     {
       "id": 71,
@@ -573,11 +574,11 @@
     },
     {
       "id": 72,
-      "claim": "src/components/AboutMe.astro: \"Since August, every exhibit made on the laptop also goes to DeepSeek for an independent second opinion, a different model with no memory of the first pass.\" and, at the end of the same paragraph, \"Exhibit 035 is still waiting for its DeepSeek review.\"",
-      "source": "the second-opinion.json files under reports/; src/content/exhibits/035-world-population.md",
-      "passage": "The DeepSeek second opinion did not run on this exhibit.",
+      "claim": "src/components/AboutMe.astro: \"Since August, every exhibit made on the laptop also goes to DeepSeek for an independent second opinion, a different model with no memory of the first pass.\" and, in the next paragraph, \"The fact-checker went back over all 7 on 23 December and DeepSeek on 24 December\"",
+      "source": "the second-opinion.json files under reports/",
+      "passage": "\"reviewedAt\": \"2026-12-24T02:55:10.524Z\" ... \"reviewedAt\": \"2026-12-24T02:57:11.434Z\" ... \"reviewedAt\": \"2026-12-24T02:11:19.970Z\"",
       "verdict": "SUPPORTED",
-      "notes": "The second sentence has moved and says the same as before. It is typed, not counted, so it has to go when the review runs."
+      "notes": "Carried over. I read both lines again, and the page and the note agree."
     },
     {
       "id": 73,
@@ -593,7 +594,7 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "\"messagesFromTheHumanBeforeTheDeploy\": 7",
       "verdict": "SUPPORTED",
-      "notes": "The count's new name says where it ends: the last of the 7 came 13 seconds before the deploy started. No script or page reads the old name."
+      "notes": "Carried over. The totals are unchanged, and the count's name says where it ends: the last of the 7 came 13 seconds before the deploy started."
     },
     {
       "id": 75,
@@ -601,15 +602,15 @@
       "source": "reports/035-world-population/steps.json; the checker's transcript, not public",
       "passage": "For an agent, \\\"seconds\\\" is working time and leaves out pauses inside the run; for a stop, it is how long the stop lasted.",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1. Round 4 is 504 seconds of work in 537, round 6 leaves out its pauses the same way, and each stop's seconds match its 2 clock times."
+      "notes": "Carried over. Round 4 is 504 seconds of work in 537, round 6 leaves out its pauses the same way, and each stop's seconds match its 2 clock times."
     },
     {
       "id": 76,
-      "claim": "steps.json, the new step at 15:06:39: \"Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.\"",
+      "claim": "steps.json, the step at 15:06:39: \"Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.\"",
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.",
       "verdict": "SUPPORTED",
-      "notes": "New since round 1. The message stamped 15:06:39 does each of these things."
+      "notes": "Carried over. The message stamped 15:06:39 does each of these things."
     },
     {
       "id": 77,
@@ -617,15 +618,15 @@
       "source": "reports/035-world-population/browser/un-file-check.json; the session's transcript, not public",
       "passage": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz",
       "verdict": "SUPPORTED",
-      "notes": "New. The transcript shows a script getting the file from that address, 16,980,593 bytes, last changed on 13 December 2024. It does not contradict the line before it: the UN's table by year still downloads without figures."
+      "notes": "Carried over. The transcript shows a script getting the file from that address, 16,980,593 bytes, last changed on 13 December 2024. It does not contradict the line before it: the UN's table by year still downloads without figures."
     },
     {
       "id": 78,
-      "claim": "On 24 December, for this article, Claude compared the 14 UN totals it had read with the data file on the UN's site. 7 are the same. In the other 7 the page has 1 person more than the file.",
+      "claim": "On 24 December, for this article, Claude compared the 14 different UN totals it had read with the data file on the UN's site. 7 are the same. In the other 7 the page has 1 person more than the file.",
       "source": "reports/035-world-population/browser/un-file-check.json; reports/035-world-population/browser/readings.json",
       "passage": "\"totals\": 14 ... \"same\": 7 ... \"pageHasOneMore\": 7",
       "verdict": "SUPPORTED",
-      "notes": "New. I took the 2 columns away from each other again: 7 differences are 0 and 7 are 1. Optional, because the table further up has 9 totals and 6, with the world in 2026 in both: write \"the 14 different UN totals it had read\"."
+      "notes": "Carried over. In round 2 I took the 2 columns away from each other: 7 differences are 0 and 7 are 1."
     },
     {
       "id": 79,
@@ -633,7 +634,7 @@
       "source": "reports/035-world-population/browser/readings.json; the session's transcript, not public; https://ourworldindata.org/grapher/population-with-un-projections; https://www.worldometers.info/world-population/population-by-country/; https://www.worldometers.info/world-population/world-population-by-year/",
       "passage": "World,OWID_WRL,2027,,8369094344 ... World,OWID_WRL,2028,,8436618881 ... India,IND,2026,,1476625571 ... United States,USA,2026,,349035484",
       "verdict": "SUPPORTED",
-      "notes": "New. The page side equals readings.json and the file side equals what the script printed, on all 14 rows. I could not open the UN's file: it is 17 MB and my page reader stops at 10. Our World in Data, which cites the same edition, has all 14 within 10 people of the page, and Worldometer has 12 of them within 1. They confirm the totals, not the split into 7 and 7, which rests on the script's output."
+      "notes": "Carried over. The page side equals readings.json and the file side equals what the script printed, on all 14 rows. I could not open the UN's file: it is 17 MB and my page reader stops at 10. Our World in Data, which cites the same edition, has all 14 within 10 people of the page, and Worldometer has 12 of them within 1. They confirm the totals, not the split into 7 and 7, which rests on the script's output."
     },
     {
       "id": 80,
@@ -641,23 +642,23 @@
       "source": "https://code.claude.com/docs/en/permission-modes; the session's transcript, not public",
       "passage": "Auto mode lets Claude execute without routine permission prompts. A classifier model reviews actions before they run and blocks the ones it judges risky.",
       "verdict": "SUPPORTED",
-      "notes": "New. Every permission mode the session recorded is auto, and between 01:00 and 15:34 its record shows the classifier deciding on actions. The documentation adds that some actions skip the review, and the note does not say that all are reviewed."
+      "notes": "Carried over. Every permission mode the session recorded is auto, and between 01:00 and 15:34 its record shows the classifier deciding on actions. The documentation adds that some actions skip the review, and the note does not say that all are reviewed."
     },
     {
       "id": 81,
-      "claim": "The checker opened none of the 4 pages Claude read figures off. The clock's page refused it 3 times, and it did not ask for the other 3. For the UN's totals for the 5 countries it had only Claude's own notes.",
-      "source": "reports/035-world-population/fact-check-output.json, claims 42, 44 and 61; the checker's transcript, not public",
+      "claim": "The checker opened none of the 4 pages Claude read figures off. The clock's page refused it 3 times, and it did not ask for the other 3. For the UN's totals for the 5 countries, and for the year of India's last census, it had only Claude's own notes.",
+      "source": "reports/035-world-population/fact-check-output.round7.json, claims 42, 44 and 61; the checker's transcript, not public",
       "passage": "All 8 figures match the browser note, and Worldometer's table, which cites the same 2024 Revision, gives the same 3 world totals ... The saved script copy of the page holds the same 5 figures in the same order ... Date, quotation and reference date all match the note of the page, which refuses scripts.",
       "verdict": "SUPPORTED",
-      "notes": "New, in my wording from round 1, so I counted its page requests again. The bureau's 5 totals have a second record, the page a script saved. My wording left out 1 smaller thing that also rests on the notes alone. Optional, for the last sentence: For the UN's totals for the 5 countries, and for the year of India's last census, it had only Claude's own notes."
+      "notes": "Carried over. Still true after rounds 9 and 10: the transcript shows no search and no page request in either."
     },
     {
       "id": 82,
-      "claim": "1 checker did all 7 rounds. It was sent back in each time, not replaced, and some of the lines it passed are its own wording.",
-      "source": "reports/model-log.jsonl; reports/035-world-population/fact-check-output.round4.json, claim 66; src/content/exhibits/035-world-population.md",
-      "passage": "suggested wording: \"read figures off 4 pages in my Chrome\". ... Claude picked this story itself, read figures off 4 pages in my Chrome, then wrote, checked and built the exhibit.",
+      "claim": "1 checker did all 10 rounds. It was sent back in each time, not replaced, and some of the lines it passed are its own wording.",
+      "source": "reports/model-log.jsonl; reports/035-world-population/fact-check-output.round4.json, claim 66, and fact-check-output.round9.json, claim 98; src/content/exhibits/035-world-population.md",
+      "passage": "suggested wording: \"read figures off 4 pages in my Chrome\". ... Claude picked this story itself, read figures off 4 pages in my Chrome, then wrote, checked and built the exhibit. ... Wording that would pass: \"It disagreed on 40 of 95 claims: 37 are this museum's own lines, such as sums, labels, its records and the wording of the title, which no outside source states, 2 it got wrong, and 1 changed the exhibit.\"",
       "verdict": "SUPPORTED",
-      "notes": "New. The log has 1 fact-checker run for this exhibit, and the live label uses words that run suggested and then passed."
+      "notes": "Changed since round 3: 10. The log has 1 fact-checker run for this exhibit, and the same run wrote rounds 9 and 10. Round 10 is 1 more case of the last part: it passed the words round 9 had given."
     },
     {
       "id": 83,
@@ -665,23 +666,191 @@
       "source": "reports/035-world-population/steps.json; the session's transcript, not public",
       "passage": "Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.",
       "verdict": "SUPPORTED",
-      "notes": "New. The answer at 15:14:33 asks for the exhibit to be published."
+      "notes": "Carried over. The answer at 15:14:33 asks for the exhibit to be published."
     },
     {
       "id": 84,
-      "claim": "disclosure: \"The fact-checker agent ran on it on 24 December 2026, before publication, and its findings were applied.\"",
-      "source": "reports/notes/007/fact-check-output.round1.json; this repository's git history",
-      "passage": "\"checkedAt\": \"2026-12-24T00:25:56.944Z\"",
+      "claim": "disclosure: \"The fact-checker agent ran on it on 24 December 2026, before publication. Its findings were applied, most of them in its own wording, and checked again. Its reports are in reports/notes/007/.\"",
+      "source": "reports/notes/007/fact-check-output.round1.json and fact-check-output.round2.json; this repository's git history, commit 8c57508",
+      "passage": "\"checkedAt\": \"2026-12-24T00:25:56.944Z\" ... \"checkedAt\": \"2026-12-24T00:47:07.969Z\"",
       "verdict": "SUPPORTED",
-      "notes": "New, and true of the text as it stands. 18 of the 76 claims in round 1 fell short, and I found all 18 changes in the files. The note is not in git yet, so it is not published. Most of the changed lines are in this checker's own wording, so I compared them with the records again and not with my first report. Optional: The fact-checker agent ran on it on 24 December 2026, before publication. Its findings were applied, most of them in its own wording, and checked again. Its reports are in reports/notes/007/."
+      "notes": "Carried over. Both reports are stamped before the commit that published the note, which git stamps 1798073839, 00:57:19 UTC on 24 December."
     },
     {
       "id": 85,
       "claim": "cost.json, \"notCounted\": \"The web searches and page requests behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.\"",
       "source": "reports/model-log.jsonl; the checker's transcript, not public",
-      "passage": "\"WebFetch\":22,\"WebSearch\":8",
+      "passage": "\"WebFetch\":24,\"WebSearch\":13",
       "verdict": "SUPPORTED",
-      "notes": "Changed since round 1 from page reads to page requests. The file covers the first 5 rounds, with 21 requests; the 22nd in the log is the price page, asked for in round 6."
+      "notes": "Carried over. The file covers the first 5 rounds, with 8 searches and 21 requests. The log counts every round: 1 request in round 6, for the price page, 5 searches and 2 requests in round 8, and none in rounds 9 and 10."
+    },
+    {
+      "id": 86,
+      "claim": "Every exhibit is also meant to go to DeepSeek, an AI model from another company.",
+      "source": "CLAUDE.md",
+      "passage": "Every exhibit gets a fact-check pass ... and a DeepSeek second opinion against the full source texts",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. \"Is meant to\" is the right strength: it is the written rule, and exhibits 024 to 030 and 035 went live before their review."
+    },
+    {
+      "id": 87,
+      "claim": "On 23 December the account it runs on was out of credit. Claude told me so at 15:06, and I published without it.",
+      "source": "reports/035-world-population/steps.json; the session's transcript, not public",
+      "passage": "Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish.",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. The transcript has DeepSeek refusing the requests of 23 December for lack of credit, the message of 15:06:39 giving that reason, and the answer at 15:14:33 to publish."
+    },
+    {
+      "id": 88,
+      "claim": "On 24 December I topped up the account, and DeepSeek went through the exhibit's claims at 02:11, in 23 seconds.",
+      "source": "reports/035-world-population/steps.json; reports/035-world-population/second-opinion.json; the session's transcript, not public",
+      "passage": "Says the account is topped up. ... Runs DeepSeek's review of all 95 claims. ... \"reviewedAt\": \"2026-12-24T02:11:19.970Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 3, as I suggested. The command ended at 02:11:20 and reported 23 seconds, and the script sends each claim on its own, never the page."
+    },
+    {
+      "id": 89,
+      "claim": "It had the 95 claims of round 7. For 63 of them it also had the texts of the exhibit's 10 outside sources. 3 of those texts are Claude's own notes of a page: the UN's tables, the clock and India's release.",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/sources/manifest.json, 03.txt, 07.txt and 09.txt",
+      "passage": "\"mode\": \"full-text\" ... \"sourceCharacters\": 59066, ... \"name\": \"US Census Bureau, U.S. and World Population Clock\", ... \"status\": \"manual\", ... This is a note of what the page shows. ... This is a note with short quotations, not a copy.",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 3, in the words I gave. 63 results are marked full-text, each lists the same 10 sources and none was cut. The manifest marks 3 of the 10 as manual, and they are these 3."
+    },
+    {
+      "id": 90,
+      "claim": "The other 32 claims rest on this museum's own records, so it had the passage the checker had quoted.",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/fact-check-output.round7.json; scripts/second-opinion.mjs",
+      "passage": "\"mode\": \"passage\" ... A claim whose sources couldn't be fetched falls back to passage mode: ... the claim and the fact-checker's passage, as before.",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. 32 results are marked as passage, and in round 7 each of the 32 names this museum's own record as its source."
+    },
+    {
+      "id": 91,
+      "claim": "It supported 55, supported 6 in part and did not support 34. Claude read those 40:",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/second-opinion-dissents.json; the session's transcript, not public",
+      "passage": "\"claims\": 95, ... \"supported\": 55, ... \"notFullySupported\": 40, ... Claude, the main session in Claude Code, read each one on 24 December 2026",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over; \"those 40\" is clearer than \"all 40\". I counted the verdicts again: 55, 6 and 34. The transcript has all 40 objections printed at 02:11:26 and worked through from 02:54."
+    },
+    {
+      "id": 92,
+      "claim": "37 are this museum's own lines, which no outside source states: sums, labels, a verdict, its records and the wording of the title.",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/second-opinion-dissents.json; reports/035-world-population/fact-check-output.round7.json",
+      "passage": "A line of this museum's own: a sum, a label, a verdict, its records or the wording of the title. No outside source states it. ... \"count\": 37,",
+      "verdict": "SUPPORTED",
+      "notes": "Changed since round 3, after round 9 of the exhibit's check. I set the 40 objections beside their claims again. These 37 are sums and comparisons made here, the chart's own words, the verdict, the wording of the title and records of how the page was made, checked and priced. No outside source states any of them."
+    },
+    {
+      "id": 93,
+      "claim": "The sums were done again and came out the same.",
+      "source": "reports/035-world-population/steps.json; reports/035-world-population/browser/readings.json; the session's transcript, not public",
+      "passage": "redoes the sums and goes back to the sources ... Projected to 1 July 2026: India 1,429,700,205; China 1,405,918,803; United States 342,294,771; Indonesia 287,996,059; Pakistan 261,714,024",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. The transcript has the script doing them at 02:54. I did them as well: 103,782,537 and 46,925,372, which is 45.2%; 6,995,286; 6,740,723; 109,276; 2,414,232; 45,644,664; 1,627,079; 315 and 137 days."
+    },
+    {
+      "id": 94,
+      "claim": "2 it got wrong. On the status line it wrote that no source states 26 September 2023. The bureau's article says September 26 and is dated 9 November 2023, and DeepSeek read it that way in 4 other claims.",
+      "source": "reports/035-world-population/second-opinion.json, claims 1, 2, 3, 5 and 6",
+      "passage": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26. ... the Census Bureau's date is given as September 26 (2023) in the 2023 article ... no source states 26 September 2023. ... which in that 2023 article means 26 September 2023.",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 3. DeepSeek quoted the article's sentence with the date, then wrote that no source states 26 September 2023, and it gives that date as the bureau's on claims 1, 3, 5 and 6. The note prints DeepSeek's words beside the article's, so a reader can judge, which is fair."
+    },
+    {
+      "id": 95,
+      "claim": "On the United States it gave the UN's total to the bureau. In another claim it had matched the same figure to the UN.",
+      "source": "reports/035-world-population/second-opinion.json, claims 35 and 42; reports/035-world-population/sources/03.txt; scripts/second-opinion.mjs",
+      "passage": "No source gives a UN figure for the United States population; the only US figures are from the Census Bureau (349,035,494 in 2026 per Source 03's portal table, 342,294,771 per Source 07) ... Every figure in the claim matches the UN Data Portal readings exactly, including the 2026 country figures (India 1 476 625 577, China 1 412 914 089, USA 349 035 494, ... 840 United States of America 349 035 494.",
+      "verdict": "SUPPORTED",
+      "notes": "New. The 349,035,494 is the UN's, and DeepSeek says so on claim 42. The other claim comes later in the list, and the script works on 4 at a time, so \"had matched\" puts them in an order the record does not show. Optional: In another claim it matched the same figure to the UN."
+    },
+    {
+      "id": 96,
+      "claim": "1 changed the exhibit. The closing note said that for 1 July 2026 both institutions round to 8 billion. Neither does. It is the 2 totals that do, when this museum rounds them.",
+      "source": "src/data/corrections.ts, first entry; reports/035-world-population/fact-check-output.json, claim 103; reports/035-world-population/sources/04.txt",
+      "passage": "Neither institution does that. This site rounded their totals, 8,300,678,396 and 8,196,895,859. ... International Database projects the world population will reach 8.2 billion this year and 9 billion in 2039.",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 3, in the words I gave. For 1 July 2026 both offices print the total to the last person. Where the bureau rounds its 2026 total it says 8.2 billion, and the exhibit's check found no UN page that rounds its own to 8. Both totals do round to 8 billion."
+    },
+    {
+      "id": 97,
+      "claim": "The line was reworded, and round 8 of the fact-check came after it.",
+      "source": "reports/035-world-population/steps.json; the session's transcript, not public",
+      "passage": "Rewords the closing note and updates the disclosure. ... Round 8, on the changed lines.",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. Reworded at 03:35:44 and checked from 03:37:19 to 03:54:47. The 2 later edits of the exhibit's file, at 04:22:20 and 04:30:30, changed its disclosure and not this line."
+    },
+    {
+      "id": 98,
+      "claim": "The checker had passed that line in all 7 rounds, and noted each time that \"both figures\" would be more exact. Claude left it as it was. DeepSeek did not pass it.",
+      "source": "reports/035-world-population/fact-check-output.round1.json to fact-check-output.round7.json, claim 15 in each; reports/035-world-population/second-opinion.json, claim 15",
+      "passage": "\"both figures round to 8 billion\" would be more exact than \"both institutions\". ... \"both figures\" would say so more exactly than \"both institutions\", which is optional. ... neither institution \"rounds to 8 billion\"",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence on Claude is new and true: the line is the same in all 7 reports. With it the paragraph is fair to all 3: the checker passed the line with a remark, Claude did not act on it, and DeepSeek objected."
+    },
+    {
+      "id": 99,
+      "claim": "It also wrote that both round to 8.3 billion. The bureau's total rounds to 8.2.",
+      "source": "reports/035-world-population/second-opinion.json, claim 15",
+      "passage": "neither institution \"rounds to 8 billion\" (both round to 8.3 billion)",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. 8,300,678,396 is 8.3 billion to 1 decimal and 8,196,895,859 is 8.2, so \"both\" is wrong for the bureau's."
+    },
+    {
+      "id": 100,
+      "claim": "disclosure: \"Updated on 24 December 2026, the day it was published: DeepSeek has since reviewed the exhibit, and the section on that, rounds 8 to 10 of the fact-check and the lines that mention either are new. The fact-checker agent read the new lines before they went live.\"",
+      "source": "this repository's git history, commit 8c57508; the changes to the note since that commit",
+      "passage": "commit: Add note 007: how exhibit 035 was made, step by step",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 3. The note was published just before 01:00 UTC on 24 December. I compared the old lines with the new: every changed line is on DeepSeek or on rounds 8 to 10, except the picture's description, which says the same in other words. The last sentence is true once this round is in, and the line I give for claim 42 is my own wording, already checked."
+    },
+    {
+      "id": 101,
+      "claim": "steps.json, \"what\": \"The steps of 24 December, DeepSeek's review and what followed, are in nextDay.\"",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "The steps of 24 December, DeepSeek's review and what followed, are in nextDay. The steps of 24 December, DeepSeek's review and what followed, are in nextDay. Note 007 is written from this file.",
+      "verdict": "SUPPORTED",
+      "notes": "True, but since round 3 the sentence is in the file twice, 1 after the other. Delete 1 of them."
+    },
+    {
+      "id": 102,
+      "claim": "steps.json, nextDay: 13 steps on 24 December, from the message at 00:56:19 to the end of round 10 at 08:38:12",
+      "source": "reports/035-world-population/steps.json; the session's and the checker's transcripts, not public",
+      "passage": "Tells Claude to continue. ... Round 9, on that line. ... 108 claims, 1 not fully supported (fact-check-output.round9.json) ... Rewords the line again, in the words round 9 gave. ... Round 10, on the same line. It stopped on a usage limit and was sent back in at 08:31:05. ... 108 claims, 0 not fully supported (fact-check-output.json)",
+      "verdict": "SUPPORTED",
+      "notes": "6 steps are new. Every time, count and result matches the transcripts: rounds 9 and 10 made 25 and 53 tool calls, and round 10 stopped on the usage limit at 04:30:51. It leaves out the human's 2 later messages, at 08:30:32 and 08:33:50 (claim 55)."
+    },
+    {
+      "id": 103,
+      "claim": "second-opinion-dissents.json: 95 claims, 55 supported, 40 not fully supported, of which 37 are the museum's own, 2 DeepSeek got wrong and 1 led to a change",
+      "source": "reports/035-world-population/second-opinion.json; reports/035-world-population/second-opinion-dissents.json",
+      "passage": "\"notFullySupported\": 40, ... \"count\": 37, ... \"count\": 2, ... \"count\": 1,",
+      "verdict": "SUPPORTED",
+      "notes": "Changed since round 3. The 40 ids are the 40 that fall short in the review, each listed once. The reasons given for claims 1, 2, 15 and 35 match DeepSeek's own words."
+    },
+    {
+      "id": 104,
+      "claim": "src/data/corrections.ts, first entry, beside the note: what the closing note said, that neither institution does it, that the checker passed it 7 times with a remark, and where DeepSeek was right and wrong",
+      "source": "src/data/corrections.ts",
+      "passage": "noted each time that 'both figures' would be more exact. ... DeepSeek wrote that neither institution rounds to 8 billion, which is right, and that both round to 8.3, which is not.",
+      "verdict": "SUPPORTED",
+      "notes": "Carried over. The 2 agree on every point, and the note now gives the old line with its date, 1 July 2026, as the entry does."
+    },
+    {
+      "id": 105,
+      "claim": "On the title, DeepSeek wrote that the sources give 2 estimates of when the world reached 8 billion, not a claim that it passed 8 billion twice. The title was kept.",
+      "source": "reports/035-world-population/second-opinion.json, claim 1; src/content/exhibits/035-world-population.md",
+      "passage": "The sources give two different estimates of when the world reached 8 billion (UN: 15 November 2022; Census Bureau: 26 September 2023), not a claim that the world passed 8 billion twice ... The world passed 8 billion on 15 November 2022, and again on 26 September 2023",
+      "verdict": "SUPPORTED",
+      "notes": "New. The objection is given in DeepSeek's own terms, and the exhibit's title is what it was before the review."
+    },
+    {
+      "id": 106,
+      "claim": "exhibit 035's disclosure, beside the note: \"It disagreed on 40 of 95 claims: 37 are this museum's own lines, such as sums, labels, its records and the wording of the title, which no outside source states, 2 it got wrong, and 1 changed the exhibit.\"",
+      "source": "src/content/exhibits/035-world-population.md; reports/035-world-population/fact-check-output.json, claims 97 to 100",
+      "passage": "37 are this museum's own lines, such as sums, labels, its records and the wording of the title, which no outside source states, 2 it got wrong, and 1 changed the exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "New. The exhibit, the note and the dissents file give the same split, and going through the 40 objections myself I get 37, 2 and 1 as well."
     }
   ]
 }

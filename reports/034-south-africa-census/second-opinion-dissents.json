@@ -1,0 +1,28 @@
+{
+  "exhibit": "034",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T03:32:41.427Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+  "claims": 28,
+  "supported": 23,
+  "notFullySupported": 5,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 3,
+      "claims": [
+        7,
+        8,
+        28
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a document DeepSeek was not sent.",
+      "count": 2,
+      "claims": {
+        "18": "Stats SA's response of 11 July 2024 has the date. Its site refuses scripts.",
+        "26": "The same page has what Stats SA says of the count."
+      }
+    }
+  }
+}

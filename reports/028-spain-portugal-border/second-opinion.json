@@ -1,0 +1,2540 @@
+{
+  "exhibit": "028",
+  "reviewedAt": "2026-12-24T02:56:43.777Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 643719,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "06",
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The November 2026 and February 2026 editions of Spain's foreign ministry country file both state the Spain–Portugal border is 1,234 km (the February 2025 edition gives 1,215 km, but the claim matches the current editions).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07",
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "92 225 3 911 2 612 1 319 506 010 9 841 7 879 1 962",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Iberian Peninsula in Figures 2022 table lists Portugal's international terrestrial border perimeter as 1 319 km (the first of the two country rows, Portugal then España), matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "07",
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources gives a figure of 332 km for the Spain–Portugal border or any \"official lengths\" of it; Source 01 gives the Portugal frontier as 1.292 km and Source 07 gives the international terrestrial border perimeter as 1.962 km (Spain) and 1.319 km (Portugal), while Source 15 gives 1.215 km, so the claim's figures and wording are unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            31485
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ],
+          [
+            11892,
+            23839
+          ],
+          [
+            39786,
+            55742
+          ],
+          [
+            79663,
+            102546
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "Perímetro da fronteira terrestre internacional (km) ... 1 962",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give only a single combined international terrestrial border figure for Spain (1,962 km in the 2022 publication; 2,013 km in the yearbooks), never a Spain–Portugal land border figure, so the claim's specific \"Spain and Portugal\" border number is not supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "17",
+        "05",
+        "14",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Fronteras francesa y andorrana Frontera portuguesa Frontera de Gibraltar Total de fronteras terrestres . . . . . Perímetro peninsular español 77 0 71 1 1 66 3 3 .144 1 .95 5 67 7 98 7 1 .5 1 .665, 5 4 .809, 5",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The 1950 yearbook table lists the Gibraltar frontier as 987 km (OCR \"98 7\"), alongside 677, 1.5 and a total of 1,665.5, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "18",
+        "05",
+        "14",
+        "17"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "1 .988, 5 91 2 1 .075 1,5",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 1965 yearbook table 1.2.1 lists 1,075 (with 1.5) and 912 among the coastal lengths, and the total 1,988.5, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05",
+        "14",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "1 .945 71 2",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 1988 yearbook table lists the total of terrestrial borders as 1,945 km, with the France/Andorra border at 712 km, the Portugal border at 1,232 km and the Gibraltar limit at 1 km, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05",
+        "18",
+        "14",
+        "17"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "NOTA .—Las cifras de este cuadro han sido rectificadas de acuerdo con las últimas mediciones realizadas por la Dirección General de l Instituto Geográfico Nacional.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both the 1965 and 1988 yearbooks carry a note stating the figures were rectified according to the latest measurements of the national geographic institute (Instituto Geográfico y Catastral in 1965, Dirección General del Instituto Geográfico Nacional in 1988).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "01",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            35453
+          ],
+          [
+            39451,
+            47237
+          ],
+          [
+            50915,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            23428
+          ],
+          [
+            27396,
+            35103
+          ],
+          [
+            39030,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            39476
+          ],
+          [
+            43476,
+            47453
+          ],
+          [
+            51412,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            27800
+          ],
+          [
+            31794,
+            39786
+          ],
+          [
+            43756,
+            59727
+          ],
+          [
+            87209,
+            91062
+          ],
+          [
+            94671,
+            98609
+          ],
+          [
+            102546,
+            106532
+          ],
+          [
+            110507,
+            126664
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2001 yearbook's table 1.1.3 (page 7) lists the land borders as 2,013 km total, with 720 km with France and Andorra, 1,292 km with Portugal and 1 km with Gibraltar, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "04",
+        "01",
+        "02",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            35453
+          ],
+          [
+            39451,
+            47237
+          ],
+          [
+            50915,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            39030
+          ],
+          [
+            43005,
+            47002
+          ],
+          [
+            50583,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            39476
+          ],
+          [
+            43476,
+            47453
+          ],
+          [
+            51412,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            19843
+          ],
+          [
+            23839,
+            27800
+          ],
+          [
+            31794,
+            47752
+          ],
+          [
+            51748,
+            59727
+          ],
+          [
+            87209,
+            91062
+          ],
+          [
+            94671,
+            118506
+          ],
+          [
+            122156,
+            126664
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2004 yearbook's table 1.1.2 on page 10 lists the total land borders as 2,013 km, with 720 km with France and Andorra, 1,292 km with Portugal and 1 km with Gibraltar, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "04",
+        "03",
+        "01",
+        "02",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            31485
+          ],
+          [
+            35453,
+            54913
+          ],
+          [
+            58682,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            39030
+          ],
+          [
+            43005,
+            47002
+          ],
+          [
+            50583,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            39476
+          ],
+          [
+            43476,
+            51412
+          ],
+          [
+            55405,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            19843
+          ],
+          [
+            23839,
+            27800
+          ],
+          [
+            31794,
+            47752
+          ],
+          [
+            51748,
+            59727
+          ],
+          [
+            87209,
+            91062
+          ],
+          [
+            94671,
+            118506
+          ],
+          [
+            122156,
+            126664
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2005 yearbook's table 1.1.2 (page 10) lists total land borders of 2,013 km, with 720 km with France and Andorra, 1,292 km with Portugal and 1 km with Gibraltar, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "17",
+        "05",
+        "18",
+        "14"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Total del perímetro marítimo, 2 .125 kilómetros . Idem del terrestre, 1 .228 . Total general, 3.353 kilómetros .",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources show the Spanish perimeter rising across successive yearbooks — 3,353 km (1858), 4,809.5 km (1950), 5,893.5 km (1965) and 5,849 km (1988) — so each new figure was longer than the previous one.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            43249
+          ],
+          [
+            47237,
+            54913
+          ],
+          [
+            58682,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            35103
+          ],
+          [
+            39030,
+            58089
+          ],
+          [
+            62072,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            51412
+          ],
+          [
+            55405,
+            59371
+          ],
+          [
+            63243,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            35791
+          ],
+          [
+            43756,
+            47752
+          ],
+          [
+            51748,
+            67699
+          ],
+          [
+            71679,
+            75662
+          ],
+          [
+            87209,
+            91062
+          ],
+          [
+            94671,
+            98609
+          ],
+          [
+            102546,
+            106532
+          ],
+          [
+            114506,
+            118506
+          ],
+          [
+            122156,
+            126664
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2008 yearbook's table 1.1.2 (page 8) lists the terrestrial borders as 2,013 total, 720 with France and Andorra, 1,292 with Portugal (the row directly above the Gibraltar limit of 1), and Ceuta 8 and Melilla 11, matching every figure in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07",
+        "13"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources provided are the 2001, 2004, 2005 and 2008 yearbooks (plus unrelated 2022 and Szpiro texts); none of them covers the 2009–2020 yearbooks, so the claim that the table is absent from those editions cannot be checked against the given text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "17",
+        "02",
+        "03",
+        "04",
+        "05",
+        "07",
+        "14",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "1 .2 .1 . Desarrollo de costas y fronteras",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Multiple INE yearbooks (1858, 1950, 1965, 1988, 2004, 2005) include tables of \"Desarrollo de costas y fronteras\" giving the length of Spain's coasts and land borders, so the claim that the statistics office printed the border's length in its yearbook is supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15",
+        "16",
+        "06"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.215 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The February 2025 edition does give the border as 1,215 km, but the other nine editions named in the claim (April 2015 through June 2024) are not among the sources provided, so the count of ten editions cannot be verified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "16",
+        "15",
+        "06"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both the February 2026 edition (Source 16) and the November 2026 edition (Source 06) state the Spain border as 1.234 km, while the February 2025 edition gives 1.215 km.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim refers to \"the 12\" figures and their sourcing, but neither source contains any such list of 12 figures or any statement that no source is given beside them, so the claim cannot be checked against the texts provided.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "06",
+        "15",
+        "16",
+        "02",
+        "03",
+        "04",
+        "07",
+        "14",
+        "01",
+        "05",
+        "09"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            15412
+          ]
+        ],
+        "16": [
+          [
+            0,
+            34059
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim asserts that the February 2026 country file contains \"no note of the change,\" but the source never states this, and the excerpts do not show any such note or its absence being documented.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The source is the February 2025 edition only and contains no reference to an archive copy dated 22 October 2025 or to a February 2026 edition archived on 10 July 2026, so the claim's dates and second source are unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The February 2026 edition gives the Spain–Portugal border as 1,234 km, and 1,319 − 1,234 = 85 km, which is 6.9% of 1,234, so the claim's arithmetic and the ministry's figure both check out.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07",
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "92 225 3 911 2 612 1 319 506 010 9 841 7 879 1 962",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The pocketbook's territorial characteristics table lists Spain's international terrestrial border perimeter as 1 962 km, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            43249
+          ],
+          [
+            47237,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            23428
+          ],
+          [
+            27396,
+            35103
+          ],
+          [
+            39030,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            39476
+          ],
+          [
+            43476,
+            51412
+          ],
+          [
+            55405,
+            83103
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            15842,
+            27800
+          ],
+          [
+            31794,
+            39786
+          ],
+          [
+            43756,
+            59727
+          ],
+          [
+            63714,
+            67699
+          ],
+          [
+            75662,
+            83344
+          ],
+          [
+            87209,
+            91062
+          ],
+          [
+            94671,
+            98609
+          ],
+          [
+            102546,
+            106532
+          ],
+          [
+            110507,
+            118506
+          ],
+          [
+            126142,
+            126664
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Total de las fronteras terrestres Frontera con Francia y Andorra Frontera con Portugal Límite con Gibraltar Kilómetros 6.885 4.872 1.086 1.728 2.058 2.013 720 1.292 1",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "All four yearbooks (2001, 2004, 2005, 2008) list the peninsula's total land borders as 2,013 km, and the 2008/2004/2005 tables explicitly exclude Gibraltar and the North African territories from the peninsula total.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "07",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            31485
+          ],
+          [
+            35453,
+            43249
+          ],
+          [
+            47237,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Perímetro da fronteira terrestre internacional (km) ... 1 962 ... Total de las fronteras terrestres ... 2.013",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 gives Spain's international terrestrial border perimeter as 1,962 km, and Source 01 (2008 yearbook) gives the peninsula's total land borders as 2,013 km, a difference of 51 km.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07",
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            31485
+          ],
+          [
+            47237,
+            66667
+          ]
+        ],
+        "04": [
+          [
+            0,
+            35495
+          ],
+          [
+            51412,
+            71149
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            27800
+          ],
+          [
+            47752,
+            59727
+          ],
+          [
+            71679,
+            87209
+          ],
+          [
+            91062,
+            102546
+          ],
+          [
+            114506,
+            126142
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "Península Ibérica en cifras 2022",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source is the 2022 edition (not 2024), shows no evidence of three languages or a \"pocketbook\" description, and the \"National data\" label appears only as a source note for the territorial figures, not as a description of the publication.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07",
+        "15",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "92 225 3 911 2 612 1 319 506 010 9 841 7 879 1 962",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Only the 2022 edition is provided, and it gives Portugal's international terrestrial border as 1,319 km, but nothing in the sources shows the 2018–2023 editions or that the figure stayed unchanged across them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "10",
+        "09"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "D = 1.14 for the land frontier of Portugal,",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 10 explicitly states that Mandelbrot's interpretation of Richardson's data gives D = 1.14 for the land frontier of Portugal, matching the claim's figure and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "06",
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.234 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources say Portugal borders Spain to the north and east and the Atlantic to the west and south, but none states that Spain is Portugal's only land border or that it is the only border \"to measure.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "05",
+        "17",
+        "18",
+        "14"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources contain no statement about the 1950, 1965 and 1988 figures being read from scanned pages or about the border rows adding up to the printed total; the claim is a ledger note not found in the source texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07",
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the quoted phrase \"none. Each office printed the length it had.\" nor any statement about offices printing lengths; the sources only give territorial figures (e.g., Portugal's 1 319 km land border and 2 612 km coastline in Source 07, versus 1.215 km and 832 km in Source 15) without any such explanation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Frontera con Portugal 1.292",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The source gives only the 2008 figure of 1,292 km for the Portugal border and contains no 987, 1,075 or 1,232 km values.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15",
+        "16",
+        "06"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Límites: Portugal colinda al norte y este con España (1.215 km) y al oeste y sur con el océano Atlántico (832 km).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The February 2025 edition gives the Spain border as 1.215 km, while the February 2026 and November 2026 editions both give 1.234 km, matching the claim's figures and timing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "08"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864 y ratificado en Madrid el 19 de mayo de 1866, dejando sin resolver el tramo al sur, desde la confluencia del Rio Cuncos (Caia – Elvas / Badajoz) hasta el Rio Guadiana, debido a las cuestiones de Olivenza y de la Contienda de Moura.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the 1864 treaty and the 1926 convention (which ratified the southern stretch) both left Olivenza out of the agreements and unmarked, with the area governed instead by the 1801 Treaty of Peace.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "06": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a chart note asserting that a ledger already gives the seven official lengths compared, but none of the sources contains any such ledger or chart note, so the claim cannot be checked against them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "08"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "El Tratado de Límites entre Portugal y España fue firmado en Lisboa el 29 de septiembre de 1864 y ratificado en Madrid el 19 de mayo de 1866",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states that the boundary treaty between Portugal and Spain was signed in Lisbon on 29 September 1864, and the article repeatedly refers to the frontier line established by that 1864 treaty.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "08"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "El 29 de Junio de 1926 fue firmado el Convenio de Limites que ratificó la frontera sur, hasta Castro Marim / Ayamonte (marco 1048B)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states that a 1926 convention (Convenio de Límites, signed 29 June 1926) ratified the southern stretch of the border, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "08"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "El 29 de Junio de 1926 fue firmado el Convenio de Limites que ratificó la frontera sur, hasta Castro Marim / Ayamonte (marco 1048B), integrando el acuerdo de 1893 relativo a la Contienda de Moura5 y dejando fuera de los acuerdos y, por lo tanto, sin amojonar las tierras de Olivenza, donde el gobierno portugués no reconoce la soberanía española.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source (a 2022 Scripta Nova article) states that the 1926 Convention left the lands of Olivenza outside the agreements and therefore unmarked, and that the Portuguese government does not recognise Spanish sovereignty there.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "09",
+        "10"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "An early quantitative assessment of this effect was done by Lewis Richardson in 1961. For the coast of Australia and of South Africa, the west coast of Britain, and the land frontiers of Germany and Portugal, Richardson measured the lengths L(d) at different scales d. ... Richardson observed that as the scale is reduced, the length increases rapidly.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states Richardson (1961) measured lengths of coasts and land frontiers at different scales and found length increases as scale is reduced, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "11",
+        "09",
+        "10"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Died 30 September 1953 Kilmun, Argyll, Scotland",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The MacTutor biography gives Richardson's birth as 11 October 1881 and death as 30 September 1953, matching the claim's figures exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "09",
+        "10"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "s = -0.14 for the land frontier of Portugal,",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states Richardson found a slope of -0.14 for the land frontier of Portugal.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "10",
+        "09"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In 1967 Mandelbrot interpreted the slope in Richardson's measurements.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states Mandelbrot interpreted the slopes in 1967 and lists D = 1.14 for the land frontier of Portugal, describing D as the fractal dimension.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "12"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Title: How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension",
+      "quoteFound": true,
+      "sourceComplete": false,
+      "reasoning": "The page shows only the abstract, but its title, author, journal, volume/issue, pages and date all match the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The source is a Spanish country fact sheet on Portugal that contains no mention of \"official lengths\" or measurement scales, so it neither supports nor contradicts the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "13"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the lengths of the common border deviate by up to 20 percent",
+      "quoteFound": true,
+      "sourceComplete": false,
+      "reasoning": "The source note confirms the 2006 National Academies Press book, the 20 percent deviation between Spanish and Portuguese textbooks, and the stated reason of the smaller country using larger-scale maps, though the page itself was read as a note rather than the full chapter text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "13"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "It names no textbook and gives no length for the border.",
+      "quoteFound": true,
+      "sourceComplete": false,
+      "reasoning": "The source note explicitly states the chapter names no textbook, matching the claim, though the page is a note with one short quotation rather than the full chapter.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the figure 6.9% or any statement about a \"reconciliation,\" so the claim's figure and characterization are unsupported by the texts given.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source mentions any treaty or a count of six lengths; the Spanish INE yearbook lists many river lengths and the OID country file gives only Portugal's border lengths (1.215 km with Spain, 832 km Atlantic), so the claim's figure of 6 is not supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "06",
+        "15",
+        "16",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give Portugal's surface area as 92.225,21 km² (Nov 2026), 92.161 km² (Feb 2025) and 92.225,20 km² (Feb 2026), but none contains a 1988 figure or a 2008 figure for Portugal's area (the 2008 INE yearbook only lists Spanish provinces), so the claimed 2 km and 58 km differences cannot be checked.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "14",
+        "05",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Las fronteras de Portugal comprenden 798 kilómetros, y 430 las de Francia . Total del perímetro marítimo, 2 .125 kilómetros . Idem del terrestre, 1 .228 .",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The 1858 yearbook gives 798 km for the Portuguese frontier and 1,228 km for the land total, and the six stretches it lists (226, 87, 148, 46, 100, 191) sum to 798, with the text stating the stretches are counted \"en línea recta.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 50,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "08"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim refers to a \"treaty\" and a \"figure\" that are never identified, and the source contains no statement about a treaty coming six years later or about excluding any figure from a count.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 51,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "09",
+        "10"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source mentions the Internet Archive, a 2010 copy, or an expired certificate; the claim is about the citation's link rather than anything in the source texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 52,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ],
+          [
+            30414,
+            39133
+          ]
+        ],
+        "15": [
+          [
+            0,
+            15412
+          ]
+        ],
+        "16": [
+          [
+            0,
+            30252
+          ]
+        ],
+        "06": [
+          [
+            0,
+            7425
+          ],
+          [
+            11348,
+            34585
+          ],
+          [
+            38566,
+            40629
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ],
+          [
+            66690,
+            75311
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ],
+          [
+            62671,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ],
+          [
+            47002,
+            58089
+          ],
+          [
+            73952,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            3658
+          ],
+          [
+            71149,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ],
+          [
+            31794,
+            43756
+          ],
+          [
+            79663,
+            94671
+          ],
+          [
+            102546,
+            126664
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about the article's own checking process, and none of the sources mentions any such checking, the dates 18 or 23 December 2026, or the figures listed as added then.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 53,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            7856
+          ],
+          [
+            11831,
+            19233
+          ],
+          [
+            22964,
+            34270
+          ],
+          [
+            38226,
+            39133
+          ]
+        ],
+        "15": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "06": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about how the figures were read and checked, and none of the sources (the 1858, 1950, 1965 and 1988 yearbook scans) says anything about being scanned, read from scans, or checked by adding them up.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 54,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "06": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about the author's research process, not a factual assertion about Spain or Portugal, and none of the sources contains any statement about which yearbooks were or were not read.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 55,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            31485
+          ],
+          [
+            47237,
+            66667
+          ]
+        ],
+        "04": [
+          [
+            0,
+            35495
+          ],
+          [
+            51412,
+            71149
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            11892,
+            27800
+          ],
+          [
+            47752,
+            59727
+          ],
+          [
+            71679,
+            87209
+          ],
+          [
+            91062,
+            102546
+          ],
+          [
+            114506,
+            126142
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The only source for Península Ibérica en cifras is the 2022 edition's page 7, which says nothing about the 2024 or 2025 editions or about figures being unavailable as text, and the excerpts of the other yearbooks do not address this disclosure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 56,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "06": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "08": [
+          [
+            0,
+            7058
+          ]
+        ],
+        "01": [
+          [
+            0,
+            11523
+          ],
+          [
+            58682,
+            70623
+          ]
+        ],
+        "03": [
+          [
+            0,
+            23428
+          ],
+          [
+            73952,
+            81355
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ],
+          [
+            19843,
+            47752
+          ],
+          [
+            106532,
+            118506
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "s = -0.14 for the land frontier of Portugal",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Yale notes state Richardson measured the land frontier of Portugal with slope s = -0.14, and the companion Yale page gives D = 1.14 for the same frontier, matching the claim's figures and its attribution to Yale's notes.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 57,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            7856
+          ],
+          [
+            11831,
+            19233
+          ],
+          [
+            22964,
+            34270
+          ],
+          [
+            38226,
+            39133
+          ]
+        ],
+        "15": [
+          [
+            0,
+            19270
+          ],
+          [
+            26339,
+            37529
+          ]
+        ],
+        "16": [
+          [
+            0,
+            22568
+          ],
+          [
+            30252,
+            37965
+          ]
+        ],
+        "06": [
+          [
+            0,
+            23009
+          ],
+          [
+            30768,
+            38566
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ],
+          [
+            7058,
+            17405
+          ],
+          [
+            66690,
+            75311
+          ]
+        ],
+        "01": [
+          [
+            0,
+            7525
+          ],
+          [
+            23504,
+            31485
+          ],
+          [
+            58682,
+            66667
+          ],
+          [
+            70623,
+            78691
+          ]
+        ],
+        "03": [
+          [
+            0,
+            7527
+          ],
+          [
+            27396,
+            35103
+          ],
+          [
+            39030,
+            43005
+          ],
+          [
+            47002,
+            54584
+          ],
+          [
+            58089,
+            62072
+          ],
+          [
+            77922,
+            81355
+          ]
+        ],
+        "04": [
+          [
+            0,
+            11634
+          ],
+          [
+            27563,
+            35495
+          ],
+          [
+            63243,
+            71149
+          ],
+          [
+            79113,
+            83933
+          ]
+        ],
+        "02": [
+          [
+            0,
+            7905
+          ],
+          [
+            15842,
+            27800
+          ],
+          [
+            31794,
+            39786
+          ],
+          [
+            43756,
+            51748
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about the article's own research process (which links were added and when), and none of the sources mention the Internet Archive, the yearbooks' links, or the date 23 December 2026.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 58,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "07",
+        "14",
+        "16",
+        "01",
+        "05",
+        "06",
+        "15"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mention Mandelbrot, any paper, or a bibliographic record; they are Spanish statistical yearbooks and Portugal country files, so the claim about checking Mandelbrot's paper against its bibliographic record is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 59,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "13"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "the lengths of the common border deviate by up to 20 percent",
+      "quoteFound": true,
+      "sourceComplete": false,
+      "reasoning": "The source confirms the book's 20% figure but says nothing about a 6.9% figure or any arithmetic on published figures, and the page is only a note with one short quotation rather than the full chapter.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 60,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            15412
+          ]
+        ],
+        "16": [
+          [
+            0,
+            34059
+          ]
+        ],
+        "06": [
+          [
+            0,
+            7425
+          ],
+          [
+            11348,
+            34585
+          ],
+          [
+            38566,
+            40629
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ],
+          [
+            62769,
+            74460
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mentions Claude Duet, a fact-checker's instructions, 18 December 2026, or any pre-publication fact-checking process; they are statistical yearbooks, country files, and mathematics texts unrelated to the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 61,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "07",
+        "14",
+        "01",
+        "05",
+        "06",
+        "15",
+        "16"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            15412
+          ]
+        ],
+        "16": [
+          [
+            0,
+            34059
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mentions a fact-checker agent, a run date of 23 December 2026, or any disclosure about findings being applied and re-checked; the claim is about the article's own process, which the sources do not address.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 62,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "16": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "06": [
+          [
+            0,
+            3997
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ],
+          [
+            62769,
+            74460
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about a \"DeepSeek second opinion\" not running on an exhibit, and none of the sources mention DeepSeek, second opinions, or any exhibit, so nothing in them supports it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 63,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "14": [
+          [
+            0,
+            3889
+          ]
+        ],
+        "15": [
+          [
+            0,
+            15412
+          ]
+        ],
+        "16": [
+          [
+            0,
+            34059
+          ]
+        ],
+        "06": [
+          [
+            0,
+            7425
+          ],
+          [
+            11348,
+            34585
+          ],
+          [
+            38566,
+            40629
+          ]
+        ],
+        "08": [
+          [
+            0,
+            3604
+          ],
+          [
+            13531,
+            24830
+          ]
+        ],
+        "01": [
+          [
+            0,
+            3534
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3563
+          ]
+        ],
+        "02": [
+          [
+            0,
+            3927
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a correction note with no factual content, and none of the sources mention any exhibit correction or corrections page.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

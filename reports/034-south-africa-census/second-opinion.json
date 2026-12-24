@@ -1,0 +1,466 @@
+{
+  "exhibit": "034",
+  "reviewedAt": "2026-12-24T03:32:41.427Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 198642,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus, the overall Census 2022 population number is derived from an enumerated population of 36.59 million people (35.93 in households and 0.66 million in “other collective living quarters”), to which is added 16.78 million people identified from the PES but not recorded in the census enumeration and an estimated 8.66 million people who were estimated to be missed in both the PES and the census.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The technical report states the overall Census 2022 figure of 62.03 million is derived from an enumerated population of 36.59 million, matching both figures in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "02",
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Stats SA conducts a de facto census, which means individuals are counted according to where they were on the census night: 2nd February 2022.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the census was de facto with a census night of 2 February 2022, and Source 05 confirms the census date of 2 February 2022, so the claim that the census set out to count everyone as of that night is supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "02",
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "South Africa’s Population on 2 February 2022 62,027,503",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 gives the population on 2 February 2022 as 62,027,503, and Source 05 states the census results were released on 10 October 2023, matching the claim's figure and date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "passage",
+      "notFetched": [
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage identifies the media release as dated 10 October 2023 and states the census reference night was 02 February 2022, matching both elements of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "passage",
+      "notFetched": [
+        "03",
+        "02",
+        "04",
+        "06"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage directly states the population is estimated at 60.6 million by the end of June 2022, matching the claim's figure and date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "passage",
+      "notFetched": [
+        "04",
+        "02",
+        "03",
+        "06"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the media briefing is to be held on Thursday, 28 July 2022 in Pretoria, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "02",
+        "03",
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source states a figure of about 1.4 million above Stats SA's own estimate; the technical report instead says the 62.03 million census population \"might be overstated by approximately one million people\" relative to projections, and the Stats SA presentation gives no such comparison.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "02",
+        "03",
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source states that the PES was conducted 5 months after census night or that \"the census found more people earlier\"; the sources say the PES began in June 2022 (about four months after the 2 February 2022 census night) and that the census undercount was 31%, with the PES identifying people missed by the census.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus, the overall Census 2022 population number is derived from an enumerated population of 36.59 million people (35.93 in households and 0.66 million in “other collective living quarters”), to which is added 16.78 million people identified from the PES but not recorded in the census enumeration and an estimated 8.66 million people who were estimated to be missed in both the PES and the census.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The actuarial review (Moultrie and Dorrington) states the 62.03 million figure is derived from three components — 36.59 million enumerated, 16.78 million identified by the PES, and 8.66 million missed by both — which sum to 62.03 million.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus, the overall Census 2022 population number is derived from an enumerated population of 36.59 million people (35.93 in households and 0.66 million in “other collective living quarters”)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The technical report explicitly states the census enumerated 36.59 million people, matching the claim's figure exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "to which is added 16.78 million people identified from the PES but not recorded in the census enumeration",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The technical report states that the 62.03 million total includes 16.78 million people identified from the Post-Enumeration Survey but not recorded in the census enumeration, matching the claim's figure and description.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "an estimated 8.66 million people who were estimated to be missed in both the PES and the census",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Moultrie and Dorrington report states that the 62.03 million total includes an estimated 8.66 million people missed in both the PES and the census.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "to which is added 16.78 million people identified from the PES but not recorded in the census enumeration and an estimated 8.66 million people who were estimated to be missed in both the PES and the census",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the 62.03 million total comprises 36.59 million enumerated plus 16.78 million and 8.66 million added after enumeration, and 16.78 + 8.66 = 25.44 million, which is \"about 25 million\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "A PES is an independent survey conducted immediately after Census enumeration as part of quality evaluation for the Census; It evaluates the quality of census data by measuring the extent of coverage and content errors",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources describe the PES as a sample-based re-enumeration conducted after the census to evaluate coverage and content errors, matching the claim that it is a smaller second count run to check the first.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "02",
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Net undercount rate for persons (%) ... RSA 31,06",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The Stats SA presentation's undercount table gives the national (RSA) net undercount rate for persons as 31,06%, matching the claim's 31.06%.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The release of the report on the PostEnumeration Survey (Statistics South Africa 2023e) on the same date estimated the undercount to be 31.06%, more than double that observed in 2011.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The review states the 2022 undercount of 31.06% is more than double 2011's, and its Table 8 gives the 2011 national undercount as 14.6%, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Table 8: Estimates of the undercount (UC) and their standard errors (SE), South Africa and its provinces as estimated directly from the post-enumeration survey18, 2011 and 2022 ... ZA ... 2022 EST. UC (%) 29.6",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Table 8 of the Moultrie and Dorrington report gives the 2022 national undercount as 29.6% (preliminary PES estimate), while the report's text and Stats SA's published figure use 31.06% (the final estimate), so the disclosure is accurate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "TOM MOULTRIE AND ROB DORRINGTON CENTRE FOR ACTUARIAL RESEARCH (CARe) UNIVERSITY OF CAPE TOWN JUNE 2024",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources confirm the report is dated June 2024, but neither source states a release date of 9 July 2024 (the URL path \"2024-07\" is not a stated publication date).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "THE 2022 SOUTH AFRICAN CENSUS A TECHNICAL REPORT PREPARED FOR THE SOUTH AFRICAN MEDICAL RESEARCH COUNCIL TOM MOULTRIE AND ROB DORRINGTON CENTRE FOR ACTUARIAL RESEARCH (CARe) UNIVERSITY OF CAPE TOWN JUNE 2024",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's title page names Tom Moultrie and Rob Dorrington of the Centre for Actuarial Research at the University of Cape Town as authors of the technical report prepared for the South African Medical Research Council.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Indications that the population of 62.03 million revealed by the 2022 Census might be overstated by approximately one million people.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Moultrie and Dorrington report's executive summary states verbatim that the 62.03 million population \"might be overstated by approximately one million people,\" matching the claim's figure and wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Uncritical use of the 2022 census results for policy and planning purposes would be unwise, pending a full review of the 2022 census results.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim reproduces verbatim the sentence in the executive summary of the Moultrie and Dorrington technical report.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Prior to the release of the census, the estimates of the size of the South African population in 2022, based on population projections from a variety of credible sources ranged from the Institute for Health Metrics and Evaluation’s 57.2 million to Stats SA’s 2022 mid-year population estimate (MYPE) of 60.3 million",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states that before the census release, credible estimates ranged from IHME's 57.2 million to Stats SA's mid-year estimate of 60.3 million, matching every figure and attribution in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "02",
+        "03",
+        "04"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states that Statistics South Africa responded to concerns on Thursday 11 July 2024, directly matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "02",
+        "03",
+        "04"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage directly states that claims about the Census 2022 results not meeting standards are unfounded and misleading, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "02",
+        "03",
+        "04"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage directly states that the Census 2022 numbers serve as counts for government planning and resource allocation every decade, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Given the magnitude of the undercount, it is more accurate to describe the results of the 2022 South African census as “estimates” rather than as “counts” of the population.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim that Stats SA stands by 62,027,503 as a count is contradicted by the UCT/SAMRC report, which says the figure is an estimate adjusted for a 31% undercount and probably overstated by about a million, and the sources do not show Stats SA defending it as a count.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [
+        "06"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus, the overall Census 2022 population number is derived from an enumerated population of 36.59 million people (35.93 in households and 0.66 million in “other collective living quarters”), to which is added 16.78 million people identified from the PES but not recorded in the census enumeration and an estimated 8.66 million people who were estimated to be missed in both the PES and the census.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give the 62,027,503 total, the 36.59m/16.78m/8.66m breakdown, the reviewers' view that the population \"might be overstated by approximately one million people\", and Stats SA's position that \"the census numbers are what they arrived at following the required processes\" — though the claim's \"counts\" wording is a loose paraphrase of that last point.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the quoted disclosure sentences or the figures 1.4 million and 25.44 million, so the claim's quotations cannot be matched to the sources.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

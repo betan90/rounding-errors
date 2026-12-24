@@ -19,6 +19,71 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '035',
+    dateCorrected: new Date('2026-12-24'),
+    whatItSaid: "The closing note: 'For 1 July 2026 both institutions round to 8 billion.'",
+    whatWasWrong:
+      'Neither institution does that. This site rounded their totals, 8,300,678,396 and 8,196,895,859. To 1 decimal they are 8.3 and 8.2 billion.',
+    howItGotHere:
+      "The line was in the first version, 74faf9e, published on 2026-12-23. The fact-checker marked it supported in all 7 of its rounds, and noted each time that 'both figures' would be more exact.",
+    whatItSaysNow: "'For 1 July 2026 both totals round to 8 billion.' No figure changed.",
+    caughtBy:
+      "The main session, reading DeepSeek's dissents on exhibit 035 on 2026-12-24 (claim 15, reports/035-world-population/second-opinion.json). DeepSeek wrote that neither institution rounds to 8 billion, which is right, and that both round to 8.3, which is not.",
+  },
+  {
+    exhibit: '024',
+    dateCorrected: new Date('2026-12-24'),
+    whatItSaid:
+      "The ledger: 'Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report', with '$52.332 billion / $43.364 billion'. The body: 'The July report gives $43.364 billion for the same year.'",
+    whatWasWrong:
+      'The July report prints 2 totals for that year: $43.364 billion in the balance of payments and $46.495 billion in its table of exports by category. The ledger and the body gave the first and did not say which table it came from. The second was only in the source list.',
+    howItGotHere: 'Both lines were in the first version, dc4a3ef, published from Claude Duet on 2026-12-13.',
+    whatItSaysNow:
+      "'Bangladesh Bank, exports in the balance of payments for all of 2022-23, June 2024 report / July 2024 report', and 'In the balance of payments, exports for all of 2022-23 are $52.332 billion in the June report and $43.364 billion in the July report.' No figure changed.",
+    caughtBy:
+      "The main session, reading DeepSeek's dissents on exhibit 024 on 2026-12-24 (claim 12, reports/024-bangladesh-exports/second-opinion.json).",
+  },
+  {
+    exhibit: '025',
+    dateCorrected: new Date('2026-12-24'),
+    whatItSaid:
+      "'In theory the 2 numbers match, give or take freight and an exchange rate.' And: 'The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million.'",
+    whatWasWrong:
+      "The General Accounting Office's report, a source of this exhibit, says such comparisons can also mislead because of differences of concept and definition. The bureau's post says only 'It is estimated' and cites Labor Department data. It published the estimate and does not say who made it.",
+    howItGotHere: 'Both lines were in the first version, da148c4, on 2026-12-13.',
+    whatItSaysNow:
+      "'In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition.' And: 'By an estimate the Census Bureau published, US exporters saved 574,644 hours of filing in 2012, worth $10.3 million.' No figure changed.",
+    caughtBy:
+      "DeepSeek's review of 2026-12-24 (claims 22 and 34, reports/025-us-canada-trade/second-opinion.json). The main session acted on the second and passed over the first. The fact-checker, reading the main session's notes that day, sent it back (claim 10, reports/audits/2026-12-24-deepseek.fact-check.round1.json).",
+  },
+  {
+    exhibit: '028',
+    dateCorrected: new Date('2026-12-24'),
+    whatItSaid:
+      "Of Península Ibérica en cifras: 'a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\"'. After that, 'the same pocketbook' and 'the joint pocketbook'.",
+    whatWasWrong:
+      "Nothing read for the exhibit calls it a pocketbook. The offices call it a publication. 'National data' is the source line under its table, not a mark on the publication.",
+    howItGotHere: 'All of it was in the first version, d788904, on 2026-12-18.',
+    whatItSaysNow:
+      "'It appears, with \"National data\" as its source, in Península Ibérica en cifras, which the 2 national statistics offices publish together in 3 languages.' After that, 'the same publication' and 'the joint publication'. No figure changed.",
+    caughtBy:
+      "The main session, reading DeepSeek's dissents on exhibit 028 on 2026-12-24 (claim 25, reports/028-spain-portugal-border/second-opinion.json), for the pocketbook, and the fact-checker that day, for the rest of the same dissent (claim 16, reports/audits/2026-12-24-deepseek.fact-check.round1.json).",
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-24'),
+    whatItSaid:
+      "The 'How this exhibit was made' sections, whose text is kept in the same file as the methodology page's, on the second opinion: 'Where DeepSeek and the fact-checker disagree, a person reads both.' The methodology page, on its Decide step: 'A human reads the disagreements and decides what changes.' On compare-reviews.mjs: 'A human reads only where the 2 reviewers disagree.'",
+    whatWasWrong:
+      "For exhibit 023 it was Claude, by the entries of 2026-12-10 on the corrections page, and for the 9 exhibits DeepSeek read on 2026-12-24 it was Claude again. A person approves what gets published.",
+    howItGotHere:
+      'The first line came with the plain-words version of those sections, commit 93a4705 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit c2751cf on 2026-10-10.',
+    whatItSaysNow:
+      "'Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.' The Decide step: 'Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes.' On compare-reviews.mjs: 'The claims where the 2 reviewers disagree need a second look.'",
+    caughtBy:
+      "The main session, reading DeepSeek's dissents on 9 exhibits on 2026-12-24, for the first line, and the fact-checker that day, for the other 2.",
+  },
+  {
     page: '/',
     dateCorrected: new Date('2026-12-23'),
     whatItSaid:

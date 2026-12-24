@@ -1,0 +1,511 @@
+{
+  "exhibit": "deepseek-follow-up-2026-12-24",
+  "checkedAt": "2026-12-24T08:38:11.823Z",
+  "checkedAtTyped": "2026-12-24T10:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "024, ledger: \"Bangladesh Bank, exports in the balance of payments for all of 2022-23, June 2024 report / July 2024 report\", $52.332 billion / $43.364 billion",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024 (table 18) and July 2024 (table 17); reports/024-bangladesh-exports/sources/02.txt, line 5598, and 03.txt, line 5054",
+      "passage": "Exports f.o.b(including EPZ) | 52332 69495 -4384 6971 11355 -3407 | FY23R | 43364 70748 -3131 6971 10102 -3407",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures are the full-year 2022-23 exports in each report's balance of payments table, which is what the label says."
+    },
+    {
+      "id": 2,
+      "claim": "024, body: \"In the balance of payments, exports for all of 2022-23 are $52.332 billion in the June report and $43.364 billion in the July report.\"",
+      "source": "Bangladesh Bank, Major Economic Indicators, June 2024 (table 18) and July 2024 (table 17); reports/024-bangladesh-exports/sources/02.txt, line 5598, and 03.txt, line 5054",
+      "passage": "52332 69495 -4384 6971 11355 -3407 | FY23R | 43364 70748 -3131 6971 10102 -3407",
+      "verdict": "SUPPORTED",
+      "notes": "Same 2 table rows as entry 1, in millions of dollars, and the sentence names the table they come from."
+    },
+    {
+      "id": 3,
+      "claim": "024, disclosure: \"The July 2024 report prints 2 export totals for 2022-23, and the ledger and the body now say which one they give.\"",
+      "source": "Bangladesh Bank, Major Economic Indicators, July 2024, tables 12 and 17; reports/024-bangladesh-exports/sources/03.txt, lines 3785 to 3789 and 5054",
+      "passage": "TOTAL | 44474.90 | 46494.60 | FY23R | 43364 70748 -3131 6971 10102 -3407",
+      "verdict": "SUPPORTED",
+      "notes": "A search of the report's text for exports finds 2 tables with a 2022-23 total, 12 and 17, and the ledger row and the body sentence both name the balance of payments."
+    },
+    {
+      "id": 4,
+      "claim": "024, disclosure: \"It disagreed on 26 of 54 claims: 22 are sums, labels or checks this site made, which no source states, 2 it missed or misread, 1 rests on a passage it was not sent, and 1 changed the exhibit.\"",
+      "source": "reports/024-bangladesh-exports/second-opinion.json and second-opinion-dissents.json",
+      "passage": "\"claims\": 54, | \"supported\": 28, | \"notFullySupported\": 26, | \"count\": 22, | \"count\": 2, | \"count\": 1, | \"count\": 1,",
+      "verdict": "SUPPORTED",
+      "notes": "The 4 parts add up to 26 and match the ids listed in the dissents file, with claims 2 and 14 missed, 19 not sent and 12 changed."
+    },
+    {
+      "id": 5,
+      "claim": "024, DeepSeek's dissent on claim 19, now filed as notSent: \"The IMF's recommendation, in paragraph 35 of its report, fell between the parts sent for this claim. On claims 3, 27 and 44 DeepSeek was sent it and confirmed it.\"",
+      "source": "reports/024-bangladesh-exports/second-opinion.json, claims 3, 19, 27 and 44; sources/05.txt, line 1292",
+      "passage": "In consultation with an STA TA mission, the mission recommended that BB assumes full responsibility for trade statistics (new end-December 2025 SB). | The excerpts contain no statement that the IMF's fix was to make one office responsible",
+      "verdict": "SUPPORTED",
+      "notes": "For this claim DeepSeek was sent characters 60,338 to 82,145 and 85,549 to 95,197 of the report, and the recommendation sits between those 2 parts."
+    },
+    {
+      "id": 6,
+      "claim": "024, DeepSeek's dissent on claim 2, filed as missed: \"The bank's own balance of payments table in the July 2024 report has 43,364 for 2022-23, marked revised, and 40,810 for 2023-24.\"",
+      "source": "reports/024-bangladesh-exports/sources/03.txt, lines 5052 to 5082",
+      "passage": "FY23R | 43364 70748 -3131 6971 10102 -3407 | July-June FY24P | 40810 63242 -3808 6289 10097 -4817 | P=Provisional; R = Revised.",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures and the revised mark are in the table, which was among the parts DeepSeek was sent."
+    },
+    {
+      "id": 7,
+      "claim": "025, body: \"By an estimate the Census Bureau published, US exporters saved 574,644 hours of filing in 2012, worth $10.3 million.\"",
+      "source": "https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html; reports/025-us-canada-trade/sources/03.txt, line 31",
+      "passage": "It is estimated that in 2012, U.S. exporters saved 574,644 hours of work worth $10.3 million by not having to fill out export documentation that did not require licenses( Department of Labor’s Occupational Employment Statistics ).",
+      "verdict": "SUPPORTED",
+      "notes": "The bureau's own post prints the estimate without saying who made it, which is all the sentence claims."
+    },
+    {
+      "id": 8,
+      "claim": "025, disclosure: \"DeepSeek accepted the line on the hours saved in 2012 and noted that the source does not credit the Census Bureau with the estimate. The exhibit no longer does.\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json, claim 34; src/content/exhibits/025-us-canada-trade.md, line 82",
+      "passage": "Source 03 states the 2012 savings of 574,644 hours and $10.3 million from not filling out export documentation, though it attributes the estimate to the Department of Labor's Occupational Employment Statistics rather than explicitly to the Census Bureau.",
+      "verdict": "SUPPORTED",
+      "notes": "DeepSeek's verdict on claim 34 is SUPPORTED with that remark, and the body now credits the bureau only with publishing the estimate."
+    },
+    {
+      "id": 9,
+      "claim": "025, disclosure: \"It disagreed on 9 of 46 claims: 3 are labels, checks or wording of this site's, which no source states, 5 it missed or misread, and 1 changed the exhibit.\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json and second-opinion-dissents.json",
+      "passage": "\"claims\": 46, | \"supported\": 37, | \"notFullySupported\": 9, | \"count\": 3, | \"count\": 5,",
+      "verdict": "SUPPORTED",
+      "notes": "3 + 5 + 1 = 9, and the dissents file lists 2 under changed only because claim 34, which DeepSeek marked supported, is there too, as its reason says."
+    },
+    {
+      "id": 10,
+      "claim": "025, body: \"In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf, pp. 25 and 31, and https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html; reports/025-us-canada-trade/sources/02.txt, lines 663 and 737, and 03.txt, line 35",
+      "passage": "Because of conceptual and definitional differences in other countries’ da& simple comparisons of import and export data can be misleading. | BEA estimates that Canada’s import dam may overstate inland freight charges by as much as $2 billion. | converting values using exchange rates",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 3 causes is in a listed source, and the dissent on claim 22 is now filed under changed."
+    },
+    {
+      "id": 11,
+      "claim": "025, DeepSeek's dissent on claim 31, now filed as own, with the note: \"DeepSeek confirmed the memorandum, the date and Montreal. What it disputed, 'agreed to stop having the discrepancy', is this site's wording. The GAO says the memorandum virtually eliminated the discrepancy by definition.\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json, claim 31; https://www.gao.gov/assets/ggd-94-4.pdf, p. 29; reports/025-us-canada-trade/sources/02.txt, line 714",
+      "passage": "The sources confirm the Montreal meeting date and the MOU to exchange import data, but they do not say the governments agreed to \"stop having the discrepancy\" | By defmition, the MOUhas virtually eliminated the discrepancy",
+      "verdict": "SUPPORTED",
+      "notes": "The first 2 sentences match DeepSeek's own words and the third matches the GAO's."
+    },
+    {
+      "id": 12,
+      "claim": "026, disclosure: \"It disagreed on 21 of 43 claims: 18 are sums, labels or checks this site made, which no source states, and 3 it missed or misread.\"",
+      "source": "reports/026-mexico-homicides/second-opinion.json and second-opinion-dissents.json; sources/03.txt",
+      "passage": "The national 2025 total for homicidio doloso is 17,810; 23,612 is the total for the parent row 1.1.1 (homicidio doloso plus no especificado), so the claim misattributes the figure. | The source says the figures cover the 32 federal entities, not \"31 states and Mexico City,\" | Generales de las 32 entidades federativas",
+      "verdict": "SUPPORTED",
+      "notes": "18 + 3 = 21, the ids match, and claims 6, 22 and 38 are misreadings; on claim 3 DeepSeek's verdict says SUPPORTED while its reasoning says not, and the count follows the verdicts."
+    },
+    {
+      "id": 13,
+      "claim": "026, DeepSeek's dissent on claim 22, filed as missed: \"The cover it was sent names 32 federal entities, which are the 31 states and Mexico City. The note that says 'presuntas víctimas' was not sent.\"",
+      "source": "reports/026-mexico-homicides/second-opinion.json, claim 22; sources/03.txt, cover and line 96",
+      "passage": "Las cifras se refieren al número de víctimas registradas en carpetas de investigación iniciadas en las Agencias del Ministerio Público y reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas | 1/ Se refiere al número de presuntas víctimas registradas en carpetas de investigación iniciadas.",
+      "verdict": "SUPPORTED",
+      "notes": "DeepSeek was sent the first 7,868 characters, which hold the cover and not the note."
+    },
+    {
+      "id": 14,
+      "claim": "027, disclosure: \"It disagreed on 11 of 44 claims: 7 are sums, labels, checks or wording of this site's, which no source states, and 4 it missed or misread.\"",
+      "source": "reports/027-germany-census/second-opinion.json and second-opinion-dissents.json",
+      "passage": "\"claims\": 44, | \"supported\": 33, | \"notFullySupported\": 11, | \"count\": 7, | \"count\": 4,",
+      "verdict": "SUPPORTED",
+      "notes": "7 + 4 = 11, the ids match, and claim 36 is now under own."
+    },
+    {
+      "id": 15,
+      "claim": "027, DeepSeek's dissent on claim 36, now filed as own, with the note: \"The 2014 volume says it of foreign citizens, and DeepSeek read that correctly. The general form is this site's. Between censuses the total is updated only from reported moves.\"",
+      "source": "reports/027-germany-census/sources/01.txt, lines 34 and 2134; sources/02.txt, line 61; second-opinion-dissents.json, claim 38",
+      "passage": "unter Berücksichtigung der seit dem Zählungsstichtag, dem 9. Mai 2011, beurkundeten Geburten und Sterbefälle sowie der Zu- und Fortzüge bundesweit sämtlicher Gemeinden fortgeschrieben. | zwischen zwei Zählungen auf der Basis von Meldungen der Standesund Einwohnermeldeämter fortgeschrieben.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The kind and the first 2 sentences hold, but the last is my own loose wording from round 1 and leaves out births and deaths, which the reason for claim 38 in the same file names; replace it with: \"Between censuses, a move reaches the total only when it is reported.\""
+    },
+    {
+      "id": 16,
+      "claim": "028, body: \"It appears, with \"National data\" as its source, in Península Ibérica en cifras, which the 2 national statistics offices publish together in 3 languages.\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/2/ and https://www.ine.es/prodyser/pubweb/pin/pin2022/3/; reports/028-spain-portugal-border/sources/07.txt, line 10",
+      "passage": "Instituto Nacional de Estatística, I. P., Portugal | Instituto Nacional de Estadística, España | se trata de una edición trilingüe - portugués, español e inglés | Fonte Fuente Source: Dados nacionais Datos nacionales National data",
+      "verdict": "SUPPORTED",
+      "notes": "The label now belongs to the figure, as it does in the table, and not to the publication."
+    },
+    {
+      "id": 17,
+      "claim": "028, body: \"The same publication puts Spain's international land border at 1,962 km\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2022/3/ and https://www.ine.es/prodyser/pubweb/pin/pin2022/7/; reports/028-spain-portugal-border/sources/07.txt, line 10",
+      "passage": "This publication aims to disseminate and promote the increasing use of official statistics | 1 319 506 010 9 841 7 879 1 962",
+      "verdict": "SUPPORTED",
+      "notes": "Only the noun changed, it is the offices' own word, and the 1,962 km is on page 7."
+    },
+    {
+      "id": 18,
+      "claim": "028, body: \"Portugal's stayed at 1,319 km in every edition of the joint publication from 2018 to 2023.\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2018/3/, https://www.ine.es/prodyser/pubweb/pin/pin2021/3/, https://www.ine.es/prodyser/pubweb/pin/pin2022/3/ and https://www.ine.es/prodyser/pubweb/pin/pin2023/3/",
+      "passage": "this publication is made available in three languages | the 2021 publication is a compilation of the most relevant indicators | This publication aims to disseminate and promote the increasing use of official statistics | present the 20th edition of the publication",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 introductions call it a publication, and the 1,319 km in the 6 editions, read for claim 26 of the fact-check of 23 December, has not changed."
+    },
+    {
+      "id": 19,
+      "claim": "028, disclosure: \"Nothing read for it calls the 2 offices' joint publication a pocketbook, and \"National data\" is the source line under its table, not a mark on the publication. The body no longer says either.\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2018/3/, https://www.ine.es/prodyser/pubweb/pin/pin2021/3/, https://www.ine.es/prodyser/pubweb/pin/pin2022/3/ and https://www.ine.es/prodyser/pubweb/pin/pin2023/3/; reports/028-spain-portugal-border/sources/07.txt, line 10; src/content/exhibits/028-spain-portugal-border.md, lines 134 and 146",
+      "passage": "this publication is made available in three languages | present the 20th edition of the publication | Fonte Fuente Source: Dados nacionais Datos nacionales National data",
+      "verdict": "SUPPORTED",
+      "notes": "No word for a pocketbook is on the 4 introductions, and in src the word is now only in this disclosure and in the 028 entry of the corrections log."
+    },
+    {
+      "id": 20,
+      "claim": "028, disclosure: \"It disagreed on 31 of 63 claims: 26 are sums, labels or checks this site made, which no source states, 4 rest on editions it was not sent, and 1 changed the exhibit.\"",
+      "source": "reports/028-spain-portugal-border/second-opinion.json, claims 14, 16, 25, 26 and 31, and second-opinion-dissents.json",
+      "passage": "\"claims\": 63, | \"supported\": 32, | \"notFullySupported\": 31, | none of them covers the 2009–2020 yearbooks | the other nine editions named in the claim (April 2015 through June 2024) are not among the sources provided | Only the 2022 edition is provided | The source gives only the 2008 figure of 1,292 km for the Portugal border",
+      "verdict": "SUPPORTED",
+      "notes": "26 + 4 + 1 = 31, the ids match, and the 4 reasons count the missing editions correctly: 12, 9 of 10, 5 of 6 and 3 of 4."
+    },
+    {
+      "id": 21,
+      "claim": "029, disclosure: \"It disagreed on 13 of 49 claims: 11 are sums, labels or checks this site made, which no source states, 1 it missed, and 1 is the headline of the Nature article, which the republished copy it was sent does not carry.\"",
+      "source": "reports/029-global-fish-catch/second-opinion.json, claims 26 and 35, and second-opinion-dissents.json; sources/01.txt, line 145; sources/02.txt; https://api.crossref.org/works/10.1038/nature.2016.19197",
+      "passage": "However, these point estimates were not incorporated into FAO's global ‘capture' database, which thus consists only of landings. | Global Fish Harvests Far Higher Than Official Figures, Study Says | Independent study tallies 'true catch' of global fishing",
+      "verdict": "SUPPORTED",
+      "notes": "11 + 1 + 1 = 13, the ids match, the paper has what claim 35 says, and Crossref gives the headline as the exhibit cites it."
+    },
+    {
+      "id": 22,
+      "claim": "030, disclosure: \"It disagreed on 16 of 37 claims: 14 are sums, labels or checks this site made, which no source states, 1 rests on a title it was not sent, and 1 it misread.\"",
+      "source": "reports/030-pitch-audit/second-opinion.json and second-opinion-dissents.json",
+      "passage": "\"claims\": 37, | \"supported\": 21, | \"notFullySupported\": 16, | \"count\": 14, | \"count\": 1, | \"count\": 1,",
+      "verdict": "SUPPORTED",
+      "notes": "14 + 1 + 1 = 16, and the ids match, with claim 26 not sent and claim 34 misread."
+    },
+    {
+      "id": 23,
+      "claim": "030, DeepSeek's dissent on claim 5, now filed as own, with the note: \"The comparison is this site's. The passage DeepSeek was given is headed Exhibit 028, and does not say that the entry was published as 027.\"",
+      "source": "reports/030-pitch-audit/fact-check-output.json, claim 5; second-opinion.json, claim 5",
+      "passage": "[Exhibit 028: 1.5 million residents missing in 2011, 1.4 million more in 2022] | value: \"1,509,460 / 1.8%\" | value: \"about 1.4 million / about 1.3 million\" | The passage is labeled Exhibit 028, not 027",
+      "verdict": "SUPPORTED",
+      "notes": "The first 3 parts are the whole passage DeepSeek was given, and 027 is not in it."
+    },
+    {
+      "id": 24,
+      "claim": "030, DeepSeek's dissent on claim 26, now filed as notSent: \"Exhibit 024's title has the $33.68 billion. The passage it was given left the title out.\"",
+      "source": "src/content/exhibits/024-bangladesh-exports.md, line 2; reports/030-pitch-audit/fact-check-output.json, claim 26",
+      "passage": "title: \"$47.47 billion from 1 office, $33.68 billion from the other\" | $33.67B from the central bank | value: \"$33.675 billion\" | 33,675 for July to April 2023-24 (provisional)",
+      "verdict": "SUPPORTED",
+      "notes": "The title states the figure, and the passage DeepSeek was given has the pitch, the ledger value and the source line, not the title."
+    },
+    {
+      "id": 25,
+      "claim": "034, disclosure: \"The DeepSeek second opinion ran on 24 December 2026, after publication. It disagreed on 5 of 28 claims: 3 are sums or checks this site made, which no source states, and 2 rest on a page of Stats SA's that refuses scripts, so it was not sent.\"",
+      "source": "reports/034-south-africa-census/second-opinion.json, claims 7, 8, 18, 26 and 28; second-opinion-dissents.json; sources/manifest.json, line 54; https://www.statssa.gov.za/?p=17379 (came back empty)",
+      "passage": "\"claims\": 28, | \"supported\": 23, | \"notFullySupported\": 5, | \"status\": \"failed\", | \"error\": \"only 82 characters of text\"",
+      "verdict": "SUPPORTED",
+      "notes": "3 + 2 = 5, the ids match, claims 18 and 26 rest on that page, which came back empty to me too, and the review at 03:32:41 UTC came after the commit was on origin/main at 03:24:47, though I did not see the deploy's own time."
+    },
+    {
+      "id": 26,
+      "claim": "corrections.ts, /methodology/ entry of 2026-12-24, what it said: \"The 'How this exhibit was made' sections, whose text is kept in the same file as the methodology page's\", and the 3 old lines quoted from the second opinion, the Decide step and compare-reviews.mjs",
+      "source": "src/data/methodology.mjs as of 863eec3, lines 238, 205 and 160, read in a saved copy; changes2.diff, lines 199 to 205",
+      "passage": "Where DeepSeek and the fact-checker disagree, a person reads both. | A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit. | A human reads only where the 2 reviewers disagree.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 quotes are exact, the opening no longer says \"every exhibit\", and no other page in src says that a person reads the disagreements."
+    },
+    {
+      "id": 27,
+      "claim": "corrections.ts, same entry, what was wrong: \"For exhibit 023 it was Claude, by the entries of 2026-12-10 on the corrections page, and for the 9 exhibits DeepSeek read on 2026-12-24 it was Claude again. A person approves what gets published.\"",
+      "source": "src/data/corrections.ts, lines 262 and 275; reports/*/second-opinion-dissents.json; CLAUDE.md",
+      "passage": "The main session, reading DeepSeek's dissents on exhibit 023 on 2026-12-10. | Claude, the main session in Claude Code, read each one on 24 December 2026 | Publishing is always gated by a human.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 entries on 023 name the main session, and 024 to 030, 034 and 035 are 9."
+    },
+    {
+      "id": 28,
+      "claim": "corrections.ts, same entry, how it got here: \"The first line came with the plain-words version of those sections, commit 93a4705 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit c2751cf on 2026-10-10.\"",
+      "source": "git log -S for each of the 3 lines, run by the main session on 2026-12-24 and read in its transcript, which is not public; reports/audits/2026-12-22-fixes.fact-check.round1.json, line 210",
+      "passage": "a person reads both: | 93a4705 2026-12-11 Claude; | == A human reads the disagreements | c2751cf 2026-10-10T23:01:07+08:00 Add /methodology, built from the repo and checked before every build | == A human reads only where the 2 reviewers disagree | c2751cf 2026-10-10T23:01:07+08:00",
+      "verdict": "SUPPORTED",
+      "notes": "Git names these 2 commits for the 3 lines, and c2751cf is the commit that added the page."
+    },
+    {
+      "id": 29,
+      "claim": "corrections.ts, same entry, what it says now: the new lines of the second opinion, the Decide step and compare-reviews.mjs, quoted",
+      "source": "src/data/methodology.mjs, lines 245, 206 and 160",
+      "passage": "Where DeepSeek and the fact-checker disagree, Claude goes back to the source. A person approves what changes. | Claude goes back to the source on each disagreement, and a human approves what changes. | Only the claims where the 2 reviewers disagree need a second look.",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 quotes match the file today, and have to change with it if the lines change as entries 37, 54 and 55 ask."
+    },
+    {
+      "id": 30,
+      "claim": "corrections.ts, same entry, caught by: \"The main session, reading DeepSeek's dissents on 9 exhibits on 2026-12-24, for the first line, and the fact-checker that day, for the other 2.\"",
+      "source": "reports/audits/2026-12-24-deepseek.fact-check.round1.json, entry 29; reports/*/second-opinion-dissents.json",
+      "passage": "The quote matches line 245, but /methodology/, the page this entry is filed under, still makes the corrected claim twice",
+      "verdict": "SUPPORTED",
+      "notes": "The main session had already changed line 245 when round 1 ran, and round 1 sent back lines 206 and 160."
+    },
+    {
+      "id": 31,
+      "claim": "Note 006, body: \"It ran on none of the 7 before they went live. On 24 December it ran on all 7.\"",
+      "source": "reports/audits/2026-12-22.md, line 119; reports/024-bangladesh-exports/second-opinion.json to reports/030-pitch-audit/second-opinion.json",
+      "passage": "none has a DeepSeek report | \"reviewedAt\": \"2026-12-24T02:55:10.524Z\" | \"reviewedAt\": \"2026-12-24T02:57:11.434Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The audit found no DeepSeek report for any of the 7 on 22 December, when all 7 were live, and the 7 reviews ran within 2 minutes 1 second of each other on 24 December."
+    },
+    {
+      "id": 32,
+      "claim": "Note 006, disclosure: \"Updated on 24 December 2026: DeepSeek has since reviewed the 7 exhibits.\"",
+      "source": "reports/024-bangladesh-exports/second-opinion.json to reports/030-pitch-audit/second-opinion.json",
+      "passage": "\"reviewedAt\": \"2026-12-24T02:55:10.524Z\" | \"reviewedAt\": \"2026-12-24T02:57:11.434Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 7 have a review of that date; separately, as round 1 said, unchanged line 12, \"so the model log has no entries for these exhibits\", has been out of date since the fact-checker's runs of 23 December."
+    },
+    {
+      "id": 33,
+      "claim": "About: \"The fact-checker went back over all 7 on 23 December and DeepSeek on 24 December, and what was wrong is on the corrections page.\"",
+      "source": "src/data/corrections.ts, lines 33 to 71; changes2.diff, exhibits 024 to 030",
+      "passage": "exhibit: '024', | dateCorrected: new Date('2026-12-24'), | exhibit: '025', | dateCorrected: new Date('2026-12-24'), | exhibit: '028', | dateCorrected: new Date('2026-12-24'),",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 of the 7 whose text DeepSeek's review changed now each have an entry of that date, and in the other 4 only the disclosure changed."
+    },
+    {
+      "id": 34,
+      "claim": "About: the sentence \"Exhibit 035 is still waiting for its DeepSeek review.\" is removed, and the 2 paragraphs read correctly without it",
+      "source": "reports/035-world-population/second-opinion.json; src/components/AboutMe.astro, lines 19 and 20",
+      "passage": "\"reviewedAt\": \"2026-12-24T02:11:19.970Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "035 has its review, the first paragraph now ends on the notes link, and the second reads in order."
+    },
+    {
+      "id": 35,
+      "claim": "MadeWith.astro, line 278: \" against those texts, except for N claims where it had only the fact-checker's passage,\"",
+      "source": "src/components/MadeWith.astro, lines 262 to 280; reports/030-pitch-audit/second-opinion.json; reports/034-south-africa-census/second-opinion.json",
+      "passage": "`Of its ${plural(total, 'source')}, | ` against those texts, except for ${plural(v.passage, 'claim')} where it had only the fact-checker's passage,` | \"mode\": \"passage\",",
+      "verdict": "SUPPORTED",
+      "notes": "26 claims on 030 and 6 on 034 ran on the passage alone, and \"those texts\" are the downloads counted in the sentence before, so the 9 claims of 034 that had only some of their sources are no longer overstated."
+    },
+    {
+      "id": 36,
+      "claim": "MadeWith.astro, line 281: \"That is a reason to look again, not a finding that the claim is wrong: DeepSeek misses exact sentences in long documents.\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json, claim 27; sources/02.txt, line 714",
+      "passage": "None of the sources contains this sentence or any statement that goods reached Canada and were counted by customs on entry | the amount of goods that Canada was reporting as imported from the United States",
+      "verdict": "SUPPORTED",
+      "notes": "Dropping \"for a person\" matches who looks, which is Claude, and claim 27 of 025 is an example of the last clause."
+    },
+    {
+      "id": 37,
+      "claim": "methodology.mjs, line 245: \"Where DeepSeek and the fact-checker disagree, Claude goes back to the source. A person approves what changes.\"",
+      "source": "second-opinion-dissents.json of 024 to 030 and 034; CLAUDE.md",
+      "passage": "read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it. | A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same. | Publishing is always gated by a human.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "I passed this in round 1, but it goes further than the record, in which 104 of the 132 disagreements on these 8 exhibits are this site's own sums, labels and wording, which no source states; suggested: \"Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.\""
+    },
+    {
+      "id": 38,
+      "claim": "corrections.ts, 024 entry of 2026-12-24, what it said: \"The ledger: 'Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report', with '$52.332 billion / $43.364 billion'. The body: 'The July report gives $43.364 billion for the same year.'\"",
+      "source": "changes2.diff, lines 28 and 36; a saved copy of 024's first version, dc4a3ef, lines 25, 26 and 69",
+      "passage": "label: \"Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report\" | value: \"$52.332 billion / $43.364 billion\" | The July report gives $43.364 billion for the same year.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 quotes are exact."
+    },
+    {
+      "id": 39,
+      "claim": "corrections.ts, 024 entry, what was wrong: \"The July report prints 2 totals for that year: $43.364 billion in the balance of payments and $46.495 billion in its table of exports by category. The exhibit gave the first and did not say that there was a second.\"",
+      "source": "reports/024-bangladesh-exports/sources/03.txt, lines 3789 and 5054; src/content/exhibits/024-bangladesh-exports.md, line 51, which the diff does not touch",
+      "passage": "46494.60 | 43364 70748 -3131 6971 10102 -3407 | exports down 4.34% in 2023-24, with the same footnote (p. 2), measured on table 12, 44,474.90 against 46,494.60 (p. 22)",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Both totals are right, but the exhibit's own source entry for the July report already printed the second; replace the last sentence with: \"The ledger and the body gave the first and did not say which table it came from. The second was only in the source list.\""
+    },
+    {
+      "id": 40,
+      "claim": "corrections.ts, 024 entry, how it got here: \"Both lines were in the first version, dc4a3ef, published from Claude Duet on 2026-12-13.\"",
+      "source": "A saved copy of dc4a3ef, lines 25, 26 and 69; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public; its list of deploy runs saved on 2026-12-22",
+      "passage": "== 024-bangladesh-exports / exports for all of 2022-23 | dc4a3ef 2026-12-13T00:30:04Z Add exhibit 024: Bangladesh exports, 2 offices $13.8 billion apart | 49046100362 dc4a3ef 2026-12-13T00:31:22Z 2026-12-13T00:32:13Z success",
+      "verdict": "SUPPORTED",
+      "notes": "Both lines are in the first version word for word, and it was deployed that day."
+    },
+    {
+      "id": 41,
+      "claim": "corrections.ts, 024 entry, what it says now: the new ledger label and the new body sentence, quoted, and \"No figure changed.\"",
+      "source": "src/content/exhibits/024-bangladesh-exports.md, lines 27, 28 and 82; changes2.diff, lines 28 to 37",
+      "passage": "Bangladesh Bank, exports in the balance of payments for all of 2022-23, June 2024 report / July 2024 report | In the balance of payments, exports for all of 2022-23 are $52.332 billion in the June report and $43.364 billion in the July report.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are exact, and the diff changes no figure."
+    },
+    {
+      "id": 42,
+      "claim": "corrections.ts, 024 entry, caught by: \"The main session, reading DeepSeek's dissents on exhibit 024 on 2026-12-24 (claim 12, reports/024-bangladesh-exports/second-opinion.json).\"",
+      "source": "reports/024-bangladesh-exports/second-opinion.json, claim 12; reports/audits/2026-12-24-deepseek.fact-check.round1.json, entries 1 to 3",
+      "passage": "the reports' own export tables show FY23 at $46,494.60 million (July 2024 report) and $55,558.77 million (May 2024 report), so the claim's pairing of these two figures as \"exports for all of 2022-23\" is not supported.",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 12 is the right one, and the label and the sentence had already been changed when round 1 read them."
+    },
+    {
+      "id": 43,
+      "claim": "corrections.ts, 025 entry of 2026-12-24, what it said: \"'In theory the 2 numbers match, give or take freight and an exchange rate.' And: 'The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million.'\"",
+      "source": "changes2.diff, lines 48 and 51",
+      "passage": "In theory the 2 numbers match, give or take freight and an exchange rate. | The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are exact."
+    },
+    {
+      "id": 44,
+      "claim": "corrections.ts, 025 entry, what was wrong: \"The General Accounting Office's report, a source of this exhibit, says such comparisons can also mislead because of differences of concept and definition. The bureau's post says only 'It is estimated' and cites Labor Department data. It published the estimate and does not say who made it.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf, p. 25, and https://www.census.gov/newsroom/blogs/global-reach/2013/07/sharing-data-with-canada.html; reports/025-us-canada-trade/sources/02.txt, line 663, and 03.txt, line 31",
+      "passage": "Because of conceptual and definitional differences in other countries’ da& simple comparisons of import and export data can be misleading. | It is estimated that in 2012, U.S. exporters saved 574,644 hours of work worth $10.3 million by not having to fill out export documentation that did not require licenses( Department of Labor’s Occupational Employment Statistics ).",
+      "verdict": "SUPPORTED",
+      "notes": "Both halves follow their source closely, and the GAO's report is the exhibit's second source."
+    },
+    {
+      "id": 45,
+      "claim": "corrections.ts, 025 entry, how it got here: \"Both lines were in the first version, da148c4, on 2026-12-13.\"",
+      "source": "git log -S for a string from each line, run by the main session on 2026-12-24 and read in its transcript, which is not public",
+      "passage": "== 025-us-canada-trade / 574,644 | da148c4 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 | == 025-us-canada-trade / give or take freight | da148c4 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986",
+      "verdict": "SUPPORTED",
+      "notes": "For both strings git names da148c4 and no later commit; no copy of that version was saved, so its exact wording was not read."
+    },
+    {
+      "id": 46,
+      "claim": "corrections.ts, 025 entry, what it says now: the 2 new lines, quoted, and \"No figure changed.\"",
+      "source": "src/content/exhibits/025-us-canada-trade.md, lines 62 and 82; changes2.diff, lines 49 and 52",
+      "passage": "In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition. | By an estimate the Census Bureau published, US exporters saved 574,644 hours of filing in 2012, worth $10.3 million.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are exact, and the diff changes no figure."
+    },
+    {
+      "id": 47,
+      "claim": "corrections.ts, 025 entry, caught by: \"DeepSeek's review of 2026-12-24 (claims 22 and 34, reports/025-us-canada-trade/second-opinion.json). The main session acted on the second and passed over the first. The fact-checker, reading the main session's notes that day, sent it back (claim 10, reports/audits/2026-12-24-deepseek.fact-check.round1.json).\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json, claims 22 and 34; reports/audits/2026-12-24-deepseek.fact-check.round1.json, entries 7, 8 and 10",
+      "passage": "the sources instead describe conceptual and definitional differences, timing differences, and the need to convert values using exchange rates | rather than explicitly to the Census Bureau. | this is a fair point passed over, since the GAO, a listed source, names a cause the body leaves out",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 claim numbers are right, and in round 1 the hours line had been changed while claim 22 was filed as own."
+    },
+    {
+      "id": 48,
+      "claim": "corrections.ts, 028 entry of 2026-12-24, what it said: \"Of Península Ibérica en cifras: 'a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\"'. After that, 'the same pocketbook' and 'the joint pocketbook'.\"",
+      "source": "changes2.diff, lines 77 and 80; a saved copy of 028's first version, d788904, lines 91 and 103",
+      "passage": "a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\". | The same pocketbook puts Spain's international land border at 1,962 km | every edition of the joint pocketbook from 2018 to 2023.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 quotes are exact, apart from the capital that opens the second in the text."
+    },
+    {
+      "id": 49,
+      "claim": "corrections.ts, 028 entry, what was wrong: \"Nothing read for the exhibit calls it a pocketbook. The offices call it a publication. 'National data' is the source line under its table, not a mark on the publication.\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2018/3/, https://www.ine.es/prodyser/pubweb/pin/pin2021/3/, https://www.ine.es/prodyser/pubweb/pin/pin2022/3/ and https://www.ine.es/prodyser/pubweb/pin/pin2023/3/; reports/028-spain-portugal-border/sources/07.txt, line 10",
+      "passage": "This publication aims to disseminate and promote the increasing use of official statistics | The National Statistical Institutes of Portugal and Spain present the 20th edition of the publication | Fonte Fuente Source: Dados nacionais Datos nacionales National data",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 introductions use the word publication and none uses a word for a pocketbook."
+    },
+    {
+      "id": 50,
+      "claim": "corrections.ts, 028 entry, how it got here: \"All of it was in the first version, d788904, on 2026-12-18.\"",
+      "source": "A saved copy of d788904, lines 91 and 103; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public",
+      "passage": "It appears in Península Ibérica en cifras, a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\". | == 028-spain-portugal-border / pocketbook | d788904 2026-12-18T13:59:15Z Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 uses are in the first version word for word."
+    },
+    {
+      "id": 51,
+      "claim": "corrections.ts, 028 entry, what it says now: the new sentence, quoted, then \"After that, 'the same publication' and 'the joint publication'. No figure changed.\"",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, lines 134 and 146; changes2.diff, lines 78 and 81",
+      "passage": "It appears, with \"National data\" as its source, in Península Ibérica en cifras, which the 2 national statistics offices publish together in 3 languages. | The same publication puts Spain's international land border at 1,962 km | every edition of the joint publication from 2018 to 2023.",
+      "verdict": "SUPPORTED",
+      "notes": "The quotes are exact, and the diff changes no figure."
+    },
+    {
+      "id": 52,
+      "claim": "corrections.ts, 028 entry, caught by: the main session, reading DeepSeek's dissents on 2026-12-24 (claim 25), \"for the pocketbook, and the fact-checker that day, for the rest of the same dissent (claim 16, reports/audits/2026-12-24-deepseek.fact-check.round1.json)\"",
+      "source": "reports/028-spain-portugal-border/second-opinion.json, claim 25; reports/audits/2026-12-24-deepseek.fact-check.round1.json, entry 16",
+      "passage": "shows no evidence of three languages or a \"pocketbook\" description, and the \"National data\" label appears only as a source note for the territorial figures, not as a description of the publication. | Every fact traces and pocketbook is gone, but the same dissent also read \"marked 'National data'\" as describing the publication",
+      "verdict": "SUPPORTED",
+      "notes": "Both claim numbers are right, and the pocketbook had already gone when round 1 asked for the rest."
+    },
+    {
+      "id": 53,
+      "claim": "024, 025 and 028, correctionNote: \"This exhibit was corrected on 2026-12-23 and 2026-12-24. Details on the corrections page.\"",
+      "source": "src/data/corrections.ts, lines 33 to 71 and 125 to 194",
+      "passage": "exhibit: '024', | dateCorrected: new Date('2026-12-24'), | exhibit: '024', | dateCorrected: new Date('2026-12-23'),",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 3 has an entry for both dates."
+    },
+    {
+      "id": 54,
+      "claim": "methodology.mjs, line 206, the Decide step: \"Claude goes back to the source on each disagreement, and a human approves what changes. Reports are archived in reports/ with each exhibit.\"",
+      "source": "second-opinion-dissents.json of 024 to 030 and 034; CLAUDE.md",
+      "passage": "read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it. | A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "This is my own wording from round 1, and \"each\" makes it the overclaim of entry 37 again; suggested first sentence, with the second kept: \"Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes.\""
+    },
+    {
+      "id": 55,
+      "claim": "methodology.mjs, line 160, compare-reviews.mjs: \"Only the claims where the 2 reviewers disagree need a second look.\"",
+      "source": "reports/025-us-canada-trade/fact-check-output.json, claim 34; reports/025-us-canada-trade/second-opinion-dissents.json, claim 34",
+      "passage": "\"verdict\": \"SUPPORTED\", | DeepSeek marked this one supported and noted that the source does not credit the Census Bureau with the estimate.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "This is my wording too, and \"only\" was contradicted the same day, when claim 34 of 025, which both reviewers had passed, still changed the exhibit; suggested: \"The claims where the 2 reviewers disagree need a second look.\""
+    },
+    {
+      "id": 56,
+      "claim": "MadeWith.astro, line 119, the record line as it prints on 034: \"22 against the source texts saved for it, 6 against the fact-checker's passage alone\"",
+      "source": "src/components/MadeWith.astro, line 119; reports/034-south-africa-census/second-opinion.json",
+      "passage": "`${v.fullText} against the source texts saved for it, ${v.passage} against the fact-checker's passage alone` | \"mode\": \"full-text\", | \"mode\": \"passage\",",
+      "verdict": "SUPPORTED",
+      "notes": "The review of 034 has 22 claims in full-text mode and 6 in passage mode, and the line no longer gives a reason that did not hold for every one."
+    },
+    {
+      "id": 57,
+      "claim": "025, disclosure: \"The GAO also names differences of definition between the 2 counts, and the body now does too.\"",
+      "source": "https://www.gao.gov/assets/ggd-94-4.pdf, p. 25; reports/025-us-canada-trade/sources/02.txt, lines 661 and 663",
+      "passage": "Because of conceptual and definitional differences in other countries’ da& simple comparisons of import and export data can be misleading. | the U.S. and Canadian agencies agreed on similar concept& standards and definitions for compiling import and export data",
+      "verdict": "SUPPORTED",
+      "notes": "The GAO says it of the general case, which is the case the sentence in the body is about, and the United States and Canada had to agree on definitions before they could swap data."
+    },
+    {
+      "id": 58,
+      "claim": "025, DeepSeek's dissents on claims 12, 13, 18, 24 and 27, filed as missed, with their reasons",
+      "source": "https://www.nber.org/system/files/chapters/c8428/c8428.pdf, https://www.gao.gov/assets/ggd-94-4.pdf and https://www2.census.gov/programs-surveys/trade/aip/expunder.html; reports/025-us-canada-trade/sources/01.txt, lines 234 to 238, 02.txt, lines 616 and 714, and 04.txt, lines 165 to 167 and 270",
+      "passage": "In 1970 and 1971 the difference for northbound trade stood at $400 million, or about 4.5 percent. | a Census estimate that $10.2 billion (87 percent) of the $11.5 billion discrepancy in exports to Canada in 1986were caused by Customs’nonreceipt of export documents. | The 1989 port audit of air shipments showed what appeared to be deliberate misclassification and undervaluation of a small percentage of export shipments out of Miami to Central and South America. | reporting errors and intentional fraud.",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 5 reasons matches its source."
+    },
+    {
+      "id": 59,
+      "claim": "025, DeepSeek's claims 22 and 34, filed as changed: \"The body gave only freight and an exchange rate, and now names differences of definition.\" and \"DeepSeek marked this one supported and noted that the source does not credit the Census Bureau with the estimate. The bureau's post says 'It is estimated' and cites Labor Department data. The body now says the bureau published the estimate.\"",
+      "source": "reports/025-us-canada-trade/second-opinion.json, claims 22 and 34; changes2.diff, lines 48 to 52",
+      "passage": "In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition. | \"verdict\": \"SUPPORTED\", | rather than explicitly to the Census Bureau. | By an estimate the Census Bureau published",
+      "verdict": "SUPPORTED",
+      "notes": "Both reasons match DeepSeek's words, the sources and the new body."
+    },
+    {
+      "id": 60,
+      "claim": "026, DeepSeek's dissents on claims 6 and 38, filed as missed: \"23,612 is the row's total: 17,810 + 1,633 + 3,694 + 475. In the text of the PDF each label sits 1 line below its figures, and DeepSeek read the first of the 4 parts, killings with a firearm, as the whole.\"",
+      "source": "reports/026-mexico-homicides/sources/03.txt, lines 33 to 39",
+      "passage": "23,612 | Homicidio doloso | 17,810 | Con arma de fuego | Con arma blanca | 1,633 | Con otro elemento | 3,694 | No especificado | 475",
+      "verdict": "SUPPORTED",
+      "notes": "The 4 parts add up to 23,612, and in the saved text the 17,810 is on the line above the firearm label."
+    },
+    {
+      "id": 61,
+      "claim": "027, DeepSeek's dissents on claims 3, 21, 31 and 38, filed as missed, with their reasons",
+      "source": "reports/027-germany-census/sources/01.txt, lines 34 and 2134; sources/04.txt, line 4; sources/05.txt, line 10",
+      "passage": "Bis zum nächsten Zensus, der voraussichtlich 2021 statt¿ndet, | beurkundeten Geburten und Sterbefälle sowie der Zu- und Fortzüge bundesweit sämtlicher Gemeinden fortgeschrieben. | Zensus 2022: 82,7 Millionen Einwohnerinnen und Einwohner | Folge wurden diese Personen auch nach ihrem Fortzug bei der Fortschreibung des Bevölkerungsstandes berücksichtigt.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2014 volume has the carrying forward, the births, deaths and moves, and the cause, the last partly in scrambled letters, and 2 Destatis pages have the 82.7 million."
+    },
+    {
+      "id": 62,
+      "claim": "028, DeepSeek's dissent on claim 25, filed as changed: \"The offices call it a publication, in the introductions to its 2018, 2021, 2022 and 2023 editions, and say it is in 3 languages. Nothing read for the exhibit calls it a pocketbook. 'National data' is the source line under its table, not a mark on the publication. The body no longer says either.\"",
+      "source": "https://www.ine.es/prodyser/pubweb/pin/pin2018/3/, https://www.ine.es/prodyser/pubweb/pin/pin2021/3/, https://www.ine.es/prodyser/pubweb/pin/pin2022/3/ and https://www.ine.es/prodyser/pubweb/pin/pin2023/3/ (2021 and 2023 fetched again in this round)",
+      "passage": "this publication is made available in three languages | this edition is presented in a trilingual version – Portuguese, Spanish and English. | se trata de una edición trilingüe - portugués, español e inglés | This is a trilingual edition – Portuguese, Spanish and English",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 introductions say 3 languages, 1 quote for each edition in order."
+    },
+    {
+      "id": 63,
+      "claim": "030, DeepSeek's dissent on claim 34, filed as missed: \"Germany was pitched as 028 and published as 027, and the passage says so. DeepSeek repeated the claim and called it a contradiction.\"",
+      "source": "reports/030-pitch-audit/fact-check-output.json, claim 34; second-opinion.json, claim 34",
+      "passage": "Germany was pitched as 028 and published as 027, so Spain and Portugal took 028. | The passage says Germany was pitched as 028 and published as 027, contradicting the claim that Germany was pitched as 028 while Spain and Portugal was pitched as 027.",
+      "verdict": "SUPPORTED",
+      "notes": "The passage says what the claim says, and the reason now stands without entry 5."
+    }
+  ]
+}

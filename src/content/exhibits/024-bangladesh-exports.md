@@ -24,7 +24,7 @@ ledger:
     value: "+$5.80 billion / -$5.73 billion"
   - label: "Bangladesh Bank, financial account, July to March (May report) / July to April (June report)"
     value: "-$9.26 billion / +$2.23 billion"
-  - label: "Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report"
+  - label: "Bangladesh Bank, exports in the balance of payments for all of 2022-23, June 2024 report / July 2024 report"
     value: "$52.332 billion / $43.364 billion"
 ledgerNote: "Both report in millions of US dollars; the bureau's $47.47 billion and $45.68 billion are sums of its monthly figures, its $36.608 billion is the total its own release prints, and the gap is arithmetic on the published figures. The fiscal year runs July to June."
 verdict:
@@ -63,8 +63,8 @@ sources:
     text: "Bangladesh: 2025 Article IV Consultation, IMF Country Report No. 26/24, January 2026, staff report completed on 6 January 2026, after discussions that ended on 13 November 2025: work was under way for Bangladesh Bank to take full responsibility for compiling balance of payments statistics, previously divided between the bank and the Export Promotion Bureau (p. 36); the structural benchmark is still written about as one to be met (p. 54)."
     url: "https://www.imf.org/-/media/files/publications/cr/2026/english/1bgdea2026001-source-pdf.pdf"
     urlLabel: "imf.org (PDF)"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. Bangladesh Bank's reports are cited by their printed page numbers, read in a browser on 12 and 13 December 2026. The IMF's January 2026 report and table 12 of the June and July reports were read on 22 December 2026. The bureau's $47.47 billion and $45.68 billion are taken from the bank's May 2024 report, which reprints its monthly figures with the bureau as the source, because the bureau's own release for the 10 months now carries other figures. The 10-month totals are sums of those monthly figures; the July to May sums match the totals printed in the same table. The gaps, the 29% and the 6.8% fall are arithmetic on the published figures. Newspapers in July 2024 quoted officials, and reported a central bank note, putting the gap down to exports recorded more than once; none of that could be traced to a published primary document, so it is not used. The fact-checker agent did not run on this exhibit before it went live. It ran on 23 December 2026, and its findings were applied and checked again. The DeepSeek second opinion did not run on this exhibit."
-correctionNote: "This exhibit was corrected on 2026-12-23. Details on the corrections page."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. Bangladesh Bank's reports are cited by their printed page numbers, read in a browser on 12 and 13 December 2026. The IMF's January 2026 report and table 12 of the June and July reports were read on 22 December 2026. The bureau's $47.47 billion and $45.68 billion are taken from the bank's May 2024 report, which reprints its monthly figures with the bureau as the source, because the bureau's own release for the 10 months now carries other figures. The 10-month totals are sums of those monthly figures; the July to May sums match the totals printed in the same table. The gaps, the 29% and the 6.8% fall are arithmetic on the published figures. Newspapers in July 2024 quoted officials, and reported a central bank note, putting the gap down to exports recorded more than once; none of that could be traced to a published primary document, so it is not used. The fact-checker agent did not run on this exhibit before it went live. It ran on 23 December 2026, and its findings were applied and checked again. The DeepSeek second opinion ran on 24 December 2026, after publication. It disagreed on 26 of 54 claims: 22 are sums, labels or checks this site made, which no source states, 2 it missed or misread, 1 rests on a passage it was not sent, and 1 changed the exhibit. The July 2024 report prints 2 export totals for 2022-23, and the ledger and the body now say which one they give."
+correctionNote: "This exhibit was corrected on 2026-12-23 and 2026-12-24. Details on the corrections page."
 ---
 
 ## The incident
@@ -79,7 +79,7 @@ The same report has a second total. Its table of exports by category, from the N
 
 The current and financial accounts moved too. In the May report, for July to March, the current account was $5.80 billion in surplus and the financial account $9.26 billion in deficit. In the June report, for July to April, the current account was $5.73 billion in deficit and the financial account $2.23 billion in surplus.
 
-The revision reached back a year. The June report gives exports for all of 2022-23 as $52.332 billion. The July report gives $43.364 billion for the same year.
+The revision reached back a year. In the balance of payments, exports for all of 2022-23 are $52.332 billion in the June report and $43.364 billion in the July report.
 
 ## Who lied
 

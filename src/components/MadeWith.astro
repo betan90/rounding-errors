@@ -116,7 +116,7 @@ const reviewLine = (v: any) => {
       ? `each against ${text}`
       : v.fullText === 0
         ? "each against the fact-checker's passage"
-        : `${v.fullText} against ${text}, ${v.passage} against the fact-checker's passage, its source not fetched`;
+        : `${v.fullText} against the source texts saved for it, ${v.passage} against the fact-checker's passage alone`;
   const model = `${v.model}${v.servedBy.length ? `, served as ${v.servedBy.join(', ')}` : ''}`;
   const long = [
     v.cut ? `${plural(v.cut, 'claim')} got only the start of a source too long to send whole, so a "not supported" there may mean DeepSeek never saw the passage` : '',
@@ -275,10 +275,10 @@ const here = {
         v.fullText === 0
           ? ', reading only the passage the fact-checker picked for each claim, not the full sources,'
           : v.fullText < v.claims
-            ? `, reading the full sources except for ${plural(v.passage, 'claim')} whose source could not be fetched,`
+            ? ` against those texts, except for ${plural(v.passage, 'claim')} where it had only the fact-checker's passage,`
             : '';
       out.push(`${which}, DeepSeek checked ${plural(v.claims, 'claim')}${saw} and found support for ${sup}${part ? ` and part support for ${part}` : ''}.`);
-      if (not) out.push(`It marked ${not} not supported. That is a reason for a person to look again, not a finding that the claim is wrong: DeepSeek misses exact sentences in long documents.`);
+      if (not) out.push(`It marked ${not} not supported. That is a reason to look again, not a finding that the claim is wrong: DeepSeek misses exact sentences in long documents.`);
     } else if (r.sources) out.push('DeepSeek has not reviewed this exhibit.');
     return out.join(' ');
   })(),

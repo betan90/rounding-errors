@@ -2,7 +2,7 @@
 title: "23 exhibits in 5 months, then 7 in 6 days"
 date: 2026-12-22
 teaser: "Method · since 11 December a Claude Duet chat pitches, checks and builds the exhibits, and publishes each on my yes. What it does each night, what broke, and what still waits for me"
-disclosure: "Built with Claude Duet, because free credits. Claude Duet also pushed it live, after I said yes in the chat. Drafted with AI (Claude, in Claude Duet), from this repository's git history, exhibits 024 to 030 as published, the fact-check reports in reports/026-mexico-homicides/ to reports/030-pitch-audit/, and CLAUDE.md. The nightly routine's stored instructions, its pitch posts and the chat's task notes are in the Claude Duet chat and are not public. Every date and figure in this note was checked against those records on 21 December 2026. The fact-checker agent's instructions were run on this note on 21 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this note. Editorial voice and errors are mine. Corrected on 23 December 2026: it said the ministry's length for the Spain and Portugal border was newer than the yearbooks', which nothing shows."
+disclosure: "Built with Claude Duet, because free credits. Claude Duet also pushed it live, after I said yes in the chat. Drafted with AI (Claude, in Claude Duet), from this repository's git history, exhibits 024 to 030 as published, the fact-check reports in reports/026-mexico-homicides/ to reports/030-pitch-audit/, and CLAUDE.md. The nightly routine's stored instructions, its pitch posts and the chat's task notes are in the Claude Duet chat and are not public. Every date and figure in this note was checked against those records on 21 December 2026. The fact-checker agent's instructions were run on this note on 21 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this note. Editorial voice and errors are mine. Corrected on 23 December 2026: it said the ministry's length for the Spain and Portugal border was newer than the yearbooks', which nothing shows. Updated on 24 December 2026: DeepSeek has since reviewed the 7 exhibits."
 ---
 
 ## The setup
@@ -20,7 +20,7 @@ From 026 onward the session also ran the fact-checker agent's instructions as a 
 ## What broke
 
 - **Mexico:** gob.mx refused the session's browser, so I downloaded the SESNSP's PDF of prosecutors' figures and sent it in the chat.
-- **DeepSeek:** the second opinion needs a key in a .env file on my laptop, which the repo does not track. It ran on none of the 7.
+- **DeepSeek:** the second opinion needs a key in a .env file on my laptop, which the repo does not track. It ran on none of the 7 before they went live. On 24 December it ran on all 7.
 - **The clock:** the hook that stamps each fact-check report with the time it really ran fires only when an agent named fact-checker stops in Claude Code on my laptop. In Claude Duet the check runs under another name, so its reports keep the time the session typed. 030's says 14:30 UTC. It was committed at 14:05 UTC.
 - **Numbering:** Germany was pitched as 028 and published as 027, so Spain and Portugal took 028.
 

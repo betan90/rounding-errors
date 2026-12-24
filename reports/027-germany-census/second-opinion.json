@@ -1,0 +1,847 @@
+{
+  "exhibit": "027",
+  "reviewedAt": "2026-12-24T02:56:18.794Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 215480,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Das sind in etwa 1,5 Millionen weniger als bislang angenommen.",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states Germany had about 1.5 million fewer inhabitants than previously assumed at the 2011 census, and Source 04 states that at the 2022 census there were \"rund 1,4 Millionen Einwohnerinnen und Einwohner weniger als bislang angenommen\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Gegenüber der bisher gültigen Bevölkerungszahl aus der amtlichen Bevölkerungsfortschreibung lebten damit am Zensus-Stichtag in Deutschland rund 1,4 Millionen Einwohnerinnen und Einwohner weniger als bislang angenommen",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states the Zensus 2022 count was about 1.4 million below the running total, and Source 01/03 state the Zensus 2011 count was about 1.5 million below the running total, so both censuses were well over 1 million short.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Ab Berichtsmonat 12/2024 werden nur noch Bevölkerungszahlen auf Basis Zensus 2022 bereitgestellt.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources say the running total is now based on the 2022 census, but none states that it runs until the next census.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "dass ein Teil der bis zum Zählungsstichtag in der Bevölkerungsfortschreibung nachgewiesenen Personen beispielsweise in ihre Heimatländer zurückgekehrt VLQG\u000f RKQH GLHVHQ )RUW]XJ GHU 0HOGHEHK|UGH JHJHQEHU DQ]X]HLJHQ",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states that some persons counted in the population update had returned to their home countries without reporting the departure to the registration authorities, which is exactly the \"register never heard they left\" phenomenon.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Deutschland hat zum Zensusstichtag 9. Mai 2011 insgesamt 80 219 695 Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the census count on 9 May 2011 was 80,219,695 residents, matching the claim's figure and date exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "-1 509 460",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 gives the Zensus 2011 minus the 30 April 2011 Fortschreibung as −1,509,460 persons, and Source 01 gives the census count of 80,219,695, so 80,219,695 + 1,509,460 = 81,729,155, matching the ledger figure and the body's \"1,509,460 more\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "-1 509 460",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02's chart G 3 gives the Zensus 2011 deviation from the Bevölkerungsfortschreibung as -1 509 460 persons and -1,8 percent for Deutschland, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Bei den Ausländern lag die Differenz der Bevölkerungszahlen hingegen bei minus 14,9 Prozent, das sind nahezu 1,1 Millionen Personen weniger als bislang angenommen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states that the census count of foreigners was nearly 1.1 million persons, or 14.9%, below the previous running total, matching both the ledger and body figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Der Vergleich der Zensusergebnisse mit den bisherigen Bevölkerungszahlen aus der amtlichen Bevölkerungsfortschreibung zeigt bei den Deutschen mit einem Minus von 0,6 Prozent eine relativ geringe Abweichung (minus 428.000 Personen).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states that the number of German citizens was 0.6% (428,000 persons) below the official population projection, matching both the ledger and the body of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Nach den jetzt vorliegenden Ergebnissen des Zensus 2022 lebten am 15. Mai 2022 rund 82,7 Millionen Einwohnerinnen und Einwohner in Deutschland.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states the Zensus 2022 count at the 15 May 2022 reference date was about 82.7 million, and Source 05 confirms the same figure for that date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst. Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 gives exactly these two figures for the two dates: about 84.1 million for 30 June 2022 and about 84 million for 15 May 2022.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst. Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 (Destatis) gives both figures for the 2022 Zensus: about 1.4 million (against the 30.06.2022 projection) and about 1.3 million (same-day, 15.05.2022), matching the claim's \"about 1.4 million / about 1.3 million\" for 2022.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Nach dem Zensus 2022 lebten zum Stichtag 15. Mai 2022 in Deutschland rund 10,9 Millionen Ausländerinnen und Ausländer. Das sind nahezu 1,0 Millionen weniger als durch die Bevölkerungsfortschreibung bisher amtlich ausgewiesen. Zum Vergleich: Die bundesweite Abweichung der Bevölkerungszahl nach unten betrug insgesamt 1,4 Millionen. Rund 71 % der Abweichung ist damit auf die nicht deutsche Bevölkerung zurückzuführen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states that the foreign population was nearly 1.0 million lower than the projection and that roughly 71% of the total downward deviation of 1.4 million is attributable to the non-German population, matching the claim's figures exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Die auf der Grundlage des Zensus 2011 zum Stichtag 9. Mai 2011 für das Land festgestellte amtliche Einwohnerzahl liegt nur um 9 203 Personen bzw. 0,2 Prozent unter dem Wert der Bevölkerungsfortschreibung zum 30. April 2011.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources state the census count lies below the running total (Fortschreibung) for 30 April 2011, so the running total is the census count plus the gap, not the census count plus the gap being the running total — the claim's arithmetic is inverted, and no source describes the running total as \"the census count plus the gap they published.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst. Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 states the roughly 1.4 million adjustment is measured against the running total at 30 June 2022, while comparing at the same census day (15 May 2022) gives an adjustment of about 1.3 million, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains any statement about fraud or its absence; the claim is an editorial verdict not found in the texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources describe unreported departures as a probable cause of the foreign-citizen gap (Zensus 2011: \"Ursächlich hierfür dürfte u. a. sein, dass ein Teil ... in ihre Heimatländer zurückgekehrt sind, ohne diesen Fortzug ... anzuzeigen\"; Zensus 2022: \"Diese häufig ausbleibende Abmeldung ... ist ein bereits aus früheren Bevölkerungsuntersuchungen bekanntes Phänomen\"), but they say nothing about any \"rules\" or \"offices\" establishing or failing to establish them, so the claim's framing is not supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Nach den jetzt vorliegenden Ergebnissen des Zensus 2022 lebten am 15. Mai 2022 rund 82,7 Millionen Einwohnerinnen und Einwohner in Deutschland.\" / \"Gegenüber der bisher gültigen Bevölkerungszahl aus der amtlichen Bevölkerungsfortschreibung lebten damit am Zensus-Stichtag in Deutschland rund 1,4 Millionen Einwohnerinnen und Einwohner weniger als bislang angenommen",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The sources state the running total is revised only at each census (Zensus 2011 figures were superseded by the Zensus 2022-based Neuberechnung), and both censuses found the Fortschreibung too high by more than a million (about 1.5 million in 2011, about 1.4 million in 2022).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Gegenüber der bisher gültigen Bevölkerungszahl aus der amtlichen Bevölkerungsfortschreibung lebten damit am Zensus-Stichtag in Deutschland rund 1,4 Millionen Einwohnerinnen und Einwohner weniger als bislang angenommen",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the 2011 Zensus found \"etwa 1,5 Millionen weniger als bislang angenommen\" and Source 04 states the 2022 Zensus found \"rund 1,4 Millionen\" fewer than the running total, matching both figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "dass ein Teil der bis zum Zählungsstichtag in der Bevölkerungsfortschreibung nachgewiesenen Personen beispielsweise in ihre Heimatländer zurückgekehrt VLQG\u000f RKQH\u0003 GLHVHQ\u0003 )RUW]XJ\u0003 GHU\u0003 0HOGHEHK|UGH\u0003 JHJHQEHU\u0003 DQ]X]HLJHQ",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 (Zensus 2011) and Source 04 (Zensus 2022) both attribute the downward correction of the foreign population to people who returned to their home countries without reporting their departure to the registration office.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a garbled fragment (\"verdictNote: ...\") that does not assert any checkable fact about the sources; the sources do report roughly 82.7 million residents at the Zensus 2022, but the claim itself makes no verifiable statement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a chart annotation asserting that the comparison involves two census counts against three running-total figures, but none of the five sources contains this note or any statement about such a comparison structure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mentions any correction note, a correction date of 2026-12-23, or a corrections page.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Bis zum nächsten Zensus, der voraussichtlich 2021 statt¿ndet, werden auf der Grundlage der Basisdaten aus dem Zensus 2011 die Bevölkerungsbestände unter Berücksichtigung der seit dem Zählungsstichtag, dem 9. Mai 2011, beurkundeten Geburten und Sterbefälle sowie der Zu- und Fortzüge bundesweit sämtlicher Gemeinden fortgeschrieben.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source describes the Bevölkerungsfortschreibung as starting from the census base data and being updated with births, deaths and in/out-migrations, and notes that a new census is expected to follow, which matches the claim's description.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Gegenüber der bisher gültigen Bevölkerungszahl aus der amtlichen Bevölkerungsfortschreibung gab es am Zensusstichtag damit rund 1,5 Millionen weniger Einwohner in Deutschland als angenommen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states the Zensus 2011 found roughly 1.5 million fewer inhabitants than the running total and that the deviation was 1.8 percent nationwide, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Bis zum nächsten Zensus, der voraussichtlich 2021 statt¿ndet, werden auf der Grundlage der Basisdaten aus dem Zensus 2011 die Bevölkerungsbestände unter Berücksichtigung der seit dem Zählungsstichtag, dem 9. Mai 2011, beurkundeten Geburten und Sterbefälle sowie der Zu- und Fortzüge bundesweit sämtlicher Gemeinden fortgeschrieben.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states that the population figures were carried forward from the 2011 census baseline until the next census (expected 2021), and the 2022 census press release confirms the running total based on the 2011 census was used until the 2022 census, roughly 11 years later.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 (Destatis) states the population figure was adjusted by about 1.4 million from roughly 84.1 million (the previous running total as of 30 June 2022) to about 82.7 million, matching the claim's figure and reference date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Das sind nahezu 1,0 Millionen weniger als durch die Bevölkerungsfortschreibung bisher amtlich ausgewiesen. Zum Vergleich: Die bundesweite Abweichung der Bevölkerungszahl nach unten betrug insgesamt 1,4 Millionen. Rund 71 % der Abweichung ist damit auf die nicht deutsche Bevölkerung zurückzuführen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states the Zensus 2022 found nearly 1.0 million fewer foreign residents than the projection and that roughly 71% of the total downward deviation is attributable to the non-German population.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 states that at the same reference date (15 May 2022, the census day) the previous running total was around 84 million and the adjustment was about 1.3 million, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "ist die Bevölkerung Deutschlands zwischen dem Zensus 2011 und dem Zensus 2022 um rund 2,5 Millionen Einwohnerinnen und Einwohner gewachsen. Dieses Bevölkerungswachstum war allerdings nicht so stark wie durch die Bevölkerungsfortschreibung ausgewiesen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states the population grew by about 2.5 million between the 2011 and 2022 censuses, but less than the running total (Bevölkerungsfortschreibung) had shown.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a conversational reply asserting that both censuses gave a probable cause for the foreign-citizen portion of the gap, but the sources only state such a cause for Zensus 2022 (unreported departures, unregistered refugees) and for Zensus 2011 only note that the foreign population was revised downward by roughly 1.1 million, with the stated reasons being possible unreported returns and naturalisation of children — the sources do not frame these as \"probable causes\" for both, and the claim's wording (\"Nobody. Both times...\") matches no source text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Ursächlich hierfür dürfte u.a. sein, dass ein Teil der bis zum Zählungsstichtag in der Bevölkerungsfortschreibung nachgewiesenen Personen beispielsweise in ihre Heimatländer zurückgekehrt sind, ohne diesen Fortzug der Meldebehörde gegenüber anzuzeigen.",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Source 01, published October 2014 by the Statistische Ämter des Bundes und der Länder, states that a likely cause of the downward correction of the foreign population was that some persons recorded in the Bevölkerungsfortschreibung had returned to their home countries without reporting the move to the registration authority.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Gründe hierfür sind vermutlich einerseits die Einflüsse von Fluchtbewegungen auf die melderechtliche Erfassung von ausländischen Einwohnerinnen und Einwohnern. So können Personen, die beim Zuzug nach Deutschland melderechtlich erfasst wurden, bereits wieder weggezogen sein, beispielsweise in ihre Herkunftsländer, ohne dass dies melderechtlich erfasst worden ist.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Destatis press release of 25 June 2024 attributes the over-representation of the foreign population in the 2022 gap to, among other things, refugee movements and registered arrivals who may have left again without deregistering.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Diese häufig ausbleibende Abmeldung von ausländischen Einwohnerinnen und Einwohnern bei Rückzug in ihre Herkunftsländer ist ein bereits aus früheren Bevölkerungsuntersuchungen bekanntes Phänomen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states that the failure of foreign residents to deregister when returning to their home countries is a phenomenon already known from earlier population studies, which matches the claim's paraphrase.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Umgekehrt waren Schutzsuchende, die am Zensus-Stichtag in einer Gemeinde gewohnt haben, vielleicht noch nicht melderechtlich als Einwohnerin oder Einwohner erfasst.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states that, conversely, protection seekers who lived in a municipality on the census reference date may not yet have been registered in the registration records, which matches the claim's \"opposite effect\" of refugees not yet registered.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a general statement about people leaving without deregistering and the population register continuing to count them; the sources only describe this phenomenon for foreign residents in the context of the Zensus 2011 and 2022 corrections, and none contains this wording or a general claim of this kind.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Unter den zehn größten Städten Deutschlands verzeichnet Köln mit -5,9 % die größte und München mit -2,0 % die geringste prozentuale Abweichung der Bevölkerungszahl nach unten gegenüber der Bevölkerungsfortschreibung auf Basis des Zensus 2011. Bei den Großstädten ist die festgestellte Bevölkerungszahl in Dortmund um 0,9 % und Bremen um 1,8 % höher als bisher angenommen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 states Cologne -5.9% and Munich -2.0% below, Dortmund (+0.9%) and Bremen (+1.8%) above, and Berlin, Hamburg and Mecklenburg-Vorpommern each -3.5% at state level, matching every figure in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "PARTIALLY SUPPORTED",
+      "quote": "Mit der Veröffentlichung des Berichtsmonats 11/2024 im März 2025 wurde die Revision abgeschlossen. Ab Berichtsmonat 12/2024 werden nur noch Bevölkerungszahlen auf Basis Zensus 2022 bereitgestellt.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source confirms the revision was completed in March 2025 with the November 2024 report and that figures now rest on the 2022 census at about 82.7 million, but it says nothing about updating with births, deaths and reported moves until the next census.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Erscheinungsfolge: einmalig Erschienen im Oktober 2014",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source gives the October 2014 publication date, the 80 219 695 figure with \"etwa 1,5 Millionen weniger als bislang angenommen\" on page 9, and on page 29 the roughly 1.1 million downward correction of the foreign population attributed to people who returned home without reporting their departure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "lag die Abweichung zwischen Zählung und Bevölkerungsfortschreibung bei –1,8 Prozent.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The article is by Hammerl, Reh, Al-Naseri and Ruhnke in Statistische Monatshefte Rheinland-Pfalz 07/2013, spans pages 645–656, chart G3 lists Deutschland at –1 509 460 for the 30 April 2011 comparison, and page 648 states the –1,8 Prozent deviation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Bei den Ausländern lag die Differenz der Bevölkerungszahlen hingegen bei minus 14,9 Prozent, das sind nahezu 1,1 Millionen Personen weniger als bislang angenommen.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states the foreign-citizen difference of minus 14.9 percent (nearly 1.1 million fewer) and the German-citizen difference of minus 0.6 percent (minus 428,000 persons), and is sourced to \"Statistisches Bundesamt: Zensus 2011\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Gründe hierfür sind vermutlich einerseits die Einflüsse von Fluchtbewegungen auf die melderechtliche Erfassung von ausländischen Einwohnerinnen und Einwohnern. So können Personen, die beim Zuzug nach Deutschland melderechtlich erfasst wurden, bereits wieder weggezogen sein, beispielsweise in ihre Herkunftsländer, ohne dass dies melderechtlich erfasst worden ist. Diese häufig ausbleibende Abmeldung von ausländischen Einwohnerinnen und Einwohnern bei Rückzug in ihre Herkunftsländer ist ein bereits aus früheren Bevölkerungsuntersuchungen bekanntes Phänomen. Umgekehrt waren Schutzsuchende, die am Zensus-Stichtag in einer Gemeinde gewohnt haben, vielleicht noch nicht melderechtlich als Einwohnerin oder Einwohner erfasst.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The press release is numbered 44 and dated 25 June 2024, and its text gives exactly the stated probable causes: refugee movements affecting registration, people registered on arrival who left without deregistering (a phenomenon known from earlier population studies), and conversely Schutzsuchende possibly not yet registered on census day.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Die Bevölkerungszahl wurde zum Stichtag 15. Mai 2022 um etwa 1,4 Millionen Personen von rund 84,1 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 30.06.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner angepasst. Bei Betrachtung des jeweils selben Stichtages ergibt sich eine Anpassung der Bevölkerungszahl zum 15.05.2022 um etwa 1,3 Millionen von rund 84 Millionen (Ergebnis der bisherigen Bevölkerungsfortschreibung zum Stichtag 15.05.2022) auf rund 82,7 Millionen Einwohnerinnen und Einwohner.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 gives all the figures and dates in the claim, including the completion of the revision with reporting month 11/2024 published in March 2025.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mentions a redirect of the original 2013 zensus2011.de release to the 2022 census pages, nor describes the 2011 running total as arithmetic on the published census count and gap.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}
