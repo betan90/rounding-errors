@@ -1,0 +1,48 @@
+{
+  "exhibit": "030",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T02:57:11.434Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+  "claims": 37,
+  "supported": 21,
+  "notFullySupported": 16,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 14,
+      "claims": [
+        1,
+        5,
+        8,
+        10,
+        11,
+        13,
+        14,
+        16,
+        22,
+        24,
+        27,
+        35,
+        36,
+        37
+      ],
+      "notes": {
+        "5": "The comparison is this site's. The passage DeepSeek was given is headed Exhibit 028, and does not say that the entry was published as 027."
+      }
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 1,
+      "claims": {
+        "34": "Germany was pitched as 028 and published as 027, and the passage says so. DeepSeek repeated the claim and called it a contradiction."
+      }
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 1,
+      "claims": {
+        "26": "Exhibit 024's title has the $33.68 billion. The passage it was given left the title out."
+      }
+    }
+  }
+}

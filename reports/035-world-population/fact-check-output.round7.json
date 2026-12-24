@@ -1,0 +1,767 @@
+{
+  "exhibit": "035",
+  "checkedAt": "2026-12-23T23:57:47.685Z",
+  "checkedAtTyped": "2026-12-24T00:05:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: \"The world passed 8 billion on 15 November 2022, and again on 26 September 2023\"",
+      "source": "United Nations Department of Economic and Social Affairs; US Census Bureau, America Counts",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022 ... the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "Both dates trace; the title drops the words projected and estimates, which the status line above it, the ledger and the body all restore, so it reads as 2 offices' dates and not as a claim that it happened twice."
+    },
+    {
+      "id": 2,
+      "claim": "status: \"unreconciled: the UN's date for 8 billion is 15 November 2022, the US Census Bureau's is 26 September 2023\"",
+      "source": "United Nations, Day of 8 Billion, un.org/en/dayof8billion; US Census Bureau, America Counts",
+      "passage": "On 15 November 2022, the world’s population is projected to reach 8 billion people, a milestone in human development. ... the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "These are the only dates to the day that either office has published in the listed sources; the bureau's current notes give the year 2023 and no day (see claim 38)."
+    },
+    {
+      "id": 3,
+      "claim": "teaser: \"1 world, 2 dates for reaching 8 billion, 315 days apart\"",
+      "source": "United Nations Department of Economic and Social Affairs; US Census Bureau, America Counts",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022 ... the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 15 November 2022 is day 319 and 26 September 2023 is day 269, so 365 - 319 + 269 = 315."
+    },
+    {
+      "id": 4,
+      "claim": "ledger: World reaches 8 billion, UN (projection published July 2022): 15 November 2022",
+      "source": "United Nations Department of Economic and Social Affairs",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "verdict": "SUPPORTED",
+      "notes": "World Population Day is 11 July, and the release says projected."
+    },
+    {
+      "id": 5,
+      "claim": "ledger: World reaches 8 billion, US Census Bureau (estimate published November 2023): 26 September 2023",
+      "source": "US Census Bureau, America Counts; US Census Bureau, Notes on the World Population Clock",
+      "passage": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "The page is dated 9 November 2023 and the bureau's notes give the year as 2023, so the year traces as well as the day."
+    },
+    {
+      "id": 6,
+      "claim": "ledger: Gap between the 2 dates: 315 days",
+      "source": "United Nations Department of Economic and Social Affairs; US Census Bureau, America Counts",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022 ... the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed 2 ways: 365 days to 15 November 2023, less 50 days back to 26 September, is 315."
+    },
+    {
+      "id": 7,
+      "claim": "ledger: World, 1 July 2022, UN 2024 edition: 8,021,407,192",
+      "source": "United Nations Population Division, Data Portal",
+      "passage": "2022: 8 021 407 192.",
+      "verdict": "SUPPORTED",
+      "notes": "The figure and the edition match, and nothing the label says is wrong; optional wording: in that edition 2022 is an estimate, so (estimate) would match the 2 rows below it."
+    },
+    {
+      "id": 8,
+      "claim": "ledger: World, 1 July 2026, UN 2024 edition (projection): 8,300,678,396",
+      "source": "United Nations Population Division, Data Portal",
+      "passage": "2026: 8 300 678 396.",
+      "verdict": "SUPPORTED",
+      "notes": "The edition is dated July 2024, so a 2026 total in it is a projection, and the row says so."
+    },
+    {
+      "id": 9,
+      "claim": "ledger: World, 1 July 2026, US Census Bureau (estimate): 8,196,895,859",
+      "source": "US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "\"1782864000\":{\"population\":8196895859,\"estimate\":true,\"projected\":false}",
+      "verdict": "SUPPORTED",
+      "notes": "The label carries the bureau's own marking of this figure, and 1782864000 is 1 July 2026, 00:00 UTC."
+    },
+    {
+      "id": 10,
+      "claim": "ledger: UN less US Census Bureau, 1 July 2026: world / India: 103,782,537 / 46,925,372",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from; US Census Bureau, U.S. and World Population Clock",
+      "passage": "356 India 1 476 625 577. ... 900 World 8 300 678 396. ... \"population\":8196895859 ... India 1,429,700,205.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 8,300,678,396 - 8,196,895,859 = 103,782,537 and 1,476,625,577 - 1,429,700,205 = 46,925,372."
+    },
+    {
+      "id": 11,
+      "claim": "ledger: US Census Bureau's clock, read off the screen at 01:07 UTC, 23 December 2026: 8,229,985,991",
+      "source": "US Census Bureau, U.S. and World Population Clock; Rounding Errors, this museum's own record",
+      "passage": "The counter under \"World Population\", read off the screen at 01:07:17 UTC on 23 December 2026: 8,229,985,991.",
+      "verdict": "SUPPORTED",
+      "notes": "I read the digits in both screenshots in round 1: clock-page-0107utc.jpg shows 8,229,985,991, and clock-0107utc.png shows 8,229,985,99 with the last digit turning from 0 to 1 under the date line Dec 23, 2026 01:07 UTC."
+    },
+    {
+      "id": 12,
+      "claim": "ledgerNote: \"The UN's totals are as of 1 July of each year. The clock has moved since it was read.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "the series TPopulation1July is \"Total Population, as of 1 July\". ... \"population\":8230100082",
+      "verdict": "SUPPORTED",
+      "notes": "The same address gave 8,230,100,082 at 15:36:23 UTC the same day, so the clock had moved."
+    },
+    {
+      "id": 13,
+      "claim": "verdict, Rules broken: \"none found. The UN called its date a projection. The bureau called its date an estimate, and unlikely to be exact.\"",
+      "source": "United Nations Department of Economic and Social Affairs; US Census Bureau, America Counts",
+      "passage": "There are many sources of uncertainty in estimating the global population, and it’s unlikely this population milestone was reached on that exact date.",
+      "verdict": "SUPPORTED",
+      "notes": "The UN's release says projected and the bureau's page says estimates and unlikely, so both paraphrases are fair."
+    },
+    {
+      "id": 14,
+      "claim": "verdict, Usefulness: \"full, to the nearest billion. As a date, there are 2 of them, 315 days apart.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "2026: 8 300 678 396. ... \"population\":8196895859",
+      "verdict": "SUPPORTED",
+      "notes": "8.30 billion and 8.20 billion both round to 8 billion, and the 315 days are recomputed in claim 6."
+    },
+    {
+      "id": 15,
+      "claim": "verdictNote: \"For 1 July 2026 both institutions round to 8 billion. They are 103,782,537 people apart, and India is 45% of that.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from; US Census Bureau, U.S. and World Population Clock",
+      "passage": "356 India 1 476 625 577. ... 900 World 8 300 678 396. ... \"population\":8196895859 ... India 1,429,700,205.",
+      "verdict": "SUPPORTED",
+      "notes": "46,925,372 / 103,782,537 = 45.2%, and both totals round to 8 billion; the rounding is the museum's, and \"both figures\" would say so more exactly than \"both institutions\", which is optional."
+    },
+    {
+      "id": 16,
+      "claim": "verdictNote: The bureau's notes say its clock's estimates \"are not meant to imply that these data are precisely known.\" The clock shows them to the last person.",
+      "source": "US Census Bureau, Notes on the World Population Clock",
+      "passage": "The world population and vital event estimates shown in the clock are not meant to imply that these data are precisely known.",
+      "verdict": "SUPPORTED",
+      "notes": "The quotation is word for word, and the counter in both screenshots shows every digit down to the unit."
+    },
+    {
+      "id": 17,
+      "claim": "In July 2022 the UN said the world's population was projected to reach 8 billion on 15 November 2022.",
+      "source": "United Nations Department of Economic and Social Affairs",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence keeps the UN's own word, projected."
+    },
+    {
+      "id": 18,
+      "claim": "It named the date the Day of 8 Billion.",
+      "source": "United Nations, Day of 8 Billion, un.org/en/dayof8billion",
+      "passage": "marks the milestone Day of 8 Billion by sharing educational material",
+      "verdict": "SUPPORTED",
+      "notes": "The page's title is Day of 8 Billion and it ties the name to 15 November 2022."
+    },
+    {
+      "id": 19,
+      "claim": "On 9 November 2023 the US Census Bureau published a different date: \"the U.S. Census Bureau estimates the world population hit 8 billion on September 26.\"",
+      "source": "US Census Bureau, America Counts",
+      "passage": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "verdict": "SUPPORTED",
+      "notes": "The quotation is word for word and the page is dated November 09, 2023."
+    },
+    {
+      "id": 20,
+      "claim": "The next line reads: \"Emphasis on the word estimates.\"",
+      "source": "US Census Bureau, America Counts",
+      "passage": "Emphasis on the word estimates .",
+      "verdict": "SUPPORTED",
+      "notes": "It is the next line on the page; the space before the full stop comes from the text extraction."
+    },
+    {
+      "id": 21,
+      "claim": "The UN has since issued a new edition of its figures. It puts the world at 8,021,407,192 on 1 July 2022, 137 days before the Day of 8 Billion.",
+      "source": "United Nations Population Division, Data Portal",
+      "passage": "World Population Prospects: The 2024 Revision, custom data acquired via website. ... 2022: 8 021 407 192.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 1 July is day 182 and 15 November is day 319 of 2022, so 137 days; the exhibit rightly gives no crossing date for this edition."
+    },
+    {
+      "id": 22,
+      "claim": "Its digits are drawn, and the page's own text gives the total as 3 commas.",
+      "source": "US Census Bureau, U.S. and World Population Clock; Rounding Errors, this museum's own record",
+      "passage": "The page's own text, read in the same browser, gives that counter as \"World Population ,,,\". ... https://www.census.gov/popclock/images/strip.png",
+      "verdict": "SUPPORTED",
+      "notes": "The saved script copy confirms the first half, since the page builds its counter from an image of digits, strip.png; the 3 commas rest on the record of the browser reading."
+    },
+    {
+      "id": 23,
+      "claim": "The copy of the page a script downloaded has no world total in it. Claude opened the page in Chrome",
+      "source": "US Census Bureau, U.S. and World Population Clock; Rounding Errors, this museum's own record",
+      "passage": "<div id=\"world-pop-container\"> ... <!-- population counter --> ... <p></p>",
+      "verdict": "SUPPORTED",
+      "notes": "Now in the past tense, which matches the record: I searched the copy saved at 01:04 UTC (popclock-page-script-0104utc.html) myself, the world counter in it is empty, and no figure in the file lies between 8 and 9 billion, the only 10-digit populations being 4 of about 1.4 billion."
+    },
+    {
+      "id": 24,
+      "claim": "read the number off the screen: 8,229,985,991, at 01:07 UTC on 23 December 2026",
+      "source": "US Census Bureau, U.S. and World Population Clock; Rounding Errors, this museum's own record",
+      "passage": "The counter under \"World Population\", read off the screen at 01:07:17 UTC on 23 December 2026: 8,229,985,991.",
+      "verdict": "SUPPORTED",
+      "notes": "Both screenshots agree with the reading, digit by digit."
+    },
+    {
+      "id": 25,
+      "claim": "The reading was checked against the address the clock uses, which also gave the total to a script that day.",
+      "source": "US Census Bureau, the address the clock's counter gets its figure from; Rounding Errors, this museum's own record",
+      "passage": "asked at 01:07:19 UTC, gave 8,229,985,995 ... The address the counter uses also gave the total to a script that day. ... \"population\":8230100082 ... \"last_updated\":\"1798040183\"",
+      "verdict": "SUPPORTED",
+      "notes": "The check used the address's answer at 01:07:19 UTC, the page's own config names that address, and a script got the total there again, 8,230,100,082, at 15:36:23 UTC the same day (08.txt, fetched again since round 5); the past tense holds whether or not the address still answers scripts."
+    },
+    {
+      "id": 26,
+      "claim": "At that moment the clock was 1,627,079 people short of the UN's figure for 1 July 2025.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "2025: 8 231 613 070. ... read off the screen at 01:07:17 UTC on 23 December 2026: 8,229,985,991.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 8,231,613,070 - 8,229,985,991 = 1,627,079, and the disclosure says the UN's 2025 total is a projection."
+    },
+    {
+      "id": 27,
+      "claim": "The clock counts nobody. It takes the bureau's midyear figures and draws a straight line between them",
+      "source": "US Census Bureau, Notes on the World Population Clock",
+      "passage": "these estimates are the result of an aggregation of data for individual countries and areas from the International Database (IDB) and a linear interpolation between successive midyear population data.",
+      "verdict": "SUPPORTED",
+      "notes": "A linear interpolation between midyear figures is a straight line between them, and the notes describe no counting by the clock."
+    },
+    {
+      "id": 28,
+      "claim": "in December 2026 meant adding about 2.19 people a second",
+      "source": "US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "\"population_rate\":2.1879166349568746,\"rate_interval\":\"second\"",
+      "verdict": "SUPPORTED",
+      "notes": "2.1879 rounds to 2.19, and the rise to 8,265,893,998 on 1 July 2027 over 31,536,000 seconds gives the same rate."
+    },
+    {
+      "id": 29,
+      "claim": "The UN published a projection. The bureau published an estimate, and said it was \"unlikely this population milestone was reached on that exact date\".",
+      "source": "United Nations Department of Economic and Social Affairs; US Census Bureau, America Counts",
+      "passage": "it’s unlikely this population milestone was reached on that exact date.",
+      "verdict": "SUPPORTED",
+      "notes": "The quoted words are the bureau's, in order, and each office's date carries the label that office gave it."
+    },
+    {
+      "id": 30,
+      "claim": "The bureau cited the UN's date on the same page and asked: \"Why the discrepancy?\"",
+      "source": "US Census Bureau, America Counts",
+      "passage": "For example, the United Nations (U.N.) Population Division estimates the world population reached 8 billion on November 15, 2022 . ... Why the discrepancy?",
+      "verdict": "SUPPORTED",
+      "notes": "Both are on the same page, the UN's date first and the question after it."
+    },
+    {
+      "id": 31,
+      "claim": "Its answer was that many of the most populous countries, \"such as India and Nigeria\", had not conducted a census in over 10 years, and that many countries lack systems that accurately record births and deaths.",
+      "source": "US Census Bureau, America Counts",
+      "passage": "Many of the world’s most populous countries (such as India and Nigeria), haven’t conducted a census in over 10 years, and many countries lack civil registration and vital statistics systems that accurately record births and deaths among their population.",
+      "verdict": "SUPPORTED",
+      "notes": "This is the bureau's own reason, fairly shortened, and the exhibit adds no other cause for the gap."
+    },
+    {
+      "id": 32,
+      "claim": "It added: \"Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart\".",
+      "source": "US Census Bureau, America Counts",
+      "passage": "Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart, and both imply similar overall trends.",
+      "verdict": "SUPPORTED",
+      "notes": "The quotation is word for word, keeps the bureau's condition, and stops at a comma in the original."
+    },
+    {
+      "id": 33,
+      "claim": "The UN has 8,300,678,396, a projection from its 2024 edition. The bureau has 8,196,895,859, which its data marks as an estimate.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "2026: 8 300 678 396. ... \"1782864000\":{\"population\":8196895859,\"estimate\":true,\"projected\":false}",
+      "verdict": "SUPPORTED",
+      "notes": "Each total carries the label its own office gives it, so neither looks firmer than the other."
+    },
+    {
+      "id": 34,
+      "claim": "India is 46,925,372 of the difference, or 45%.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "356 India 1 476 625 577. ... India 1,429,700,205.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 46,925,372 of a net 103,782,537 is 45.2%, and the sentence gives a share, not a cause."
+    },
+    {
+      "id": 35,
+      "claim": "The UN also has 6,740,723 more people in the United States than the US Census Bureau does.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "840 United States of America 349 035 494. ... United States 342,294,771.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 349,035,494 - 342,294,771 = 6,740,723; the bureau's release of 17 December 2026 (content.govdelivery.com/accounts/USCENSUS/bulletins/436c294) also says 342.3 million for 2026, so its newest estimate agrees with the clock's list."
+    },
+    {
+      "id": 36,
+      "claim": "In Pakistan the bureau has 2,414,232 more than the UN.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "586 Pakistan 259 299 792. ... Pakistan 261,714,024.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 261,714,024 - 259,299,792 = 2,414,232."
+    },
+    {
+      "id": 37,
+      "claim": "In November 2026 the bureau revised its figures for 25 countries or areas.",
+      "source": "US Census Bureau, International Database release notes",
+      "passage": "This release of the International Database contains revised estimates and projections for 25 countries or areas, incorporating new data or analysis.",
+      "verdict": "SUPPORTED",
+      "notes": "The page is headed Release Notes: November 2026, and a live fetch of it in round 1 gave the same sentence."
+    },
+    {
+      "id": 38,
+      "claim": "It still has the world reaching 8 billion in 2023.",
+      "source": "US Census Bureau, Notes on the World Population Clock",
+      "passage": "According to estimates and projections last revised in the vintage 2026 release of the IDB, the world population reached 7 billion in 2011 and 8 billion in 2023.",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence gives the year the bureau's notes give, and the bureau's release history lists only 1 release in 2026. For the record, \"still\" is true of the year and not of the day: DataHub's copy of that release (r2.datahub.io, world.csv), whose 2026 and 2027 totals match the clock's address exactly, has 7,993,807,464 on 1 July 2023 and 8,063,012,554 a year later, which puts 8 billion at about 2 August 2023 by the clock's own method. Optional wording: Its notes still give 2023 as the year the world reached 8 billion, and no day."
+    },
+    {
+      "id": 39,
+      "claim": "India last conducted a census in 2011. The reference date for the next, in most of the country, is 1 March 2027.",
+      "source": "Government of India, Ministry of Home Affairs, via the Press Information Bureau",
+      "passage": "The reference date for the 2027 census is \"00:00 hours of the first day of March, 2027\". For Ladakh and the snow-bound areas of Jammu and Kashmir, Himachal Pradesh and Uttarakhand it is 1 October 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "The release says the last census was in 2011, \"most of the country\" covers the snow-bound exceptions, and a search on 23 December 2026 found the reference date unchanged."
+    },
+    {
+      "id": 40,
+      "claim": "The world is due to reach 9 billion in 2037, the UN said in 2022. The bureau's projection is 2038.",
+      "source": "United Nations, Day of 8 Billion, un.org/en/dayof8billion; US Census Bureau, Notes on the World Population Clock",
+      "passage": "it will take approximately 15 years ... until 2037 ... the world population is projected to reach 9 billion in 2038",
+      "verdict": "SUPPORTED",
+      "notes": "Both years match and the UN's is dated to 2022; the UN's word approximately is dropped, which is minor."
+    },
+    {
+      "id": 41,
+      "claim": "Each total for 1 July 2026 has 10 digits. The 2 institutions agree on the first.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "2026: 8 300 678 396. ... \"population\":8196895859",
+      "verdict": "SUPPORTED",
+      "notes": "Compared digit by digit, the first is the only position where the 2 totals match."
+    },
+    {
+      "id": 42,
+      "claim": "source line, UN Data Portal: 8,021,407,192 in 2022; 8,231,613,070 in 2025; 8,300,678,396 in 2026; India 1,476,625,577; China 1,412,914,089; United States of America 349,035,494; Indonesia 287,886,783; Pakistan 259,299,792",
+      "source": "United Nations Population Division, Data Portal",
+      "passage": "Second table on the same portal, 2026, persons: 156 China 1 412 914 089. 356 India 1 476 625 577. 360 Indonesia 287 886 783. 586 Pakistan 259 299 792. 840 United States of America 349 035 494. 900 World 8 300 678 396.",
+      "verdict": "SUPPORTED",
+      "notes": "All 8 figures match the browser note, and Worldometer's table, which cites the same 2024 Revision, gives the same 3 world totals; the UN's January 2026 interim update to that edition changed Togo only, by a search summary of its release note, whose PDF I could not read."
+    },
+    {
+      "id": 43,
+      "claim": "source line, Notes on the World Population Clock: \"a linear interpolation between successive midyear population data\"; the world \"reached 7 billion in 2011 and 8 billion in 2023\"; 9 billion in 2038",
+      "source": "US Census Bureau, Notes on the World Population Clock",
+      "passage": "the world population reached 7 billion in 2011 and 8 billion in 2023. Looking ahead, the world population is projected to reach 9 billion in 2038",
+      "verdict": "SUPPORTED",
+      "notes": "The quotations are word for word, and a live fetch of the page in round 1 gave the same years."
+    },
+    {
+      "id": 44,
+      "claim": "source line, U.S. and World Population Clock: the most populous countries, projected to 1 July 2026: India 1,429,700,205; China 1,405,918,803; United States 342,294,771; Indonesia 287,996,059; Pakistan 261,714,024",
+      "source": "US Census Bureau, U.S. and World Population Clock",
+      "passage": "Populations shown for the Most Populous Countries and on the world map are projected to July 1, 2026. ... India 1,429,700,205. China 1,405,918,803. United States 342,294,771. Indonesia 287,996,059. Pakistan 261,714,024.",
+      "verdict": "SUPPORTED",
+      "notes": "The saved script copy of the page holds the same 5 figures in the same order, and the sentence saying what date they are projected to."
+    },
+    {
+      "id": 45,
+      "claim": "source line, the clock's address: 8,196,895,859 on 1 July 2026, 2.1879166 people a second, and the first plus the second, for the seconds between, gives the counter's reading to the last digit",
+      "source": "US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "\"population_rate\":2.1879166349568746,\"rate_interval\":\"second\" ... \"1782864000\":{\"population\":8196895859,\"estimate\":true,\"projected\":false}",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 175 days and 4,037 seconds is 15,124,037 seconds, times 2.1879166349568746 is 33,090,132.14, and added to 8,196,895,859 that is 8,229,985,991.14; the saved copy of the page names this address in its own config as the source of the world counter."
+    },
+    {
+      "id": 46,
+      "claim": "source line, this museum's own record: what Claude read in Chrome on 23 December 2026, the time of each reading, the screenshots of the clock, the copy of its page a script downloaded at 01:04 UTC, and the data the clock's address returned",
+      "source": "Rounding Errors, this museum's own record",
+      "passage": "The copy a script downloaded at 01:04 UTC, 75,345 bytes (popclock-page-script-0104utc.html), has no world total in it.",
+      "verdict": "SUPPORTED",
+      "notes": "The folder holds readings.json with 5 timed readings, 2 screenshots, the page copy and the saved response; the download time is the record's own."
+    },
+    {
+      "id": 47,
+      "claim": "disclosure: \"The UN's totals for 2025 and 2026 are projections from its 2024 edition, and the bureau's list of countries is \"projected to July 1, 2026\".\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "dated July 2024. ... Populations shown for the Most Populous Countries and on the world map are projected to July 1, 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "Both statements are right, and the quoted words are in the saved copy of the bureau's page."
+    },
+    {
+      "id": 48,
+      "claim": "chart DATA block: the 5 countries' UN and bureau figures and world { un: 8300678396, bureau: 8196895859 }",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "156 China 1 412 914 089. 356 India 1 476 625 577. 360 Indonesia 287 886 783. 586 Pakistan 259 299 792. 840 United States of America 349 035 494. 900 World 8 300 678 396.",
+      "verdict": "SUPPORTED",
+      "notes": "All 12 figures match the sources, reread in this run, and the component is wired in ExhibitLayout.astro for exhibit 035."
+    },
+    {
+      "id": 49,
+      "claim": "chart title \"Where the 103.8 million are\", subtitle, and the bars it computes: India +46.9, China +7.0, United States +6.7, Indonesia −0.1, Pakistan −2.4, Everyone else +45.6",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "900 World 8 300 678 396. ... \"population\":8196895859",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 46,925,372; 6,995,286; 6,740,723; -109,276; -2,414,232; and the rest 45,644,664, which sum to 103,782,537."
+    },
+    {
+      "id": 50,
+      "claim": "chart caption: \"India is 45% of the gap. In Indonesia and Pakistan the bureau has more people than the UN.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, U.S. and World Population Clock",
+      "passage": "360 Indonesia 287 886 783. 586 Pakistan 259 299 792. ... Indonesia 287,996,059. Pakistan 261,714,024.",
+      "verdict": "SUPPORTED",
+      "notes": "The share rounds to 45, and the bureau is higher by 109,276 in Indonesia and 2,414,232 in Pakistan."
+    },
+    {
+      "id": 51,
+      "claim": "chart small print: \"a negative bar is a country where the bureau has more people. The 5 countries are the 5 most populous on the bureau's list.\"",
+      "source": "US Census Bureau, U.S. and World Population Clock",
+      "passage": "\"Most Populous Countries\", \"projected to July 1, 2026\", read at 01:04:25 UTC: India 1,429,700,205. China 1,405,918,803. United States 342,294,771. Indonesia 287,996,059. Pakistan 261,714,024.",
+      "verdict": "SUPPORTED",
+      "notes": "The sign convention matches the code, UN less bureau, and the saved copy of the page numbers the 5 countries 1 to 5 in this order."
+    },
+    {
+      "id": 52,
+      "claim": "chart small print: \"UN: projections from World Population Prospects 2024, read 23 December 2026. Bureau: U.S. and World Population Clock, countries projected to 1 July 2026, world total an estimate, read 23 December 2026.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from; US Census Bureau, U.S. and World Population Clock",
+      "passage": "\"1782864000\":{\"population\":8196895859,\"estimate\":true,\"projected\":false} ... Populations shown for the Most Populous Countries and on the world map are projected to July 1, 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 3 labels is the one the office itself gives, and it agrees with the ledger and the body."
+    },
+    {
+      "id": 53,
+      "claim": "On the figures each has published since, they are 103,782,537 people apart for 1 July 2026.",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "dated July 2024. ... 2026: 8 300 678 396. ... \"1782864000\":{\"population\":8196895859,\"estimate\":true,\"projected\":false}",
+      "verdict": "SUPPORTED",
+      "notes": "The UN's edition is from July 2024, and the bureau's total is the one in its November 2026 release (DataHub's copy has the same 8,196,895,859), so both came after 9 November 2023 and the gap is not pinned to the bureau's 2023 remark."
+    },
+    {
+      "id": 54,
+      "claim": "source line, America Counts: the bureau's date of September 26; \"Emphasis on the word estimates.\"; \"it's unlikely this population milestone was reached on that exact date\"; the UN's date; \"Why the discrepancy?\"; \"Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart\"",
+      "source": "US Census Bureau, America Counts",
+      "passage": "Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart, and both imply similar overall trends.",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 quotations are word for word on the page, in the copy saved again at 15:36 UTC on 23 December 2026."
+    },
+    {
+      "id": 55,
+      "claim": "disclosure: \"The 315 days, the 137 days, the 1,627,079, the 45% and every difference between a UN figure and a bureau figure are this museum's arithmetic.\"",
+      "source": "United Nations Population Division, Data Portal; US Census Bureau, the address the clock's counter gets its figure from",
+      "passage": "2022: 8 021 407 192. ... 2025: 8 231 613 070. 2026: 8 300 678 396. ... \"population\":8196895859",
+      "verdict": "SUPPORTED",
+      "notes": "I recomputed every one of them from these inputs (claims 6, 10, 21, 26, 34, 35, 36 and 49), and neither office prints any of the results in the listed sources."
+    },
+    {
+      "id": 56,
+      "claim": "disclosure: \"The fact-checker agent ran on 23 December 2026, before publication, and its findings were applied and checked again.\"",
+      "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round5.json)",
+      "passage": "\"checkedAt\": \"2026-12-23T03:55:34.481Z\" ... \"checkedAt\": \"2026-12-23T04:01:29.158Z\" ... \"checkedAt\": \"2026-12-23T09:23:25.277Z\" ... \"checkedAt\": \"2026-12-23T15:26:15.068Z\" ... \"checkedAt\": \"2026-12-23T15:29:49.252Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Rounds 1 to 5 carry a stamped time on that day, before the deploy that published the page finished at 15:33:38 UTC, and every claim they left short of SUPPORTED was changed and passed in the next run: 5 from round 1, 1 from round 2, and 2 from round 4 (claims 66 and 68); rounds 3 and 5 left none."
+    },
+    {
+      "id": 57,
+      "claim": "disclosure: \"The DeepSeek second opinion did not run on this exhibit.\"",
+      "source": "Rounding Errors, this museum's own record",
+      "passage": "\"exhibit\": \"023\", ... \"reviewedAt\": \"2026-12-10T09:47:45.704Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The evidence is an absence, checked again in this run: reports/035-world-population/ holds no second-opinion file, and the only working copy at the repo root is the review of exhibit 023 quoted here; the main session reports that DeepSeek answered 402 Insufficient Balance, which I did not see myself."
+    },
+    {
+      "id": 58,
+      "claim": "source line, UN Department of Economic and Social Affairs: \"World population to reach 8 billion on 15 November 2022\", released on World Population Day, 11 July 2022; the projection is from World Population Prospects 2022",
+      "source": "United Nations Department of Economic and Social Affairs",
+      "passage": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "verdict": "SUPPORTED",
+      "notes": "The title and the quotation are word for word; the page names the day as World Population Day, which is 11 July."
+    },
+    {
+      "id": 59,
+      "claim": "source line, United Nations, \"Day of 8 Billion\": projected to reach 8 billion people on 15 November 2022; approximately 15 years, until 2037, for it to reach 9 billion",
+      "source": "United Nations, Day of 8 Billion, un.org/en/dayof8billion",
+      "passage": "On 15 November 2022, the world’s population is projected to reach 8 billion people ... it will take approximately 15 years ... until 2037 ... for it to reach 9 billion",
+      "verdict": "SUPPORTED",
+      "notes": "The source line keeps the UN's words projected and approximately."
+    },
+    {
+      "id": 60,
+      "claim": "source line, International Database release notes: Release of November 2026: revised estimates and projections for 25 countries or areas",
+      "source": "US Census Bureau, International Database release notes",
+      "passage": "This release of the International Database contains revised estimates and projections for 25 countries or areas, incorporating new data or analysis.",
+      "verdict": "SUPPORTED",
+      "notes": "The page is headed Release Notes: November 2026 and lists the 25."
+    },
+    {
+      "id": 61,
+      "claim": "source line, Government of India: press release of 4 June 2025, read in Chrome on 23 December 2026: \"The last Census of India was conducted in 2011\"; the reference date of the next is 1 March 2027 for most of the country",
+      "source": "Government of India, Ministry of Home Affairs, via the Press Information Bureau",
+      "passage": "Posted on 4 June 2025. ... \"The last Census of India was conducted in 2011\". ... \"00:00 hours of the first day of March, 2027\"",
+      "verdict": "SUPPORTED",
+      "notes": "Date, quotation and reference date all match the note of the page, which refuses scripts."
+    },
+    {
+      "id": 62,
+      "claim": "disclosure: \"Claude read the US Census Bureau's clock, the UN's data portal and India's press release in Chrome on 23 December 2026, with the Claude in Chrome extension; the readings, their times and the screenshots are in reports/035-world-population/browser/.\"",
+      "source": "Rounding Errors, this museum's own record",
+      "passage": "\"tool\": \"Claude in Chrome\" ... \"readAt\": \"2026-12-23T01:07:17Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "readings.json lists 5 readings of those 3 sites, each with a time on that day, and both screenshots are in the folder."
+    },
+    {
+      "id": 63,
+      "claim": "disclosure: \"The clock has moved since, so its page no longer shows the figure given here, and that figure was checked against the record.\"",
+      "source": "US Census Bureau, the address the clock's counter gets its figure from; Rounding Errors, this museum's own record",
+      "passage": "\"population\":8230100082 ... \"last_updated\":\"1798040183\"",
+      "verdict": "SUPPORTED",
+      "notes": "By 15:36:23 UTC on 23 December 2026 the total was 114,091 higher than the reading, which is what the clock's own rate gives for the 52,146 seconds between, and I checked the reading against both screenshots and the saved response."
+    },
+    {
+      "id": 64,
+      "claim": "label, the layout's fixed words: \"Made by Claude Code, with minimal human input.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl and the drafting archive's brief.md); the session's transcript, not public",
+      "passage": "There was no researcher run. The main session did the research on 23 December 2026 ... \"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\" ... \"claudeCode\":\"2.1.341\"",
+      "verdict": "SUPPORTED",
+      "notes": "The brief and the log show the research, the draft, the build and the checks done in Claude Code, and the transcript shows that between the request and the message asking for this label the human sent only 4 short messages to carry on, with no sign of an edit to the page by the human."
+    },
+    {
+      "id": 65,
+      "claim": "label (madeNote): \"Claude picked this story itself\"",
+      "source": "the session's transcript, not public",
+      "passage": "(not quoted: the session's transcript is not public)",
+      "verdict": "SUPPORTED",
+      "notes": "The human's request for the next exhibit named no subject, no question about the subject was put to the human, and the first trace of this story in the transcript is Claude opening the clock about 4 minutes after the request."
+    },
+    {
+      "id": 66,
+      "claim": "label (madeNote): \"read figures off 4 pages in my Chrome\"",
+      "source": "Rounding Errors, this museum's own record (browser/readings.json and the drafting archive's brief.md); the session's transcript, not public",
+      "passage": "\"url\": \"https://www.census.gov/popclock/world\" ... \"url\": \"https://population.un.org/dataportal/data/indicators/49/locations/900/start/2020/end/2028/table/pivotbylocation\" ... \"url\": \"https://population.un.org/dataportal/data/indicators/49/locations/900,356,156,840,360,586/start/2026/end/2026/table/pivotbylocation\" ... \"url\": \"https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133845\" ... in the human's own Chrome, with the Claude in Chrome extension, and read them off the screen",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 4 and now right: readings.json lists 5 readings at 4 addresses, the phrase no longer counts the pages opened, and the brief says whose Chrome it was; the fourth page, India's press release, gave 2 dates, 2011 and 1 March 2027."
+    },
+    {
+      "id": 67,
+      "claim": "label (madeNote): \"then wrote, checked and built the exhibit\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl)",
+      "passage": "\"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\" ... \"agent\":\"site-builder\",\"task\":\"Build exhibit 035 into the site\" ... \"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 035\"",
+      "verdict": "SUPPORTED",
+      "notes": "The log has all 3 runs on 23 December 2026, each on a Claude model; the checking was Claude's alone, since the DeepSeek second opinion did not run, and the disclosure says so."
+    },
+    {
+      "id": 68,
+      "claim": "label (madeNote): \"I asked for an exhibit with something fetched through the browser\"",
+      "source": "Rounding Errors, this museum's own record (drafting/2026-12-23-a1ba95c7a0f4fa0af/brief.md); the session's transcript, not public",
+      "passage": "the human asked for this exhibit to be made with something fetched through the browser",
+      "verdict": "SUPPORTED",
+      "notes": "Reworded since round 4 and now right: the public brief says the same in nearly the same words, the transcript bears it out, and the label no longer says the exhibit itself was made in the browser."
+    },
+    {
+      "id": 69,
+      "claim": "label (madeNote): \"asked for this label, and said to publish it\"",
+      "source": "the session's transcript, not public",
+      "passage": "(not quoted: the session's transcript is not public)",
+      "verdict": "SUPPORTED",
+      "notes": "1 message from the human on 23 December 2026 asks for both: a clear label on this exhibit saying how it was made, and publication of everything that was waiting, this exhibit included."
+    },
+    {
+      "id": 70,
+      "claim": "disclosure: \"This entry was drafted with AI. Claude Code made it with minimal human input\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcript, not public",
+      "passage": "\"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"]",
+      "verdict": "SUPPORTED",
+      "notes": "The log shows the draft written by a Claude model in Claude Code, and the evidence for the small human part is the same as for claim 64."
+    },
+    {
+      "id": 71,
+      "claim": "disclosure: \"Claude picked the story, did the research, and wrote, checked and built the page.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl and the drafting archive's brief.md); the session's transcript, not public",
+      "passage": "The main session did the research on 23 December 2026 ... \"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\" ... \"agent\":\"site-builder\",\"task\":\"Build exhibit 035 into the site\" ... \"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 035\"",
+      "verdict": "SUPPORTED",
+      "notes": "The brief and the log cover the research, the writing, the build and the checks, and the choice of story rests on the transcript (claim 65); the next sentence, which gives the voice, the opinions and the errors to the author, takes responsibility and does not say who typed the page."
+    },
+    {
+      "id": 72,
+      "claim": "methodology page, 'Pick' step: \"For exhibit 035 the human left the choice to Claude.\"",
+      "source": "the session's transcript, not public",
+      "passage": "(not quoted: the session's transcript is not public)",
+      "verdict": "SUPPORTED",
+      "notes": "The human's request named no subject and Claude chose one without asking, so the choice was left by silence and not handed over in words, which the sentence does not claim; whether a human picked every other exhibit's topic, as the step says, was not checked here."
+    },
+    {
+      "id": 73,
+      "claim": "label (madeModel): \"Claude Opus 5.6.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"agent\":\"exhibit-drafter\",\"task\":\"Draft exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"] ... \"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 035\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-opus-5-6\"] ... \"model\": \"claude-opus-5-6\"",
+      "verdict": "SUPPORTED",
+      "notes": "The main session, the drafter and this checker ran on Claude Opus 5.6: the public log names it for both agents, and every answer in the main session's transcript names it too; the small model that reads pages for the WebFetch tool is not named in the transcripts, and cost.json lists that work as not counted."
+    },
+    {
+      "id": 74,
+      "claim": "label (madeModel): \"Claude Sonnet 5.5 built the page\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"agent\":\"site-builder\",\"task\":\"Build exhibit 035 into the site\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-sonnet-5-5\"]",
+      "verdict": "SUPPORTED",
+      "notes": "The site-builder's transcript shows it putting the draft into the site, writing the chart, wiring it in and running the build; the later edits to the text and this label were the main session's, which the sentence before covers."
+    },
+    {
+      "id": 75,
+      "claim": "label (madeModel): \"Claude Haiku 5.5 made the commit\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
+      "verdict": "SUPPORTED",
+      "notes": "The committer's transcript shows it making commit 74faf9e, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then 9218b7d, which added a line to the site's history; \"the commit\" is the first."
+    },
+    {
+      "id": 76,
+      "claim": "label (madeCost): \"$20 to $23 at Anthropic's API list prices, from the request to publication.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing; the session's transcripts, not public",
+      "passage": "\"from\": \"2026-12-23T01:00:22Z, when the human asked for it\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\" ... \"agentsUsd\": 12.75 ... \"usd\": 7.71 ... \"usd\": 10.48 ... 20.46 ... 23.23",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand from the tokens of all 303 requests in the transcripts and the prices in source 11: $12.75 for the 4 agents plus $7.71 or $10.48 for the main session is $20.46 or $23.23. The window runs from the request to 48 seconds before the deploy finished, and the main session's only 2 requests in those 48 seconds began this estimate, which cost.json lists as not counted."
+    },
+    {
+      "id": 77,
+      "claim": "label (madeCost): \"It is an estimate, not a bill.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json)",
+      "passage": "\"what\": \"What the tokens spent on exhibit 035 would cost at API list prices. An estimate, not a bill.\"",
+      "verdict": "SUPPORTED",
+      "notes": "The layout puts the words Estimated cost before it, the main session's share is a split and not a measurement, and no bill is claimed; what the count leaves out (claims 91 to 93) can only push the figure up."
+    },
+    {
+      "id": 78,
+      "claim": "disclosure: \"The model and cost lines under the title were added after publication and checked by the same agent.\"",
+      "source": "the session's transcripts, not public",
+      "passage": "(not quoted: the session's transcripts are not public)",
+      "verdict": "SUPPORTED",
+      "notes": "The deploy that published the page finished at 15:33:38 UTC on 23 December 2026 and the 2 lines were first written into it at 15:36:15; the check of them is this run, by the agent that made the 5 checks before publication."
+    },
+    {
+      "id": 79,
+      "claim": "disclosure: \"The cost is this museum's estimate, not a bill: the tokens counted in the session's transcripts, which are not public, at Anthropic's list prices.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing",
+      "passage": "\"tokenCounts\": \"From the transcripts Claude Code keeps on the machine it ran on, 1 count per API request. The transcripts are not public.\"",
+      "verdict": "SUPPORTED",
+      "notes": "It tells a reader in plain words that the figure is the museum's own estimate and that its records cannot be checked from outside, which is clear enough; the sentence after it, added during this run, says where to find what is left out (claim 94)."
+    },
+    {
+      "id": 80,
+      "claim": "disclosure: \"The 4 agents' runs come to $12.75.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing; the session's transcripts, not public",
+      "passage": "\"usd\": 0.648 ... \"usd\": 0.175 ... \"usd\": 11.918 ... \"usd\": 0.007 ... \"agentsUsd\": 12.75",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from each agent's tokens at its own model's prices: $0.6483 for the drafter, $0.1751 for the site-builder, $11.9178 for this checker's 5 rounds and $0.0072 for the committer, which is $12.7484; the committer's run served all 8 exhibits and is counted here in full."
+    },
+    {
+      "id": 81,
+      "claim": "disclosure: \"The main session was working on 8 exhibits\"",
+      "source": "Rounding Errors, this museum's own record (commit 74faf9e and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"usdForAll8Exhibits\": 37.6",
+      "verdict": "SUPPORTED",
+      "notes": "035 and 024 to 030 are 8, the public commit names them all, and the transcript shows work on them inside the window."
+    },
+    {
+      "id": 82,
+      "claim": "disclosure: \"its share for this one comes to $7.71 split by judgement\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"usd\": 7.71 ... \"how\": \"By judgement: each request counted by what it worked on. 47 in full, 27 in part, 159 not at all.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand from the script's list of weights and each request's cost: $7.71, and 47, 27 and 159 make the 233. The weights are Claude's own judgement: set against the list of what each request did they look fair, but no record can prove them, and the words \"split by judgement\" tell the reader so."
+    },
+    {
+      "id": 83,
+      "claim": "disclosure: \"or $10.48 split by how often each request names it\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"usd\": 10.48 ... \"how\": \"By rule: each request that names this exhibit or its sources, times the share of its exhibit mentions that are this one.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed by hand: 105 of the 233 requests name this exhibit or its sources, 45 of those name no other exhibit, and counting the mentions in the other 60 gives $10.48, the figure the script printed."
+    },
+    {
+      "id": 84,
+      "claim": "source line, Anthropic, Claude API pricing: \"Prices per million tokens, read on 23 December 2026. Claude Opus 5.6: input $4, output $20, cache writes $5 for 5 minutes or $8 for 1 hour, cache reads $0.20.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Opus 5.6 For long-running agentic coding and knowledge work ... $4 / MTok ... $20 / MTok ... $5 / MTok ... $8 / MTok ... $0.20 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "The saved page lists them in the order input, output, 5-minute writes, 1-hour writes, cache reads; the transcript shows the page read at 15:33 UTC on 23 December 2026, and I fetched it myself in this run and got the same 5 prices."
+    },
+    {
+      "id": 85,
+      "claim": "source line, Anthropic, Claude API pricing: \"Claude Sonnet 5.5: half of each.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Sonnet 5.5 ... $2 / MTok ... $10 / MTok ... $2.50 / MTok ... $4 / MTok ... $0.10 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "All 5 are half of the Claude Opus 5.6 prices: 2 of 4, 10 of 20, 2.50 of 5, 4 of 8 and 0.10 of 0.20."
+    },
+    {
+      "id": 86,
+      "claim": "source line, Anthropic, Claude API pricing: \"Claude Haiku 5.5, for prompts up to 100,000 tokens: input $0.10, output $0.50, 5-minute cache writes $0.125, cache reads $0.01.\"",
+      "source": "Anthropic, Claude API pricing",
+      "passage": "Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing ... $0.10 / MTok for prompts up to 100,000 tokens ... $0.50 / MTok ... $0.125 / MTok ... $0.01 / MTok",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 match the page; the committer's largest prompt was 32,453 tokens, so these are the prices that apply to it."
+    },
+    {
+      "id": 87,
+      "claim": "source line, this museum's own record: \"reports/035-world-population/cost.json: the token counts, prices and split behind the estimated cost.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json)",
+      "passage": "\"usdPerMillionTokens\" ... \"tokenCounts\" ... \"shareForThisExhibit\"",
+      "verdict": "SUPPORTED",
+      "notes": "The file holds all 3, and its prices are the ones in source 11."
+    },
+    {
+      "id": 88,
+      "claim": "cost.json: the token counts of the 4 agents (7, 7, 47 and 9 requests) and of the main session (233 requests)",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"requests\": 47 ... \"output\": 246849 ... \"cacheRead\": 7677900 ... \"cacheWrite5m\": 1088961 ... \"requests\": 233 ... \"output\": 439584 ... \"cacheRead\": 54924683 ... \"cacheWrite1h\": 2227656",
+      "verdict": "SUPPORTED",
+      "notes": "I could not run the script, so I read it and added up the 4 counts of every request by hand from the transcripts: all 5 rows match to the token. What I could not do is set them against anything else: they are what Claude Code wrote down from each answer, and there is no bill to compare them with."
+    },
+    {
+      "id": 89,
+      "claim": "cost.json: \"agentsUsd\" 12.75, \"usdForAll8Exhibits\" 37.6 and \"totalUsd\" 20.46 and 23.23",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); Anthropic, Claude API pricing",
+      "passage": "\"agentsUsd\": 12.75 ... \"usdForAll8Exhibits\": 37.6 ... 20.46 ... 23.23",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed: 500 input, 439,584 output, 54,924,683 cache-read and 2,227,656 1-hour cache-write tokens at $4, $20, $0.20 and $8 a million are $37.5999; 12.75 + 7.71 = 20.46 and 12.75 + 10.48 = 23.23. No request in the transcripts used fast mode, batch or US-only processing, so the standard prices apply."
+    },
+    {
+      "id": 90,
+      "claim": "cost.json: the window, 01:00:22 to 15:32:50 UTC on 23 December 2026, and the prices read at 15:33",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"from\": \"2026-12-23T01:00:22Z, when the human asked for it\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\" ... \"readAt\": \"2026-12-23T15:33Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The transcripts give the request at 01:00:22, the push between 15:32:13 and 15:32:24, the start of the deploy between 15:32:26 and 15:32:44, its end at 15:33:38, and the reading of the price page between 15:33:38 and 15:33:47, all UTC. The draft of this report archived as round 6 gave the push the deploy's times."
+    },
+    {
+      "id": 91,
+      "claim": "cost.json, \"notCounted\": \"The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21, and the transcripts give no token counts for them.\"",
+      "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
+      "passage": "\"WebFetch\":22,\"WebSearch\":8",
+      "verdict": "SUPPORTED",
+      "notes": "Counted call by call in this checker's transcript: 8 searches and 21 page reads in the 5 rounds before publication, and the 22nd page read in the public log is this run's own, of the price page. The line said 16 and 42 when this run first read it (the draft archived as round 6), because the script had counted each call twice, once where it was made and once in the copy kept with the next request; it was corrected during the run and is judged here as it now stands. The token counts and the dollars were not affected."
+    },
+    {
+      "id": 92,
+      "claim": "cost.json, \"notCounted\": \"Any request Claude Code makes without writing it to the transcript.\"",
+      "source": "the session's transcripts, not public",
+      "passage": "(not quoted: the session's transcripts are not public)",
+      "verdict": "SUPPORTED",
+      "notes": "There are such requests: the main session's context, about 370,000 tokens each time, was summarized 4 times inside the window, and no request for a summary is among the 233. Reading that much 4 times is about $0.30 at Claude Opus 5.6's cache-read price, for all 8 exhibits together and before the summaries themselves."
+    },
+    {
+      "id": 93,
+      "claim": "cost.json, \"notCounted\": \"Work after publication, including this estimate and its own check.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"agent\": \"fact-checker, 5 rounds\" ... \"to\": \"2026-12-23T15:32:50Z, just after it was pushed and its deploy started\"",
+      "verdict": "SUPPORTED",
+      "notes": "The count stops at 15:32:50 UTC, before the estimate was made and before this sixth run, so neither is in it."
+    },
+    {
+      "id": 94,
+      "claim": "disclosure: \"cost.json lists what the count leaves out, all of which would add to it.\"",
+      "source": "Rounding Errors, this museum's own record (reports/035-world-population/cost.json); the session's transcripts, not public",
+      "passage": "\"notCounted\" ... The web searches and page reads behind the WebSearch and WebFetch tools: the fact-checker made 8 and 21 ... Any request Claude Code makes without writing it to the transcript. ... Work after publication, including this estimate and its own check.",
+      "verdict": "SUPPORTED",
+      "notes": "Added during this run and checked as it now stands: all 3 lines name extra use, which could only raise the figure, and I found nothing left out that they do not cover. The sentence speaks of what is left out and not of the main session's split, which could be off in either direction."
+    },
+    {
+      "id": 95,
+      "claim": "disclosure: \"Every figure was checked against the linked primary source before publishing.\"",
+      "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round5.json)",
+      "passage": "\"checkedAt\": \"2026-12-23T15:29:49.252Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Not listed in the earlier rounds, and it now has to cover the cost figures too. Rounds 1 to 5 checked the page's figures before its deploy finished at 15:33:38 UTC, and this run checked the cost figures while they were still uncommitted, so not yet published; the 2 things no link shows, the clock's old reading and the token counts, are named as such in the same disclosure."
+    }
+  ]
+}

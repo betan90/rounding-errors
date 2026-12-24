@@ -1,0 +1,58 @@
+{
+  "exhibit": "034",
+  "fetchedAt": "2026-12-24T03:32:07.589Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "Statistics South Africa",
+      "text": "Census 2022 Statistician-General presentation, 10 October 2023: \"South Africa's Population on 2 February 2022\" of \"62,027,503\"; individuals counted where they were on census night, \"2nd February 2022\"; net undercount rate for persons, \"RSA 31,06\".",
+      "url": "https://census.statssa.gov.za/assets/documents/2022/Census_2022_SG_Presentation_10102023.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 34284,
+      "sha256": "70c27962247ab4f824ee75d8521cf51fecdcf23ecc7b75e4cbc44af42511fcc4"
+    },
+    {
+      "id": "02",
+      "name": "Statistics South Africa",
+      "text": "Media release, Census 2022 Population Count Results, 10 October 2023: the date of the announcement and the census reference night of 2 February 2022.",
+      "url": "https://www.statssa.gov.za/?p=16716",
+      "status": "failed",
+      "error": "only 0 characters of text"
+    },
+    {
+      "id": "03",
+      "name": "Statistics South Africa",
+      "text": "Mid-year population estimates 2022 (released 28 July 2022): \"The population of South Africa is estimated to be 60,6 million by the end of June 2022.\"",
+      "url": "https://www.statssa.gov.za/?p=15601",
+      "status": "failed",
+      "error": "only 0 characters of text"
+    },
+    {
+      "id": "04",
+      "name": "Statistics South Africa",
+      "text": "Media advisory, 21 July 2022, in the July 2022 archive: the 2022 Mid-year population estimates report to be released at a media briefing \"to be held on Thursday, 28 July 2022 in Pretoria.\"",
+      "url": "https://www.statssa.gov.za/?m=202207",
+      "status": "failed",
+      "error": "only 0 characters of text"
+    },
+    {
+      "id": "05",
+      "name": "Tom Moultrie and Rob Dorrington, Centre for Actuarial Research, University of Cape Town",
+      "text": "The 2022 South African Census, a technical report prepared for the South African Medical Research Council, June 2024: the total \"derived from an enumerated population of 36.59 million people\", plus \"16.78 million people identified from the PES but not recorded in the census enumeration\" and \"an estimated 8.66 million people who were estimated to be missed in both\"; the undercount of 31.06%, \"more than double that observed in 2011\" (14.6%, Table 8); credible prior estimates from \"the Institute for Health Metrics and Evaluation's 57.2 million\" to Stats SA's mid-year estimate of 60.3 million (page 9); \"might be overstated by approximately one million people\" (pages 2 and 3); \"Uncritical use of the 2022 census results for policy and planning purposes would be unwise, pending a full review of the 2022 census results\" (page 3); the title page date, June 2024.",
+      "url": "https://www.samrc.ac.za/sites/default/files/attachments/2024-07/CensusReport.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 164358,
+      "sha256": "0e696846efea62bcce59f87cd1b80fca60e62c8d3f9bf44ff2031aab52ba380a"
+    },
+    {
+      "id": "06",
+      "name": "Statistics South Africa",
+      "text": "Statistics South Africa Responds to Concerns over Census Data Quality, 11 July 2024: the review \"released on July 9, 2024\"; \"the claims made about the Census 2022 results not meeting standards are unfounded and misleading\" and \"The numbers from the Census 2022 Report serve as counts for government planning and resource allocation every decade.\"",
+      "url": "https://www.statssa.gov.za/?p=17379",
+      "status": "failed",
+      "error": "only 82 characters of text"
+    }
+  ]
+}

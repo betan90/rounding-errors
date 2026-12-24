@@ -1,0 +1,1883 @@
+{
+  "exhibit": "035",
+  "reviewedAt": "2026-12-24T02:11:19.970Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 59066,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give two different estimates of when the world reached 8 billion (UN: 15 November 2022; Census Bureau: 26 September 2023), not a claim that the world passed 8 billion twice, and the Census Bureau explicitly says it is unlikely the milestone was reached on that exact date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN's 15 November 2022 date is confirmed, but the Census Bureau's date is given as September 26 (2023) in the 2023 article, while the later vintage 2026 clock notes say the world population reached 8 billion in 2023 — no source states 26 September 2023.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN sources give 15 November 2022 and the Census Bureau gives 26 September 2023 for reaching 8 billion, and the gap between those two dates is 315 days.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "quoteFound": true,
+      "sourceComplete": null,
+      "reasoning": "Source 01 states the UN projection of 8 billion on 15 November 2022 from World Population Prospects 2022, released on World Population Day (11 July 2022), matching the claim's date and attribution.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Census Bureau article dated November 09, 2023 states the bureau estimates the world population hit 8 billion on September 26, which in that 2023 article means 26 September 2023.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 gives the Census Bureau's 8-billion date as September 26 (2023) and the UN's as November 15, 2022, and the gap between those two dates is 315 days.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "World (location 900), persons: 2020: 7 887 001 292. 2021: 7 954 448 392. 2022: 8 021 407 192.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives the UN 2024 revision (WPP2024) world total for 2022 as 8,021,407,192, and its data notes state the series is \"Total Population, as of 1 July\", matching the claim's date and figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "2026: 8 300 678 396",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives the UN World Population Prospects 2024 Revision median projection for the world in 2026 as 8,300,678,396, and its data notes state the series is \"Total Population, as of 1 July\", matching the claim's date, edition and figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "8,196,895,859 on 1 July 2026",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 states the Census Bureau counter's underlying figure was 8,196,895,859 on 1 July 2026, and Source 08's monthly estimate for that date matches exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "World (location 900), persons: 2020: 7 887 001 292. 2021: 7 954 448 392. 2022: 8 021 407 192. 2023: 8 091 734 930. 2024: 8 161 972 573. 2025: 8 231 613 070. 2026: 8 300 678 396.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN 2024 revision gives 1 July 2026 world 8,300,678,396 and India 1,476,625,577, while the Census Bureau clock data gives 8,196,895,859 and 1,429,700,205, and the differences are exactly 103,782,537 and 46,925,372.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the exact figure and timestamp, but attributes the counter to \"World Population\" rather than the US Census Bureau.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the series TPopulation1July is \"Total Population, as of 1 July",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 states the UN series is \"Total Population, as of 1 July\", and Sources 07/08 show the Census clock counter advancing (8,229,985,991 at 01:07:17 UTC vs 8,229,985,995 at 01:07:19 UTC, with a rate of 2.1879166 people a second), so both parts of the note are borne out.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The UN called its date a projection. The bureau called its date an estimate, and unlikely to be exact.",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "Source 01 says the global population \"is projected to reach 8 billion on 15 November 2022,\" and Source 04 says the Census Bureau \"estimates the world population hit 8 billion on September 26\" while noting \"it's unlikely this population milestone was reached on that exact date,\" so the claim's characterization of both agencies' wording is accurate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source states a \"verdict\" or \"usefulness\" rating, and the claim's fragmentary wording (\"full, to the nearest billion\", \"2 of them, 315 days apart\") matches nothing in the sources; the sources give differing 8-billion dates (15 November 2022 per UN, 26 September per Census 2023 article, 2023 per the 2026 clock notes) but never a 315-day gap or a nearest-billion figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give UN 1 July 2026 as 8,300,678,396 and Census as 8,196,895,859 (a gap of 103,782,537), but neither institution \"rounds to 8 billion\" (both round to 8.3 billion), and no source states India is 45% of the gap.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The world population and vital event estimates shown in the clock are not meant to imply that these data are precisely known.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 states the clock's estimates are not meant to imply precise knowledge, and Source 07 records the counter displaying an exact figure to the last person (8,229,985,991).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the projection for 15 November 2022 and says it was released on World Population Day (11 July), which matches the claim's July 2022 date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "On 15 November 2022, the world’s population is projected to reach 8 billion people, a milestone in human development.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02, titled \"Day of Eight Billion,\" states the 15 November 2022 date for the world reaching 8 billion, and Source 01 confirms the same date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 is dated November 09, 2023 and contains the quoted sentence verbatim, with the Census Bureau's September 26 estimate contrasted against the UN's November 15, 2022 date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Emphasis on the word estimates .",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 contains the sentence \"Emphasis on the word estimates .\" verbatim, matching the claim's quotation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "World (location 900), persons: 2020: 7 887 001 292. 2021: 7 954 448 392. 2022: 8 021 407 192.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives the 2024 Revision figure of 8,021,407,192 for 2022 (mid-year, i.e. 1 July per the data notes), and Source 02 dates the Day of 8 Billion to 15 November 2022, which is 137 days later.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the page's own text gives the counter as \"World Population ,,,\" which contains three commas, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only shows a container element with an empty paragraph and a comment, and says nothing about a script-downloaded copy lacking a world total or about Claude opening the page in Chrome.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the counter read off the screen at 01:07:17 UTC on 23 December 2026 was 8,229,985,991, matching the claim's number and time.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Checked against the address the counter gets its figure from, https://www.census.gov/popclock/data/population.php/world, asked at 01:07:19 UTC: 8,229,985,995 then, 8,196,895,859 on 1 July 2026, and a rate of 2.1879166 people a second.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 states the on-screen reading was checked against the clock's data address, and Source 08 shows that address returned a JSON world population figure (8230100082) to a script on 20261223.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give the clock reading (8,229,985,991 on 23 December 2026) and the UN 2025 mid-year figure (8,231,613,070), but no source states the difference of 1,627,079, and the claim's \"at that moment\" comparison is not made anywhere in the texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Instead, these estimates are the result of an aggregation of data for individual countries and areas from the International Database (IDB) and a linear interpolation between successive midyear population data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Census Bureau's own notes state the clock's figures come from aggregating IDB country data and linearly interpolating between successive midyear population data, which matches the claim's description of midyear figures joined by a straight line.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "a rate of 2.1879166 people a second",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 records the Census Bureau world population clock read on 23 December 2026 with a rate of 2.1879166 people a second, and Source 08's data feed gives population_rate 2.1879166349568746 per second for date 20261223, which rounds to about 2.19 people a second.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26. Emphasis on the word estimates . There are many sources of uncertainty in estimating the global population, and it’s unlikely this population milestone was reached on that exact date.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN sources describe the 8 billion figure as a projection, while the Census Bureau calls its own figure an estimate and states it is unlikely the milestone was reached on that exact date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "For example, the United Nations (U.N.) Population Division estimates the world population reached 8 billion on November 15, 2022 .   Only around 4% of the world population (all in Africa) lives in a country with very high fertility — above 5 children per woman. Even in countries with very high fertility, fertility is generally lower than it was in the past.   Why the discrepancy?",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Census Bureau article cites the UN's November 15, 2022 date and then poses the question \"Why the discrepancy?\" on the same page.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Many of the world’s most populous countries (such as India and Nigeria), haven’t conducted a census in over 10 years, and many countries lack civil registration and vital statistics systems that accurately record births and deaths among their population.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 contains this exact sentence, matching the claim's quotation and both of its points.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Given the lack of precise population data worldwide, the U.N. and Census Bureau estimates are not that far apart, and both imply similar overall trends.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim's quotation matches the US Census Bureau article's wording exactly, and the source attributes the statement to itself.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "World (location 900), persons: 2020: 7 887 001 292. 2021: 7 954 448 392. 2022: 8 021 407 192. 2023: 8 091 734 930. 2024: 8 161 972 573. 2025: 8 231 613 070. 2026: 8 300 678 396.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives the UN 2024 Revision figure of 8,300,678,396 for 2026, and Source 08 shows the Census Bureau's 8,196,895,859 for 1 July 2026 flagged \"estimate\":true, matching both halves of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source gives a difference of 46,925,372 or a 45% share for India; the closest figures are the 2026 India–China gap (about 63.7 million in Source 03, about 23.8 million in Source 07), and no source computes any such percentage.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source gives a UN figure for the United States population; the only US figures are from the Census Bureau (349,035,494 in 2026 per Source 03's portal table, 342,294,771 per Source 07), so the claimed 6,740,723 difference cannot be checked or derived from the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give Pakistan figures of 259,299,792 (UN, 2026) and 261,714,024 (Census, projected to July 1, 2026), a difference of 2,414,232, but no source states this comparison or figure, and the claim's wording (\"the bureau has 2,414,232 more than the UN\") is not found in any source.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This release of the International Database contains revised estimates and projections for 25 countries or areas, incorporating new data or analysis.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The November 2026 IDB release notes state that the release contains revised estimates and projections for 25 countries or areas, matching the claim's figure and date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to estimates and projections last revised in the vintage 2026 release of the IDB, the world population reached 7 billion in 2011 and 8 billion in 2023.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Census Bureau's World Population Clock notes state that, per the vintage 2026 IDB release, the world population reached 8 billion in 2023, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The last Census of India was conducted in 2011\". The reference date for the 2027 census is \"00:00 hours of the first day of March, 2027\".",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 09 states the last census was in 2011 and the 2027 census reference date is the first day of March 2027, with an earlier date (1 October 2026) only for Ladakh and snow-bound areas, so \"most of the country\" is consistent.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "While it took the global population 12 years to grow from 7 to 8 billion, it will take approximately 15 years—until 2037— for it to reach 9 billion",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN's 2022 page gives 2037 for 9 billion, and the Census Bureau's clock notes (vintage 2026) project 9 billion in 2038.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "900 World 8 300 678 396",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN 2024 figure for 2026 (8,300,678,396) has 10 digits, but the Census Bureau's 1 July 2026 figure (8,196,895,859) has 10 digits too and the two differ in the first digit (8 vs 8 — same first digit, but the claim's \"agree on the first\" is ambiguous and the sources give no such comparison; the Census figure is 8,196,895,859 while UN is 8,300,678,396, so they agree only on the leading 8, and the claim's second sentence is not stated in any source).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "World (location 900), persons: 2020: 7 887 001 292. 2021: 7 954 448 392. 2022: 8 021 407 192. 2023: 8 091 734 930. 2024: 8 161 972 573. 2025: 8 231 613 070. 2026: 8 300 678 396.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Every figure in the claim matches the UN Data Portal readings exactly, including the 2026 country figures (India 1 476 625 577, China 1 412 914 089, USA 349 035 494, Indonesia 287 886 783, Pakistan 259 299 792).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Instead, these estimates are the result of an aggregation of data for individual countries and areas from the International Database (IDB) and a linear interpolation between successive midyear population data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 05 states the clock uses \"a linear interpolation between successive midyear population data\" and that, per the vintage 2026 IDB, \"the world population reached 7 billion in 2011 and 8 billion in 2023\" and \"is projected to reach 9 billion in 2038,\" matching every element of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Most Populous Countries\", \"projected to July 1, 2026\", read at 01:04:25 UTC: India 1,429,700,205. China 1,405,918,803. United States 342,294,771. Indonesia 287,996,059. Pakistan 261,714,024.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 records exactly these five figures for the most populous countries projected to 1 July 2026, matching the claim's numbers and order.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "8,196,895,859 plus that rate, for the seconds from 1 July 2026 to 01:07:17 UTC on 23 December 2026, is 8,229,985,991.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 07 states the 1 July 2026 figure of 8,196,895,859 and the rate of 2.1879166 people a second, and Source 08's JSON confirms both (8196895859 and 2.1879166349568746), with Source 07 showing the arithmetic reproduces the counter reading exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions only the script-downloaded copy at 01:04 UTC and its lack of a world total, saying nothing about the museum's record, Claude's Chrome readings, timestamps, clock screenshots, or the clock address's returned data.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Most Populous Countries\", \"projected to July 1, 2026",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 gives UN 2024-revision figures for 2025 and 2026 (8,231,613,070 and 8,300,678,396) from World Population Prospects: The 2024 Revision, and Source 07 labels the Census Bureau's country list \"projected to July 1, 2026\", matching both halves of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Second table on the same portal, 2026, persons: 156 China 1 412 914 089. 356 India 1 476 625 577. 360 Indonesia 287 886 783. 586 Pakistan 259 299 792. 840 United States of America 349 035 494. 900 World 8 300 678 396.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN 2026 world figure of 8,300,678,396 matches Source 03 exactly, and the Census Bureau world figure of 8,196,895,859 matches the 1 July 2026 monthly estimate in Source 08 (and Source 07), with the five countries' UN figures also present in Source 03.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contain the chart title \"Where the 103.8 million are\" or any of the listed bar values (India +46.9, China +7.0, United States +6.7, Indonesia −0.1, Pakistan −2.4, Everyone else +45.6); the sources only give population totals and projections, not these computed changes.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 50,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source contains this chart caption or any statement about India being 45% of a gap; the sources only give differing population figures (e.g., UN 2026 India 1,476,625,577 vs Census 1,429,700,205; Indonesia 287,886,783 vs 287,996,059; Pakistan 259,299,792 vs 261,714,024), and none computes a 45% share.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 51,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains this chart small print or any statement about negative bars or a comparison of the bureau's list with another list; the sources only give population figures and rankings (e.g., India, China, United States, Indonesia, Pakistan) without such a chart note.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 52,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects: The 2024 Revision, custom data acquired via website.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 03 confirms the UN figures come from World Population Prospects 2024 read on 23 December 2026, and Sources 07–08 confirm the Census Bureau clock's country figures are projected to 1 July 2026 with the world total marked as an estimate, read 23 December 2026.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 53,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "900 World 8 300 678 396",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The UN 2024 revision gives 8,300,678,396 for 2026 and the Census clock's data endpoint gives 8,196,895,859 for 1 July 2026, a difference of 103,782,537.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 54,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Using data from the International Database , the U.S. Census Bureau estimates the world population hit 8 billion on September 26.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 04 contains every element of the claim verbatim, including the September 26 date, \"Emphasis on the word estimates.\", \"it's unlikely this population milestone was reached on that exact date\", the UN's November 15, 2022 date, \"Why the discrepancy?\" and the \"not that far apart\" sentence.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 55,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains this disclosure statement or any of the figures it cites (315 days, 137 days, 1,627,079, 45%), so the claim cannot be checked against them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 56,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists several \"checkedAt\" timestamps on 23 December 2026 and says nothing about a fact-checker agent, pre-publication timing, or findings being applied and re-checked.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 57,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only gives an exhibit identifier and a review timestamp, with no mention of DeepSeek or whether any second opinion ran.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 58,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The global population is projected to reach 8 billion on 15 November 2022, and India is projected to surpass China as the world’s most populous country in 2023, according to World Population Prospects 2022 , released today on World Population Day.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's headline and first sentence give the 15 November 2022 date, attribute it to World Population Prospects 2022, and say it was released on World Population Day; the 11 July date is not in the source text but is consistent with the claim's framing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 59,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "On 15 November 2022, the world’s population is projected to reach 8 billion people, a milestone in human development.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 states the 15 November 2022 projection for 8 billion and that it will take approximately 15 years—until 2037—to reach 9 billion, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 60,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This release of the International Database contains revised estimates and projections for 25 countries or areas, incorporating new data or analysis.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The November 2026 IDB release notes state exactly that the release contains revised estimates and projections for 25 countries or areas.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 61,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The last Census of India was conducted in 2011",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 09 is a note of the PIB release posted 4 June 2025, read in Chrome on 23 December 2026, quoting \"The last Census of India was conducted in 2011\" and giving the reference date as \"00:00 hours of the first day of March, 2027\" for the country, with 1 October 2026 only for Ladakh and snow-bound areas.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 62,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the Claude in Chrome tool and a 23 December 2026 reading time, but it does not mention the Census Bureau, UN portal, India's press release, or the reports/035-world-population/browser/ screenshots.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 63,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [
+        "10"
+      ],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains this disclosure statement or any wording about the clock having moved or a figure being checked against a record; the claim is a meta-statement about the article itself that the sources do not address.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 64,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions Claude Code version and an agent task but contains no label or fixed words stating \"Made by Claude Code, with minimal human input.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 65,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mention any story selection or \"madeNote\" label; the claim is about the article's own editorial process, which the sources do not address.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 66,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists four URLs and states they were viewed in the human's own Chrome with the Claude in Chrome extension and read off the screen, matching the claim of reading figures off 4 pages in Chrome.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 67,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage shows separate agents that drafted, fact-checked, and built exhibit 035, but it does not establish the sequence \"wrote, checked and built\" or that a single label madeNote applies.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 68,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states directly that the human asked for the exhibit to be made with something fetched through the browser, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 69,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mention any label, note, or request to publish one; the claim's content appears nowhere in the provided texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 70,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists an agent, task, exhibit number, and model name, and contains no disclosure statement about AI drafting or minimal human input.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 71,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage shows separate agents (exhibit-drafter, site-builder, fact-checker) performing drafting, building, and fact-checking tasks, and does not state that Claude picked the story or wrote the page.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 72,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains a methodology page or a \"Pick\" step, and none mentions a human leaving a choice to Claude for exhibit 035.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 73,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only shows the model identifier \"claude-opus-5-6\" and never states a label of \"Claude Opus 5.6.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 74,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists \"claude-sonnet-5-5\" as a model in the task metadata but never states that it built the page or that the label \"Claude Sonnet 5.5 built the page\" was applied.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 75,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists \"claude-haiku-5-5\" as the model for the committer agent's commit-and-push task on exhibit 035, which directly matches the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 76,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage gives a from/to span matching \"request to publication\" and cost figures of 20.46 and 23.23, which round to the claimed $20 to $23 range.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 77,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage explicitly states that the value is \"An estimate, not a bill,\" matching the claim's label.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 78,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources contains any disclosure statement about model and cost lines added after publication, so the quoted claim appears nowhere in the provided texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 79,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage confirms the transcripts are not public and that counts come from them, but says nothing about the cost being the museum's estimate, a bill, or Anthropic's list prices.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 80,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage explicitly reports an \"agentsUsd\" value of 12.75, matching the claimed $12.75 total for the agents' runs.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 81,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions a field \"usdForAll8Exhibits\" and work on exhibits 035 and 024–030, but never states that the main session was working on 8 exhibits.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 82,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage gives the amount 7.71 and states it is split \"By judgement,\" matching the claim's $7.71 split by judgement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 83,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the amount is $10.48 and that it is allocated by each request naming the exhibit times the share of exhibit mentions that are this one, which matches the claim's \"split by how often each request names it.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 84,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Claude Opus 5.6 For long-running agentic coding and knowledge work $4 / MTok $20 / MTok $5 / MTok $8 / MTok $0.20 / MTok",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The pricing table lists Claude Opus 5.6 at $4 input, $20 output, $5 for 5-minute cache writes, $8 for 1-hour cache writes and $0.20 for cache hits, all per MTok, and the page is dated 23 December 2026 in the reading note.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 85,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The pricing page lists Claude Sonnet 5.5 at $2/$10 per MTok (and $1/$5 batch) but contains no phrase \"half of each\" or any statement matching the claim's wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 86,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing $0.10 / MTok for prompts up to 100,000 tokens $0.50 / MTok $0.125 / MTok $0.20 / MTok $0.01 / MTok",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The pricing table lists Claude Haiku 5.5 at $0.10 input and $0.50 output per MTok for prompts up to 100,000 tokens, with 5-minute cache writes at $0.125 and cache hits at $0.01, matching every figure in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 87,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists three field names and never identifies them as coming from \"reports/035-world-population/cost.json\" or as this museum's own record of the cost estimate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 88,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage shows request counts of 47 and 233, but does not mention the 7, 7, and 9 request counts or identify which entries are agents versus the main session.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 89,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms agentsUsd 12.75, usdForAll8Exhibits 37.6, and the values 20.46 and 23.23, but it does not show that 20.46 and 23.23 are the \"totalUsd\" field.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 90,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage gives the exact window endpoints (01:00:22Z to 15:32:50Z on 2026-12-23) and a readAt of 15:33Z, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 91,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the counts of 8 WebSearch and 22 WebFetch (not 21), but says nothing about token counts or the \"notCounted\" field.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 92,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "11"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mention cost.json, Claude Code, or a \"notCounted\" field; the only Anthropic source is API pricing documentation, which contains nothing matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 93,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only mentions a fact-checker agent and a timestamp, and contains nothing about cost.json or a \"notCounted\" field excluding work after publication.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 94,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage's \"notCounted\" list enumerates items excluded from the count (web searches, page reads, untranscribed requests, post-publication work), which supports the claim that cost.json lists what the count leaves out and that these would add to it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 95,
+      "mode": "passage",
+      "notFetched": [
+        "10"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only gives a timestamp field and says nothing about figures being checked against primary sources before publishing.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

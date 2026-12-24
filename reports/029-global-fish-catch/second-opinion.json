@@ -1,0 +1,795 @@
+{
+  "exhibit": "029",
+  "reviewedAt": "2026-12-24T02:57:01.362Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 77580,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In contrast, the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states FAO reported catches reached 86 million tonnes in 1996 while reconstructed catches peaked at 130 million tonnes, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to Pauly and Zeller, global fisheries catches hit a peak of 130 million tons a year in 1996, and they have been declining strongly since then. This is substantially higher than the data collected by the Food and Agriculture Organization of the United Nations (FAO), which report that catches reached 86 million tons in 1996 and have fallen only slightly.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give a reconstructed 1996 peak of 130 million tonnes against FAO-reported 86 million tonnes, a difference of 44 million tonnes, and the reconstruction is explicitly reported landings plus estimates of unreported catch.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since. Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give two 1996 peaks — 130 million tonnes reconstructed versus 86 million tonnes reported by FAO — a difference of 44 million tonnes, matching the teaser's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the phrase \"The numbers: the world's marine fish catch, as reported to the FAO and as reconstructed\" or any equivalent ledger title; the sources only describe the reported and reconstructed catch trajectories (e.g., 86 mt vs 130 mt in 1996) without this title.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO statistics suggest that, starting in 1950, the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) increased fairly steadily to 86 million tonnes (mt) in 1996, stagnated and then slowly declined to around 77 mt by 2010",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states FAO-reported catch reached 86 million tonnes in 1996, and Source 02 corroborates that FAO data report catches of 86 million tons in 1996.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In contrast, the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states the reconstructed catch peaked at 130 million tonnes in 1996, matching the claim's figure and year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "In contrast, the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since. Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources give 130 mt reconstructed versus 86 mt reported in 1996 (a 44 mt difference), but the only percentage stated is 53% overall, not 51%, and no source gives a 51% gap figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "though it exhibited a gradual decline (−0.38 mt·per year)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the FAO reported catch declined at −0.38 mt per year after the 1996 peak, matching the claim's 0.38 million tonnes per year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "since the year of peak catches in 1996, the reconstructed catch declined strongly at a mean rate of −1.22 mt·per year",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the reconstructed catch declined at a mean rate of −1.22 mt per year since the 1996 peak, matching the claimed 1.22 million tonnes per year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "We find that reconstructed global catches between 1950 and 2010 were 50% higher than data reported to FAO suggest, and are declining more strongly since catches peaked in the 1990s.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The paper's introduction states exactly that reconstructed global catches from 1950 to 2010 were 50% higher than FAO-reported data, matching the claim's figure and period.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states that reconstructed catches are overall 53% higher than reported data, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains the quoted sentence or any statement that the reported figures are the FAO data as the paper used them in 2016; the paper was published in January 2016 and used FAO data through 2010, but the claim's specific wording is absent.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO statistics suggest that, starting in 1950, the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) increased fairly steadily to 86 million tonnes (mt) in 1996",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly states that FAO's world catch is actually landings because discarded catches are explicitly excluded from the global FAO data set.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains any statement about fraud being detected or \"nobody\" being responsible; the claim's quoted text appears nowhere in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Pauly and Zeller paper explicitly states that discarded catches are excluded from the global FAO data set, and the Cressey article likewise notes official statistics do not account for fish thrown back as discards.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This means that many official statistics do not account for a huge amount of the world's fisheries catch, such as that by small-scale and subsistence fisheries or fish thrown back as ‘discards'—species other than those being hunted.",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The claim is only a fragment (\"Some of the catch added back was illegal\"), and the sources do state that reconstructed catches include illegal and otherwise unreported catch that official statistics omit, so the substance is supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source makes this distinction about the headline figure's usefulness; the Pauly and Zeller paper states the reconstructed catch includes discards (catch = landings plus discards), and the Cressey article only reports the 130 vs 86 million ton figures and the FAO's reservations, without any such verdict.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO statistics suggest that, starting in 1950, the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) increased fairly steadily to 86 million tonnes (mt) in 1996",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the FAO-reported catch reached 86 million tonnes in 1996, and Source 02 corroborates that FAO data report catches of 86 million tons in 1996.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "According to Pauly and Zeller, global fisheries catches hit a peak of 130 million tons a year in 1996, and they have been declining strongly since then.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources state the reconstructed catch peaked at 130 million tonnes in 1996, and the reconstruction explicitly adds small-scale, recreational, illegal and discarded catch to the reported data.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The reconstructed total catches therefore represent a decline of over three times that of the reported data as presented by FAO on behalf of countries.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the reconstructed catch declined at −1.22 mt·per year versus −0.38 mt·per year for reported catches since 1996, a decline of over three times, matching the claim's \"about 3 times as fast.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO adds that it has some \"technical reservations\" about the trends identified, but \"agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment\".",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Nature News article reports an FAO statement expressing technical reservations about the trends while agreeing that catch statistics can and should be improved, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a chart note asserting that the ledger already contains the paper's two peaks and two rates of decline, but no ledger is provided in the sources, and the paper itself reports only one peak (1996) with two breakpoints (1967 and 1996) and two decline rates (−1.22 and −0.38 mt per year), so the claim's content cannot be verified against the given texts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Nat Commun . 2016 Jan 19;7:10244. doi: 10.1038/ncomms10244 Catch reconstructions reveal that global marine fisheries catches are higher than reported and declining",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's header gives the exact title, journal, volume, article number, date and DOI cited in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO statistics suggest that, starting in 1950, the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) increased fairly steadily to 86 million tonnes (mt) in 1996, stagnated and then slowly declined to around 77 mt by 2010 ( Fig. 1 ). In contrast, the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since. Thus, the reconstructed catches are overall 53% higher than the reported data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Every quoted figure and phrase appears verbatim in Source 1, including the 86 mt and 130 mt 1996 peaks, the −0.38 and −1.22 mt·per year rates, the 53% figure, and the \"50% higher than data reported to FAO suggest\" statement in the introduction.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "All three quoted phrases appear verbatim in Source 01, including the statement that 247 catch reconstructions \"had 103 unique first authors and 279 unique co-authors in over 50 countries.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Global Fish Harvests Far Higher Than Official Figures, Study Says",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's headline is \"Global Fish Harvests Far Higher Than Official Figures, Study Says\" (reproduced from Nature News), not the claimed title \"Independent study tallies 'true catch' of global fishing\", which appears nowhere in the text.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In a statement, the FAO welcomed the paper, saying that \"the idea of catch reconstructions has merit\" and noting that the reconstruction work builds in part on FAO data. The FAO adds that it has some \"technical reservations\" about the trends identified, but \"agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment\".",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "All four quoted phrases appear verbatim in Source 2's account of the FAO statement, with the claim's wording matching the source exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "FAO harmonizes the data submitted by its members, which then becomes the only global data set of fisheries statistics in the world, widely used by policy makers and scholars",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states FAO assembles and harmonizes annual catch data submitted voluntarily by its member countries, and that this is the only global fisheries statistics dataset, supporting the claim that FAO publishes figures reported by member countries.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The FAO statistics suggest that, starting in 1950, the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set) increased fairly steadily to 86 million tonnes (mt) in 1996",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 states the FAO-reported world catch increased fairly steadily to 86 million tonnes in 1996, matching the claim's figure and date, and Source 02 corroborates the 86 million tons in 1996 figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "though it exhibited a gradual decline (−0.38 mt·per year)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the FAO-reported catch declined at −0.38 mt per year after the 1996 peak, matching the claim's figure and timeframe.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The work is detailed in a paper in Nature Communications by fisheries researchers Daniel Pauly and Dirk Zeller of the University of British Columbia in Vancouver",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources confirm Pauly and Zeller of the University of British Columbia published the paper in Nature Communications in January 2016 (Nat Commun. 2016 Jan 19), and the claim's \"different figure\" is consistent with the sources' contrast between the reconstructed 130 million tonnes and FAO's 86 million tonnes.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Altogether, 273 EEZs (or EEZ ‘components') were covered in 247 catch reconstructions, which had 103 unique first authors and 279 unique co-authors in over 50 countries.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states there were 247 catch reconstructions with 103 unique first authors and 279 unique co-authors, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "This data set, however, may not only underestimate artisanal (that is, small scale, commercial) and subsistence fisheries 10 , but also generally omit the catch of recreational fisheries, discarded bycatch 12 and illegal and otherwise unreported catch, even when some estimates are available 13 .",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source explicitly lists small-scale/artisanal, subsistence, recreational, illegal and unreported catch, and discarded bycatch as components missing from or underestimated by FAO reported data, which the reconstruction adds back.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains this quotation or any statement framing the exclusion of bycatch as a definitional matter rather than an oversight; the sources instead describe FAO's omission of discards as an underestimation and note that FAO's global capture database \"consists only of landings.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains this statement or any equivalent wording; the sources only discuss discards as a category of unreported catch, not the phrase \"a dead fish returned to the ocean stays out of the count.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In contrast, the reconstructed catch peaked at 130 mt in 1996 and declined more strongly since.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states reconstructed catch peaked at 130 mt in 1996 versus FAO's reported 86 mt, a difference of 44 mt, and the reconstruction adds estimates for all four sectors (industrial, artisanal, subsistence, recreational) plus discards.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Note that many reconstructions are associated with high uncertainty, especially for earlier decades, for sectors such as subsistence which receive less data collection attention by governments, and for small countries or territories",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source paper explicitly states that many reconstructions carry high uncertainty, particularly for earlier decades, subsistence sectors, and small countries or territories.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "since the year of peak catches in 1996, the reconstructed catch declined strongly at a mean rate of −1.22 mt·per year, whereas FAO, at least until 2010, described the reported catch cautiously as characterized by ‘stability' 19 , 20 , though it exhibited a gradual decline (−0.38 mt·per year). The reconstructed total catches therefore represent a decline of over three times that of the reported data",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source gives the reconstructed decline rate of −1.22 mt per year since 1996 versus −0.38 mt per year reported, explicitly stating the reconstructed decline is over three times that of the reported data.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Also, countries may sometimes send to FAO a stripped down version of the national catch data their fisheries research institutes actually possess, and may even publish on their websites.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim's quotation matches the source wording exactly, and the source attributes this statement to the paper's reconstruction methods.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "FAO harmonizes the data submitted by its members, which then becomes the only global data set of fisheries statistics in the world, widely used by policy makers and scholars",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states directly that FAO harmonizes the data submitted by its members, matching the claim's wording.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In a statement, the FAO welcomed the paper, saying that \"the idea of catch reconstructions has merit\" and noting that the reconstruction work builds in part on FAO data. The FAO adds that it has some \"technical reservations\" about the trends identified",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The Nature News article reports the FAO statement using both quoted phrases exactly as the claim presents them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "agrees with the basic conclusions of the paper: catch statistics (including estimates of additional sources of removals) can and should be improved, and this requires additional funding and international collaboration and country commitment",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim paraphrases the FAO statement quoted in the Nature News article, preserving all three elements (improved catch statistics, additional funding, international collaboration and country commitment).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "We find that reconstructed global catches between 1950 and 2010 were 50% higher than data reported to FAO suggest",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's introduction states reconstructed catches were \"50% higher\" while the Results section states \"the reconstructed catches are overall 53% higher than the reported data,\" so the claim's comparison of the two figures is accurate.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "the world catch (actually ‘landings', as discarded catches are explicitly excluded from the global FAO data set)",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The paper states that FAO's global catch data consist only of landings and explicitly exclude discarded catches, so discards are not counted in the FAO figures the paper used.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In a statement, the FAO welcomed the paper, saying that \"the idea of catch reconstructions has merit\" and noting that the reconstruction work builds in part on FAO data.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim is a disclosure about sourcing rather than a factual assertion, and the Nature article does quote the FAO's statement, so the described attribution is consistent with the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 46,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains this disclosure statement or any mention of checking the current FAO figure for 1996; the claim adds something the sources do not say.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 47,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source mentions 44 million tonnes or 51%, and the claim's quoted disclosure sentence does not appear in either text; the paper only states reconstructed catches were \"50% higher\" and \"overall 53% higher\" than reported data.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 48,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source contains any correction note, correction date, or reference to a corrections page, so the claim's quoted text appears nowhere in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 49,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "Neither source mentions any fact-checker, Claude Duet, or the dates 18 and 23 December 2026; the claim is about the article's own disclosure process, which the sources do not address.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

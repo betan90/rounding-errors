@@ -53,13 +53,13 @@ sources:
     text: "\"Understatement of Export Merchandise Trade Data\", January 1997: since 1990 the United States and Canada have each based their export statistics on the partner country's import data; before the agreement the understatement of US exports to Canada was estimated as high as 20 percent, \"in large part\" reflecting the difficulty of collecting data on overland shipments across an open border; \"There is virtually no underreporting of exports to Canada.\""
     url: "https://www2.census.gov/programs-surveys/trade/aip/expunder.html"
     urlLabel: "census.gov"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 1991 paper is cited by the printed page numbers of the volume, read from the text of the NBER's PDF on 13 December 2026. That text prints the 1986 gap as \"$1 1.5 billion\", a scanning artefact; the GAO's 1994 report gives the same gap as $11.5 billion, read from its text on 14 December 2026. The 1991 paper prints neither side's total, so the exhibit gives only the gap. The fact-checker agent did not run on this exhibit before it went live. It ran on 23 December 2026, and its findings were applied and checked again. The DeepSeek second opinion did not run on this exhibit."
-correctionNote: "This exhibit was corrected on 2026-12-23. Details on the corrections page."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 1991 paper is cited by the printed page numbers of the volume, read from the text of the NBER's PDF on 13 December 2026. That text prints the 1986 gap as \"$1 1.5 billion\", a scanning artefact; the GAO's 1994 report gives the same gap as $11.5 billion, read from its text on 14 December 2026. The 1991 paper prints neither side's total, so the exhibit gives only the gap. The fact-checker agent did not run on this exhibit before it went live. It ran on 23 December 2026, and its findings were applied and checked again. The DeepSeek second opinion ran on 24 December 2026, after publication. It disagreed on 9 of 46 claims: 3 are labels, checks or wording of this site's, which no source states, 5 it missed or misread, and 1 changed the exhibit. The GAO also names differences of definition between the 2 counts, and the body now does too. DeepSeek accepted the line on the hours saved in 2012 and noted that the source does not credit the Census Bureau with the estimate. The exhibit no longer does."
+correctionNote: "This exhibit was corrected on 2026-12-23 and 2026-12-24. Details on the corrections page."
 ---
 
 ## The incident
 
-Every shipment that crosses a border is meant to be counted twice. The country it leaves calls it an export. The country it enters calls it an import. In theory the 2 numbers match, give or take freight and an exchange rate.
+Every shipment that crosses a border is meant to be counted twice. The country it leaves calls it an export. The country it enters calls it an import. In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition.
 
 In 1971 the US Census Bureau and Statistics Canada agreed to reconcile their numbers every year. For goods heading north, US exports to Canada and Canada's imports from the US were $400 million apart in 1970 and 1971, about 4.5%.
 
@@ -79,4 +79,4 @@ From the January 1990 statistics onward, each country compiled its exports to th
 
 ## The bit continues
 
-The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million. That year the United States reported $291.8 billion of exports to Canada. It is a Canadian import figure.
+By an estimate the Census Bureau published, US exporters saved 574,644 hours of filing in 2012, worth $10.3 million. That year the United States reported $291.8 billion of exports to Canada. It is a Canadian import figure.

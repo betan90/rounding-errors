@@ -1,0 +1,3161 @@
+{
+  "exhibit": "026",
+  "reviewedAt": "2026-12-24T02:55:58.756Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 738479,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 29,488 figure is confirmed in the INEGI death records, but the SESNSP excerpts only show a total of 42,066 homicides (17,810 intentional) and never mention 24,348, so the second figure is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            66305
+          ],
+          [
+            70188,
+            81722
+          ],
+          [
+            85711,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            187398
+          ],
+          [
+            191262,
+            203024
+          ],
+          [
+            207022,
+            218891
+          ],
+          [
+            222822,
+            234565
+          ],
+          [
+            238493,
+            250189
+          ],
+          [
+            258112,
+            269777
+          ],
+          [
+            273777,
+            285299
+          ],
+          [
+            289288,
+            300929
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            390571
+          ],
+          [
+            398424,
+            406337
+          ],
+          [
+            414162,
+            422050
+          ],
+          [
+            429862,
+            437761
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source repeatedly states the 2025 figures are preliminary data as of 20 September 2026, matching the claim's date and \"preliminary\" status.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ],
+          [
+            19760,
+            31643
+          ],
+          [
+            79071,
+            113197
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "1.1.1.1    Homicidio doloso                                        1,769     1,588                                                 1,744     1,411     1,553     1,544     1,508     1,393     1,397     1,323     1,335     1,245      17,810",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The SESNSP table gives 17,810 intentional homicides for 2025 while INEGI's EDR 2025 reports 29,488 homicides (29,488 − 17,810 = 11,678, not 5,140), so the \"5,140 apart\" figure is not supported by the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "En México, en 2025, se registraron 27 989 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01, the preliminary report dated 7 de agosto de 2026, states 27 989 homicides registered in 2025, matching the claim's figure, date and preliminary status.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The definitive 10 November 2026 report (no longer labeled preliminary) states 29 488 homicides in 2025, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            54556
+          ],
+          [
+            58430,
+            66305
+          ],
+          [
+            74045,
+            81722
+          ],
+          [
+            89693,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            175526
+          ],
+          [
+            179437,
+            191262
+          ],
+          [
+            195234,
+            207022
+          ],
+          [
+            210989,
+            222822
+          ],
+          [
+            226726,
+            238493
+          ],
+          [
+            242393,
+            250189
+          ],
+          [
+            261973,
+            269777
+          ],
+          [
+            277650,
+            285299
+          ],
+          [
+            293142,
+            300929
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            324354,
+            332101
+          ],
+          [
+            340070,
+            347779
+          ],
+          [
+            355573,
+            363440
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            390571
+          ],
+          [
+            398424,
+            406337
+          ],
+          [
+            414162,
+            422050
+          ],
+          [
+            429862,
+            437761
+          ],
+          [
+            445497,
+            453163
+          ],
+          [
+            460913,
+            468669
+          ],
+          [
+            476401,
+            484154
+          ],
+          [
+            491979,
+            499793
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "1.1.1.1    Homicidio doloso                                        1,769     1,588                                                 1,744     1,411     1,553     1,544     1,508     1,393     1,397     1,323     1,335     1,245      17,810",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The national 2025 total for homicidio doloso is 17,810; 23,612 is the total for the parent row 1.1.1 (homicidio doloso plus no especificado), so the claim misattributes the figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            11660
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            23196,
+            27109
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            39016,
+            42932
+          ],
+          [
+            46838,
+            54556
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            66305,
+            70188
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            81722,
+            85711
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            97443,
+            101348
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            112862,
+            116734
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            128680,
+            132454
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            144225,
+            148135
+          ],
+          [
+            152115,
+            159896
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            175526,
+            191262
+          ],
+          [
+            195234,
+            207022
+          ],
+          [
+            210989,
+            222822
+          ],
+          [
+            226726,
+            238493
+          ],
+          [
+            242393,
+            254190
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            269777,
+            273777
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            285299,
+            289288
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            300929,
+            304806
+          ],
+          [
+            312580,
+            320362
+          ],
+          [
+            324354,
+            336086
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            347779,
+            351680
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            363440,
+            367347
+          ],
+          [
+            371193,
+            378921
+          ],
+          [
+            382832,
+            394425
+          ],
+          [
+            398424,
+            410202
+          ],
+          [
+            414162,
+            425900
+          ],
+          [
+            429862,
+            441655
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            453163,
+            457055
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            468669,
+            472530
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            484154,
+            488132
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "No especificado 92 85 83 80 23 595 12 81 30 92 79 10 7,503",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "In the national 2025 table, the feminicidio row's December value is 10 and its annual total is 736, matching the claim's figure of 736 presumed victims.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            7868,
+            27109
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            39016,
+            42932
+          ],
+          [
+            46838,
+            54556
+          ],
+          [
+            62340,
+            70188
+          ],
+          [
+            77872,
+            85711
+          ],
+          [
+            93566,
+            101348
+          ],
+          [
+            105233,
+            116734
+          ],
+          [
+            120734,
+            132454
+          ],
+          [
+            136355,
+            148135
+          ],
+          [
+            152115,
+            159896
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            175526,
+            179437
+          ],
+          [
+            183405,
+            191262
+          ],
+          [
+            199225,
+            207022
+          ],
+          [
+            214952,
+            222822
+          ],
+          [
+            230649,
+            238493
+          ],
+          [
+            246351,
+            254190
+          ],
+          [
+            261973,
+            273777
+          ],
+          [
+            277650,
+            289288
+          ],
+          [
+            293142,
+            304806
+          ],
+          [
+            312580,
+            320362
+          ],
+          [
+            328221,
+            336086
+          ],
+          [
+            343946,
+            351680
+          ],
+          [
+            355573,
+            367347
+          ],
+          [
+            371193,
+            378921
+          ],
+          [
+            386754,
+            394425
+          ],
+          [
+            402386,
+            410202
+          ],
+          [
+            418105,
+            425900
+          ],
+          [
+            433812,
+            441655
+          ],
+          [
+            449320,
+            457055
+          ],
+          [
+            460913,
+            472530
+          ],
+          [
+            476401,
+            488132
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            499793,
+            503704
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "1.1.1.1    Homicidio doloso                                        1,769     1,588                                                 1,744     1,411     1,553     1,544     1,508     1,393     1,397     1,323     1,335     1,245      17,810",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The national table gives homicidio doloso as 17,810, but the feminicidio row in the excerpts is garbled and shows no reliable national total, so the combined figure of 24,348 (which would require feminicidio = 6,538) cannot be verified from the text provided.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            51349
+          ],
+          [
+            59316,
+            75090
+          ],
+          [
+            79071,
+            110867
+          ]
+        ],
+        "02": [
+          [
+            0,
+            43342
+          ],
+          [
+            47296,
+            51022
+          ],
+          [
+            58776,
+            78479
+          ],
+          [
+            82449,
+            114400
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            62340,
+            66305
+          ],
+          [
+            77872,
+            81722
+          ],
+          [
+            93566,
+            97443
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            159896
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            183405,
+            187398
+          ],
+          [
+            199225,
+            203024
+          ],
+          [
+            214952,
+            218891
+          ],
+          [
+            230649,
+            234565
+          ],
+          [
+            246351,
+            250189
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            328221,
+            332101
+          ],
+          [
+            343946,
+            347779
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The excerpts contain no ledger line 22 and no comparison of INEGI's November homicide figure against SESNSP's homicidio doloso plus feminicidio; the SESNSP national table shows 17,810 homicidio doloso victims, but the feminicidio total is not in the excerpts, so the 5,140 gap and 17.4% cannot be verified.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ],
+          [
+            43451,
+            55341
+          ],
+          [
+            63312,
+            75090
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The excerpts contain no feminicide figures or any comparison between the SESNSP homicide count and INEGI's count, so the 5,876 gap and the 19.9% and 17.4% percentages cannot be checked against the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios. De estos, 11.3 % fueron de mujeres y 87.5 %, de hombres.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both reports present 2025 registered deaths broken down by cause (e.g., \"Agresiones (homicidios)\") with no feminicide category anywhere in the cause lists or tables.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            66305
+          ],
+          [
+            70188,
+            81722
+          ],
+          [
+            85711,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            187398
+          ],
+          [
+            191262,
+            203024
+          ],
+          [
+            207022,
+            218891
+          ],
+          [
+            222822,
+            234565
+          ],
+          [
+            238493,
+            250189
+          ],
+          [
+            258112,
+            269777
+          ],
+          [
+            273777,
+            285299
+          ],
+          [
+            289288,
+            300929
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            390571
+          ],
+          [
+            398424,
+            406337
+          ],
+          [
+            414162,
+            422050
+          ],
+          [
+            429862,
+            437761
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the figures are preliminary as of 20 September 2026 with a cut-off of 31 December 2025, and gives the publication date as 20/09/2026, matching every element of the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a meta-verdict about fraud and rule-breaking that appears in none of the sources; the sources only report death and crime statistics, and the excerpts contain no statement about fraud, rules, or differing counting methods.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The INEGI figure of 29,488 homicides is confirmed, but the SESNSP excerpts show 42,066 homicides (23,612 intentional) and never mention 24,348, so the second figure is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a meta-statement about what the two publications do not show; the sources contain no text addressing whether either publication identifies deaths missing from the other, and Source 01's excerpts are too limited to establish such an absence.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            67308
+          ],
+          [
+            83058,
+            113197
+          ]
+        ],
+        "02": [
+          [
+            0,
+            70532
+          ],
+          [
+            86443,
+            117095
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            156034
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            179437,
+            187398
+          ],
+          [
+            195234,
+            203024
+          ],
+          [
+            210989,
+            218891
+          ],
+          [
+            226726,
+            234565
+          ],
+          [
+            242393,
+            250189
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources give 2025 homicide figures of 27,989 (preliminary INEGI), 29,488 (definitive INEGI) and 42,066 (SESNSP), none of which differ by 5,140, and no source states the two counts are 5,140 people apart.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            66305
+          ],
+          [
+            70188,
+            81722
+          ],
+          [
+            85711,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            187398
+          ],
+          [
+            191262,
+            203024
+          ],
+          [
+            207022,
+            218891
+          ],
+          [
+            222822,
+            234565
+          ],
+          [
+            238493,
+            250189
+          ],
+          [
+            258112,
+            269777
+          ],
+          [
+            273777,
+            285299
+          ],
+          [
+            289288,
+            300929
+          ],
+          [
+            308659,
+            332101
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            386754
+          ],
+          [
+            398424,
+            402386
+          ],
+          [
+            414162,
+            418105
+          ],
+          [
+            429862,
+            433812
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states its figures are preliminary data as of 20 September 2026, matching the claim's date and characterization.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            98921
+          ]
+        ],
+        "02": [
+          [
+            0,
+            98421
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            156034
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            179437,
+            183405
+          ],
+          [
+            195234,
+            199225
+          ],
+          [
+            210989,
+            214952
+          ],
+          [
+            226726,
+            230649
+          ],
+          [
+            242393,
+            246351
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            386754
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "El INEGI da a conocer las cifras preliminares de las Estadísticas de Defunciones Registradas (EDR) 2025.1 ... 1 Para generar las cifras definitivas se debe realizar el proceso de confronta con la Secretaría de Salud.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 7 August 2026 report labels its 2025 figures preliminary, while the 10 November 2026 report presents the same series without the preliminary qualifier, confirming the count was preliminary until that date.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a chart note asserting a comparison of two annual totals for one year, but none of the sources contains any such chart note or statement about a comparison of two annual totals, so the claim adds something the sources do not say.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "INEGI reports 29 488 homicides for 2025 while SESNSP reports 42 066 homicide victims for 2025, showing two distinct official counts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Los cuadernos estadísticos de defunción que proporcionan las Agencias del Ministerio Público, a partir de los instrumentos que diseña el INEGI, complementan la captación de las defunciones de tipo accidental y violento.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both reports state that death certificates and forensic services (Servicios Médicos Forenses) supply the data, that prosecutors' statistical notebooks complement the capture of accidental and violent deaths, and that presumed homicides (agresiones) are counted among registered deaths.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "Las cifras se refieren al número de víctimas registradas en carpetas de investigación iniciadas en las Agencias del Ministerio Público y reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source says the figures cover the 32 federal entities, not \"31 states and Mexico City,\" and it speaks of \"víctimas registradas\" rather than \"presumed victims.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            98921
+          ]
+        ],
+        "02": [
+          [
+            0,
+            98421
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            156034
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            179437,
+            187398
+          ],
+          [
+            195234,
+            203024
+          ],
+          [
+            210989,
+            218891
+          ],
+          [
+            226726,
+            234565
+          ],
+          [
+            242393,
+            250189
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "El INEGI da a conocer las cifras preliminares de las Estadísticas de Defunciones Registradas (EDR) 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both sources are official INEGI reports covering 2025 (one preliminary, one definitive), and the SESNSP source is likewise an official government publication covering 2025, so the claim that both are official and cover 2025 is borne out.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            11660
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            23196,
+            27109
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            39016,
+            42932
+          ],
+          [
+            46838,
+            54556
+          ],
+          [
+            58430,
+            70188
+          ],
+          [
+            74045,
+            85711
+          ],
+          [
+            89693,
+            101348
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            112862,
+            116734
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            128680,
+            132454
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            144225,
+            148135
+          ],
+          [
+            152115,
+            159896
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            175526,
+            191262
+          ],
+          [
+            195234,
+            207022
+          ],
+          [
+            210989,
+            222822
+          ],
+          [
+            226726,
+            238493
+          ],
+          [
+            242393,
+            254190
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            269777,
+            273777
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            285299,
+            289288
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            300929,
+            304806
+          ],
+          [
+            312580,
+            320362
+          ],
+          [
+            324354,
+            336086
+          ],
+          [
+            340070,
+            351680
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            363440,
+            367347
+          ],
+          [
+            371193,
+            378921
+          ],
+          [
+            382832,
+            394425
+          ],
+          [
+            398424,
+            410202
+          ],
+          [
+            414162,
+            422050
+          ],
+          [
+            429862,
+            437761
+          ],
+          [
+            445497,
+            453163
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "1.1.1.1    Homicidio doloso                                        1,769     1,588                                                 1,744     1,411     1,553     1,544     1,508     1,393     1,397     1,323     1,335     1,245      17,810",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The national 2025 table gives 23,612 for the homicidio doloso row (clave 1.1.1.1) and 736 for the feminicidio row (clave 1.3.4), matching both figures in the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The INEGI release gives 29 488 homicides as a single category and never mentions feminicide or a figure of 24,348, so the claim's \"comparable figure\" is not in the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "El INEGI da a conocer las cifras preliminares de las Estadísticas de Defunciones Registradas (EDR) 2025.1 ... Para la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS para cuatro grupos de defunciones: maternas, de menores de 5 años, por agresiones (presuntos homicidios) y las provocadas por causas sujetas a vigilancia epidemiológica",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01, dated 7 August 2026, reports 27 989 homicides as preliminary and states the definitive statistics will be published in November 2026 after cross-checks with the Secretaría de Salud including presumed homicides.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The November figure of 29,488 is confirmed, but the August report (Source 01) excerpts contain no homicide figure, so the 1,499 difference cannot be verified, and the prosecutors' total of 42,066 homicides (doloso plus culposo) gives a difference of 12,578, not 5,140.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Las cifras se refieren al número de víctimas registradas en carpetas de investigación iniciadas en las Agencias del Ministerio Público y reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The INEGI report counts registered deaths by cause of death (certificado de defunción as the main instrument), while the SESNSP report counts victims recorded in investigation files opened by prosecutors, so the two offices measure different things.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Las cifras se refieren al número de víctimas registradas en carpetas de investigación iniciadas en las Agencias del Ministerio Público y reportadas por las Procuradurías Generales de Justicia y Fiscalías Generales de las 32 entidades federativas, instancias responsables de la veracidad y actualización de las cifras.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states that the 32 state prosecutors' offices (Procuradurías/Fiscalías Generales) are the instances responsible for the veracity and updating of the figures, which matches the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The claim is a negative assertion about the absence of cross-references between two publications, which cannot be verified from the excerpts sent (Source 01 and Source 03 are heavily excerpted, and Source 02's full text is present but the claim concerns both publications jointly), and nothing in the provided text addresses whether either mentions the other.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a meta-statement about what the sources do not say, and the excerpts sent (a table of contents from Source 01 and a single national victims table from Source 03) contain no text addressing the comparison of counts or who is included in one and not the other, so the claim cannot be checked against them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            66305
+          ],
+          [
+            70188,
+            81722
+          ],
+          [
+            85711,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            187398
+          ],
+          [
+            191262,
+            203024
+          ],
+          [
+            207022,
+            218891
+          ],
+          [
+            222822,
+            234565
+          ],
+          [
+            238493,
+            250189
+          ],
+          [
+            258112,
+            269777
+          ],
+          [
+            273777,
+            285299
+          ],
+          [
+            289288,
+            300929
+          ],
+          [
+            308659,
+            316421
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            390571
+          ],
+          [
+            398424,
+            406337
+          ],
+          [
+            414162,
+            422050
+          ],
+          [
+            429862,
+            437761
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source states the figures are preliminary data as of 20 September 2026 with a cutoff of 31 December 2025, and the publication date is 20/09/2026, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim refers to a change between August and November in INEGI's count, but the INEGI sources give only annual 2025 totals (e.g., 29 488 homicides) with no monthly breakdown, and the SESNSP monthly figures are a different institution's data, so no source supports a 1,499 increase.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim refers to an unspecified \"Line 74\" and an unexplained \"why\" that cannot be matched to any statement in either source; the November report (52/26) contains no such line or explanation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Para la estadística definitiva, a publicarse en noviembre de 2026, se realizarán confrontas con la SS para cuatro grupos de defunciones: maternas, de menores de 5 años, por agresiones (presuntos homicidios) y las provocadas por causas sujetas a vigilancia epidemiológica (incluyen las que causó la COVID-19).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 01 is Reporte de Resultados 29/26 dated 7 de agosto de 2026 with preliminary 2025 data, contains the sentence \"En México, en 2025, se registraron 27 989 homicidios\", states the definitive statistics are due in November 2026 after cross-checks with the Secretaría de Salud on four groups including homicides, and reports \"Del total de defunciones registradas, 97.24 % ocurrió en 2025\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "En México, en 2025, se registraron 29 488 homicidios. De estos, 11.3 % fueron de mujeres y 87.5 %, de hombres. En 1.2 % de los casos no se especificó el sexo de la persona fallecida (ver gráfica 28). A nivel nacional, la tasa de homicidios por cada 100 mil habitantes fue de 22.6. Esta resultó menor a la de 2024, que fue de 25.8 (ver gráfica 29).",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 is Reporte de Resultados 52/26 dated 10 de noviembre de 2026, labels coverage temporal simply \"2025\" without \"preliminar\" (unlike Source 01's \"2025, preliminar\"), and contains the exact quoted sentence with 29 488 homicides, 11.3% women, 87.5% men, rate 22.6 down from 25.8 in 2024.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            98921
+          ]
+        ],
+        "02": [
+          [
+            0,
+            98421
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            156034
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            179437,
+            183405
+          ],
+          [
+            195234,
+            199225
+          ],
+          [
+            210989,
+            214952
+          ],
+          [
+            226726,
+            230649
+          ],
+          [
+            242393,
+            246351
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            386754
+          ],
+          [
+            398424,
+            402386
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "El INEGI da a conocer las cifras de las Estadísticas de Defunciones Registradas (EDR) 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Source 02 (the definitive release) explicitly names the release \"Estadísticas de Defunciones Registradas (EDR) 2025,\" and Source 01's preliminary release uses the same title with \"2025\" as the reference year.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            11660
+          ],
+          [
+            15481,
+            27109
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            39016,
+            42932
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            70188
+          ],
+          [
+            74045,
+            85711
+          ],
+          [
+            89693,
+            101348
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            112862,
+            116734
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            128680,
+            132454
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            144225,
+            148135
+          ],
+          [
+            152115,
+            159896
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            175526,
+            191262
+          ],
+          [
+            195234,
+            203024
+          ],
+          [
+            210989,
+            218891
+          ],
+          [
+            226726,
+            234565
+          ],
+          [
+            242393,
+            250189
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            269777,
+            273777
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            285299,
+            289288
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            300929,
+            304806
+          ],
+          [
+            312580,
+            320362
+          ],
+          [
+            324354,
+            336086
+          ],
+          [
+            340070,
+            351680
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            363440,
+            367347
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            390571
+          ],
+          [
+            398424,
+            410202
+          ],
+          [
+            414162,
+            425900
+          ],
+          [
+            429862,
+            441655
+          ],
+          [
+            445497,
+            457055
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            468669,
+            472530
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            484154,
+            488132
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            499793,
+            503704
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "1.1.1.1    Homicidio doloso                                        1,769     1,588                                                 1,744     1,411     1,553     1,544     1,508     1,393     1,397     1,323     1,335     1,245      17,810",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The cover details (CNSP/38/15, published 20/09/2026, cut-off 31/12/2025, and the statement that figures come from investigation files opened at the Ministerio Público and reported by the 32 state prosecutors, who are responsible for their accuracy) match, but the claim's homicidio doloso figure of 23,612 with 2,381 in January and 1,656 in December is the national homicidio total (23,612), not homicidio doloso (17,810), and the excerpts do not show feminicidio 736 or any quoted phrases to verify.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The claim is a citation pointer (\"Source line 3, line 49... national table, page 2 of the PDF\") rather than a factual assertion, and the excerpts contain no line numbering or page markers that could confirm it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            7868
+          ],
+          [
+            11660,
+            23196
+          ],
+          [
+            27109,
+            39016
+          ],
+          [
+            42932,
+            66305
+          ],
+          [
+            70188,
+            81722
+          ],
+          [
+            85711,
+            97443
+          ],
+          [
+            101348,
+            112862
+          ],
+          [
+            116734,
+            128680
+          ],
+          [
+            132454,
+            144225
+          ],
+          [
+            148135,
+            159896
+          ],
+          [
+            163810,
+            187398
+          ],
+          [
+            191262,
+            203024
+          ],
+          [
+            207022,
+            218891
+          ],
+          [
+            222822,
+            234565
+          ],
+          [
+            238493,
+            250189
+          ],
+          [
+            258112,
+            269777
+          ],
+          [
+            273777,
+            285299
+          ],
+          [
+            289288,
+            300929
+          ],
+          [
+            308659,
+            332101
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            386754
+          ],
+          [
+            398424,
+            402386
+          ],
+          [
+            414162,
+            418105
+          ],
+          [
+            429862,
+            433812
+          ],
+          [
+            445497,
+            449320
+          ],
+          [
+            460913,
+            464862
+          ],
+          [
+            476401,
+            480326
+          ],
+          [
+            491979,
+            495934
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Fecha de publicación: 20/09/2026",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source's cover page states the publication date as 20/09/2026, matching the claim that the copy is the edition published on 20 September 2026.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "03": [
+          [
+            0,
+            15481
+          ],
+          [
+            35088,
+            46838
+          ],
+          [
+            324354,
+            336086
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Datos preliminares al 20 de septiembre de 2026, con corte al 31 de diciembre de 2025.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source labels its figures as preliminary (\"Datos preliminares\") and the excerpts contain no later edition, so the claim that a later edition may revise the figures is consistent with the text, though the specific numbers 23,612 and 736 are not both verifiable in the excerpts.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            4000
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": false,
+      "reasoning": "The claim's figures (24,348, 1,499, gaps and percentages) do not appear anywhere in the excerpts sent, and Source 01 is only a table of contents while Source 03's excerpts show only the homicide table header, so nothing in the provided text supports or contradicts the arithmetic.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "01": [
+          [
+            0,
+            98921
+          ]
+        ],
+        "02": [
+          [
+            0,
+            98421
+          ]
+        ],
+        "03": [
+          [
+            0,
+            3915
+          ],
+          [
+            15481,
+            19339
+          ],
+          [
+            31099,
+            35088
+          ],
+          [
+            46838,
+            50723
+          ],
+          [
+            58430,
+            62340
+          ],
+          [
+            74045,
+            77872
+          ],
+          [
+            89693,
+            93566
+          ],
+          [
+            105233,
+            109045
+          ],
+          [
+            120734,
+            124719
+          ],
+          [
+            136355,
+            140261
+          ],
+          [
+            152115,
+            156034
+          ],
+          [
+            167811,
+            171593
+          ],
+          [
+            179437,
+            183405
+          ],
+          [
+            195234,
+            199225
+          ],
+          [
+            210989,
+            214952
+          ],
+          [
+            226726,
+            230649
+          ],
+          [
+            242393,
+            246351
+          ],
+          [
+            261973,
+            265949
+          ],
+          [
+            277650,
+            281482
+          ],
+          [
+            293142,
+            297119
+          ],
+          [
+            312580,
+            316421
+          ],
+          [
+            324354,
+            328221
+          ],
+          [
+            340070,
+            343946
+          ],
+          [
+            355573,
+            359552
+          ],
+          [
+            371193,
+            375092
+          ],
+          [
+            382832,
+            386754
+          ],
+          [
+            507694,
+            508187
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the three sources mentions any correction note, the dates 2026-12-15 or 2026-12-23, or a fact-check running after publication; the claim is about the article's own editorial history, which the sources do not address.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

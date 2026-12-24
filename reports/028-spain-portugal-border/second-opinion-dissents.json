@@ -1,0 +1,60 @@
+{
+  "exhibit": "028",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T02:56:43.777Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 24 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+  "claims": 63,
+  "supported": 32,
+  "notFullySupported": 31,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 26,
+      "claims": [
+        3,
+        4,
+        18,
+        19,
+        20,
+        28,
+        29,
+        30,
+        34,
+        43,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a document DeepSeek was not sent.",
+      "count": 4,
+      "claims": {
+        "14": "The 12 yearbooks for 2009 to 2020, which the exhibit does not link.",
+        "16": "9 of the 10 editions of the ministry's file. The exhibit links 1.",
+        "26": "5 of the 6 editions of the joint publication. The exhibit links 1.",
+        "31": "3 of the 4 yearbooks. The claim was matched to 1."
+      }
+    },
+    "changed": {
+      "meaning": "DeepSeek had a point, and the text was changed.",
+      "count": 1,
+      "claims": {
+        "25": "The offices call it a publication, in the introductions to its 2018, 2021, 2022 and 2023 editions, and say it is in 3 languages. Nothing read for the exhibit calls it a pocketbook. 'National data' is the source line under its table, not a mark on the publication. The body no longer says either."
+      }
+    }
+  }
+}

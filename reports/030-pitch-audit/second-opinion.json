@@ -1,0 +1,504 @@
+{
+  "exhibit": "030",
+  "reviewedAt": "2026-12-24T02:57:11.434Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 117132,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "passage",
+      "notFetched": [
+        "01",
+        "08"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists exhibits 024–029 and three headline figures, but never states that six exhibits were pitched, six published, or that three had a different headline figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage contains all three figures ($33.67B, $33.68 billion, $33.675 billion) and references the central bank and Bangladesh, matching the claim's ledger entries.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage confirms a 1986 US–Canada gap of $11.5 billion (over 20 percent), matching the claim's gap figure, though it does not explicitly state the \"pitched/published\" $11.5 billion/$11.5 billion pairing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage explicitly lists the values 5,876 with 19.9% and 5,140 with 17.4%, matching the claim's figures, though it does not mention \"ledger: 026 Mexico\" or \"pitched.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage is labeled Exhibit 028, not 027, and it does not state that the 2011 and 2022 gaps are \"the same\" or that the figures are \"pitched / published.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage gives the Spain–Portugal border gap as 85 km / 6.9%, matching the claim's published figures, though it does not mention the 27 km / 2.1% pitched figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [
+        "01"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Reported to the FAO, peak year 1996 86 million tonnes",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 029's ledger gives both 1996 figures, 86 million tonnes reported to the FAO and 130 million tonnes reconstructed, for the same world marine catch.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage lists six pairs of differing figures but never identifies them as exhibits, never mentions a pitch or publication, and gives no count of 3 of 6 headline numbers changing.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage shows the pitch listed Exhibit 027 for Spain and Portugal and Exhibit 028 for Germany, while the published exhibits assign 027 to Germany and 028 to Spain and Portugal, confirming both swapped numbers.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage gives only a date range, a Germany gap exhibit, and Spain/Portugal km figures, with no Mexico pitch, no 2 counts or lengths, and no 5,876, 27 km, or 2.1% arithmetic.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "The DeepSeek second opinion did not run on this exhibit.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources show the DeepSeek second opinion did not run on exhibits 024–029 and the fact-checker did not run on 024 and 025, but no source states a verdict that \"2 of this museum's own rules on checks\" were broken, and the exhibits' own verdicts list \"Rules broken none found\" or \"none established\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "passage",
+      "notFetched": [
+        "08"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage explicitly states that 024 and 025 had no fact-check, 026's came after it went live, and none of the 6 had DeepSeek, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists two dollar figures from the central bank and another source, with no mention of Bangladesh, a $10 million difference, pitch, or title.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a fragment with no stated proposition, and the Mexico exhibit (Source 04) never says anything like \"verdictNote: Mexico by 736 feminicides\" — it only lists 736 victims of feminicidio as a figure in the ledger, not as a verdict note.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [
+        "01"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Spain, foreign ministry country file on Portugal, November 2026 1,234 km",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 028 states that Spain's foreign ministry country file on Portugal, updated in November 2026, gives the border as 1,234 km, matching the claim's attribution of the figure to the Spanish foreign ministry.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the exhibits' chart notes say the ledger sets each pitched figure beside the published figure in 6 rows; they instead describe the ledger as giving the figures, totals or lengths already, with no mention of \"pitched\" figures or a 6-row count.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage gives timestamps of 12:40Z (20:40 SGT) spanning 12–17 December, the listed figures, and the 1297 line, matching the claim's details.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists the title and all three cited values ($33.675 billion, $13.8 billion / 29%, and $11.5 billion / over 20%), though it does not mention the year 1986 or exhibit numbers.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [
+        "01"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "SESNSP, victims of feminicidio, 2025 736 ... SESNSP, homicidio doloso and feminicidio together 24,348 ... Gap, INEGI November figure against SESNSP homicidio doloso and feminicidio 5,140 / 17.4% of INEGI's count ... Gap, INEGI November figure against SESNSP homicidio doloso alone 5,876 / 19.9% of INEGI's count",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Every figure in the claim appears verbatim in exhibit 026 (736, 24,348, 5,140/17.4%, 5,876/19.9%) and exhibit 027 (census 80,219,695; running total 81,729,155; gap 1,509,460; about 82.7 million; about 84.1 million / about 84 million; about 1.4 million / about 1.3 million).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [
+        "01"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "Spain, foreign ministry country file on Portugal, November 2026 1,234 km",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 028's ledger gives Spain's foreign ministry figure of 1,234 km (November 2026), Portugal's 1,319 km, the 85 km / 6.9% gap, and the yearbook figures of 1,232 km (1988) and 1,292 km (2001, 2004, 2005 and 2008), and its body states the line comes from a treaty signed in Lisbon in 1864 and a 1926 convention.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "86 million tonnes reported, 130 million reconstructed",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 029 gives the headline \"86 million tonnes reported, 130 million reconstructed\" and the ledger states the reported peak of 86 million tonnes and reconstructed peak of 130 million tonnes in 1996, with the gap \"44 million tonnes / 51%\".",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "passage",
+      "notFetched": [
+        "08"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms no fact-check for 024 and 025 and no DeepSeek review, but the round counts are garbled and not clearly tied to 026, 027, 028, and 029.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "passage",
+      "notFetched": [
+        "08"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states that 105d72d went live at 09:34:02Z on 2026-12-15 in run 49508877163, and that the fact-check's fixes went live at 10:11:22Z in run 49515679477, matching the claim's times and run numbers.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage shows only a single pitch dated 12 December 2026 with headline figures, and says nothing about one exhibit per night, a \"Claude Duet\" chat, or that 3 exhibits went live without their pitched figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "passage",
+      "notFetched": [
+        "01",
+        "08"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states that exhibits 024 to 030 went live, which includes the six pitches 024 through 029.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms the $33.67B central bank figure and the $33.675 billion ledger value, but it does not mention any title stating $33.68 billion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists figures ($33.67B, $33.675 billion, $33.68 billion, and \"$13.8 billion / 29%\") and says nothing about a pitch dropping a digit, a title rounding up, a museum, or a $5 million rounding error.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the same figures—29,488 homicides on death records versus 23,612 victims in prosecutor files—and the same 19.9% gap, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The SESNSP’s report for 2025 lists 23,612 victims of homicidio doloso, intentional homicide, and 736 victims of feminicidio. INEGI’s release reports homicides as 1 category with no feminicide line, so the comparable figure is the 2 together: 24,348.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 026 states the SESNSP lists 736 feminicides separately from the 23,612 homicidio doloso victims, that the combined 24,348 is 5,140 (17.4%) below INEGI's 29,488, and prints both gaps (5,140/17.4% and 5,876/19.9%).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states Spain's figure as 1,292 km and Portugal's as 1,319 km, flags that Spain may have revised its figure since 2008, and gives the gap as 85 km (6.9%), which matches the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [
+        "01"
+      ],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "In November 2026 Spain’s foreign ministry updated its country file on Portugal. It gives the border as 1,234 km and names no source.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Exhibit 028 states the foreign ministry's November 2026 country file gives 1,234 km and names no source, matching the claim's figure, date and \"no source\" point.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage confirms the pitch's claim of a shared border since 1297 and that the published exhibit instead dates the line to an 1864 treaty and a 1926 convention.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists the same figures—$11.5 billion, 1.5 million and 1.4 million, and 86 and 130 million tonnes—and shows the fish title changing from \"caught\" to \"reconstructed,\" matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "passage",
+      "notFetched": [
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage says Germany was pitched as 028 and published as 027, contradicting the claim that Germany was pitched as 028 while Spain and Portugal was pitched as 027.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The sources are exhibits 024–029 and contain no mention of \"pitches,\" a Claude Duet chat, or a 2.1% figure, so none of the claim's elements can be checked against them.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "passage",
+      "notFetched": [
+        "08",
+        "01"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions fact-check runs and two checkedAt timestamps but never states that the instructions ran in Claude Duet on 18 December 2026 before publication, that the agent ran on 23 December 2026 after publication with findings applied and rechecked, or anything about a DeepSeek second opinion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "passage",
+      "notFetched": [
+        "08"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only states that each exhibit's page shows its sources and explains changed figures, and gives a correction date for exhibit '030'; it says nothing about disclosure or correction rules or the source behind the verdict.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}
