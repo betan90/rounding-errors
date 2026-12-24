@@ -1,0 +1,355 @@
+{
+  "exhibit": "035",
+  "what": "The steps that made exhibit 035, in order, from the request to the live page, then the lines added to the label afterwards and the request for the article. Note 007 is written from this file.",
+  "source": "Times, tools, models and tool calls taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on. The transcripts are not public, and Claude Code deletes them after 30 days.",
+  "times": "UTC, 23 December 2026. \"at\" is when the step was started and \"done\" when its result came back. For an agent, \"seconds\" is working time and leaves out pauses inside the run; for a stop, it is how long the stop lasted.",
+  "leftOut": "What the same session did for exhibits 024 to 030 and for the deploy rule, the smaller checks and edits between these steps, and the wording of the human's messages.",
+  "totals": {
+    "fromRequestToLive": "14 h 33 min 11 s",
+    "stoppedOnUsageLimits": "4 times, 12 h 21 min 53 s",
+    "browserPageLoads": 10,
+    "messagesFromTheHumanBeforeTheDeploy": 7
+  },
+  "steps": [
+    {
+      "at": "01:00:22",
+      "by": "the human",
+      "did": "Asks for the next exhibit: made with something fetched through a web browser, and saying so on the page. No subject, source or figure is named. The same message approves 2 other jobs."
+    },
+    {
+      "at": "01:01:36",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Checks that the browser extension answers.",
+      "done": "01:01:39"
+    },
+    {
+      "at": "01:04:21",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.census.gov/popclock/world",
+      "did": "Opens the US Census Bureau's world population clock: the first trace of this story.",
+      "done": "01:04:25",
+      "got": "The 5 most populous countries, projected to 1 July 2026"
+    },
+    {
+      "at": "01:04:23",
+      "by": "main session",
+      "with": "a script",
+      "did": "Searches this site's content for the same subject.",
+      "got": "5 exhibits matched (002, 019, 024, 025, 030), each on a sum of money ending in 8 billion"
+    },
+    {
+      "at": "01:04:34",
+      "by": "main session",
+      "with": "a script",
+      "did": "Downloads the clock's page, the UN's announcement of July 2022, its Day of 8 Billion page and the bureau's article of November 2023.",
+      "got": "The clock's page: 75,345 bytes, no 10-digit world total"
+    },
+    {
+      "at": "01:05:14",
+      "by": "main session",
+      "with": "a script",
+      "did": "Downloads the bureau's notes on its clock."
+    },
+    {
+      "at": "01:05:21",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://population.un.org/wpp/",
+      "did": "Opens the front page of the UN's World Population Prospects.",
+      "done": "01:05:31",
+      "got": "The 2024 edition is the latest"
+    },
+    {
+      "at": "01:05:35",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://population.un.org/dataportal/data/indicators/49/locations/900/start/2020/end/2028/table/pivotbylocation",
+      "did": "Opens the UN's world totals by year.",
+      "done": "01:05:52",
+      "got": "9 totals, 2020 to 2028"
+    },
+    {
+      "at": "01:06:29",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://population.un.org/dataportal/data/indicators/49/locations/900,356,156,840,360,586/start/2026/end/2026/table/pivotbylocation",
+      "did": "Opens the UN's 2026 totals for 5 countries and the world.",
+      "done": "01:06:48",
+      "got": "6 totals"
+    },
+    {
+      "at": "01:07:09",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.census.gov/popclock/world",
+      "did": "Opens the clock again, zooms in and takes 2 pictures.",
+      "done": "01:07:18",
+      "got": "8,229,985,991, read at 01:07:17"
+    },
+    {
+      "at": "01:07:12",
+      "by": "main session",
+      "with": "a script",
+      "did": "Asks the address the clock gets its figure from.",
+      "got": "Asked at 01:07:19: 8,229,985,995, at 2.1879166 people a second"
+    },
+    {
+      "at": "01:07:36",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.census.gov/data-tools/demo/idb/#/table",
+      "did": "Tries the bureau's International Database.",
+      "done": "01:07:50",
+      "got": "\"Page not found\""
+    },
+    {
+      "at": "01:07:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "Tries India's press release.",
+      "got": "Refused at both addresses tried (HTTP 403)"
+    },
+    {
+      "at": "01:08:13",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.census.gov/data-tools/demo/idb/",
+      "did": "Tries the database at a shorter address.",
+      "done": "01:08:26",
+      "got": "\"Page not found\""
+    },
+    {
+      "at": "01:08:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "Downloads the database's release notes.",
+      "got": "November 2026: 25 countries or areas revised"
+    },
+    {
+      "at": "01:08:58",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.census.gov/programs-surveys/international-programs/data/tools/international-data-base.html",
+      "did": "Tries the database through the bureau's own page for it.",
+      "done": "01:09:09",
+      "got": "\"Page not found\""
+    },
+    {
+      "at": "01:09:29",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2133845",
+      "did": "Opens India's press release of 4 June 2025.",
+      "done": "01:09:45",
+      "got": "The last census was in 2011; the next is dated 1 March 2027 for most of the country"
+    },
+    {
+      "at": "01:11:39",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://population.un.org/dataportal/data/indicators/49/locations/900/start/2020/end/2028/table/pivotbylocation",
+      "did": "Opens the UN's world totals by year again and reads them off the page.",
+      "done": "01:12:09",
+      "got": "The same 9 totals"
+    },
+    {
+      "at": "01:12:30",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Closes both tabs.",
+      "done": "01:12:31"
+    },
+    {
+      "at": "01:15:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Recomputes every figure and difference."
+    },
+    {
+      "at": "01:16:15",
+      "by": "main session",
+      "with": "a script",
+      "did": "Files the browser record and writes the brief."
+    },
+    {
+      "at": "01:16:35",
+      "by": "exhibit-drafter",
+      "model": "claude-opus-5-6",
+      "did": "Drafts the exhibit from the brief, in 3 versions.",
+      "done": "01:18:24",
+      "seconds": 109,
+      "toolCalls": 12,
+      "got": "A draft and 3 doubts about the brief (drafting/2026-12-23-a1ba95c7a0f4fa0af/report.md)"
+    },
+    {
+      "at": "01:19:12",
+      "by": "main session",
+      "with": "a script",
+      "did": "Checks the drafter's 3 doubts."
+    },
+    {
+      "at": "01:19:54",
+      "by": "main session",
+      "with": "a script",
+      "did": "Corrects the draft: 7 changes, and 1 in the browser record."
+    },
+    {
+      "at": "01:20:11",
+      "by": "site-builder",
+      "model": "claude-sonnet-5-5",
+      "did": "Builds the page and the chart.",
+      "done": "01:21:09",
+      "seconds": 58,
+      "toolCalls": 9,
+      "got": "The page builds. It reports that it did not look at it in a browser"
+    },
+    {
+      "at": "01:22:27",
+      "by": "main session",
+      "with": "a script",
+      "did": "Photographs the built page at desktop and phone width.",
+      "got": "On a phone the chart's letters come out near 8 pixels"
+    },
+    {
+      "at": "01:26:46",
+      "by": "Claude Code",
+      "did": "Stops on a usage limit.",
+      "done": "03:33:13",
+      "seconds": 7588
+    },
+    {
+      "at": "03:33:51",
+      "by": "Claude Code",
+      "did": "Stops on a usage limit.",
+      "done": "03:34:20",
+      "seconds": 29
+    },
+    {
+      "at": "03:45:28",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 1.",
+      "done": "03:56:33",
+      "seconds": 665,
+      "toolCalls": 58,
+      "got": "52 claims, 5 not fully supported (fact-check-output.round1.json)"
+    },
+    {
+      "at": "03:57:24",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 2, after the fixes.",
+      "done": "04:01:44",
+      "seconds": 260,
+      "toolCalls": 21,
+      "got": "55 claims, 1 not fully supported (fact-check-output.round2.json)"
+    },
+    {
+      "at": "04:02:20",
+      "by": "Claude Code",
+      "did": "Stops on a usage limit.",
+      "done": "09:12:00",
+      "seconds": 18580
+    },
+    {
+      "at": "09:20:12",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 3, after the last fixes.",
+      "done": "09:23:40",
+      "seconds": 208,
+      "toolCalls": 26,
+      "got": "63 claims, 0 not fully supported (fact-check-output.round3.json)"
+    },
+    {
+      "at": "09:52:40",
+      "by": "Claude Code",
+      "did": "Stops on a usage limit.",
+      "done": "14:57:56",
+      "seconds": 18316
+    },
+    {
+      "at": "15:06:39",
+      "by": "main session",
+      "did": "Reports the work done, says it picked the topic and offers another, says DeepSeek has not run, and asks whether to publish."
+    },
+    {
+      "at": "15:14:33",
+      "by": "the human",
+      "did": "Tells Claude to publish everything, and to label exhibit 035 clearly: made with Claude Code in the browser with minimal human input, the story picked by Claude."
+    },
+    {
+      "at": "15:17:01",
+      "by": "main session",
+      "with": "a script",
+      "did": "Writes the label and rebuilds the page."
+    },
+    {
+      "at": "15:17:52",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 4, with the label.",
+      "done": "15:26:49",
+      "seconds": 504,
+      "toolCalls": 84,
+      "got": "72 claims, 2 not fully supported (fact-check-output.round4.json)"
+    },
+    {
+      "at": "15:27:12",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 5, after the label was reworded.",
+      "done": "15:30:12",
+      "seconds": 180,
+      "toolCalls": 23,
+      "got": "72 claims, 0 not fully supported (fact-check-output.round5.json)"
+    },
+    {
+      "at": "15:30:44",
+      "by": "committer",
+      "model": "claude-haiku-5-5",
+      "did": "Commits exhibit 035 with the changes to 7 others (74faf9e).",
+      "done": "15:31:00",
+      "seconds": 16,
+      "toolCalls": 3
+    },
+    {
+      "at": "15:31:43",
+      "by": "committer",
+      "model": "claude-haiku-5-5",
+      "did": "Commits the history row (9218b7d), checks the links, pushes and starts the deploy.",
+      "done": "15:33:41",
+      "seconds": 118,
+      "toolCalls": 5,
+      "got": "Deploy from 15:32:33 to 15:33:33: the exhibit is live"
+    },
+    {
+      "at": "15:32:20",
+      "by": "the human",
+      "did": "Asks for the models and the estimated cost on the page as well. They were added after it went live."
+    },
+    {
+      "at": "15:36:15",
+      "by": "main session",
+      "with": "a script",
+      "did": "Adds the model and cost lines to the label, with the price list as a source."
+    },
+    {
+      "at": "15:37:11",
+      "by": "fact-checker",
+      "model": "claude-opus-5-6",
+      "did": "Round 6, on the model and cost lines. A usage limit stopped it at 16:04 and it went on at 23:42.",
+      "done": "23:58:17",
+      "seconds": 2431,
+      "toolCalls": 312,
+      "got": "93 claims, 1 not fully supported (fact-check-output.round6.json); after the fix, 95 claims, 0 not fully supported (fact-check-output.json)"
+    },
+    {
+      "at": "15:48:10",
+      "by": "the human",
+      "did": "Asks for the article that became note 007."
+    }
+  ]
+}

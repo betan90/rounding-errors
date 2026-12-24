@@ -1,0 +1,112 @@
+{
+ "what": "The 14 UN totals Claude read off the UN's data portal in Chrome on 23 December 2026 (readings.json), compared by script with the UN's own data file for the same edition, World Population Prospects 2024, medium variant.",
+ "file": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz",
+ "fileLastModified": "Fri, 13 Dec 2024 19:11:28 GMT",
+ "comparedAt": "2026-12-24T00:28:31.625Z",
+ "unit": "The page gives people. The file gives thousands to 3 decimals.",
+ "result": {
+  "totals": 14,
+  "same": 7,
+  "pageHasOneMore": 7
+ },
+ "rows": [
+  {
+   "place": "World",
+   "year": 2020,
+   "page": 7887001292,
+   "fileInThousands": "7887001.292",
+   "pageLessFile": 0
+  },
+  {
+   "place": "World",
+   "year": 2021,
+   "page": 7954448392,
+   "fileInThousands": "7954448.391",
+   "pageLessFile": 1
+  },
+  {
+   "place": "World",
+   "year": 2022,
+   "page": 8021407192,
+   "fileInThousands": "8021407.192",
+   "pageLessFile": 0
+  },
+  {
+   "place": "World",
+   "year": 2023,
+   "page": 8091734930,
+   "fileInThousands": "8091734.93",
+   "pageLessFile": 0
+  },
+  {
+   "place": "World",
+   "year": 2024,
+   "page": 8161972573,
+   "fileInThousands": "8161972.572",
+   "pageLessFile": 1
+  },
+  {
+   "place": "World",
+   "year": 2025,
+   "page": 8231613070,
+   "fileInThousands": "8231613.07",
+   "pageLessFile": 0
+  },
+  {
+   "place": "World",
+   "year": 2026,
+   "page": 8300678396,
+   "fileInThousands": "8300678.395",
+   "pageLessFile": 1
+  },
+  {
+   "place": "World",
+   "year": 2027,
+   "page": 8369094345,
+   "fileInThousands": "8369094.344",
+   "pageLessFile": 1
+  },
+  {
+   "place": "World",
+   "year": 2028,
+   "page": 8436618886,
+   "fileInThousands": "8436618.886",
+   "pageLessFile": 0
+  },
+  {
+   "place": "China",
+   "year": 2026,
+   "page": 1412914089,
+   "fileInThousands": "1412914.089",
+   "pageLessFile": 0
+  },
+  {
+   "place": "India",
+   "year": 2026,
+   "page": 1476625577,
+   "fileInThousands": "1476625.576",
+   "pageLessFile": 1
+  },
+  {
+   "place": "Pakistan",
+   "year": 2026,
+   "page": 259299792,
+   "fileInThousands": "259299.791",
+   "pageLessFile": 1
+  },
+  {
+   "place": "Indonesia",
+   "year": 2026,
+   "page": 287886783,
+   "fileInThousands": "287886.782",
+   "pageLessFile": 1
+  },
+  {
+   "place": "United States",
+   "year": 2026,
+   "page": 349035494,
+   "fileInThousands": "349035.494",
+   "pageLessFile": 0
+  }
+ ]
+}

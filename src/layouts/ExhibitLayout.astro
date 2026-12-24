@@ -1,5 +1,5 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import Ledger from '../components/Ledger.astro';
 import Verdict from '../components/Verdict.astro';
@@ -37,6 +37,7 @@ interface Props {
 const { entry } = Astro.props;
 const { data } = entry;
 const { Content } = await entry.render();
+const account = (await getCollection('notes')).find((n) => n.data.exhibit === data.exhibit);
 ---
 
 <BaseLayout title={`Exhibit ${data.exhibit}: ${data.country} · Rounding Errors`} description={data.teaser}>
@@ -56,6 +57,7 @@ const { Content } = await entry.render();
         <p><b>Made by Claude Code, with minimal human input.</b> {data.madeNote}</p>
         {data.madeModel && <p><b>Model:</b> {data.madeModel}</p>}
         {data.madeCost && <p><b>Estimated cost:</b> {data.madeCost}</p>}
+        {account && <p><b>Step by step:</b> <a href={withBase(`/notes/${account.slug}/`)}>{account.data.title}</a></p>}
       </div>
     )
   }
