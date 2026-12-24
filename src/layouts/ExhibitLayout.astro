@@ -25,6 +25,7 @@ import EverestChart from '../components/EverestChart.astro';
 import HurricaneMariaChart from '../components/HurricaneMariaChart.astro';
 import IndiaBackSeriesChart from '../components/IndiaBackSeriesChart.astro';
 import WorldPopulationChart from '../components/WorldPopulationChart.astro';
+import SingaporeHazeChart from '../components/SingaporeHazeChart.astro';
 import ChartPending from '../components/ChartPending.astro';
 import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
@@ -85,6 +86,7 @@ const account = (await getCollection('notes')).find((n) => n.data.exhibit === da
   {data.exhibit === '022' && <HurricaneMariaChart />}
   {data.exhibit === '023' && <IndiaBackSeriesChart />}
   {data.exhibit === '035' && <WorldPopulationChart />}
+  {data.exhibit === '037' && <SingaporeHazeChart />}
   {data.chartNote && <ChartPending note={data.chartNote} />}
 
   <Ledger title={data.ledgerTitle} rows={data.ledger} note={data.ledgerNote} />

@@ -1,0 +1,53 @@
+{
+  "exhibit": "037",
+  "tool": "Claude in Chrome",
+  "readings": [
+    {
+      "page": "National Environment Agency, Haze",
+      "url": "https://www.nea.gov.sg/haze",
+      "readAt": "2026-12-24T08:46:50Z",
+      "read": "At 4:00 PM on 24 December 2026, fine particles over the last hour: north 3, west 2, central 3, east 9, south 5 micrograms per cubic metre, all in Band I (Normal); 24-hour PSI: north 31, west 28, central 33, east 34, south 33",
+      "why": "The page fills in its figures as it loads. The address www.haze.gov.sg leads to it."
+    },
+    {
+      "page": "AQICN, Singapore",
+      "url": "https://aqicn.org/city/singapore/",
+      "readAt": "2026-12-24T08:47:06Z",
+      "read": "No data on Thursday, 24 December 2026, 17:00. The chart of the past 24 hours was grey throughout",
+      "why": "The page builds its figures as it loads, so an empty page can only be told from a slow one by looking."
+    },
+    {
+      "page": "Audit Board of Indonesia, regulations database, Ministerial Regulation 14 of 2020 on the air pollutant index, annex I",
+      "url": "https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020",
+      "readAt": "2026-12-24T09:09:19Z",
+      "read": "Page 10, fine particles over 24 hours: 15.5 is 50, 55.4 is 100, 150.4 is 200, 250.4 is 300. Pages 11 and 12, the regulation's worked example: 31.4 is 70, rounded",
+      "why": "The site had turned a script away (HTTP 403), so the regulation was read in the site's own viewer.",
+      "check": "The document itself, fetched by a script later the same day, has the same figures and names 101 to 200 \"Tidak Sehat\"."
+    }
+  ],
+  "alsoOpened": [
+    {
+      "page": "Department of Environment, Malaysia, Air Pollutant Index Management System",
+      "url": "https://eqms.doe.gov.my/APIMS/main",
+      "at": "2026-12-24T09:05:41Z",
+      "why": "To find the address of the department's calculation sheet, which the page draws in a list. The sheet was then fetched by a script. No figure was read off the page"
+    },
+    {
+      "page": "Press Information Bureau (India), release of 17 October 2014 on the national air quality index",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=110654",
+      "at": "2026-12-24T09:03:32Z",
+      "why": "To see India's table before its board's own document was found. Not used in the exhibit"
+    },
+    {
+      "page": "Central Pollution Control Board (India), current site",
+      "url": "https://cpcb.gov.in/air-pollution",
+      "at": "2026-12-24T09:13:09Z",
+      "why": "To find where the board keeps its index documents. It links to its old site, where they are. No figure was read off the page"
+    },
+    {
+      "page": "5 other addresses tried for India's index, 4 on the board's own domains and 1 that turned out not to be the board's",
+      "at": "2026-12-24T09:10:05Z to 09:12:22Z",
+      "why": "To find the same documents. No figure from any of them is used"
+    }
+  ]
+}

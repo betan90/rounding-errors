@@ -1,0 +1,431 @@
+{
+  "exhibit": "037",
+  "checkedAt": "2026-12-24T10:05:27.347Z",
+  "checkedAtTyped": "2026-12-24T10:15:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Body, ledger and verdictNote: at 10 pm on 8 October 2026 NEA had central Singapore at 139 on its Pollutant Standards Index",
+      "source": "https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-08",
+      "passage": "\"psi_twenty_four_hourly\":{\"west\":140,\"north\":99,\"south\":107,\"east\":108,\"central\":139}",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live at the 2026-10-08T22:00:00+08:00 record, and 92 micrograms on NEA's table is 138.95, so 139."
+    },
+    {
+      "id": 2,
+      "claim": "Body, ledger and verdictNote: at 10 pm on 8 October 2026 AQICN had 194 for central Singapore",
+      "source": "https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/",
+      "passage": "Central, Singapore overall air quality index is 194",
+      "verdict": "SUPPORTED",
+      "notes": "Local copy, since WebFetch can't reach web.archive.org: the page prints no hour beside the 194, and 10 pm rests on its 22:14 generation stamp and on NEA's 22:00 reading of 139 micrograms, which converts to 194."
+    },
+    {
+      "id": 3,
+      "claim": "Title, body, ledger and verdictNote: at 3 am on 18 October 2026 NEA had 184",
+      "source": "https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18",
+      "passage": "\"psi_twenty_four_hourly\":{\"central\":184,\"east\":180,\"north\":129,\"south\":171,\"west\":222}",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live at the 2026-10-18T03:00:00+08:00 record, and 135 micrograms on NEA's table is 184.21, so 184."
+    },
+    {
+      "id": 4,
+      "claim": "Body, ledger and verdictNote: at 3 am on 18 October 2026 AQICN had 176",
+      "source": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "passage": "176 Unhealthy Updated on Sunday 3:00",
+      "verdict": "SUPPORTED",
+      "notes": "Local copy; the page prints the hour itself, and NEA's 03:00 reading of 104 micrograms converts to 176.04."
+    },
+    {
+      "id": 5,
+      "claim": "Body: AQICN's pages credit the data to NEA",
+      "source": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "passage": "Air Quality Data provided by: NEA - Singapore National Environment Agency ( nea.gov.sg )",
+      "verdict": "SUPPORTED",
+      "notes": "The 8 October page also lists NEA among its data sources, beside a weather observer network."
+    },
+    {
+      "id": 6,
+      "claim": "Body: fine particles (PM2.5) set all 4 numbers",
+      "source": "https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/",
+      "passage": "Central, Singapore PM 2.5 (fine particulate matter) AQI is 194",
+      "verdict": "SUPPORTED",
+      "notes": "NEA's fine-particle sub-indices, 139 and 184, equal its index at both hours, and fine particles are AQICN's highest figure on both pages."
+    },
+    {
+      "id": 7,
+      "claim": "Body: NEA converts the average of the last 24 hours",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "The concentrations are then used to compute the Pollutant Standards Index (PSI) over a rolling 24-hour period.",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live, and the 24-hour averages in NEA's data convert to its index at both hours."
+    },
+    {
+      "id": 8,
+      "claim": "Body and sources: AQICN converts the last hour; it \"is using a 1-hour PM 2.5 reading\"",
+      "source": "https://aqicn.org/faq/2013-06-25/singapore-psi-and-pm25-aqi-why-is-there-a-difference-between-the-two-readings/",
+      "passage": "Index project is using a 1-hour PM2.5 reading (following the instantcast)",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the note dates from 2014, but NEA's 1-hour readings reproduce AQICN's October 2026 figures to within 1 point."
+    },
+    {
+      "id": 9,
+      "claim": "Body and sources: AQICN's is a US scale the US has since replaced, \"the Air Quality Index scale as defined by the US-EPA 2016 standard\"",
+      "source": "https://aqicn.org/scale/",
+      "passage": "The table below defines the Air Quality Index scale as defined by the US-EPA 2016 standard:",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live, and the EPA fact sheet says its new bands took effect on May 6, 2024."
+    },
+    {
+      "id": 10,
+      "claim": "Body: 8 October 2026 was in smoke haze",
+      "source": "https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-8-october-2026",
+      "passage": "Moderate to dense smoke plumes from southern and central Sumatra and West Kalimantan were observed to drift towards Singapore",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; it is NEA's own update for that day."
+    },
+    {
+      "id": 11,
+      "claim": "Body, disclosure and 2 source lines: that month the Internet Archive saved 2 of AQICN's pages for central Singapore, 1 copy on each list",
+      "source": "https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt",
+      "passage": "20261017194248 https://aqicn.org/city/singapore/central/ 200",
+      "verdict": "SUPPORTED",
+      "notes": "Not fetched by me: the main session's saved copies of the 2 lists hold 1 page each, and they cover only addresses under aqicn.org/city/singapore and aqicn.org/map/singapore."
+    },
+    {
+      "id": 12,
+      "claim": "Body: \"and they show these hours\"",
+      "source": "https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/",
+      "passage": "\"t\":\"2026-10-08T21:00:00+08:00\",\"aqi\":\"201\",\"name\":\"Central, Singapore\",\"utime\":\" on Thursday, Oct 8th 2026, 22:00 pm\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "These are the hours of the pages' main figures, but the 8 October page prints no hour by its 194 and labels a 201 as 22:00, and the 18 October page also holds AQICN's hourly figures back to 4 am on 12 October."
+    },
+    {
+      "id": 13,
+      "claim": "Body, ledger and verdictNote: the 24-hour average behind the 184 is 135 micrograms of fine particles per cubic metre",
+      "source": "https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18",
+      "passage": "\"pm25_twenty_four_hourly\":{\"central\":135,\"east\":131,\"north\":83,\"south\":122,\"west\":171}",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live at the 03:00 record."
+    },
+    {
+      "id": 14,
+      "claim": "Body, ledger, teaser and verdictNote: the 135 on China's table is 179",
+      "source": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml",
+      "passage": "PM2.5 日平均: 0, 35, 60, 115, 150, 250, 350, 500",
+      "verdict": "SUPPORTED",
+      "notes": "150 + 50/35 x 20 = 178.57, rounded up to 179; the row comes from the main session's by-eye copy of a PDF of images that I could not open, and I found no second text of it."
+    },
+    {
+      "id": 15,
+      "claim": "Body and verdictNote: China's table calls that level moderate pollution",
+      "source": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml",
+      "passage": "151 to 200, 四级, 中度污染 (moderate pollution), 红色",
+      "verdict": "SUPPORTED",
+      "notes": "From the same by-eye copy; it is the 4th of 6 levels, which the exhibit does not say."
+    },
+    {
+      "id": 16,
+      "claim": "Body and ledger: the 135 on Indonesia's table is 184",
+      "source": "https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020",
+      "passage": "101 - 200      350          150,4       400     15000             400        1130          215",
+      "verdict": "SUPPORTED",
+      "notes": "100 + 100/95 x 79.6 = 183.79, so 184; the site refused my fetch (HTTP 403), so this is the local text of the regulation, whose category names are in annex II, not annex I."
+    },
+    {
+      "id": 17,
+      "claim": "Body and ledger: the 135 on Malaysia's table is 192",
+      "source": "https://eqms.doe.gov.my/Documents/APIMS/API_Calculation.pdf",
+      "passage": "𝑥<150.5, ((200-151)/(150.4-55.5)) * (𝑥-55.5) + 151",
+      "verdict": "SUPPORTED",
+      "notes": "151 + 49/94.9 x 79.5 = 192.05, so 192; read from the local text because the PDF came back as binary."
+    },
+    {
+      "id": 18,
+      "claim": "Body and ledger: the 135 on the United States' table is 210",
+      "source": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058",
+      "passage": "125.5—225.4 355-424 15.5-30.4 3 305-604 650-1249 201-300 Very Unhealthy.",
+      "verdict": "SUPPORTED",
+      "notes": "201 + 99/99.9 x 9.5 = 210.41, so 210; ecfr.gov redirected me to a block page, and Cornell's copy of the same appendix confirms the band and the rounding."
+    },
+    {
+      "id": 19,
+      "claim": "Body and ledger: the 135 on Taiwan's table is 210, the same band as the United States",
+      "source": "https://airtw.moenv.gov.tw/ENG/Information/Standard/AirQualityIndicator.aspx",
+      "passage": "Very Unhealthy 201～300 0.106 - 0.200 0.205 - 0.404 125.5 – 225.4 355-424 15.5 - 30.4 305-604 (3) 650-1249",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the daily table takes a 24-hour average, so the reading fits it."
+    },
+    {
+      "id": 20,
+      "claim": "Body and ledger: the 135 on South Korea's table is 286",
+      "source": "https://www.airkorea.or.kr/eng/khaiInfo?pMENU_NO=166",
+      "passage": "24hr prediction moving average of PM10, PM2.5",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The arithmetic holds (285.65), but this page defines its 24 hours as a prediction weighted to the last 12 and last 4 hours, about 118 micrograms and an index of about 275 at that hour, and the exhibit flags such a difference for China and Taiwan but not here."
+    },
+    {
+      "id": 21,
+      "claim": "Title, body, ledger, teaser and verdict: the 135 on India's table is 312, very poor",
+      "source": "https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/",
+      "passage": "Very Poor 301–400 351-430 121-250 281-400 209-748* 17-34 801-1600 1200-1800 3.1-3.5",
+      "verdict": "SUPPORTED",
+      "notes": "301 + 99/129 x 14 = 311.74, so 312; I fetched the listing page and read the document in the local text, which specifies 24-hourly averages."
+    },
+    {
+      "id": 22,
+      "claim": "Body, ledger and verdict: the United Kingdom's table gives 10, where it stops",
+      "source": "https://uk-air.defra.gov.uk/air-pollution/daqi?view=more-info&pollutant=pm25",
+      "passage": "numbered 1-10 and divided into four bands, low (1) to  very high (10)",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; 71 or more is 10, and the page uses the latest 24-hour running mean for the current day."
+    },
+    {
+      "id": 23,
+      "claim": "Teaser, body and verdictNote: 9 official scales, between 179 and 312 on 8 of them, Singapore's included",
+      "source": "https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/",
+      "passage": "Very Poor 301–400 351-430 121-250 281-400 209-748* 17-34 801-1600 1200-1800 3.1-3.5",
+      "verdict": "SUPPORTED",
+      "notes": "The 8 are 179, 184, 184, 192, 210, 210, 286 and 312, and the United Kingdom's 10 makes 9; no line says another government measured or reported Singapore's air."
+    },
+    {
+      "id": 24,
+      "claim": "Ledger gap: India's table less China's, same reading, 133 points",
+      "source": "https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/",
+      "passage": "Very Poor 301–400 351-430 121-250 281-400 209-748* 17-34 801-1600 1200-1800 3.1-3.5",
+      "verdict": "SUPPORTED",
+      "notes": "312 less 179 is 133, and both inputs trace, China's through the by-eye copy."
+    },
+    {
+      "id": 25,
+      "claim": "Body: an index of 200 takes 150 micrograms of fine particles in Singapore, 125.4 in the United States and 90 in India",
+      "source": "https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf",
+      "passage": "Unhealthy 101 – 200 56 – 150 151 – 350 366 – 800 10.1 – 17.0 158 – 235",
+      "verdict": "SUPPORTED",
+      "notes": "Read from the local text because the PDF came back as binary; the US table gives 200 at 125.4 and India's at 90."
+    },
+    {
+      "id": 26,
+      "claim": "Body: an index is a conversion table, and each government publishes its own",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "There are no international guidelines on the computation of an air quality index and each country adopts a different index system based on local needs and circumstances.",
+      "verdict": "SUPPORTED",
+      "notes": "All 9 tables were found published by the bodies the exhibit names."
+    },
+    {
+      "id": 27,
+      "claim": "Body and sources: NEA's website answers the question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\"",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "Does NEA deliberately under-report Singapore’s air quality figures so as not to alarm the public?",
+      "verdict": "SUPPORTED",
+      "notes": "The quote is exact and correctly attributed; the hostile-read concern in the report is about what follows it."
+    },
+    {
+      "id": 28,
+      "claim": "Body: the answer describes the monitors, the pollutants and the 24-hour average, and says NEA also publishes 1-hour readings",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "NEA publishes 1-hr PM 2.5 concentration levels alongside the PSI on the myENV app",
+      "verdict": "SUPPORTED",
+      "notes": "The answer covers exactly those 4 things and contains no explicit yes or no."
+    },
+    {
+      "id": 29,
+      "claim": "Body: on 8 October NEA's number was the lower of the 2, and that was usual that month",
+      "source": "reports/C1-singapore-haze-index/october-2026.csv",
+      "passage": "2026-10-08T22:00,central,139,92,139",
+      "verdict": "SUPPORTED",
+      "notes": "139 is below 194, and by the exhibit's conversion the last hour is higher in 1,692 of the 2,009 readings over 100 and in 3,096 of all 3,720, or 83%."
+    },
+    {
+      "id": 30,
+      "claim": "Body, disclosure and sources: NEA's index was over 100 in 2,009 of October's 3,720 hourly readings across 5 regions",
+      "source": "reports/C1-singapore-haze-index/october-2026.csv",
+      "passage": "2026-10-16T16:00,central,174,179,229",
+      "verdict": "SUPPORTED",
+      "notes": "Counted over the whole file: 3,720 well-formed rows, 744 of them central, and 2,009 with an index over 100; 13 hours matched NEA's live data."
+    },
+    {
+      "id": 31,
+      "claim": "Body: in 1,692 of the 2,009 the last hour's fine particles come out higher than NEA's index on the scale AQICN uses",
+      "source": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "passage": "\"t\":\"2026-10-18T03:00:00+08:00\",\"aqi\":\"160\",\"name\":\"North, Singapore\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "1,692 is right for the pre-2024 table as the EPA prints it, but that gives 161 where AQICN shows 160, and the conversion that fits every AQICN figure on the 2 pages gives 1,687."
+    },
+    {
+      "id": 32,
+      "claim": "Body and disclosure: that is 84% of the 2,009",
+      "source": "reports/C1-singapore-haze-index/october-2026.csv",
+      "passage": "2026-10-16T09:00,west,149,150,199",
+      "verdict": "SUPPORTED",
+      "notes": "1,692 of 2,009 is 84.2% and 1,687 of 2,009 is 84.0%, so 84% stands on either conversion."
+    },
+    {
+      "id": 33,
+      "claim": "Body and sources: NEA says a committee formed in July 2010 reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\"",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "The committee reviewed the different indices adopted by different countries in Europe, Asia and the US and found that there were no international guidelines on the computation of an air quality index",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the body attributes the account to NEA and does not call the committee NEA's."
+    },
+    {
+      "id": 34,
+      "claim": "Status: \"NEA's committee found no international guidelines for an air quality index\"",
+      "source": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "passage": "In July 2010, an Advisory Committee was formed comprising members from MOH, MTI, MOM, MCYS, EDB, EMA, SEC, NUS, NTU, the National Health Group and the Singapore Health Services.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The finding is there, but NEA never calls the committee its own and is not among the 11 bodies it lists as members."
+    },
+    {
+      "id": 35,
+      "claim": "Status: NEA and AQICN convert different averages on different scales",
+      "source": "https://www.nea.gov.sg/media/replies-to-readers-letters/pm2-5-for-immediate-activities-psi-forecast-for-next-day",
+      "passage": "Third-party platforms such as AQICN may use different data sources, averaging periods, index categories and calculation methods to derive their air quality index (AQI).",
+      "verdict": "SUPPORTED",
+      "notes": "NEA uses 24 hours on its own table, and AQICN 1 hour on the older US one."
+    },
+    {
+      "id": 36,
+      "claim": "Body and sources: on 6 May 2024 the US moved its bands, and 135 micrograms went from 192 to 210",
+      "source": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-air-quality-index-fact-sheet.pdf",
+      "passage": "The AQI updates will become effective May 6, 2024.",
+      "verdict": "SUPPORTED",
+      "notes": "The earlier 55.5 to 150.4 band gives 192.05 and the new 125.5 to 225.4 band 210.41; read from the local text because the PDF came back as binary."
+    },
+    {
+      "id": 37,
+      "claim": "Body and verdictNote: 135 is 135 on all 9 scales",
+      "source": "https://uk-air.defra.gov.uk/air-pollution/daqi?view=more-info&pollutant=pm25",
+      "passage": "71 or more",
+      "verdict": "SUPPORTED",
+      "notes": "Every one of the 9 tables takes fine particles in micrograms per cubic metre."
+    },
+    {
+      "id": 38,
+      "claim": "Body and sources: in a reply dated 25 September 2026 NEA named AQICN and said \"Readings by such third-party platforms are not directly comparable with NEA's air quality indicators.\"",
+      "source": "https://www.nea.gov.sg/media/replies-to-readers-letters/pm2-5-for-immediate-activities-psi-forecast-for-next-day",
+      "passage": "Readings by such third-party platforms are not directly comparable with NEA’s air quality indicators.",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the date is the reply's own, and The Straits Times printed it on 7 October."
+    },
+    {
+      "id": 39,
+      "claim": "Body and sources: on 20 October the Ministry of Manpower issued guidance on adjusting outdoor work by the 1-hour fine particle reading; its bands are in micrograms; very high starts at 251",
+      "source": "https://www.mom.gov.sg/newsroom/press-releases/2026/1020-guidance-for-employers-on-use-of-1-hour-pm25-readings-to-protect-outdoor-workers-during-haze",
+      "passage": "This complements the existing guidance based on the PSI forecast, and helps employers respond within the day as air quality changes.",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; dated 20 October 2026, with elevated 56 to 150, high 151 to 250 and very high 251 and over."
+    },
+    {
+      "id": 40,
+      "claim": "Body and sources: at 4 pm on 24 December NEA had central Singapore at 3 micrograms over the last hour, and its index was 28 to 34 across the 5 regions",
+      "source": "https://www.nea.gov.sg/haze",
+      "passage": "1-hour PM2.5 (Current air quality), micrograms per cubic metre: north 3, west 2, central 3, east 9, south 5.",
+      "verdict": "SUPPORTED",
+      "notes": "The live page had moved on to 5 pm, so I checked the browser record against data.gov.sg's 16:00 record, which has the same figures."
+    },
+    {
+      "id": 41,
+      "claim": "Body and sources: AQICN's Singapore page said \"no data\" that afternoon",
+      "source": "https://aqicn.org/city/singapore/",
+      "passage": "no data on Thursday, Dec 24th 2026, 17:00 pm",
+      "verdict": "SUPPORTED",
+      "notes": "From the browser record; my own later fetch still said no data, and AQICN's central Singapore page was marked not available since 15 December."
+    },
+    {
+      "id": 42,
+      "claim": "LedgerNote: the first 4 index numbers were published by NEA and AQICN, and the rest are this museum's arithmetic",
+      "source": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "passage": "176 Unhealthy Updated on Sunday 3:00",
+      "verdict": "SUPPORTED",
+      "notes": "139, 184, 194 and 176 trace to NEA's data and AQICN's saved pages, and every other index number in the ledger is a conversion labelled as such."
+    },
+    {
+      "id": 43,
+      "claim": "LedgerNote and disclosure: South Korea adds 50 when a 2nd pollutant is also high, as coarse dust was, which would make its index 336",
+      "source": "https://www.airkorea.or.kr/eng/khaiInfo?pMENU_NO=166",
+      "passage": "If two pollutants are included, the pollutant with the highest value is described as an responsible pollutant, and 50 values are added to the value of the responsible pollutant.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "286 plus 50 is 336 and coarse dust at 163 is in the very unhealthy band, but on this page's own averaging the index for that hour would be about 325, so \"would make its index 336\" needs the caveat."
+    },
+    {
+      "id": 44,
+      "claim": "Verdict: no rules broken; NEA and AQICN each followed the method they publish",
+      "source": "https://aqicn.org/scale/",
+      "passage": "The above conversion table is based US EPA AQI standard.",
+      "verdict": "SUPPORTED",
+      "notes": "NEA's 139 and 184 and AQICN's 194 and 176 all come out of the methods each publishes."
+    },
+    {
+      "id": 45,
+      "claim": "Disclosure and last source line: the conversion behind the 1,692 was tested on the 7 Singapore figures on the 2 saved pages and gives all 7",
+      "source": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "passage": "\"x\":1662,\"g\":[1.4296436,103.7960862],\"t\":\"2026-10-18T03:00:00+08:00\",\"aqi\":\"160\",\"name\":\"North, Singapore\",\"utime\":\" on Sunday, Oct 18th 2026, 04:00 am\"",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The 2 pages hold at least 11 Singapore figures, not 7: the 18 October page's map also has north 160, south 173, west 192 and east 168 at 03:00, and the conversion turns north's 74 micrograms into 161, not 160."
+    },
+    {
+      "id": 46,
+      "claim": "Source line: the 8 October page was generated at 22:14 Singapore time, its 5 figures match NEA's data for 22:00, and its map still had 201 for central Singapore from an hour before",
+      "source": "https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/",
+      "passage": "This page has been generated on 2026-10-08T14:14:36+00:00",
+      "verdict": "SUPPORTED",
+      "notes": "194, 86, 4, 30 and 10 match NEA's 22:00 record and 201 is NEA's 21:00 reading of 151 converted, but AQICN's own label on that 201 says 22:00, which the line leaves out."
+    },
+    {
+      "id": 47,
+      "claim": "Source lines: 24-hour fine particles 92 and 1-hour 139 at 22:00 on 8 October; 1-hour 104, coarse dust 163 and its sub-index 107 at 03:00 on 18 October",
+      "source": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18",
+      "passage": "\"timestamp\":\"2026-10-18T03:00:00+08:00\",\"readings\":{\"pm25_one_hourly\":{\"central\":104,\"east\":89,\"north\":74,\"south\":98,\"west\":135}",
+      "verdict": "SUPPORTED",
+      "notes": "All 5 values were read live from NEA's 2 datasets for the 2 days."
+    },
+    {
+      "id": 48,
+      "claim": "Source line: HJ 633-2026 has been in force since 1 March 2026",
+      "source": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml",
+      "passage": "以上标准自2026年3月1日起实施。",
+      "verdict": "SUPPORTED",
+      "notes": "The passage is the announcement on gov.cn, which I fetched with the ministry's page; both give 1 March 2026 and say it replaces the 2012 version."
+    },
+    {
+      "id": 49,
+      "claim": "Source lines: China's real-time index uses the last hour instead, and Taiwan's the last 12 hours and the last 4",
+      "source": "https://airtw.moenv.gov.tw/ENG/Information/Standard/AirQualityIndicator.aspx",
+      "passage": "0.5 x average of the first 12 hours + 0.5 x average of the first 4 hours",
+      "verdict": "SUPPORTED",
+      "notes": "Taiwan's was fetched live and China's is in the by-eye copy at 4.2.3; the same kind of note is missing for South Korea."
+    },
+    {
+      "id": 50,
+      "claim": "Source lines: the NEA data is made available under the terms of the Singapore Open Data Licence version 1.0",
+      "source": "https://data.gov.sg/open-data-licence",
+      "passage": "which is made available under the terms of the Singapore Open Data Licence version 1.0",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the notice follows the licence's own wording."
+    },
+    {
+      "id": 51,
+      "claim": "Source line: on 8 October the index was 98 to 139 at 6 pm",
+      "source": "https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-8-october-2026",
+      "passage": "the 24-hr PSI was 98 – 139",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live."
+    },
+    {
+      "id": 52,
+      "claim": "Source line, 18 October: \"some smoke haze from Kalimantan continued drifting towards Singapore\"",
+      "source": "https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-18-october-2026",
+      "passage": "However, some smoke haze from Kalimantan continued drifting towards Singapore.",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live."
+    },
+    {
+      "id": 53,
+      "claim": "Source line: AQICN's formula is based on the \"Instant AQI\", \"(i.e. no averaging at all)\"",
+      "source": "https://aqicn.org/faq/2015-03-15/air-quality-nowcast-a-beginners-guide/",
+      "passage": "(i.e. no averaging at all).",
+      "verdict": "SUPPORTED",
+      "notes": "Fetched live; the same page's script holds AQICN's calculator, whose breakpoints differ slightly from the EPA table that compute.mjs uses."
+    }
+  ]
+}

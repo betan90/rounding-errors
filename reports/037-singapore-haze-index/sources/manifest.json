@@ -1,0 +1,285 @@
+{
+  "exhibit": "037",
+  "fetchedAt": "2026-12-24T13:44:30.752Z",
+  "sources": [
+    {
+      "id": "01",
+      "name": "National Environment Agency (Singapore), Pollutant Standards Index, 18 October 2026",
+      "text": "Central region, 03:00: 24-hour index 184, set by fine particles, whose 24-hour average was 135 micrograms per cubic metre. Contains information from the Pollutant Standards Index and PM2.5 datasets accessed on 24 December 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0. The same address with other dates, 12 to 17 October, has the index for the rest of the 144 hours.",
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18",
+      "status": "fetched",
+      "kind": "text",
+      "chars": 25559,
+      "sha256": "b448120b10786791a39e5c1dfd3174f09e43c2df4391367f1118cab07d04f10e"
+    },
+    {
+      "id": "02",
+      "name": "National Environment Agency (Singapore), PM2.5, 18 October 2026",
+      "text": "Central region, 03:00: fine particles, last hour, 104 micrograms per cubic metre. The same address with other dates, 12 to 17 October, has the readings for the rest of the 144 hours.",
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18",
+      "status": "fetched",
+      "kind": "text",
+      "chars": 5186,
+      "sha256": "c3882bd01c43dbe19b3eb6718ae6c2c17b7f806dea7bc858d2dca668540bcea4"
+    },
+    {
+      "id": "03",
+      "name": "National Environment Agency (Singapore), Pollutant Standards Index, 14 October 2026",
+      "text": "Central region, 15:00: 24-hour index 154, set by fine particles, whose 24-hour average was 106 micrograms per cubic metre.",
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-14",
+      "status": "fetched",
+      "kind": "text",
+      "chars": 25537,
+      "sha256": "8b0498d066332d411fb907fbfe159e4baee99da144bd05d048a52a659390a5b5"
+    },
+    {
+      "id": "04",
+      "name": "National Environment Agency (Singapore), PM2.5, 14 October 2026",
+      "text": "Central region, 15:00: fine particles, last hour, 218 micrograms per cubic metre.",
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-14",
+      "status": "fetched",
+      "kind": "text",
+      "chars": 5211,
+      "sha256": "6f0fa1db7cfa91e44259b171839e5a50606460814b0fc6ce7c6772d41757563c"
+    },
+    {
+      "id": "05",
+      "name": "Singapore Open Data Licence",
+      "text": "Version 1.0, the terms the data above is made available under.",
+      "url": "https://data.gov.sg/open-data-licence",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 5749,
+      "sha256": "b4044a007a0aa1bd90c4c2debe4e2f6df8e82bfa774c378ee3ccfcc576424c70"
+    },
+    {
+      "id": "06",
+      "name": "AQICN, Central, Singapore",
+      "text": "176, \"Unhealthy\", \"Updated on Sunday 3:00\"; \"Air Quality Data provided by: NEA - Singapore National Environment Agency\". The data the page draws its chart from holds AQICN's figure for each of the 144 hours up to then, 268 at 3 pm on 14 October among them, and says the values \"are converted from µg/m3 to AQI levels using the EPA standard\". Read from the Internet Archive's copy, saved at 03:42 Singapore time on 18 October 2026.",
+      "url": "https://web.archive.org/web/20261017194248/https://aqicn.org/city/singapore/central/",
+      "status": "manual",
+      "chars": 13606,
+      "sha256": "7d2dcec08c4cd4081ff9297fdfa46b7e1ec0f56dd9d2c212447992852da765c3"
+    },
+    {
+      "id": "07",
+      "name": "Internet Archive, saved copies of AQICN's Singapore city pages",
+      "text": "25 September to 24 December 2026: 1 copy, the one above.",
+      "url": "https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt",
+      "status": "manual",
+      "chars": 315,
+      "sha256": "4aad6936cd4271229922c514fc49f18f379fa3ec17dd26c977cf21c97be0d623"
+    },
+    {
+      "id": "08",
+      "name": "National Environment Agency (Singapore), haze situation update, 14 October 2026",
+      "text": "\"Dense smoke haze from fires in Kalimantan was observed to drift towards Singapore\".",
+      "url": "https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-14-october-2026",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 6318,
+      "sha256": "05fece47c44b1471e5f6040409936e3b713e0656d76e12f5d215e1fc03320c74"
+    },
+    {
+      "id": "09",
+      "name": "AQICN, scale",
+      "text": "Its scale is \"the Air Quality Index scale as defined by the US-EPA 2016 standard\".",
+      "url": "https://aqicn.org/scale/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 9467,
+      "sha256": "9356e6fc235b5415e0434d9d1b1a7ed343cbc70fd40f30a079010481a429a6d4"
+    },
+    {
+      "id": "10",
+      "name": "AQICN, on Singapore's index and its own",
+      "text": "AQICN \"is using a 1-hour PM 2.5 reading\".",
+      "url": "https://aqicn.org/faq/2013-06-25/singapore-psi-and-pm25-aqi-why-is-there-a-difference-between-the-two-readings/",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 10723,
+      "sha256": "56e0549acc2fc9031be6cc702292259c8e7f29f3cb379ab563a3eb2db6fe824c"
+    },
+    {
+      "id": "11",
+      "name": "Ministry of Ecology and Environment (China)",
+      "text": "HJ 633-2026, in force since 1 March 2026: a daily average of 115 to 150 micrograms of fine particles is 150 to 200 on the index, always rounded up; 151 to 200 is level 4 of 6, 中度污染, moderate pollution. The PDF has no text a script can read, so its table was read by eye, twice. The standard's real-time index uses the last hour instead.",
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml",
+      "status": "manual",
+      "chars": 1395,
+      "sha256": "6e0ccf67189e7763b3bef6e9b6e3a4d4b416def9d6b0e01511a0c50db3eaf61f"
+    },
+    {
+      "id": "12",
+      "name": "National Environment Agency (Singapore), Computation of the Pollutant Standards Index",
+      "text": "The table prints 56 to 150 micrograms of fine particles, averaged over 24 hours, as 101 to 200 on the index, unhealthy, so 200 is reached at 150. The worked example joins the bands, which puts 100 at 55.",
+      "url": "https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 3639,
+      "sha256": "ca03509da773892a617c9f11656712ee71603e96de055ea5dafd9e2262b7fae0"
+    },
+    {
+      "id": "13",
+      "name": "Ministerial Regulation 14 of 2020 (Indonesia)",
+      "text": "Annex I: a 24-hour average of 55.4 to 150.4 micrograms of fine particles is 100 to 200 on the index. Annex II: 101 to 200 is tidak sehat, unhealthy.",
+      "url": "https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020",
+      "status": "manual",
+      "chars": 25471,
+      "sha256": "3fc70e3e0343ce969a49ed83a722ea1cd26e01a603397cecd34a11599dbb1103"
+    },
+    {
+      "id": "14",
+      "name": "Department of Environment (Malaysia), Air Pollutant Index Calculation",
+      "text": "A 24-hour average of 55.5 to 150.4 micrograms of fine particles is 151 to 200 on the index, tidak sihat, unhealthy.",
+      "url": "https://eqms.doe.gov.my/Documents/APIMS/API_Calculation.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 15433,
+      "sha256": "4fbc78d2bcf4e498fd1648cf88e4298bd6df7e51bbabe84fd70345f938c3d6dc"
+    },
+    {
+      "id": "15",
+      "name": "Code of Federal Regulations (United States), 40 CFR part 58, appendix G",
+      "text": "Table 2: a 24-hour average of 125.5 to 225.4 micrograms of fine particles is 201 to 300 on the index, very unhealthy, so 200 is reached at 125.4.",
+      "url": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058",
+      "status": "manual",
+      "chars": 13149,
+      "sha256": "69390d7d10b9d30426fa6fc6d456aee8751bdd5c076442ec5d8857f8f232226b"
+    },
+    {
+      "id": "16",
+      "name": "US Environmental Protection Agency, fact sheet on the 2024 change",
+      "text": "The updates \"will become effective May 6, 2024\". Before, 55.5 to 150.4 micrograms was \"Unhealthy\", 151 to 200 on the index; after, 55.5 to 125.4 is. The fact sheet also describes a near-real-time version, the \"NowCast AQI\", which this exhibit does not use.",
+      "url": "https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-air-quality-index-fact-sheet.pdf",
+      "status": "fetched",
+      "kind": "pdf",
+      "chars": 6870,
+      "sha256": "f5cfe08ef0cf2a288c9e70629c6b648018d92661787c9a88d9b8b2e3817444db"
+    },
+    {
+      "id": "17",
+      "name": "Ministry of Environment (Taiwan)",
+      "text": "Air quality index table: a 24-hour average of 125.5 to 225.4 micrograms of fine particles is 201 to 300 on the index, very unhealthy, the same band as the United States. Its real-time index uses the last 12 hours and the last 4 instead.",
+      "url": "https://airtw.moenv.gov.tw/ENG/Information/Standard/AirQualityIndicator.aspx",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 11331,
+      "sha256": "60395904a886ea85aae3e23da7cc337eb8e35b4918cadd50eef151fb2828beb8"
+    },
+    {
+      "id": "18",
+      "name": "Central Pollution Control Board (India)",
+      "text": "The document listed on the linked page as \"About NAQI\": 121 to 250 micrograms of fine particles is 301 to 400 on the index, very poor, the 5th of 6 categories; 200 is reached at 90. \"How AQI is Calculated\", listed there too: the average is of the last 24 hours.",
+      "url": "https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/",
+      "status": "manual",
+      "chars": 3604,
+      "sha256": "19d2462129079bb028f3cd14f7b51022d429b3feb9fd8a95067708bb5c90c792"
+    },
+    {
+      "id": "19",
+      "name": "Defra (United Kingdom), Daily Air Quality Index",
+      "text": "The index runs from 1 to 10; a 24-hour average of 71 micrograms or more of fine particles is 10.",
+      "url": "https://uk-air.defra.gov.uk/air-pollution/daqi?view=more-info&pollutant=pm25",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 2812,
+      "sha256": "885b568c2ee3a512de1fb2453b636da9b80e45941be6f7c5bf3ec37a301093e8"
+    },
+    {
+      "id": "20",
+      "name": "National Environment Agency (Singapore), FAQ on pollution control",
+      "text": "The question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\" and its answer; the advisory committee formed in July 2010, which reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\"; the committee supported Singapore's index because studies and health findings were based on averages over 24 hours.",
+      "url": "https://www.nea.gov.sg/resources/faqs/pollution-control",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 76092,
+      "sha256": "19139f9f6d46e883da184b9f3c4feacf6481b2fad756d5e9abf81f0f19d4ce7f"
+    },
+    {
+      "id": "21",
+      "name": "National Environment Agency (Singapore), reply to a reader's letter",
+      "text": "25 September 2026: \"Readings by such third-party platforms are not directly comparable with NEA's air quality indicators.\" The reply names AQICN.",
+      "url": "https://www.nea.gov.sg/media/replies-to-readers-letters/pm2-5-for-immediate-activities-psi-forecast-for-next-day",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 2452,
+      "sha256": "0c24a11d41bef1b86ce13138d092bdb449b22ba9d92986b73a5741f2619a0819"
+    },
+    {
+      "id": "22",
+      "name": "Ministry of Manpower (Singapore)",
+      "text": "Press release of 20 October 2026: guidance on adjusting outdoor work by the 1-hour fine particle reading, which \"complements the existing guidance based on the PSI forecast\"; the bands are in micrograms, and very high is 251 and over.",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1020-guidance-for-employers-on-use-of-1-hour-pm25-readings-to-protect-outdoor-workers-during-haze",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 8127,
+      "sha256": "35aca70dcf0a7dab2d60c7e6afcf279c5a45d1eb11cd1c3f8eb02625e6792132"
+    },
+    {
+      "id": "23",
+      "name": "National Environment Agency (Singapore), haze page",
+      "text": "Read in Chrome on 24 December 2026, figures for 4 pm: fine particles over the last hour, central region, 3 micrograms; Pollutant Standards Index 28 to 34 across the 5 regions. The page is live and its figures change through the day.",
+      "url": "https://www.nea.gov.sg/haze",
+      "status": "manual",
+      "chars": 382,
+      "sha256": "50ce497d0e60f3da1c6f9fa5be10a90e0c5ca9ae5ce5859ae532eaef501207ad"
+    },
+    {
+      "id": "24",
+      "name": "AQICN, Singapore",
+      "text": "Read in Chrome on the afternoon of 24 December 2026: \"no data\". The page is live and changes through the day.",
+      "url": "https://aqicn.org/city/singapore/",
+      "status": "manual",
+      "chars": 335,
+      "sha256": "740ffbfe0b46b5d15b1bea7202a03f253c104832cae1a3bb333ba5cfadb7e32a"
+    },
+    {
+      "id": "25",
+      "name": "Rounding Errors, this museum's own record",
+      "text": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; steps.json, the order of the work and what the human sent; and cost.json, the tokens behind the cost.",
+      "url": null,
+      "status": "no-url"
+    },
+    {
+      "id": "26",
+      "name": "AirKorea (South Korea), Comprehensive Air-quality Index",
+      "text": "Read and left out. For fine particles its table takes a \"24hr prediction moving average\": the last 12 hours and the last 4, half the weight each.",
+      "url": "https://www.airkorea.or.kr/eng/khaiInfo?pMENU_NO=166",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 5442,
+      "sha256": "043d68c2a3a85bb921753a5fca0c5418fd4d6aa49bfc416a20500261e07fe78f"
+    },
+    {
+      "id": "27",
+      "name": "Environmental Protection Department (Hong Kong), Air Quality Health Index",
+      "text": "Read and left out. The index is \"calculated from the sum of the added health risk\" of 4 pollutants over 3 hours, so 1 pollutant alone has no number on it.",
+      "url": "https://www.aqhi.gov.hk/en/what-is-aqhi/faqs.html",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 12354,
+      "sha256": "e2e64fd155e9ce9d73ff74428ac0e9400d27d35abcc4631ff54e52aefec86b8d"
+    },
+    {
+      "id": "28",
+      "name": "New South Wales Government (Australia), air quality categories",
+      "text": "Read and left out. It puts fine particles in 1 of 5 categories, each a word and a colour, and gives no number.",
+      "url": "https://www.airquality.nsw.gov.au/health-advice/air-quality-categories",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 6811,
+      "sha256": "85262a527ea85ef9b850aba65068efbb3e34f8a9d02dc84288234603ab27be30"
+    },
+    {
+      "id": "29",
+      "name": "Anthropic, Claude API pricing",
+      "text": "Prices per million tokens, read on 24 December 2026. Claude Opus 5.6: input $4, output $20, cache writes $5 for 5 minutes or $8 for 1 hour, cache reads $0.20. Claude Sonnet 5.5: half of each.",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "status": "fetched",
+      "kind": "html",
+      "chars": 30067,
+      "sha256": "3afc5a7e72f85af6be66d23c672d47b2e5a88d8b51d2b25d7e9de46773f1e5f1"
+    }
+  ]
+}

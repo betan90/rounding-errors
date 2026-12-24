@@ -1,0 +1,127 @@
+---
+// ---- DATA ----
+// 1. Central Singapore, 144 hours from 04:00 on 12 October 2026 to 03:00 on 18 October 2026, 1 figure per hour,
+//    copied by script from reports/037-singapore-haze-index/central-144-hours.csv.
+// NEA: 24-hour Pollutant Standards Index, central region, as published (National Environment Agency,
+//   data.gov.sg, read 24 December 2026).
+const nea = [
+  148, 148, 148, 147, 146, 146, 145, 145, 146, 147, 148, 149, 151, 152, 154, 155, 155, 156, 157, 159, 161, 162, 163, 164,
+  164, 165, 166, 167, 168, 169, 170, 170, 170, 168, 166, 163, 160, 157, 155, 153, 152, 152, 152, 151, 149, 147, 146, 145,
+  144, 143, 143, 142, 142, 142, 142, 141, 142, 144, 148, 154, 160, 166, 172, 178, 183, 184, 184, 185, 186, 186, 186, 185,
+  185, 185, 185, 184, 184, 185, 189, 193, 194, 194, 192, 188, 187, 186, 186, 185, 186, 190, 194, 198, 203, 206, 210, 213,
+  216, 219, 221, 224, 226, 227, 226, 225, 226, 226, 228, 229, 229, 227, 227, 225, 222, 219, 215, 212, 208, 205, 203, 199,
+  196, 194, 193, 191, 189, 187, 185, 184, 184, 185, 184, 184, 185, 186, 186, 186, 185, 185, 185, 185, 185, 185, 184, 184,
+];
+// AQICN: its figure for fine particles, the 1 that sets its index, as published (from the data in its page for
+//   central Singapore, in the Internet Archive's copy of 18 October 2026, 03:42; read 24 December 2026).
+const aqicn = [
+  178, 171, 165, 165, 162, 163, 164, 179, 192, 206, 199, 201, 200, 197, 198, 182, 180, 177, 171, 184, 186, 187, 187, 181,
+  183, 181, 179, 176, 175, 174, 177, 182, 183, 178, 174, 171, 160, 164, 167, 168, 168, 172, 173, 168, 165, 168, 170, 171,
+  171, 171, 172, 171, 172, 173, 174, 178, 193, 194, 256, 268, 269, 267, 276, 279, 253, 187, 177, 174, 173, 170, 166, 168,
+  171, 169, 168, 164, 165, 191, 247, 232, 211, 202, 197, 199, 231, 255, 258, 271, 271, 267, 257, 244, 241, 220, 216, 216,
+  210, 211, 200, 200, 196, 201, 214, 218, 227, 219, 231, 232, 224, 216, 241, 225, 199, 193, 187, 180, 174, 175, 177, 174,
+  174, 178, 180, 178, 179, 178, 183, 195, 224, 230, 229, 231, 237, 235, 233, 232, 192, 190, 187, 181, 173, 173, 172, 176,
+];
+// 2. The 24-hour average of fine particles behind NEA's 184: central region, 03:00 on 18 October 2026,
+//    micrograms per cubic metre (NEA, data.gov.sg, read 24 December 2026).
+const reading = 135;
+// The band the reading falls in on each government's own table: micrograms from and to, index from and to.
+// The index numbers are computed from these below, never typed in. China rounds up; the rest round to the nearest.
+const tables = [
+  { name: 'China',         band: [115, 150, 150, 200],     words: 'moderate pollution', up: true }, // HJ 633-2026, table 3 and table 1
+  { name: 'Singapore',     band: [55, 150, 100, 200],      words: 'unhealthy', published: 184 },    // NEA, Computation of the PSI
+  { name: 'Indonesia',     band: [55.4, 150.4, 100, 200],  words: 'unhealthy' },                    // Ministerial Regulation 14 of 2020, annexes I and II
+  { name: 'Malaysia',      band: [55.5, 150.4, 151, 200],  words: 'unhealthy' },                    // Department of Environment, Air Pollutant Index Calculation
+  { name: 'United States', band: [125.5, 225.4, 201, 300], words: 'very unhealthy' },               // 40 CFR part 58, appendix G, table 2
+  { name: 'Taiwan',        band: [125.5, 225.4, 201, 300], words: 'very unhealthy' },               // Ministry of Environment, air quality index
+  { name: 'India',         band: [121, 250, 301, 400],     words: 'very poor' },                    // Central Pollution Control Board, About National Air Quality Index
+];
+// ---- END DATA ----
+
+if (nea.length !== 144) throw new Error(`nea holds ${nea.length} figures, not 144`);
+if (aqicn.length !== 144) throw new Error(`aqicn holds ${aqicn.length} figures, not 144`);
+
+// Each table's index, computed from its band: linear inside the band.
+const rows = tables.map((t) => {
+  const [cLo, cHi, iLo, iHi] = t.band;
+  const raw = ((iHi - iLo) / (cHi - cLo)) * (reading - cLo) + iLo;
+  const index = t.up ? Math.ceil(raw) : Math.round(raw);
+  return { ...t, index };
+});
+const sg = rows.find((r) => r.name === 'Singapore');
+if (sg.index !== sg.published) throw new Error(`Singapore computes to ${sg.index}, NEA published ${sg.published}`);
+const aqicnHigher = aqicn.filter((v, i) => v > nea[i]).length;
+const neaHigher = nea.filter((v, i) => v > aqicn[i]).length;
+
+// ---- Chart 1: lines ----
+const W = 420;
+const px = (i: number) => 34 + (i * 366) / 143;
+const py = (v: number) => 144 - (v - 100) * 0.65;
+const line = (a: number[]) => a.map((v, i) => `${i === 0 ? 'M' : 'L'}${px(i).toFixed(1)} ${py(v).toFixed(1)}`).join(' ');
+const midnights = [20, 44, 68, 92, 116, 140];
+const days: [number, string][] = [[10, '12 Oct'], [32, '13'], [56, '14'], [80, '15'], [104, '16'], [128, '17 Oct']];
+const alt1 = `Two lines over 144 hours in central Singapore, 4 am on 12 October to 3 am on 18 October 2026, of the air quality index. NEA's, from the last 24 hours, and AQICN's, from the last hour. At 3 pm on 14 October NEA had ${nea[59]} and AQICN ${aqicn[59]}. At 3 am on 18 October NEA had ${nea[143]} and AQICN ${aqicn[143]}. AQICN had the higher number in ${aqicnHigher} of the 144 hours and NEA in ${neaHigher}.`;
+
+// ---- Chart 2: bars ----
+const rowH = 25, barH = 16, zeroX = 118, perPoint = 0.5;
+const H2 = 7 * rowH + 6;
+const bars = rows.map((r, i) => {
+  const y = 4 + i * rowH;
+  const w = r.index * perPoint;
+  return { ...r, y, w, lx: zeroX + w + 6, ink: r.name === 'Singapore' };
+});
+const alt2 = `Horizontal bars from a zero line, the same 24-hour average of ${reading} micrograms of fine particles on 7 governments' tables: ${rows.map((r) => `${r.name} ${r.index}, ${r.words}`).join('; ')}. The United Kingdom's index runs from 1 to 10 and puts it at 10.`;
+---
+
+<div class="chart-block">
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:var(--ink);margin:0 0 4px;">Central Singapore, the same 144 hours</div>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin:0 0 14px;line-height:1.4;">Air quality index, 4 am on 12 October to 3 am on 18 October 2026. Black: NEA, from the last 24 hours. Red: AQICN, from the last hour.</div>
+  <figure>
+    <svg viewBox={`0 0 ${W} 166`} role="img" aria-label={alt1}>
+      {[100, 200, 300].map((g) => (
+        <g>
+          <line x1="34" y1={py(g)} x2="400" y2={py(g)} stroke="#5A5C55" stroke-width="1" stroke-opacity="0.25" />
+          <text x="4" y={py(g) + 4} font-family="'IBM Plex Mono',monospace" font-size="11" fill="#5A5C55">{g}</text>
+        </g>
+      ))}
+      {midnights.map((i) => <line x1={px(i)} y1="144" x2={px(i)} y2="149" stroke="#5A5C55" stroke-width="1" stroke-opacity="0.55" />)}
+      {days.map(([i, d]) => <text x={px(i)} y="161" text-anchor="middle" font-family="'IBM Plex Mono',monospace" font-size="11" fill="#5A5C55">{d}</text>)}
+      <path d={line(aqicn)} fill="none" stroke="#C22B24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d={line(nea)} fill="none" stroke="#17181A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      {[59, 143].map((i) => (
+        <g>
+          <circle cx={px(i)} cy={py(aqicn[i])} r="3" fill="#C22B24" />
+          <circle cx={px(i)} cy={py(nea[i])} r="3" fill="#17181A" />
+        </g>
+      ))}
+      <text x="178" y="32" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="700" fill="#C22B24">AQICN {aqicn[59]}</text>
+      <text x="192" y="128" text-anchor="start" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="700" fill="#17181A">NEA {nea[59]}</text>
+      <text x="404" y="115" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="700" fill="#17181A">NEA {nea[143]}</text>
+      <text x="404" y="130" text-anchor="end" font-family="'IBM Plex Mono',monospace" font-size="11" font-weight="700" fill="#C22B24">AQICN {aqicn[143]}</text>
+    </svg>
+    <figcaption class="cap">AQICN had the higher number in {aqicnHigher} of the 144 hours and NEA in {neaHigher}.</figcaption>
+  </figure>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:var(--ink);margin:22px 0 4px;">{reading} micrograms on 7 governments' tables</div>
+  <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin:0 0 14px;line-height:1.4;">The 24-hour average behind NEA's 184. Black: published by NEA. Grey: this museum's arithmetic.</div>
+  <figure>
+    <svg viewBox={`0 0 ${W} ${H2}`} role="img" aria-label={alt2}>
+      <line x1={zeroX} y1="0" x2={zeroX} y2={H2 - 2} stroke="#5A5C55" stroke-width="1" stroke-opacity="0.55" />
+      {bars.map((b) => (
+        <g>
+          <text x="4" y={b.y + barH / 2 + 4} font-family="'IBM Plex Mono',monospace" font-size="11" fill="#17181A" font-weight={b.ink ? 700 : 400}>{b.name}</text>
+          <rect x={zeroX} y={b.y} width={b.w} height={barH} fill={b.ink ? '#17181A' : '#5A5C55'} fill-opacity={b.ink ? 1 : 0.42} />
+          <text x={b.lx} y={b.y + barH / 2 + 4} font-family="'IBM Plex Mono',monospace" font-size="11" fill="#17181A"><tspan font-weight="700">{b.index}</tspan> {b.words}</text>
+        </g>
+      ))}
+    </svg>
+    <figcaption class="cap">The United Kingdom's index runs from 1 to 10 and puts the {reading} at 10.</figcaption>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);margin-top:8px;line-height:1.5;">Fine particles only. NEA's figures: data.gov.sg. AQICN's: the Internet Archive's copy of its page, saved on 18 October 2026. The words in the second chart are each government's own for that level; China's and Indonesia's are translated. Read 24 December 2026.</div>
+  </figure>
+</div>
+
+<style>
+  /* On a phone the drawing shrinks to about 3 quarters, so its letters grow. */
+  @media (max-width: 600px) {
+    svg text { font-size: 14px; }
+  }
+</style>

@@ -1,0 +1,35 @@
+{
+  "run": "afac62cd71d1270f6",
+  "date": "2026-12-24",
+  "task": "Draft exhibit C1",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.341",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\492128378830\\scratchpad\\final\\exhibit-C1-brief.md",
+    "whole": true
+  },
+  "drafts": 2,
+  "editsNotApplied": [],
+  "opened": [
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\492128378830\\scratchpad\\final\\exhibit-C1-brief.md",
+    ".claude/rules/exhibits.md",
+    "src/content/exhibits/035-world-population.md",
+    "src/content/exhibits/028-spain-portugal-border.md",
+    "CLAUDE.md",
+    "exhibit-C1-singapore-haze-index.md"
+  ],
+  "searched": [
+    "Grep split\\(/\\\\s|500|wordCount",
+    "Grep —",
+    "Grep ^[A-Z1-9].*$"
+  ],
+  "wrote": [
+    "Write exhibit-C1-singapore-haze-index.md",
+    "Write exhibit-C1-singapore-haze-index.md"
+  ]
+}
