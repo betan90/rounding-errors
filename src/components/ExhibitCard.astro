@@ -1,6 +1,8 @@
 ---
 interface Props {
   exhibit: string;
+  /** Who built it, from builtBy() in src/lib/builtBy.ts. */
+  built: { how: string; who: string };
   country: string;
   title: string;
   category: string;
@@ -9,7 +11,7 @@ interface Props {
   href: string;
 }
 
-const { exhibit, country, title, category, teaser, date, href } = Astro.props;
+const { exhibit, built, country, title, category, teaser, date, href } = Astro.props;
 
 const formattedDate = date.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -20,7 +22,7 @@ const formattedDate = date.toLocaleDateString('en-US', {
 
 <a class="card" href={href}>
   <div class="card-filing">
-    <span>Exhibit <b>{exhibit}</b></span>
+    <span>Exhibit <b>{exhibit}</b> · {built.how} <b>{built.who}</b></span>
     <span>Subject <b>{country}</b></span>
     <span class="cat">Category <b>{category}</b></span>
   </div>

@@ -28,6 +28,7 @@ import WorldPopulationChart from '../components/WorldPopulationChart.astro';
 import ChartPending from '../components/ChartPending.astro';
 import MadeWith from '../components/MadeWith.astro';
 import { withBase } from '../lib/paths';
+import { builtBy } from '../lib/builtBy';
 import { claudeDuet } from '../data/methodology.mjs';
 
 interface Props {
@@ -37,12 +38,13 @@ interface Props {
 const { entry } = Astro.props;
 const { data } = entry;
 const { Content } = await entry.render();
+const built = builtBy(data);
 const account = (await getCollection('notes')).find((n) => n.data.exhibit === data.exhibit);
 ---
 
 <BaseLayout title={`Exhibit ${data.exhibit}: ${data.country} · Rounding Errors`} description={data.teaser}>
   <div class="filing">
-    <span>Exhibit <b>{data.exhibit}</b></span>
+    <span>Exhibit <b>{data.exhibit}</b> · {built.how} <b>{built.who}</b></span>
     <span>Subject <b>{data.country}</b></span>
     <span>Status <b>{data.status}</b></span>
     <span class="cat">Category <b>{data.category}</b></span>

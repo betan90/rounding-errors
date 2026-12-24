@@ -16,7 +16,8 @@
 // text whose first line starts "[Read ", even if the page opens: that note says
 // who read the page, how and when, because a script gets no figures from it.
 //
-// Usage: node scripts/fetch-sources.mjs 017        (or 017-illegal-gdp, or --all)
+// Usage: node scripts/fetch-sources.mjs 017        (or 017-illegal-gdp, or --all;
+// C1 for a piece built on this machine and not published yet)
 
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -35,9 +36,10 @@ const HEADERS = {
 };
 
 function exhibitFiles(arg) {
-  const all = readdirSync(EXHIBITS).filter((f) => /^\d{3}-.*\.md$/.test(f)).sort();
+  const all = readdirSync(EXHIBITS).filter((f) => /^(\d{3}|[CD][1-9]\d*)-.*\.md$/.test(f)).sort();
   if (arg === '--all') return all;
-  const hit = all.filter((f) => f.startsWith(arg));
+  // By whole name, so C1 doesn't also fetch C10.
+  const hit = all.filter((f) => f === `${arg}.md` || f.startsWith(`${arg}-`));
   if (!hit.length) throw new Error(`no exhibit matches '${arg}'`);
   return hit;
 }
@@ -183,7 +185,7 @@ async function run(file) {
       }
     }
   }
-  const manifest = { exhibit: data.exhibit ?? slug.slice(0, 3), fetchedAt: new Date().toISOString(), sources: entries };
+  const manifest = { exhibit: data.exhibit ?? slug.split('-')[0], fetchedAt: new Date().toISOString(), sources: entries };
   writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
   const count = (st) => entries.filter((e) => e.status === st).length;
   console.log(`${slug}: ${count('fetched')} fetched, ${count('kept')} kept, ${count('manual')} manual, ${count('failed')} failed, ${count('no-url')} without a url`);

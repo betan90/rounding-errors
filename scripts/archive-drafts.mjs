@@ -29,7 +29,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PROJECT = path.join(process.env.CLAUDE_CONFIG_DIR ?? path.join(os.homedir(), '.claude'), 'projects', ROOT.replace(/[^A-Za-z0-9]/g, '-'));
-const EXHIBIT_FILE = /^exhibit-(\d{3})-(.+)\.md$/;
+// NNN is a published number or, before that, a draft name: exhibit-C1-slug.md.
+const EXHIBIT_FILE = /^exhibit-(\d{3}|[CD][1-9]\d*)-(.+)\.md$/;
 
 const jsonl = (f) =>
   readFileSync(f, 'utf8')
@@ -138,7 +139,7 @@ function archive(sessionDir, file) {
   if (task.startsWith('Compare:')) return `skipped ${r.run}: a comparison run`;
   if (!r.turns.length) return `skipped ${r.run}: no served turn yet`;
   const { drafts, notApplied } = versions(r.calls);
-  const num = drafts[0]?.name.match(EXHIBIT_FILE)?.[1] ?? task.match(/\b(0\d\d)\b/)?.[1];
+  const num = drafts[0]?.name.match(EXHIBIT_FILE)?.[1] ?? task.match(/\b(0\d\d|[CD][1-9]\d*)\b/)?.[1];
   if (!num) return `skipped ${r.run}: no exhibit number in "${task}"`;
   const reports = path.join(ROOT, 'reports');
   const folder = drafts[0]
