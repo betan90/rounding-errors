@@ -1,0 +1,334 @@
+{
+  "exhibit": "042",
+  "checkedAt": "2026-12-27T10:02:32Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title, ledger, body, verdict note: 13.9 million extra children reported, 7.4 million by surveys, 51 countries, up to 2006",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "Up to 2006- in 51 countries receiving GAVI ISS payments- 7.4 million (5.7 million to 9.2 million) additional children were immunised with DTP3 based on surveys compared with officially reported estimates of 13.9 million.",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened; the institute's page gives both figures too."
+    },
+    {
+      "id": 2,
+      "claim": "Country field: Niger, Mali and 49 others",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "Of 51 countries receiving ISS funding from GAVI [...] In some of these countries, such as Niger and Mali",
+      "verdict": "SUPPORTED",
+      "notes": "51 minus 2 is 49."
+    },
+    {
+      "id": 3,
+      "claim": "Ledger and body: 7.4 million, range 5.7 to 9.2 million",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "7.4 million (5.7 million to 9.2 million) additional children",
+      "verdict": "SUPPORTED",
+      "notes": "The unsupported \"95%\" is gone."
+    },
+    {
+      "id": 4,
+      "claim": "Teaser, ledger, disclosure: 6.5 million children between the 2 counts",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "officially reported estimates of 13.9 million",
+      "verdict": "SUPPORTED",
+      "notes": "13.9 minus 7.4 is 6.5; the disclosure labels it a subtraction."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger and body: GAVI paid $290 million",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "compared with actual disbursements of $290 million.",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened; GAVI's objection that this mixes grants and rewards is in the body."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger and body: $150 million ($115 to $184 million) on the survey count, at $20 a child, by the study",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "at a rate of US$20 each- GAVI ISS payments are estimated at $150 million (115 million to 184 million)",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened; exact."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger, body, verdict note: GAVI says $30 to $40 million may have been overpaid, to 8 countries",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "we have identified only eight countries who may have received “overpayments” of ISS rewards [...] amounting to between US$ 30 million and US$ 40 million",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened; \"possible\" and \"may have\" are kept."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: worldwide third-dose coverage since GAVI's launch, official 81% to 90%, surveys 69% to 74%; body the same",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "officially-reported estimates showed a 9% increase in DTP3 coverage, from 81% to 90%, while survey-based estimates only showed a 4.9% increase in global coverage, from 69% to 74%",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened; exact."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger note: the first 5 rows and the last are the study's; the sixth is GAVI's own analysis, made with WHO, against WHO and UNICEF's estimates",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "GAVI's country support team has worked with colleagues from the World Health Organization [...] to assess and compare country-reported administrative data and WHO/UNICEF coverage estimates in the ISS programme",
+      "verdict": "SUPPORTED",
+      "notes": "All 7 rows now have an owner."
+    },
+    {
+      "id": 10,
+      "claim": "Status, first half: GAVI's task team backed the bonus and WHO and UNICEF's estimates",
+      "source": "https://www.gavi.org/news/media-room/update-immunisation-services-support-iss",
+      "passage": "recommended that the Alliance continue to implement the ISS programme [...] the annual estimates compiled by WHO and UNICEF that relies on multiple data sources",
+      "verdict": "SUPPORTED",
+      "notes": "Both are task team recommendations."
+    },
+    {
+      "id": 11,
+      "claim": "Status, second half: \"and its analysis put the possible overpayment at $30 million to $40 million\"",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "GAVI's country support team has worked with colleagues from the World Health Organization",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The figure is right but \"its\" follows \"GAVI's task team\" as the subject, and the analysis was made by GAVI's country support team with WHO, not by the task team; passes as \"and GAVI's analysis with WHO put the possible overpayment at $30 million to $40 million\"."
+    },
+    {
+      "id": 12,
+      "claim": "Verdict, Fraud detected: \"none established in the counting.\"; body: \"Nobody has been found to have lied about the count.\"",
+      "source": "https://www.washington.edu/news/2008/12/11/global-childhood-immunization-coverage-growing-at-only-half-the-officially-reported-rate",
+      "passage": "We don't know exactly why there is such a striking gap between the survey data and the country-reported",
+      "verdict": "SUPPORTED",
+      "notes": "A study author's own words; none of the pages opened says that anyone falsified a count."
+    },
+    {
+      "id": 13,
+      "claim": "Verdict, Fraud detected: in 2012 GAVI said findings suggested up to $2.5 million of the scheme's money had been misused in Niger; body: in January 2012, between 2007 and 2010",
+      "source": "https://www.gavi.org/gavi-works-with-cameroon-and-niger-to-recover-misused-funds",
+      "passage": "up to US$ 2.5 million allocated for immunisation services support (ISS) has been misused in Niger. [...] funds were misused during the period 2007-2010.",
+      "verdict": "SUPPORTED",
+      "notes": "New; statement dated 19 January 2012."
+    },
+    {
+      "id": 14,
+      "claim": "Body: \"That was about how the money was spent, not how the children were counted.\"",
+      "source": "https://www.gavi.org/gavi-works-with-cameroon-and-niger-to-recover-misused-funds",
+      "passage": "Of these amounts, approximately US$ 1.8 million in Cameroon and US$ 1.5 million in Niger are under investigation for theft.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "It was not about the count, but the same page has about US$1.5 million of Niger's US$2.5 million under investigation for theft, which is not \"spent\"; passes as \"That was about where the money went, not how the children were counted.\""
+    },
+    {
+      "id": 15,
+      "claim": "Verdict, Rules broken: \"none in the payments. GAVI's Board said those to the 7 countries it held back \"were made according to the design of the ISS programme\".\"",
+      "source": "https://www.gavi.org/news/media-room/update-immunisation-services-support-iss",
+      "passage": "The GAVI Board recognised that all payments to these countries were made according to the design of the ISS programme.",
+      "verdict": "SUPPORTED",
+      "notes": "New; exact, and \"these countries\" are the 7 still suspended."
+    },
+    {
+      "id": 16,
+      "claim": "Verdict, Usefulness: good for how many children were reported",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "countries reported immunizing 13.9 million additional children",
+      "verdict": "SUPPORTED",
+      "notes": "An opinion that follows from the figures."
+    },
+    {
+      "id": 17,
+      "claim": "Verdict note: \"GAVI paid on the countries' reports\"",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "pays countries US $20 for each additional child that countries report to have immunized",
+      "verdict": "SUPPORTED",
+      "notes": "New wording; no longer ties the whole $290 million to the 13.9 million."
+    },
+    {
+      "id": 18,
+      "claim": "Verdict note: \"GAVI preferred a third set of estimates, and its unfinished analysis put the possible overpayment at $30 million to $40 million, in 8 countries.\"",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "WHO and UNICEF firmly stand behind their coverage estimates [...] Our analysis is not yet complete.",
+      "verdict": "SUPPORTED",
+      "notes": "New wording; here \"its\" can only be GAVI."
+    },
+    {
+      "id": 19,
+      "claim": "Chart note: \"the pages opened for this exhibit carry no yearly figures behind them\" (the 2 counts)",
+      "source": "https://www.washington.edu/news/2008/12/11/global-childhood-immunization-coverage-growing-at-only-half-the-officially-reported-rate",
+      "passage": "Figure 1. Global DTP3 Coverage (Percentage) Based on Independent Surveys and Countries' Official Reports",
+      "verdict": "SUPPORTED",
+      "notes": "True of the 2 counts, but the TechNet-21 abstract gives survey coverage worldwide for 1986, 1990, 2000 and 2006 and this page names 2 coverage figures, so the sentence is easy to misread; \"none. The gap is 2 counts of 1 total\" would avoid it."
+    },
+    {
+      "id": 20,
+      "claim": "Source 1 text: Lancet citation, authors, 372: 2031 to 2046, 13 December 2008; body: the study ran in The Lancet on 13 December 2008",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "Lim S, Stein D, Charrow A, Murray CJL. [...] The Lancet. 2008 Dec 13; 372:2031–2046.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 21,
+      "claim": "Source 2 text: the abstract's 3 quoted passages",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "GAVI ISS payments are estimated at $150 million (115 million to 184 million) compared with actual disbursements of $290 million.",
+      "verdict": "SUPPORTED",
+      "notes": "New source; all 3 quotes exact."
+    },
+    {
+      "id": 22,
+      "claim": "Source 3: University of Washington News headline, 11 December 2008",
+      "source": "https://www.washington.edu/news/2008/12/11/global-childhood-immunization-coverage-growing-at-only-half-the-officially-reported-rate",
+      "passage": "Global childhood immunization coverage growing at only half the officially reported rate",
+      "verdict": "SUPPORTED",
+      "notes": "Exact, dated December 11, 2008."
+    },
+    {
+      "id": 23,
+      "claim": "Source texts and disclosure: GAVI's 3 pages about the study carry no date",
+      "source": "https://www.gavi.org/news/media-room/gavis-response-institute-health-metrics-and-evaluation-report",
+      "passage": "© Gavi 2026",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 re-opened; the only date-like text outside the prose is the footer's copyright year."
+    },
+    {
+      "id": 24,
+      "claim": "Body: every extra child reported as having had the third dose earned US$20, under Immunisation Services Support",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "pays countries US $20 for each additional child that countries report to have immunized",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 25,
+      "claim": "Body: the reports were the countries' own administrative data, chosen by GAVI's Board in 2000, for timely data and to avoid a second system",
+      "source": "https://www.gavi.org/news/media-room/gavis-response-institute-health-metrics-and-evaluation-report",
+      "passage": "The decision by the GAVI Board in 2000 to use administrative data for the ISS initiative was a conscious one. Timely data is required for performance management. [...] and not creating parallel processes.",
+      "verdict": "SUPPORTED",
+      "notes": "A fair paraphrase."
+    },
+    {
+      "id": 26,
+      "claim": "Body: a team at the University of Washington's Institute for Health Metrics and Evaluation used household surveys; \"Its estimate from them came to 7.4 million\"",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "Researchers estimated DTP3 coverage by analyzing unit record data from surveys and supplemented this with reported coverage from other surveys and administrative data.",
+      "verdict": "SUPPORTED",
+      "notes": "New wording says estimate, not found, and the body now carries GAVI's objection to the modelling."
+    },
+    {
+      "id": 27,
+      "claim": "Body: in Niger and Mali official coverage was almost 100%, surveys closer to 50%",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "such as Niger and Mali, officially reported DTP3 coverage was almost 100%, while survey data for these countries showed that immunization coverage was closer to 50%.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 28,
+      "claim": "Body: 6 countries reported 4 times as many extra children as the surveys could find; 8 reported fewer",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "six countries overestimated the additional number of children immunized by four times [...] and eight countries underestimated their increase in the number of children immunized.",
+      "verdict": "SUPPORTED",
+      "notes": "Usual reading of \"overestimated by four times\"."
+    },
+    {
+      "id": 29,
+      "claim": "Body: GAVI answered that surveys depend on \"mothers remembering if, when and how often their children were vaccinated\"",
+      "source": "https://www.gavi.org/news/media-room/gavis-response-institute-health-metrics-and-evaluation-report",
+      "passage": "perhaps because it depends on mothers remembering if, when and how often their children were vaccinated.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact; GAVI wrote \"perhaps\"."
+    },
+    {
+      "id": 30,
+      "claim": "Body: GAVI answered that the study \"relied on modelled data with extensive missing values\"",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "Finally, they relied on modelled data with extensive missing values and did not take into account uncertainty in the statistical models.",
+      "verdict": "SUPPORTED",
+      "notes": "New; exact."
+    },
+    {
+      "id": 31,
+      "claim": "Body: it suspended further payments and checked the reports against WHO and UNICEF's estimates instead",
+      "source": "https://www.gavi.org/news/media-room/gavis-response-institute-health-metrics-and-evaluation-report",
+      "passage": "Pending the task team's analysis of the two studies' methods and findings, including proposals for a revision to improve the ISS programme, GAVI has suspended further ISS payments",
+      "verdict": "SUPPORTED",
+      "notes": "The check is on the second GAVI page."
+    },
+    {
+      "id": 32,
+      "claim": "Body: GAVI called the analysis \"not yet complete\", with 4 more countries to assess",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "Our analysis is not yet complete. [...] GAVI is working with WHO to assess four additional countries.",
+      "verdict": "SUPPORTED",
+      "notes": "New; exact."
+    },
+    {
+      "id": 33,
+      "claim": "Body: about $33 million of that was authorised for 1 country, and half of it had been paid",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "The majority of this money, approximately US$ 33 million, was authorised for payment to one country but only half has been paid to date.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 34,
+      "claim": "Body: GAVI said the study had counted investment grants along with rewards, and 2 countries that never got a reward",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "the research group lumped together the grant disbursements from the investment phase and the payments from the reward phase. [...] two countries that were included did not at any time receive reward payments",
+      "verdict": "SUPPORTED",
+      "notes": "Attributed to GAVI."
+    },
+    {
+      "id": 35,
+      "claim": "Body: it found \"no evidence of misappropriation of funds\"",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
+      "passage": "We have found no evidence of misappropriation of funds.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact, and the 2012 finding now follows it."
+    },
+    {
+      "id": 36,
+      "claim": "Body: the conclusion asked for \"independent and contestable monitoring of health indicators\"",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global",
+      "passage": "The findings from this study highlight an urgent need for independent and contestable monitoring of health indicators",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 37,
+      "claim": "Body: \"GAVI's own task team recommended keeping the bonus and the WHO and UNICEF estimates.\"",
+      "source": "https://www.gavi.org/news/media-room/update-immunisation-services-support-iss",
+      "passage": "which culminated in the establishment of an independent task team to review the quality of data",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The recommendations are right; \"own\" is not: this page calls the team independent, and GAVI's response page says \"Members include the World Health Organization, UNICEF, the World Bank, the IHME, UNAIDS, the Norwegian government, health ministries from developing countries, the Harvard School of Public Health and The Lancet journal\", so it included the study's own institute; passes as \"The task team GAVI had set up, which GAVI called independent, recommended keeping the bonus and the WHO and UNICEF estimates.\""
+    },
+    {
+      "id": 38,
+      "claim": "Body: payments resumed for all but 7 countries",
+      "source": "https://www.gavi.org/news/media-room/update-immunisation-services-support-iss",
+      "passage": "GAVI agreed to lift the suspension of ISS payments to all countries except for seven, which require further analysis.",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 39,
+      "claim": "Source 4 text: WHO and UNICEF \"stand by their vaccination coverage estimates\"",
+      "source": "https://www.gavi.org/news/media-room/gavis-response-institute-health-metrics-and-evaluation-report",
+      "passage": "WHO and UNICEF stand by their vaccination coverage estimates based on various sources of information",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 40,
+      "claim": "Source 6 text: the task team recommended continuing the scheme and the WHO and UNICEF estimates, with future rewards based in part on the number of children immunised; suspension lifted for all except 7",
+      "source": "https://www.gavi.org/news/media-room/update-immunisation-services-support-iss",
+      "passage": "future reward calculations be based in part on the number of children immunised",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 41,
+      "claim": "Disclosure: the Lancet paper was not opened; its figures are read from its abstract and from its authors' institute",
+      "source": "https://www.technet-21.org/en/resources/journal-article/tracking-progress-towards-universal-childhood-immunisation-and-the-impact-of-global-initiatives-a-systematic-analysis-of-three-dose-diphtheria-tetanus-and-pertussis-immunisation-coverage",
+      "passage": "Up to 2006- in 51 countries receiving GAVI ISS payments",
+      "verdict": "SUPPORTED",
+      "notes": "The figures used are on those 2 pages; the paywall itself was not tested in this check, and the TechNet-21 page links an uploaded PDF named after the paper, which was not opened."
+    }
+  ]
+}
