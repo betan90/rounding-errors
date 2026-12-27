@@ -1,0 +1,278 @@
+{
+  "exhibit": "038",
+  "checkedAt": "2026-12-27T09:46:10Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title, ledger, body: the US figure for 2020 is 245,000 hectares",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "reached a record 245,000 hectares and 1,010 metric tons, respectively",
+      "verdict": "SUPPORTED",
+      "notes": "Also the 2020 column of the release's Colombia table."
+    },
+    {
+      "id": 2,
+      "claim": "Title, ledger, body: the UN figure for 2020 is 143,000 hectares",
+      "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "El área sembrada con coca alcanzó 143.000 hectáreas a 31 de diciembre del 2020, un 7 % menos que lo reportado en el",
+      "verdict": "SUPPORTED",
+      "notes": "Read in WebFetch's stored copy of the PDF."
+    },
+    {
+      "id": 3,
+      "claim": "Teaser, ledger, body, disclosure: gap of 102,000 hectares / 71%; \"The American field is 71% bigger\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "reached a record 245,000 hectares ... El área sembrada con coca alcanzó 143.000 hectáreas",
+      "verdict": "SUPPORTED",
+      "notes": "245,000 less 143,000 is 102,000, and 102/143 is 71.3%; labelled as arithmetic in the disclosure."
+    },
+    {
+      "id": 4,
+      "claim": "Ledger, body: US, 2020 against 2019, up from 212,000",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "209,000 | 208,000 | 212,000 | 245,000",
+      "verdict": "SUPPORTED",
+      "notes": "Last 4 columns (2017 to 2020) of the Colombia cultivation row."
+    },
+    {
+      "id": 5,
+      "claim": "Ledger, body: UN, 2020 against 2019, down 7%",
+      "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "un 7 % menos que lo reportado en el",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence goes on to 2019."
+    },
+    {
+      "id": 6,
+      "claim": "Body: \"A record, it said.\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "reached a record 245,000 hectares",
+      "verdict": "SUPPORTED",
+      "notes": "The release's own word."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger, body: the US figure for 2021 is 234,000 hectares, down from 245,000, a level it said \"remained high\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
+      "passage": "Coca cultivation and cocaine production numbers decreased but remained high at 234,000 hectares",
+      "verdict": "SUPPORTED",
+      "notes": "Exact quote."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger, body, source line: the UN figure for 2021 is 204,000 hectares, up 43% from 143,000",
+      "source": "https://unodc.org/colombia/es/el-cultivo-de-coca-alcanzo-niveles-historicos-en-colombia-con-204-000-hectareas-registradas-en-2021.html",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING: the listed page returned an error on 2 tries today, so it is not retrieved. The same SIMCI/UNODC count is on Colombia's Ministry of Justice site (https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf): \"al pasar de 142.784 hectáreas en 2020 a 204.257 hectáreas en 2021\", \"lo que representa un cambio de 43 %\"."
+    },
+    {
+      "id": 9,
+      "claim": "Body: the UN \"called it historic\"",
+      "source": "https://unodc.org/colombia/es/el-cultivo-de-coca-alcanzo-niveles-historicos-en-colombia-con-204-000-hectareas-registradas-en-2021.html",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Not retrieved today; the page's title as a search engine lists it says \"niveles históricos\", and UNODC's 2022 summary on the ministry's site says \"For the second year in a row, coca cultivation reached a historical maximum in Colombia.\""
+    },
+    {
+      "id": 10,
+      "claim": "Ledger, body: US potential pure cocaine for 2020, 1,010 tonnes",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "Note: All production estimates are for potential pure production.",
+      "verdict": "SUPPORTED",
+      "notes": "With \"1,010 metric tons\" in the text and the table."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger, body: revised a year later to 994 tonnes",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
+      "passage": "273 263 279 353 564 775 906 869 913 994 972",
+      "verdict": "SUPPORTED",
+      "notes": "2020 column; the note under the table reads \"2019 and 2020 estimated production potential updated with new information.\""
+    },
+    {
+      "id": 12,
+      "claim": "Ledger: UN potential pure cocaine for 2020, 1,228 tonnes",
+      "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "El potencial de producción de clorhidrato de cocaína pura en el 2020 es 1.228 tm",
+      "verdict": "SUPPORTED",
+      "notes": "The source gives a range of 1.077 to 1.454."
+    },
+    {
+      "id": 13,
+      "claim": "Body: \"From its 143,000 hectares, the UN estimated 1,228 tonnes of potential pure cocaine.\"",
+      "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "y las hectáreas productivas durante el año (154.930 hectáreas).",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING: the UN relates the 1,228 tonnes to 154,930 productive hectares over the year, not to the 143,000 standing on 31 December."
+    },
+    {
+      "id": 14,
+      "claim": "Body: the revision to 994 \"moved it further away\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
+      "passage": "273 263 279 353 564 775 906 869 913 994 972",
+      "verdict": "SUPPORTED",
+      "notes": "994 is further from 1,228 than 1,010 is."
+    },
+    {
+      "id": 15,
+      "claim": "Status: \"for 2001, 2020 and 2021 they moved in opposite directions\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_Censo_Coca_2019_COL.pdf (not in the exhibit's list)",
+      "passage": "A 31 de diciembre de 2019 se detectaron 154.000 ha de coca en Colombia ... lo que significa una reducción del 9% respecto a las 169.000 ha detectadas en 2018",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING as a list: 2019 also went opposite ways, US 208,000 to 212,000 in the exhibit's own first source, UN 169,000 to 154,000."
+    },
+    {
+      "id": 16,
+      "claim": "Body: \"Same country, same crop, same years, opposite directions 3 times on paper.\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_Censo_Coca_2019_COL.pdf (not in the exhibit's list)",
+      "passage": "209,000 | 208,000 | 212,000 | 245,000 ... reducción del 9% respecto a las 169.000 ha detectadas en 2018",
+      "verdict": "NOT SUPPORTED",
+      "notes": "BLOCKING: at least 4 times with 2019, and 5 with 2011 (US 100,000 to 83,000; UN News, July 2012: the area \"has risen three per cent in 2011 over the previous year\")."
+    },
+    {
+      "id": 17,
+      "claim": "Ledger, body: US 2001 against 2000, up 25%, to 169,800 hectares",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "from 136,200 hectares to 169,800 hectares",
+      "verdict": "SUPPORTED",
+      "notes": "24.7%, which the letter gives as 25 percent."
+    },
+    {
+      "id": 18,
+      "claim": "Ledger, body: Colombia's estimate from the UN report, 2001 against 2000, down 11%",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "for the same period showed a net decrease of 11 percent.",
+      "verdict": "SUPPORTED",
+      "notes": "Footnote 4; the UN's own totals, 163,289 and 144,807, give 11.3%."
+    },
+    {
+      "id": 19,
+      "claim": "Ledger, body: the 2001 pair is presented as the same comparison made twice",
+      "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf",
+      "passage": "31 August, 2000 163,000 21 41 % ... 1 November, 2001 145,000 22 100 %",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING, like for like: the UN's 2000 count covered 41% of the national territory and its 2001 count 100%; the exhibit doesn't say so, though the page is in its source list."
+    },
+    {
+      "id": 20,
+      "claim": "Body: in January 2003 the US General Accounting Office wrote to a congressman; source line: GAO-03-319R, Representative Charles H. Taylor, 8 January 2003",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "The Honorable Charles H. Taylor House of Representatives",
+      "verdict": "SUPPORTED",
+      "notes": "Dated January 8, 2003."
+    },
+    {
+      "id": 21,
+      "claim": "Source line: the estimate was prepared by the Director of Central Intelligence's Crime and Narcotics Center",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "These estimates were prepared by the U.S. Director of Central Intelligence, Crime and Narcotics Center (CNC).",
+      "verdict": "SUPPORTED",
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "claim": "Body: the US count works from high-resolution photos of a statistical sample of growing areas",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "covering a representative sample of the target country's known or suspected drug-growing areas",
+      "verdict": "SUPPORTED",
+      "notes": "The source says representative, not statistical; the present tense rests on a 2003 letter, which the disclosure says."
+    },
+    {
+      "id": 23,
+      "claim": "Body: photos usually taken between November and January, weather permitting",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "In Colombia, these images are usually taken, weather permitting, between November and January of each year.",
+      "verdict": "SUPPORTED",
+      "notes": ""
+    },
+    {
+      "id": 24,
+      "claim": "Body: the UN's 2001 count was of the coca standing on 1 November",
+      "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf",
+      "passage": "compared to the previous year's estimate (as of 1 November 2001)",
+      "verdict": "SUPPORTED",
+      "notes": "Table 1 has the same date."
+    },
+    {
+      "id": 25,
+      "claim": "Body: the US Embassy in Bogotá considered the American estimates \"very wide of the mark\"",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "very wide of the mark and the apparent result of years of chronic underestimation of the amount of coca being cultivated in Colombia.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words exact (cable of 4 March 2002). ADVISORY: the cut half is the embassy's reason, that earlier US estimates were too low."
+    },
+    {
+      "id": 26,
+      "claim": "Body, source lines: neither the 2021 nor the 2022 White House release mentions the UN's number",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
+      "passage": "released the results of the annual United States Government estimates measuring coca cultivation",
+      "verdict": "SUPPORTED",
+      "notes": "Both pages were asked for UN, UNODC and United Nations; none appears."
+    },
+    {
+      "id": 27,
+      "claim": "Body: \"Each agency's record year was the other's down year.\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "reached a record 245,000 hectares ... un 7 % menos que lo reportado en el",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY: true of 2020 and 2021 only; the UN has since set further records (230,000 hectares for 2022)."
+    },
+    {
+      "id": 28,
+      "claim": "verdictNote: 2020, 245,000 and rising or 143,000 and falling; 2021, 234,000 and falling or 204,000 and rising; \"The US has the bigger field and the smaller harvest.\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf ; https://unodc.org/colombia/es/el-cultivo-de-coca-alcanzo-niveles-historicos-en-colombia-con-204-000-hectareas-registradas-en-2021.html",
+      "passage": "decreased but remained high at 234,000 hectares",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "3 of the 4 trace; the 204,000 waits on a source that opens."
+    },
+    {
+      "id": 29,
+      "claim": "Verdict, Fraud detected: none. Neither agency is accused of any. Rules broken: none found.",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "However, U.S. Embassy in Bogota officials questioned the reported increase...",
+      "verdict": "SUPPORTED",
+      "notes": "No listed source alleges fraud or a broken rule; the embassy's objection is to the estimate."
+    },
+    {
+      "id": 30,
+      "claim": "Body: UNODC counts \"with SIMCI, the monitoring system it runs in Colombia\"",
+      "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY: the 2020 summary cites SIMCI/UNODC as its source; the ministry's 2021 report describes SIMCI as UNODC's, working with the Government of Colombia, whom the exhibit leaves out."
+    },
+    {
+      "id": 31,
+      "claim": "Status: \"the US and the UN each publish a yearly figure\"",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "released the results of the annual United States Government estimates measuring coca cultivation",
+      "verdict": "SUPPORTED",
+      "notes": "Supported for the years cited; the exhibit's latest US figure is from July 2022."
+    },
+    {
+      "id": 32,
+      "claim": "Source line: first released 25 June 2021, updated 16 July 2021",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
+      "passage": "This information was initially released on June 25, 2021.",
+      "verdict": "SUPPORTED",
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "claim": "Disclosure: \"Every figure was checked against the linked primary source on 27 December 2026.\"",
+      "source": "https://unodc.org/colombia/es/el-cultivo-de-coca-alcanzo-niveles-historicos-en-colombia-con-204-000-hectareas-registradas-en-2021.html",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "BLOCKING: the 204,000 and the 43% can't be checked against the linked page on that date, because it doesn't open."
+    },
+    {
+      "id": 34,
+      "claim": "Disclosure: neither agency's release explains the other's figure",
+      "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
+      "passage": "Note: All production estimates are for potential pure production.",
+      "verdict": "SUPPORTED",
+      "notes": "The US releases don't mention the UN; the UN summary doesn't mention the US, ONDCP or CNC."
+    }
+  ]
+}
