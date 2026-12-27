@@ -1,0 +1,262 @@
+{
+  "exhibit": "041",
+  "checkedAt": "2026-12-27T09:45:42Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title and ledger: China published at 78th in Doing Business 2018",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "In Doing Business 2018, the published score including irregularities for China was 65.3 with a global ranking of 78 – identical to its rank in the Doing Business 2017 report.",
+      "verdict": "SUPPORTED",
+      "notes": "Section 5.4, page 15; the executive summary says the same."
+    },
+    {
+      "id": 2,
+      "claim": "Title and ledger: 85th as corrected; body: China's 2018 ranking \"would have been 85\"",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "Taking as given the published data for all other countries, China's global ranking in Doing Business 2018 would have been 85, a decline of 7 places relative to the previous year.",
+      "verdict": "SUPPORTED",
+      "notes": "The condition is carried by the ledger note and the disclosure."
+    },
+    {
+      "id": 3,
+      "claim": "Status: the World Bank corrected the data in December 2020",
+      "source": "https://documents1.worldbank.org/curated/en/569901608154479291/pdf/Management-Review-of-Data-Irregularities-in-the-Doing-Business-Reports-from-2016-to-2020-Verification-Report.pdf (not in the exhibit's sources list)",
+      "passage": "The nine confirmed data irregularities are corrected in the Data Management System",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "No listed source says it: the review says the data \"will be corrected\" in Doing Business 2021. The Bank's internal audit verification report, unlisted, does; add it or say the corrections were published."
+    },
+    {
+      "id": 4,
+      "claim": "Status: discontinued the report in September 2021; body: the Bank said it had \"taken the decision to discontinue the Doing Business report.\"",
+      "source": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+      "passage": "World Bank Group management has taken the decision to discontinue the Doing Business report.",
+      "verdict": "SUPPORTED",
+      "notes": "Statement dated 16 September 2021, the day after the WilmerHale report's date."
+    },
+    {
+      "id": 5,
+      "claim": "Teaser: 1 country, 1 edition, 7 places",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "would have been 85, a decline of 7 places relative to the previous year",
+      "verdict": "SUPPORTED",
+      "notes": "85 minus 78 is 7."
+    },
+    {
+      "id": 6,
+      "claim": "Ledger: score 65.3 published, 64.5 corrected; body: 0.8 points out of 100",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "After correcting the irregularities described above, the Doing Business 2018 score of China is 64.5.",
+      "verdict": "SUPPORTED",
+      "notes": "65.3 minus 64.5 is 0.8."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger: procedures to start a business in Beijing and Shanghai, 7 published, 9 corrected",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "two procedures (opening a bank account and getting financial invoices) were removed",
+      "verdict": "SUPPORTED",
+      "notes": "Table 4: 9 before the change, 7 published, 9 corrected, for both cities."
+    },
+    {
+      "id": 8,
+      "claim": "Ledger: legal rights index 4 published, 3 corrected",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "will be restored to 3 in Doing Business 2018, 2019, 2020",
+      "verdict": "SUPPORTED",
+      "notes": "Table 4 and section 5.2, page 13."
+    },
+    {
+      "id": 9,
+      "claim": "Ledger: hours to pay taxes in Beijing 207 published, 243 corrected",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "the overall Time (hours) indicator will be corrected back to 243",
+      "verdict": "SUPPORTED",
+      "notes": "Table 4 and page 14."
+    },
+    {
+      "id": 10,
+      "claim": "Ledger: hours to pay taxes in Shanghai 207 published, 251 corrected",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "the overall Time (hours) indicator will be corrected back to 251",
+      "verdict": "SUPPORTED",
+      "notes": "Table 4 and page 15."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger and body: Saudi Arabia 62nd published, 63rd corrected",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "was 71.6 with a global ranking of 62 [...] Saudi Arabia's global ranking would be 63",
+      "verdict": "SUPPORTED",
+      "notes": "Executive summary."
+    },
+    {
+      "id": 12,
+      "claim": "Ledger and body: United Arab Emirates 16th both ways, 0.1 points",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "was 80.9 with a global ranking of 16 [...] the Doing Business 2020 score is 80.8 [...] global ranking would be unchanged at 16",
+      "verdict": "SUPPORTED",
+      "notes": "80.9 minus 80.8 is 0.1."
+    },
+    {
+      "id": 13,
+      "claim": "Ledger and body: Azerbaijan 34th to 28th; updates in its favour had been reversed",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "was 76.7 with a global ranking of 34 [...] Azerbaijan's global ranking would be 28 [...] these updates were reversed to remove the positive reforms coded by the team.",
+      "verdict": "SUPPORTED",
+      "notes": "Executive summary and section 2."
+    },
+    {
+      "id": 14,
+      "claim": "Ledger note and body: the corrected ranks take other countries' data as published, and later revisions may shift the ranks but not the scores",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "may affect the corrected ranking for China reported here although they will not affect the corrected score.",
+      "verdict": "SUPPORTED",
+      "notes": "Footnotes 3, 4, 5 and 7 say it for each of the 4 countries."
+    },
+    {
+      "id": 15,
+      "claim": "Verdict, Fraud detected: \"none established. The Bank's word is \"irregularities\".\"",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "The changes to China's data in Doing Business 2018 appear to be the product of two distinct types of pressure applied by Bank leadership on the Doing Business team",
+      "verdict": "NOT SUPPORTED",
+      "notes": "Neither report establishes fraud, but \"irregularities\" is not the Bank's only word: its review reports \"undue pressure [...] by management to manipulate data\" and possible staff misconduct, and its investigators found pressure from Bank leadership."
+    },
+    {
+      "id": 16,
+      "claim": "Verdict, Rules broken: the changes were \"not justified by the Doing Business methodology\"",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "These changes were not justified by the Doing Business methodology or by any new information provided to the Doing Business team.",
+      "verdict": "SUPPORTED",
+      "notes": "Pages 11 to 15, once for each China change."
+    },
+    {
+      "id": 17,
+      "claim": "Verdict note: China ranked 85th under the report's methodology and 78th in print",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "China's global ranking in Doing Business 2018 would have been 85",
+      "verdict": "SUPPORTED",
+      "notes": "With the ledger note's condition."
+    },
+    {
+      "id": 18,
+      "claim": "Chart note: the gap is 2 ranks in 1 edition",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "with a global ranking of 78",
+      "verdict": "SUPPORTED",
+      "notes": "2 ranks, 78 and 85."
+    },
+    {
+      "id": 19,
+      "claim": "Source 1 text: page 15, Table 4, pages 11 to 15, executive summary, 16 December 2020, Development Economics Vice-Presidency",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "Prepared by Management of the Development Economics (DEC) Vice-Presidency, the World Bank Group",
+      "verdict": "SUPPORTED",
+      "notes": "Section 5 runs from page 11 to page 15; Table 4 is in 5.1; the rank sentence is on page 15."
+    },
+    {
+      "id": 20,
+      "claim": "Body: for years the report ranked the world's economies on how easy it was to start and run a company; governments read it closely because a higher rank could go on a finance minister's slide",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "Our understanding is that country officials often demonstrated keen and legitimate interest and concern regarding their country’s rankings in the Doing Business report.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Footnote 4 supports the interest; the reason given (the slide) is the author's."
+    },
+    {
+      "id": 21,
+      "claim": "Body: the same place it had held in Doing Business 2017",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "identical to its rank in the Doing Business 2017 report",
+      "verdict": "SUPPORTED",
+      "notes": "Page 15."
+    },
+    {
+      "id": 22,
+      "claim": "Body: in June 2020 irregularities in the 2018 and 2020 editions were reported inside the Bank",
+      "source": "https://www.worldbank.org/en/news/statement/2021/09/16/world-bank-group-to-discontinue-doing-business-report",
+      "passage": "data irregularities on Doing Business 2018 and 2020 were reported internally in June 2020",
+      "verdict": "SUPPORTED",
+      "notes": "Exact."
+    },
+    {
+      "id": 23,
+      "claim": "Body: 3 changes made on 19 October 2017, after the Bank-wide review was over",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "On October 19, 2017 (after Bank-wide review)",
+      "verdict": "SUPPORTED",
+      "notes": "The data was circulated on August 30, 2017."
+    },
+    {
+      "id": 24,
+      "claim": "Body: the legal rights index, which the team had marked down, went back up to 4",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "reduction in the Legal Rights index from 4 to 2 for both Beijing and Shanghai [...] was equal to 4",
+      "verdict": "SUPPORTED",
+      "notes": "The intermediate step to 3, on new evidence, on 15 September 2017 is left out; the ledger's corrected 3 is right."
+    },
+    {
+      "id": 25,
+      "claim": "Body: hours cut to 207, from 245 in Beijing and 251 in Shanghai",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "aggregate Time (hours) was reduced from 245 hours to 207 hours. [...] aggregate Time (hours) was reduced from 251 hours to 207 hours.",
+      "verdict": "SUPPORTED",
+      "notes": "The body's 245 and the ledger's 243 differ because \"two hours should be removed as a result of a missed reform for Beijing\"; the exhibit does not say so."
+    },
+    {
+      "id": 26,
+      "claim": "Body: each change was \"not justified by the Doing Business methodology or by any new information provided to the Doing Business team.\"",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "This change was not justified by the Doing Business methodology or by any new information provided to the Doing Business team.",
+      "verdict": "SUPPORTED",
+      "notes": "Said of each China change on pages 11 to 15."
+    },
+    {
+      "id": 27,
+      "claim": "Body: \"The review names no one.\"",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "This document does not identify individuals responsible for the data irregularities or possible motivations. Such issues, including potential misconduct by current and/or former Bank staff, have been reported to the Bank's appropriate internal accountability mechanisms.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Literally true, but the review says it set the question aside and referred it, and page 4 reports \"undue pressure, both directly and indirectly, by management to manipulate data in 2017\"; the body gives the reader neither."
+    },
+    {
+      "id": 28,
+      "claim": "Body: the review found changes in Doing Business 2020 for 3 more countries",
+      "source": "https://thedocs.worldbank.org/en/doc/791761608145561083-0050022020/original/DBDataIrregularitiesReviewDec2020.pdf",
+      "passage": "resulting in changes to the data for Azerbaijan, Saudi Arabia and the United Arab Emirates in Doing Business 2020 and in China in Doing Business 2018.",
+      "verdict": "SUPPORTED",
+      "notes": "Page 4."
+    },
+    {
+      "id": 29,
+      "claim": "Body: the WilmerHale investigation described the same 3 China changes as having \"increased its ranking by seven places to 78\"",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "These changes boosted China's score by nearly a point and increased its ranking by seven places to 78",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The quote is exact (paragraph 15), but as the only thing reported from the investigation under \"Who lied\" it leaves out its central finding, pressure \"applied by Bank leadership\" (paragraph 27), and that it names people."
+    },
+    {
+      "id": 30,
+      "claim": "Source 2 text: government officials' concerns about their countries' rankings (paragraphs 4, 13 and 19)",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "To be clear, our review should not be read to imply that there was any inappropriate conduct on behalf of any Chinese or other government officials.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Paragraphs 4 and 19 fit; paragraph 13 is Bank staff asking China's Executive Director how a drop would be received. Listing the officials' concerns without footnote 4 or paragraph 27 points at the wrong party."
+    },
+    {
+      "id": 31,
+      "claim": "Source 2: WilmerHale for the Board of Executive Directors, 15 September 2021",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "our report to the Board of Executive Directors",
+      "verdict": "SUPPORTED",
+      "notes": "Engaged by the IBRD on January 20, 2021; the report is to the Board."
+    },
+    {
+      "id": 32,
+      "claim": "Disclosure: \"The investigation covers more than the data, and this exhibit covers only the data.\"",
+      "source": "https://thedocs.worldbank.org/en/doc/84a922cc9273b7b120d49ad3b9e9d3f9-0090012021/original/DB-Investigation-Findings-and-Report-to-the-Board-of-Executive-Directors-September-15-2021.pdf",
+      "passage": "applied by Bank leadership on the Doing Business team",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True but does not tell the reader what was left out, on the 1 question the exhibit's section heading asks."
+    }
+  ]
+}
