@@ -1,0 +1,214 @@
+{
+  "exhibit": "039",
+  "checkedAt": "2026-12-27T10:01:39Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "Title, ledger, body: total public debt of 73.6% of GDP for the end of 2015, a projection, Table 1, page 30",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf",
+      "passage": "Total nominal public debt ² 39.9 50.9 56.6 61.0 73.6 61.7 69.5 65.9 63.9 62.7 61.9",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened: 3 actuals, then CR 15/223 and Proj. for 2015, so 73.6 is the 2015 projection; block headed \"(Percent of GDP)\"; contents page and page marker both say 30."
+    },
+    {
+      "id": 2,
+      "claim": "Body, source line: finished on 3 December 2015, 4 weeks of the year left",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf",
+      "passage": "the staff report was completed on December 3, 2015.",
+      "verdict": "SUPPORTED",
+      "notes": "28 days to 31 December."
+    },
+    {
+      "id": 3,
+      "claim": "Title, ledger, body, source lines: published in January 2016, on the 8th",
+      "source": "https://www.imf.org/en/publications/cr/issues/2016/12/31/republic-of-mozambique-staff-report-for-the-2015-article-iv-consultation-fifth-review-under-43588",
+      "passage": "January 8, 2016",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened."
+    },
+    {
+      "id": 4,
+      "claim": "Body, source line: external debt rating moderate, indicators closer to a high risk rating (paragraph 11, page 14)",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf",
+      "passage": "debt level indicators are now closer to a high risk rating",
+      "verdict": "SUPPORTED",
+      "notes": "The same paragraph says the rating \"remains moderate\"."
+    },
+    {
+      "id": 5,
+      "claim": "Body: the Policy Support Instrument is \"a programme that the IMF's Board endorses and its staff review\"",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf ; not in the exhibit's list: https://www.imf.org/en/About/Factsheets/Sheets/2016/08/02/21/21/Policy-Support-Instrument",
+      "passage": "On December 18, 2015, the Executive Board of the International Monetary Fund (IMF) completed the fifth review",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING: the Board part holds (\"once approved by the IMF's Executive Board\"), the staff part doesn't. The IMF's factsheet speaks of \"Program reviews by the IMF's Executive Board\", and staff only \"recommends the completion\". It hands the staff alone the reviews this exhibit is about. \"approves and reviews\" passes."
+    },
+    {
+      "id": 6,
+      "claim": "Body: the report was the fifth review of the 2013 to 2016 Policy Support Instrument",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "3rd, 4th, and 5th reviews of the 2013-2016 PSI",
+      "verdict": "SUPPORTED",
+      "notes": "And the report's own title; the Board approved the instrument on June 24, 2013."
+    },
+    {
+      "id": 7,
+      "claim": "Ledger, body: $1.4 billion, 10.4% of GDP, of undisclosed loans found in April 2016",
+      "source": "https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "Discovery in April of $1.4 billion (10.4 percent of Mozambique's GDP) of previously undisclosed loans",
+      "verdict": "SUPPORTED",
+      "notes": "Re-opened."
+    },
+    {
+      "id": 8,
+      "claim": "Title, ledger, body: 86% of GDP at the end of 2015, given after the June 2016 visit",
+      "source": "https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "pushed the total stock of debt at end-2015 to 86 percent of GDP.",
+      "verdict": "SUPPORTED",
+      "notes": "Press Release 16/304, June 24, 2016."
+    },
+    {
+      "id": 9,
+      "claim": "Teaser, ledger, body, disclosure: 12.4 points of GDP between the 2 figures",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf ; https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "Total nominal public debt ² 39.9 50.9 56.6 61.0 73.6 ... to 86 percent of GDP.",
+      "verdict": "SUPPORTED",
+      "notes": "86 less 73.6 is 12.4; projection against later figure, which the body and disclosure say."
+    },
+    {
+      "id": 10,
+      "claim": "Ledger, body: the rest, 2 points, not broken out in the June release; the hidden loans are 10.4 of the 12.4 points",
+      "source": "https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "Discovery in April of $1.4 billion (10.4 percent of Mozambique's GDP) of previously undisclosed loans",
+      "verdict": "SUPPORTED",
+      "notes": "12.4 less 10.4 is 2.0; the release gives no other cause."
+    },
+    {
+      "id": 11,
+      "claim": "Ledger, body: 4 programme reviews the IMF says were affected",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "6th review of the 2010-2013 PSI ... 3rd, 4th, and 5th reviews of the 2013-2016 PSI",
+      "verdict": "SUPPORTED",
+      "notes": "Now worded as affected, which is the release's word; round 1's finding is fixed."
+    },
+    {
+      "id": 12,
+      "claim": "ledgerNote: 10.4%, 10.6% and 10.7% of GDP in June, November and December 2016",
+      "source": "https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit ; https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument ; https://www.imf.org/en/news/articles/2016/12/13/pr16555-mozambique-imf-staff-team-concludes-visit",
+      "passage": "(10.4 percent of Mozambique's GDP) ... (about 10.6 percent of the 2015 GDP) ... (10.7 percent of GDP)",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 re-opened."
+    },
+    {
+      "id": 13,
+      "claim": "Status, verdict: in November 2016 the Board found a breach of the duty to furnish certain information",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "The Executive Board found that the Republic of Mozambique breached the obligation to furnish certain information",
+      "verdict": "SUPPORTED",
+      "notes": "Press Release 16/521, November 21, 2016."
+    },
+    {
+      "id": 14,
+      "claim": "Verdict, Rules broken: 2, with the ceiling on new non-concessional borrowing in 2 IMF programmes",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "The new information revealed non-observance of the continuous assessment criterion on the ceiling",
+      "verdict": "SUPPORTED",
+      "notes": "The Board's decision names the 2010-2013 and 2013-2016 PSIs; round 1's finding is fixed."
+    },
+    {
+      "id": 15,
+      "claim": "Status, source line: required no further remedial action",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "Decided not to require any further remedial action in view of the remedial measures and additional corrective measures",
+      "verdict": "SUPPORTED",
+      "notes": "\"Closed\" is gone."
+    },
+    {
+      "id": 16,
+      "claim": "Body, verdictNote, source line: the authorities had reported \"inaccurate data\" on the stocks of central government and guaranteed debt; numbered 16/521",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "Authorities had reported inaccurate data with respect to the stocks of central government and central government guaranteed debt.",
+      "verdict": "SUPPORTED",
+      "notes": "Quoted words exact."
+    },
+    {
+      "id": 17,
+      "claim": "Body, source line: about $1.37 billion, contracted from 2012 to 2015",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "Previously undisclosed external borrowing contracted during 2012-2015 amounted to about $1.37 billion",
+      "verdict": "SUPPORTED",
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "claim": "Body: \"The IMF's word is misreporting\"; the Board considered the matter in November",
+      "source": "https://www.imf.org/en/news/articles/2016/11/21/pr16521-imf-executive-board-considers-mozambiques-misreporting-under-the-policy-support-instrument",
+      "passage": "a report from the Managing Director on misreporting by the Republic of Mozambique",
+      "verdict": "SUPPORTED",
+      "notes": "And the release's title."
+    },
+    {
+      "id": 19,
+      "claim": "Body, source line: by December staff said debt had increased to distressed levels in 2016, with 2 causes, the undisclosed loans and the fall in the currency",
+      "source": "https://www.imf.org/en/news/articles/2016/12/13/pr16555-mozambique-imf-staff-team-concludes-visit",
+      "passage": "Total public debt, mostly denominated in foreign currency, increased to distressed levels in 2016",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence goes on \"owing to the addition of the previously undisclosed loans\" and \"combined with the impact of the exchange rate depreciation.\""
+    },
+    {
+      "id": 20,
+      "claim": "Verdict, Fraud detected: in August 2024 a US court convicted Mozambique's former finance minister of conspiracy to commit wire fraud",
+      "source": "https://www.justice.gov/archives/opa/pr/former-finance-minister-mozambique-sentenced-2b-fraud-and-money-laundering-scheme",
+      "passage": "On Aug. 8, 2024, Chang was convicted at trial of one count of conspiracy to commit wire fraud",
+      "verdict": "SUPPORTED",
+      "notes": "New source. The conviction stands: the appeal, 25-1730 in the Second Circuit, was withdrawn on 23 December 2025 (dockets.justia.com)."
+    },
+    {
+      "id": 21,
+      "claim": "Verdict: the fraud was on investors, over loans to 3 state companies",
+      "source": "https://www.justice.gov/archives/opa/pr/former-finance-minister-mozambique-sentenced-2b-fraud-and-money-laundering-scheme",
+      "passage": "In doing so, the participants in the scheme conspired to defraud these investors",
+      "verdict": "SUPPORTED",
+      "notes": "\"companies owned and controlled by the Mozambican government\": Proindicus, EMATUM and MAM."
+    },
+    {
+      "id": 22,
+      "claim": "Verdict, source line: 2 of the 3 held about $1.1 billion of the undisclosed $1.4 billion; Ematum's loan \"was discovered at the beginning of 2014\"",
+      "source": "https://www.imf.org/-/media/files/publications/cr/2019/1mozea2019004.pdf",
+      "passage": "Proindicus and MAM, disclosed in April 2016, valued at approximately USD 1.1 billion,",
+      "verdict": "SUPPORTED",
+      "notes": "Footnote 14, at the foot of page 6; \"coming to a total of USD 1.4 billion\". Round 1's finding about the tuna loan is fixed."
+    },
+    {
+      "id": 23,
+      "claim": "Source line: Report on Transparency, Governance and Corruption, July 2019, IMF Country Report No. 19/276",
+      "source": "https://www.imf.org/-/media/files/publications/cr/2019/1mozea2019004.pdf",
+      "passage": "REPORT ON TRANSPARENCY, GOVERNANCE AND CORRUPTION",
+      "verdict": "SUPPORTED",
+      "notes": "Inner title page dated July 2019; the IMF published it in August 2019."
+    },
+    {
+      "id": 24,
+      "claim": "Source line: DOJ release of 17 January 2025, with the money laundering count",
+      "source": "https://www.justice.gov/archives/opa/pr/former-finance-minister-mozambique-sentenced-2b-fraud-and-money-laundering-scheme",
+      "passage": "and one count of conspiracy to commit money laundering.",
+      "verdict": "SUPPORTED",
+      "notes": "Dated Friday, January 17, 2025."
+    },
+    {
+      "id": 25,
+      "claim": "Verdict, Usefulness: the 73.6% was a projection, and $1.4 billion of loans was missing from it",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf ; https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "of previously undisclosed loans",
+      "verdict": "SUPPORTED",
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "claim": "Disclosure: every figure checked on 27 December 2026; the 73.6% is a projection, the 86% came after the year ended, the 12.4 points are this site's subtraction",
+      "source": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2016/_cr1609.pdf ; https://www.imf.org/en/News/Articles/2016/07/06/13/05/PR16304-Mozambique-IMF-Staff-Concludes-Visit",
+      "passage": "Total nominal public debt ² 39.9 50.9 56.6 61.0 73.6",
+      "verdict": "SUPPORTED",
+      "notes": "All 7 listed pages opened today; the IMF pages came as stored copies from October and November 2026."
+    }
+  ]
+}
