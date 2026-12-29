@@ -12,11 +12,12 @@
 //   moved     redirected to a different host or path (WARNING: the source may
 //             have been rebranded or the page renamed; update the url once
 //             you've confirmed the destination is the same document)
-//   refused   401/403/406/429/503 from a server that answers the site's
+//   refused   401/403/406/414/429/503 from a server that answers the site's
 //             homepage the same way: a bot wall (Cloudflare, Wordfence) or a
 //             rate limit, not a dead page (WARNING: open it in a browser).
 //             Also a server that leaves out part of its certificate chain,
-//             which browsers fill in and Node does not (epb.gov.bd, 024)
+//             which browsers fill in and Node does not (epb.gov.bd, 024).
+//             santosfc.com.br (018) answers 414 to any address, short or long
 //   suspect   refused, but the homepage loads: the wall may be page-specific,
 //             or the page may be gone behind it (WARNING: check it first)
 //   broken    404/410, any other 4xx/5xx, unknown host, or no answer after a
@@ -37,9 +38,12 @@ net.setDefaultAutoSelectFamilyAttemptTimeout(3000);
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
 const TIMEOUT_MS = 45000; // Eurostat's PDFs take 20s+ to start
 const CONCURRENCY = 6;
-const REFUSALS = new Set([401, 403, 406, 429, 503]);
+const REFUSALS = new Set([401, 403, 406, 414, 429, 503]);
+// Until 28 December 2026 this said it was Chrome 126. A script that says what
+// it is gets refused by more sites, and each of those is a page to open in a
+// browser, which is what "refused" asks for.
 const HEADERS = {
-  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+  'User-Agent': 'link-checker/1.0',
   Accept: 'text/html,application/pdf,*/*',
   'Accept-Language': 'en-US,en;q=0.9',
 };

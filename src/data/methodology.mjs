@@ -39,7 +39,7 @@ export const entries = {
   },
 
   'agent:auditor': {
-    role: 'Checks that the repo still agrees with itself: the house rules against the code, each exhibit against its own sources and the corrections log, the About copy against the agents, the deploy against HEAD. Writes a dated report to reports/audits/ and fixes nothing.',
+    role: 'Checks that the repo still agrees with itself: the house rules against the code, each exhibit against what its own source list says and the corrections log, the About copy against the agents, the deploy against HEAD. Writes a dated report to reports/audits/ and fixes nothing.',
     why: 'The fact-checker checks 1 exhibit before it ships. Drift happens after: a fix that updates the body but not the source line, a doc that describes code since rewritten.',
   },
   'agent:lesson-drafter': {
@@ -108,8 +108,8 @@ export const entries = {
     why: 'Both checks already run before every build, so this catches nothing the build would miss. It moves the catch to the moment the session that made the change can still fix it.',
   },
   'script:audit-due.mjs': {
-    role: 'Counts new sessions since the last audit report. At 4, if anything was committed since, it tells Claude to launch the auditor in the background.',
-    why: 'Counted in sessions, not days, because the site is built in bursts. A run of sessions that committed nothing triggers nothing.',
+    role: 'Fetches GitHub\'s main and says how far behind the laptop\'s copy is. Counts the new sessions and the exhibits published since the last audit report. At 4 sessions, if anything was committed since, or at 10 exhibits, it tells Claude to launch the auditor in the background.',
+    why: 'Counted in sessions and exhibits, not days, because the site is built in bursts. Claude Duet commits to GitHub and starts no session on the laptop: on 22 December 2026 the laptop\'s copy was 17 commits and 7 exhibits behind, and those 7 had brought an audit no closer. So since 28 December the script looks at GitHub first.',
   },
   'script:log-models.mjs': {
     role: 'Copies the model the API actually served for each agent run, the effort each turn ran at, the task it was given, the Claude Code version, how long the run took and its tool calls by type, from Claude Code\'s transcripts into reports/model-log.jsonl. A run that ended on an API error, or was stopped before it finished, is marked so.',
@@ -129,7 +129,7 @@ export const entries = {
   },
   'script:check-links.mjs': {
     role: 'Fetches every source link in the exhibits, notes and lessons. A dead link stops the push. A redirect or a bot wall is a warning to check in a browser.',
-    why: 'Kept out of the build on purpose, so a publisher\'s slow server can\'t stop a deploy.',
+    why: 'Kept out of the build on purpose, so a publisher\'s slow server can\'t stop a deploy. Until 28 December 2026 it told the sites it was a Chrome browser. It now says it is a link checker, and more of them refuse it.',
   },
   'script:check-methodology.mjs': {
     role: 'Fails the build if this page is missing a tool the repo uses, describes one it no longer uses, or makes a claim its receipt no longer supports.',
@@ -145,15 +145,19 @@ export const entries = {
   },
   'script:fetch-sources.mjs': {
     role: 'Fetches the full text of every source an exhibit links to and records what it got in a manifest: fetched, failed, or placed by hand from a browser copy.',
-    why: 'The second opinion reads whole sources, not the fact-checker\'s excerpts. The texts stay off the repo because they are other publishers\' work; the manifest, with each text\'s size and hash, is tracked.',
+    why: 'With the text of a source, the second opinion reads the source and not the fact-checker\'s excerpt. The texts stay off the repo because they are other publishers\' work; the manifest, with each text\'s size and hash, is tracked. Like the link checker, it said it was a Chrome browser until 28 December 2026 and now says what it is.',
   },
   'script:second-opinion.mjs': {
     role: 'Sends each claim, with the full text of its cited sources, to DeepSeek, a model from a different company. A source too long to send whole (the script sends at most 300,000 characters a claim) goes as the parts that best match the claim\'s own quoted phrases, figures and rarer words, and the review records which parts went. DeepSeek must quote the sentence it relied on, and the script checks the quote is really in the source. A claim whose source could not be fetched falls back to the fact-checker\'s passage.',
-    why: '2 models from the same company can share a blind spot. Given only the passage the fact-checker chose, DeepSeek could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed.',
+    why: '2 models from the same company can share a blind spot. DeepSeek got only the passage the fact-checker chose until 23 October 2026, and even so it marked down 2 wrong lines the fact-checker had passed, in exhibits 008 and 017. They were corrected in December 2026.',
   },
   'script:second-opinion.sh': {
     role: 'Loads the DeepSeek key from .env and runs second-opinion.mjs.',
     why: 'The key stays out of the repo and out of the agents\' reach.',
+  },
+  'script:carry-fact-check.mjs': {
+    role: 'Completes a fact-check that was limited to the lines that changed. It copies the rows that still stand from the round before, marks each with the round that checked it, and lists the ones with a figure or a phrase the page no longer has.',
+    why: 'After a late fix the fact-checker used to check the whole exhibit again, or retype every row that still stood. Copying them by script uses no tokens and can\'t misspell a row.',
   },
   'script:compare-reviews.mjs': {
     role: 'Lines up the fact-checker\'s verdict and DeepSeek\'s verdict for each claim. Agreements print in 1 line, disagreements in full.',
@@ -202,11 +206,11 @@ export const pipeline = [
   { step: 'Research', text: 'The researcher finds primary sources and checks each figure. It reads a PDF through the pdf-text MCP server once a human has approved the server; until then it lists PDFs for conversion with pdftotext.', uses: ['agent:exhibit-researcher', 'mcp:pdf-text'] },
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
   { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends. The last run comes after the last fix: from exhibit 031 on, the deploy refuses an exhibit without it.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
-  { step: 'Second opinion', text: 'The sources are fetched in full, and DeepSeek checks every claim against them, quoting what it relied on. The 2 verdict sets are compared.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
+  { step: 'Second opinion', text: 'The sources that can be fetched are fetched in full, and DeepSeek checks each claim against them, quoting what it relied on. A claim whose source can\'t be fetched goes with the fact-checker\'s passage. The 2 verdict sets are compared. No review has run since 24 December 2026: the account is out of credit, and author is too cheap to top it up.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
   { step: 'Decide', text: 'Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
   { step: 'Publish', text: 'A human says "commit and push". The committer commits, checks links, pushes, and starts the deploy.', uses: ['agent:committer', 'script:check-links.mjs', 'workflow:deploy.yml'] },
-  { step: 'Audit', text: 'Every 4 sessions, the whole repo is checked against itself. Findings go to a dated report; a human decides what gets fixed, and wrong published claims go to the corrections page.', uses: ['hook:SessionStart:audit-due.mjs', 'agent:auditor'] },
+  { step: 'Audit', text: 'Every 4 sessions, or every 10 exhibits if that comes first, the whole repo is checked against itself. Findings go to a dated report; a human decides what gets fixed, and wrong published claims go to the corrections page.', uses: ['hook:SessionStart:audit-due.mjs', 'agent:auditor'] },
 ];
 
 // What each step of "How this exhibit was made" means, in plain words, for a
@@ -236,13 +240,13 @@ export const madeWith = {
   },
   factCheck: {
     title: 'Fact-check',
-    plain: 'A separate Claude agent that did not write the draft checks every figure, date and quote against the sources listed under Receipts, and records a verdict for each claim: supported, partly supported, or not supported. Problems it finds go back for a fix, and the record below shows each round.',
+    plain: 'A separate Claude agent that did not write the draft checks every figure, date and quote against the sources listed under Receipts, and records a verdict for each claim: supported, partly supported, or not supported. Problems it finds go back for a fix, and the record below shows each round. A late round may check only the lines that changed; the record says how many verdicts it carried over.',
     pipeline: 'Check',
-    uses: ['agent:fact-checker'],
+    uses: ['agent:fact-checker', 'script:carry-fact-check.mjs'],
   },
   secondOpinion: {
     title: 'Second opinion',
-    plain: 'DeepSeek is an AI model from a different company, there because 2 models from the same company can share a blind spot. A script downloads the full text of each source, then asks DeepSeek to check the same claims and quote the sentence it relied on. The script confirms the quote is really in the source. Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.',
+    plain: 'DeepSeek is an AI model from a different company, there because 2 models from the same company can share a blind spot. A script downloads the full text of each source it can reach, then asks DeepSeek to check the same claims and quote the sentence it relied on. The script confirms the quote is really in the source. Where a source is out of reach, DeepSeek gets only the passage the fact-checker quoted. Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.',
     pipeline: 'Second opinion',
     uses: ['script:fetch-sources.mjs', 'script:second-opinion.mjs', 'script:compare-reviews.mjs'],
   },
@@ -260,7 +264,7 @@ export const madeWith = {
   },
   after: {
     title: 'After publishing',
-    plain: 'Mistakes found later are fixed in the open on the corrections page. Every 4 sessions an auditor agent rechecks the whole site against its own sources and reports what no longer holds; a person decides what gets fixed.',
+    plain: 'Mistakes found later are fixed in the open on the corrections page. Every 4 sessions, or every 10 exhibits, an auditor agent checks that the whole site still agrees with itself and that every source link still opens, and reports what no longer holds; a person decides what gets fixed.',
     pipeline: 'Audit',
     uses: ['agent:auditor'],
   },
@@ -383,7 +387,7 @@ export const eras = [
   },
   {
     name: 'The museum audits itself',
-    changed: 'Exhibit 010 turned the fact-check record on this site: 127 claims, 84 supported, 2 wrong on the facts. Exhibit 011 shipped without its fact-check pass, which then found 3 problems.',
+    changed: 'Exhibit 010 turned the fact-check record on this site: 127 claims, 84 supported, 2 called wrong on the facts. Exhibit 011 shipped without its fact-check pass, which then found 3 problems.',
     why: 'The corrections log was missing the 003 fix, so 010\'s own count was wrong. A self-audit that trusts its own log inherits the log\'s omissions.',
     commits: ['a998be4', '59a0e0a', 'bf727f6'],
   },
@@ -395,8 +399,8 @@ export const eras = [
   },
   {
     name: 'A second opinion that reads the source',
-    changed: 'DeepSeek now gets the full text of each cited source, not the passage the fact-checker chose, and must quote the sentence it relied on; a script checks the quote is in the source. The texts are fetched by script and kept off the repo; a tracked manifest records each one.',
-    why: 'Given only the fact-checker\'s passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. It also missed exact sentences in long documents, so its "not supported" is a reason to look, not a verdict.',
+    changed: 'DeepSeek now gets the full text of each cited source that can be fetched, not the passage the fact-checker chose, and must quote the sentence it relied on; a script checks the quote is in the source. A claim whose source can\'t be fetched still goes with the passage. The texts are fetched by script and kept off the repo; a tracked manifest records each one.',
+    why: 'Given only the fact-checker\'s passage, it could only check that choice. Rerun on 407 claims, 331 of them with source texts, it did not fully support 98. 1 find was fixed that day: exhibit 002 dated a charge on the strength of an undated page. 21 more were corrected in December 2026, most of them when Claude went back over DeepSeek\'s objections. It also missed exact sentences in long documents, so its "not supported" is a reason to look, not a verdict.',
     commits: ['59f09ad', 'a8b9567'],
   },
   {

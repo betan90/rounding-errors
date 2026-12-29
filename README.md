@@ -2,13 +2,13 @@
 
 **Live:** [betan90.github.io/rounding-errors](https://betan90.github.io/rounding-errors/)
 
-A museum of statistical discrepancies: cases where institutions published numbers that disagree, and what happened next. Built by 1 person with Claude Code. Each exhibit page ends with "How this exhibit was made": the agents, hooks and scripts that worked on it and what each one did there, read at build time from the repo's own records.
+A museum of statistical discrepancies: cases where institutions published numbers that disagree, and what happened next. Built by 1 person with Claude: in Claude Code, and since 11 December 2026 also in Claude Duet, a Claude app. Each exhibit page ends with "How this exhibit was made": the agents, hooks and scripts that worked on it and what each one did there, read at build time from the repo's own records.
 
 From 14 November 2026 the site led with lessons on the tooling. Since 30 November the exhibits lead again, and the lessons stay as the course: 1 Claude Code feature each, with the files here that use it and what happened when they ran.
 
 ## What is on the site
 
-- **The museum** (`src/content/exhibits/`): 23 exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
+- **The museum** (`src/content/exhibits/`): exhibits about institutions that published numbers that disagree, each ending with the tools that made it (`src/components/MadeWith.astro`, from `src/lib/exhibitRecord.mjs`).
 - **Lessons** (`src/content/lessons/`): CLAUDE.md and memory, subagents, hooks, slash commands and skills, settings and permissions, headless mode, models and effort, MCP servers. Each is checked against a stated Claude Code version.
 - **The stack** (`/stack`): every Claude Code file this project uses, by feature, marked in git, in the repo but not in git, or on 1 machine only.
 - **Methodology** (`/methodology`): every agent, hook, script, workflow and dependency, with model history and a changelog, built from the repo at build time.
@@ -23,7 +23,7 @@ Built openly with AI: the research, data extraction and first drafts are done wi
 
 ## Build
 
-Astro static site, deployed to GitHub Pages via GitHub Actions (see `.github/workflows/deploy.yml`). Deploys are manual: pushing to `main` publishes nothing until a human runs the Deploy workflow. Lessons, notes and exhibits are markdown content entries with structured frontmatter. Charts are hand-built inline SVG, no charting library.
+Astro static site, deployed to GitHub Pages via GitHub Actions (see `.github/workflows/deploy.yml`). Deploys are manual: pushing to `main` publishes nothing until the Deploy workflow is started, and that takes a human's word. Lessons, notes and exhibits are markdown content entries with structured frontmatter. Charts are hand-built inline SVG, no charting library.
 
 ```
 npm install

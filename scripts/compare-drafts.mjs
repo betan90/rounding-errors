@@ -75,6 +75,8 @@ const PRICES = {
   // Fable 5.2: pricing page as fetched 14 November 2026.
   'claude-fable-5-2': { in: 8, out: 40, cacheRead: 0.2 },
   'claude-fable-5-1': { in: 10, out: 50, cacheRead: 0.25 },
+  // Opus 5.6: pricing page as fetched 28 December 2026.
+  'claude-opus-5-6': { in: 4, out: 20, cacheRead: 0.2 },
   'claude-opus-5-5': { in: 4, out: 20, cacheRead: 0.2 },
   // Sonnet 5.5 cache reads: 0.05x input on the pricing page as fetched
   // 14 November 2026. This line said 0.2 until then.

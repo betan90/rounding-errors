@@ -82,7 +82,7 @@ const checkLines = r.factChecks.map((f: any, i: number) => ({
   file: f.file,
   text: `${f.date}: ${plural(f.claims, 'claim')}, ${tallyLine(f.tally)}${
     f.unquoted ? `, ${f.unquoted === f.tally['NOT SUPPORTED'] ? (f.unquoted === 1 ? 'that 1' : `all ${f.unquoted}`) : `${f.unquoted} of them`} with nothing quoted from the listed sources` : ''
-  }${f.accepted.length ? `. Let stand: ${f.accepted.join(' ').replace(/\.$/, '')}` : ''}`,
+  }${f.carried ? `. ${f.carried} of these were carried over from an earlier round, their lines unchanged` : ''}${f.accepted.length ? `. Let stand: ${f.accepted.join(' ').replace(/\.$/, '')}` : ''}`,
   after: i === 0 && (r.checkedLate || f.date > entry.data.date.toISOString().slice(0, 10)),
   // The laptop's hook dates every report made here (stamp-checked-at.mjs).
   inDuet: duet && !f.stamped,
@@ -240,7 +240,7 @@ const here = {
     const live = checkLines[0]?.after ? ' This check ran after the exhibit was already live.' : '';
     if (f.length === 1) return `It checked ${plural(first.claims, 'claim')}: ${held(first.tally)}.${live}`;
     const lastLive = !live && last.date > entry.data.date.toISOString().slice(0, 10) ? ` The last ran on ${day(last.date)}, after the exhibit went live.` : '';
-    return `${f.length} rounds. The first checked ${plural(first.claims, 'claim')}: ${held(first.tally)}. After the fixes, the last checked ${first.claims === last.claims ? 'the same claims again' : plural(last.claims, 'claim')}: ${held(last.tally)}.${live}${lastLive}`;
+    return `${f.length} rounds. The first checked ${plural(first.claims, 'claim')}: ${held(first.tally)}. After the fixes, the last checked ${last.carried ? `${plural(last.claims - last.carried, 'claim')} on the lines that had changed. With the ${last.carried} carried over from before` : first.claims === last.claims ? 'the same claims again' : plural(last.claims, 'claim')}: ${held(last.tally)}.${live}${lastLive}`;
   })(),
   secondOpinion: (() => {
     const out: string[] = [];

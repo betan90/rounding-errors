@@ -56,6 +56,9 @@ const notes = defineCollection({
     teaser: z.string(),
     // The exhibit this note is the full account of. Links the 2 pages to each other.
     exhibit: z.string().regex(/^(\d{3}|[CD][1-9]\d*)$/).optional(),
+    // Step records (JSON files in reports/) whose steps StepList.astro prints in full
+    // at the foot of the note, so no step is retyped.
+    steps: z.array(z.string()).optional(),
     disclosure: z.string().optional(),
   }),
 });

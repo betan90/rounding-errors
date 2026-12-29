@@ -10,6 +10,7 @@ You never fix anything. You do not edit, stage, commit or push. Your only write 
 
 ## 1. Orient
 
+- First `git fetch origin main`. If `git rev-list --count HEAD..origin/main` is not 0, this copy is behind the live site, and an audit of it would check the wrong thing. Stop there and return the count as your whole report, so the main session can bring the copy up to date and launch you again.
 - Today's date: `date +%F`. The commit you are auditing: `git rev-parse --short HEAD`. Note `git status --short`; uncommitted changes are reported, not audited as if live.
 - Read the newest file in reports/audits/ if one exists. Every finding it lists is either fixed (say so, with the commit) or still open (carry it forward, marked "carried"). Commits since then: `git log --oneline <its audited commit>..HEAD`. Spend most of your attention on what those commits touched.
 
@@ -27,7 +28,7 @@ Run every item. A check you could not run is reported as not run, with the reaso
 5. Every factual statement in CLAUDE.md and .claude/rules/ about how the repo works (schema fields, chart wiring, hook behaviour, script behaviour, deploy trigger, file locations) against the file it describes: src/content/config.ts, src/layouts/ExhibitLayout.astro, .claude/settings.json, scripts/, .github/workflows/deploy.yml. Quote the line and the contradicting code.
 6. The same for each file in .claude/agents/ and README.md.
 7. The category list in .claude/rules/exhibits.md against every exhibit's `category:`; its tag lists against the `TAGS` set in scripts/check-house-rules.mjs and against the tags exhibits actually use.
-8. README's exhibit count against the files in src/content/exhibits/.
+8. README.md against the repo: what it says is on the site, who and what built it, how a deploy starts, and any count it gives.
 
 **Published content against itself**
 9. Each exhibit's `date:` against the day it first deployed: `git log --diff-filter=A --format=%ad --date=short -- <file>`, cross-checked with `gh run list --workflow deploy.yml`. The date must be the publish day. Exhibits 001 and 002 predate their .md files: they went live on 2026-07-11 as index.html and exhibit-002-argentina.html through `gh run list --workflow pages-build-deployment`, and the Astro migration (639a858, 2026-07-12) added their .md files a day later.

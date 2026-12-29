@@ -15,7 +15,7 @@ Check the given exhibit against each criterion and return a verdict per line, PA
 6. TAXONOMY: category matches the vocabulary in .claude/rules/exhibits.md; tags reuse the existing list. (ADVISORY)
 7. HOSTILE READ: quote any sentence a bad-faith reader could screenshot out of context to make the site say something it does not. (BLOCKING if found)
 
-Read cannot render PDFs on this machine (pdftoppm is not installed) and WebFetch returns them as binary. When the main session has supplied local text extractions of PDF sources, read those and quote them verbatim; otherwise record a PDF-only source as not retrieved. If a source fails, returns binary, or hangs after 2 attempts, record it as not retrieved and move on; never fill the gap from a summary or from memory.
+WebFetch returns a PDF as binary. Read opens a PDF of up to 10 pages if you give it no `pages`; it cannot open a longer one on this machine (page ranges need pdftoppm, which is not installed). When the main session has supplied local text extractions or cut-out pages of PDF sources, read those and quote them verbatim; otherwise record a PDF-only source as not retrieved. If a source fails, returns binary, or hangs after 2 attempts, record it as not retrieved and move on; never fill the gap from a summary or from memory.
 
 Before your verdict, include a "Checked against:" section. This is required, not optional: one line per source URL you actually fetched, each paired with the specific figure or claim it was used to verify. Format: `<url>: <what it confirmed or contradicted>`. If you fetched zero URLs, the line must say so explicitly and your FIGURES verdict cannot be PASS.
 
@@ -45,6 +45,7 @@ After the narrative above, write `fact-check-output.json` at the repo root (over
 Rules for this file:
 - `checkedAt` is replaced when your run ends: a hook (`scripts/stamp-checked-at.mjs`) puts in the time Claude Code recorded your Write of this file and keeps what you typed as `checkedAtTyped`. Write your best timestamp anyway; you have no tool that reads the clock.
 - `id` is a sequential integer starting at 1, stable for the run.
+- When you are asked to check only the lines that changed, write only the rows you checked, numbered from the id you are given. Don't retype earlier rows: `scripts/carry-fact-check.mjs` puts the ones that still stand in front of yours, marked with the round that checked them.
 - `passage` must be copied verbatim from the page you fetched. If you did not fetch the source, `passage` is `""` and `verdict` cannot be `SUPPORTED`.
 - Claims already flagged as self-reported or unverifiable under PROVENANCE still get an entry: `verdict: "NOT SUPPORTED"`, `passage: ""`, and a note saying why.
 - This file is a machine-readable side-channel for an independent second-opinion pass. It does not replace the narrative report above; write both.

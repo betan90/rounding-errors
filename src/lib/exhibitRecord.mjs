@@ -143,7 +143,10 @@ export function exhibitRecord({ exhibit, slug, file }) {
       // Short of SUPPORTED and let stand, with the reason (the final
       // fact-check rule in CLAUDE.md).
       const accepted = j.claims.filter((c) => c.verdict !== 'SUPPORTED' && c.accepted).map((c) => c.accepted);
-      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims), unquoted, accepted, stamped: Boolean(j.checkedAtTyped) };
+      // Rows whose line had not changed, copied from an earlier round by
+      // scripts/carry-fact-check.mjs.
+      const carried = j.claims.filter((c) => c.carriedFrom).length;
+      return { file: `${dir}/${f}`, round: roundOf(f), date: j.checkedAt?.slice(0, 10), claims: j.claims.length, tally: tally(j.claims), unquoted, accepted, carried, stamped: Boolean(j.checkedAtTyped) };
     });
 
   const reviews = list(dir)

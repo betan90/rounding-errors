@@ -1,0 +1,127 @@
+---
+// Every step of an exhibit, printed from the record itself. A note names the
+// record files in its `steps` field; this reads each one at build time, so the
+// page carries the record's own words and nobody retypes them. Closed by
+// default: a record can hold hundreds of steps.
+import { readFileSync } from 'node:fs';
+import { modelName } from '../lib/exhibitRecord.mjs';
+import { REPO } from '../data/methodology.mjs';
+
+interface Props {
+  file: string;
+}
+
+const { file } = Astro.props;
+if (!/^reports\/[\w./-]+\.json$/.test(file)) throw new Error(`StepList: ${file} is not a record in reports/`);
+const raw = readFileSync(`${process.cwd()}/${file}`, 'utf8');
+// The site prints no em dash. A record that has one needs a person to look, not a silent edit.
+if (raw.includes('\u2014')) throw new Error(`StepList: ${file} has an em dash in it`);
+const record = JSON.parse(raw);
+
+const dayIn = (s: string) => s?.match(/\d{1,2} [A-Z][a-z]+ \d{4}/)?.[0];
+const longDate = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+// 1 group per day, numbered straight through. A record dates its steps 1 of 3
+// ways: a `date` on each step, 1 day for the file in `times`, or a `nextDay`
+// with its own `times`.
+const parts = [{ times: record.times, steps: record.steps }, ...(record.nextDay ? [record.nextDay] : [])];
+const days: { day: string; from: number; steps: any[] }[] = [];
+let n = 0;
+for (const part of parts) {
+  for (const s of part.steps) {
+    const day = s.date ? longDate(s.date) : dayIn(part.times);
+    if (!day) throw new Error(`StepList: ${file} has a step with no day (${s.at})`);
+    if (days.at(-1)?.day !== day) days.push({ day, from: n + 1, steps: [] });
+    days.at(-1)!.steps.push(s);
+    n += 1;
+  }
+}
+
+const plural = (k: number, one: string) => `${k.toLocaleString('en-US')} ${one}${k === 1 ? '' : 's'}`;
+const facts = (s: any) =>
+  [
+    s.with,
+    s.model && `${modelName(s.model)}${s.effort ? `, ${s.effort} effort` : ''}`,
+    s.version && `version ${s.version}`,
+    s.seconds != null && `${s.seconds.toLocaleString('en-US')} s`,
+    s.toolCalls != null && plural(s.toolCalls, 'tool call'),
+    s.done && s.done !== s.at && `done ${s.done}`,
+  ].filter(Boolean);
+const about = [
+  ['What this is', record.what],
+  ['Where it comes from', record.source],
+  ['Times', record.times],
+  ['Wording', record.wording],
+  ['Changed lines', record.changed],
+  ['Left out', record.leftOut],
+  ['Model and effort', record.modelAndEffort],
+].filter(([, v]) => v);
+const terms = { ...(record.who ?? {}), ...(record.tools ?? {}) };
+---
+
+<details class="step-list">
+  <summary>
+    <span class="sl-h">Exhibit {record.exhibit} · every step on record</span>
+    <span class="sl-sum">{plural(n, 'step')}, {days.map((d) => d.day).join(' and ')}</span>
+  </summary>
+
+  <dl class="sl-about">
+    {about.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+    {Object.entries(terms).map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+    <dt>The file</dt>
+    <dd><a class="inline" href={`${REPO}/blob/main/${file}`}>{file}</a></dd>
+  </dl>
+
+  {
+    days.map((d) => (
+      <>
+        <h3 class="sl-day">{d.day}, UTC</h3>
+        <ol class="sl-steps" start={d.from}>
+          {d.steps.map((s) => (
+            <li>
+              <div class="sl-head">
+                <b>{s.at}</b> <span class={s.by === 'the human' ? 'sl-human' : undefined}>{s.by}</span>
+                {facts(s).map((f) => <span> · {f}</span>)}
+              </div>
+              <div class="sl-did">{s.did}</div>
+              {s.page && <div class="sl-page"><a class="inline" href={s.page} rel="nofollow">{s.page}</a></div>}
+              {s.got && <div class="sl-got">{s.got}</div>}
+              {s.changed && (
+                <ul class="sl-changed">
+                  {s.changed.map((c: any) =>
+                    typeof c === 'string' ? (
+                      <li>{c}</li>
+                    ) : (
+                      <li>
+                        <span class="sl-where">{c.where}{c.blocking && ' · had to change'}</span>
+                        {c.old ? <div><i>was</i> {c.old}</div> : <div><i>was</i> nothing</div>}
+                        {c.new ? <div><i>now</i> {c.new}</div> : <div><i>now</i> nothing</div>}
+                      </li>
+                    ),
+                  )}
+                </ul>
+              )}
+              {s.opened && (
+                <ol class="sl-opened">
+                  {s.opened.map((o: any) => (
+                    <li>
+                      {o.at} · {o.with}{o.pdfPage != null && ` · page ${o.pdfPage}`}
+                      {o.page && <> · <a class="inline" href={o.page} rel="nofollow">{o.page}</a></>}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </li>
+          ))}
+        </ol>
+      </>
+    ))
+  }
+
+  {
+    [
+      ['Not in the record', record.notInTheRecord],
+      ['Did not run', record.didNotRun],
+    ].map(([k, v]) => v && (<><h3 class="sl-day">{k}</h3><ul class="sl-plain">{(v as string[]).map((x) => <li>{x}</li>)}</ul></>))
+  }
+</details>

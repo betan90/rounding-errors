@@ -129,6 +129,19 @@ p{margin:0 0 16px;}
 code{overflow-wrap:break-word;}
 p:last-child{margin-bottom:0;}
 .lede{font-size:19px;}
+/* Somebody else's words, and a command as it was typed. In a note a command
+   wraps instead of scrolling, so its end is on the page. !important is for the
+   colours the code highlighter writes inline. */
+.exhibit-body blockquote{
+  margin:0 0 16px;padding:2px 0 2px 16px;border-left:3px solid var(--rule-strong);
+  font-size:15.5px;line-height:1.6;
+}
+.note-body pre{
+  background:var(--paper-2) !important;color:var(--ink) !important;
+  border:1px solid var(--rule);border-left:3px solid var(--red);
+  padding:11px 14px;margin:0 0 16px;font-size:13.5px;line-height:1.55;
+  white-space:pre-wrap;overflow-wrap:break-word;
+}
 
 /* ---- verdict scoreboard ---- */
 .verdict{
@@ -369,6 +382,48 @@ a.inline:hover{border-color:var(--red);}
 .made-notice p{margin:0;}
 .made-notice p + p{margin-top:8px;}
 .made-notice b{color:var(--red);}
+
+/* ---- every step of an exhibit (foot of a note, closed by default) ---- */
+.step-lists{border-top:2px solid var(--ink);margin-top:44px;padding-top:16px;}
+.step-lists h2{
+  font-family:var(--mono);font-weight:600;font-size:14px;letter-spacing:.08em;
+  text-transform:uppercase;margin:0 0 12px;
+}
+.step-list{border-top:1px solid var(--rule);padding:12px 0;}
+.step-list > summary{cursor:pointer;list-style:none;}
+.step-list > summary::-webkit-details-marker{display:none;}
+.step-list .sl-h{
+  display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-soft);
+}
+.step-list .sl-h::after{content:" \25BE";}
+.step-list[open] .sl-h::after{content:" \25B4";}
+.step-list > summary:hover .sl-h{color:var(--red);}
+.step-list .sl-sum{display:block;font-family:var(--mono);font-size:12.5px;line-height:1.55;margin-top:4px;}
+.sl-about{margin:16px 0 0;font-size:13.5px;line-height:1.5;}
+.sl-about dt{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-soft);margin-top:10px;
+}
+.sl-about dd{margin:2px 0 0;overflow-wrap:anywhere;}
+.sl-day{
+  font-family:var(--mono);font-weight:600;font-size:12.5px;letter-spacing:.06em;
+  margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule-strong);
+}
+.sl-steps{margin:0;padding:0 0 0 3em;font-size:14px;line-height:1.5;}
+.sl-steps > li{padding:7px 0;border-bottom:1px dotted var(--rule);}
+.sl-steps > li::marker{font-family:var(--mono);font-size:11.5px;color:var(--ink-soft);}
+.sl-head{font-family:var(--mono);font-size:11.5px;line-height:1.5;color:var(--ink-soft);overflow-wrap:anywhere;}
+.sl-head b{color:var(--ink);font-weight:600;}
+.sl-head .sl-human{color:var(--red);}
+.sl-did{overflow-wrap:anywhere;}
+.sl-page{font-family:var(--mono);font-size:11.5px;line-height:1.45;overflow-wrap:anywhere;}
+.sl-got{border-left:2px solid rgba(0,0,0,.12);padding-left:10px;margin-top:3px;color:var(--ink-soft);overflow-wrap:anywhere;}
+.sl-changed,.sl-opened,.sl-plain{margin:6px 0 0;padding-left:1.4em;font-size:13px;line-height:1.5;overflow-wrap:anywhere;}
+.sl-changed > li{margin-bottom:6px;}
+.sl-where{font-family:var(--mono);font-size:11px;color:var(--ink-soft);}
+.sl-changed i{font-family:var(--mono);font-style:normal;font-size:11px;color:var(--red);}
+.sl-opened{font-family:var(--mono);font-size:11px;}
 
 /* ---- how an exhibit was made (foot of the exhibit page, closed by default) ---- */
 .made-with{border-top:2px solid var(--ink);margin-top:44px;padding-top:16px;}

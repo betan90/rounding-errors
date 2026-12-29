@@ -30,8 +30,9 @@ import { pdftotextPath } from './lib/pdftotext.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXHIBITS = path.join(ROOT, 'src', 'content', 'exhibits');
+// Says what it is. Until 28 December 2026 it said it was Chrome 126.
 const HEADERS = {
-  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
+  'User-Agent': 'source-text-fetcher/1.0',
   Accept: 'text/html,application/xhtml+xml,application/pdf,application/json;q=0.9,*/*;q=0.8',
 };
 

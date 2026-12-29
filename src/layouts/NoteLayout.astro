@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
+import StepList from '../components/StepList.astro';
 import { withBase } from '../lib/paths';
 
 interface Props {
@@ -30,9 +31,18 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
   <h1>{data.title}</h1>
   <div class="dek">{data.teaser}</div>
 
-  <div class="exhibit-body">
+  <div class="exhibit-body note-body">
     <Content />
   </div>
+
+  {
+    data.steps && (
+      <section class="step-lists">
+        <h2 id="every-step">Every step on record, in the record's words</h2>
+        {data.steps.map((file) => <StepList file={file} />)}
+      </section>
+    )
+  }
 
   {
     data.disclosure && (
