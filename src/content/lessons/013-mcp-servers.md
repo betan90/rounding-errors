@@ -66,9 +66,9 @@ Each tool gets a full name of the form `mcp__<server>__<tool>`; `/mcp` shows it.
 
 The repo's first MCP server was built on 8 December 2026, in order to write this lesson.
 
-The problem it addresses is in the exhibit-researcher's rules (`.claude/agents/exhibit-researcher.md`): "Read cannot render PDFs on this machine (pdftoppm is not installed) and WebFetch returns them as binary". For exhibit 021, the Nepal Survey Department paper is a PDF, and the main session read it with pdftotext by hand. The research brief records it (`reports/021-everest/drafting/2026-12-08-ae48755bd6dbd1692/brief.md`).
+The problem it addresses is in the exhibit-researcher's rules (`.claude/agents/exhibit-researcher.md`): "WebFetch returns a PDF as binary, and Read opens only files already on disk". For exhibit 021, the Nepal Survey Department paper is a PDF, and the main session read it with pdftotext by hand. The research brief records it (`reports/021-everest/drafting/2026-12-08-ae48755bd6dbd1692/brief.md`).
 
-`scripts/pdf-text-mcp.mjs` is the server, 88 lines, built on the official SDK, `@modelcontextprotocol/sdk` 1.32.2 (a devDependency in `package.json`). It runs the same pdftotext as `scripts/fetch-sources.mjs` and returns the text with a `[page N]` line before each page, cut at 100,000 characters. Its 1 tool, trimmed:
+`scripts/pdf-text-mcp.mjs` is the server; it uses the official SDK, `@modelcontextprotocol/sdk` 1.32.2 (a devDependency in `package.json`). It runs the same pdftotext as `scripts/fetch-sources.mjs` and returns the text with a `[page N]` line before each page, cut at 100,000 characters. Its 1 tool, trimmed:
 
 ```js
   server.registerTool(

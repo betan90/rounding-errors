@@ -2,8 +2,8 @@
 // An MCP server with 1 tool, pdf_text: downloads a PDF from a URL and returns its text.
 //
 // The exhibit-researcher reads the web with WebFetch, which hands a PDF back
-// as binary, and Read cannot render a PDF on this machine (pdftoppm is not
-// installed). So a primary source that exists only as a PDF went on a list
+// as binary, and Read opens files on disk, not addresses (and on this machine
+// none longer than 10 pages, because pdftoppm is not installed). So a primary source that exists only as a PDF went on a list
 // for the main session to download and convert with pdftotext. This server
 // runs the same pdftotext that scripts/fetch-sources.mjs uses, so an agent
 // can read the PDF itself. Built 8 December 2026 for lesson 013.
@@ -12,6 +12,9 @@
 // it asks a human to approve a project server once before it runs; a
 // claude -p run loads it without asking. The tool's name in Claude
 // Code is mcp__pdf-text__pdf_text.
+//
+// It reads the site's robots.txt first, and does not ask for a PDF the site
+// tells tools to leave alone (scripts/lib/robots.mjs, since 29 December 2026).
 //
 // By hand: node scripts/pdf-text-mcp.mjs --test <url>   prints what the tool would return.
 
@@ -23,16 +26,21 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
 import { pdftotextPath } from './lib/pdftotext.mjs';
+import { robotsGuard, RobotsError } from './lib/robots.mjs';
 
 const MAX_BYTES = 30 * 1024 * 1024;
 const MAX_CHARS = 100_000;
+const guard = robotsGuard({ Accept: 'application/pdf,*/*;q=0.8', 'User-Agent': 'pdf-text-mcp/1.0' });
 
 // Text with a [page N] line before each page, so a quote can say where it is.
 // The request names this tool as its user agent: Nepal's journal site refuses
 // Node's default one with a 403 and serves the same PDF to this.
 // pdftotext ends every page with a form feed.
 async function pdfText(url, firstPage, lastPage) {
-  const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(60_000), headers: { Accept: 'application/pdf,*/*;q=0.8', 'User-Agent': 'pdf-text-mcp/1.0' } });
+  const { res } = await guard.politeFetch(url).catch((err) => {
+    if (err instanceof RobotsError) throw new Error(`${url} was not read: ${err.message}. Don't try it another way; list it as not fetched.`);
+    throw err;
+  });
   if (!res.ok) throw new Error(`${url} answered HTTP ${res.status}.`);
   const buf = Buffer.from(await res.arrayBuffer());
   if (buf.length > MAX_BYTES) throw new Error(`${url} is ${Math.round(buf.length / 1048576)} MB; the limit is 30 MB.`);

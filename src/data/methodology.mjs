@@ -136,8 +136,8 @@ export const entries = {
     why: 'A hand-written list of tools goes stale the first time someone adds a tool and forgets the list.',
   },
   'mcp:pdf-text': {
-    role: 'A local MCP server that Claude Code starts from .mcp.json, with 1 tool, pdf_text: it downloads a PDF and returns its text. The exhibit-researcher may call it.',
-    why: 'The researcher reads the web with WebFetch, which returns a PDF as binary, and Read can\'t render a PDF on this machine, so every PDF primary went on a list for the main session to convert. For exhibit 021 that was the Nepal Survey Department\'s paper. In an interactive session, where this repo\'s agents run, Claude Code runs a project server only after a human approves it once (a claude -p run loads it without asking); until then the researcher still lists its PDFs.',
+    role: 'A local MCP server that Claude Code starts from .mcp.json, with 1 tool, pdf_text: it downloads a PDF, if the site\'s robots.txt allows it, and returns its text. The exhibit-researcher may call it.',
+    why: 'The researcher reads the web with WebFetch, which returns a PDF as binary, and Read opens files on disk, not addresses, so every PDF primary went on a list for the main session to convert. For exhibit 021 that was the Nepal Survey Department\'s paper. In an interactive session, where this repo\'s agents run, Claude Code runs a project server only after a human approves it once (a claude -p run loads it without asking); until then the researcher still lists its PDFs.',
   },
   'script:pdf-text-mcp.mjs': {
     role: 'The pdf-text MCP server: fetches a PDF, runs pdftotext on it, and returns the text with a [page N] line before each page, cut at 100,000 characters.',
@@ -315,7 +315,7 @@ export const external = [
   },
   {
     name: 'pdftotext',
-    role: 'Converts PDF sources to text in the main session, because the agents can\'t read PDFs on this machine.',
+    role: 'Converts PDF sources to text in the main session, because on this machine an agent can open only a PDF that is already on disk and has 10 pages or fewer.',
     receipt: { file: '.claude/agents/exhibit-researcher.md', contains: 'pdftotext' },
   },
   {
@@ -457,7 +457,7 @@ export const eras = [
   {
     name: 'PDFs through an MCP server',
     changed: 'The researcher can read a PDF itself, with pdf_text, the 1 tool of a local MCP server listed in .mcp.json, once a human has approved the server in an interactive session; until then it lists PDFs for the main session, as before. The model log also marks an agent run that was stopped before it finished, and each exhibit\'s record says so.',
-    why: 'WebFetch returns a PDF as binary and Read can\'t render one on this machine, so every PDF primary waited for the main session to convert it: for exhibit 021, the Nepal Survey Department\'s paper. The server was built to write lesson 013. Its first call in an interactive session failed, because pdftotext is on PATH only in Git Bash, and the same commit has the server also look in Git for Windows\' folders. Claude Code\'s Interrupt hook, added in 2.1.335, was tested as a way to mark a stopped run: it fires for the session and names no agent, so log-models.mjs reads the line a stopped run\'s transcript ends on instead.',
+    why: 'WebFetch returns a PDF as binary and Read opens files on disk, not addresses, so every PDF primary waited for the main session to convert it: for exhibit 021, the Nepal Survey Department\'s paper. The server was built to write lesson 013. Its first call in an interactive session failed, because pdftotext is on PATH only in Git Bash, and the same commit has the server also look in Git for Windows\' folders. Claude Code\'s Interrupt hook, added in 2.1.335, was tested as a way to mark a stopped run: it fires for the session and names no agent, so log-models.mjs reads the line a stopped run\'s transcript ends on instead.',
     commits: ['3ef8dbf'],
     note: '005-interrupt-hook',
   },
@@ -500,7 +500,7 @@ export const eras = [
   },
   {
     name: 'What happened since, and what a site asks',
-    changed: 'The fact-checker now searches for what happened after each source was written, wherever an exhibit says that something still stands, and the status line is always on its list. The link checker and the source downloader read each site\'s robots.txt first. They leave alone a page it closes to tools, and keep the pause it asks for.',
+    changed: 'The fact-checker now searches for what happened after each source was written, wherever an exhibit says that something still stands, and the status line is always on its list. The link checker, the source downloader and the PDF server read each site\'s robots.txt first. They leave alone a page it closes to tools, and keep the pause it asks for.',
     why: 'Exhibit 011 said a conviction stood that had been annulled 54 days before the exhibit went live. Every check had compared the line with a source that stopped in 2019. The link checker had also asked Kenya Law for 2 judgments that its robots.txt tells tools to leave alone.',
     commits: ['11c27a6'],
   },

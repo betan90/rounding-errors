@@ -1,7 +1,8 @@
 // Reads a site's robots.txt before a script asks for one of its pages, and
 // follows redirects 1 at a time so that each new address is asked about too.
 //
-// Until 29 December 2026 check-links.mjs and fetch-sources.mjs never read it,
+// Used by check-links.mjs, fetch-sources.mjs and pdf-text-mcp.mjs. Until
+// 29 December 2026 none of them read it,
 // and the link checker had asked Kenya Law for 2 judgments its robots.txt tells
 // every tool to leave alone (exhibit 036).
 //

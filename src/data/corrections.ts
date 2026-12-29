@@ -19,6 +19,19 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "'the agents can't read PDFs on this machine', in the entry for pdftotext. The entry for the PDF server and the history row 'PDFs through an MCP server' said that Read, Claude Code's tool for opening files, can't render a PDF here. Lesson 013 quoted the same line from the researcher's instructions.",
+    whatWasWrong:
+      "Read opens a short PDF whole. The auditor opened one of 2 pages on 2026-12-28. It is asking for a page range that fails here, and the tool's own description puts the limit without a range at 10 pages. What it can't do is open an address on the web, which is where the researcher's PDFs are.",
+    howItGotHere:
+      "The lines rest on the error for a page range, which names a program this machine doesn't have. Whether a short PDF opened when they were written was not recorded.",
+    whatItSaysNow:
+      'The page says that Read opens files on disk and not addresses, and that here an agent can open a PDF on disk of 10 pages or fewer. Lesson 013 quotes the new instructions.',
+    caughtBy: 'The auditor, in the audit of 2026-12-28 (finding 13).',
+  },
+  {
     exhibit: '003',
     dateCorrected: new Date('2026-12-29'),
     whatItSaid: "The title: '31 provinces, each doing slightly better than the whole'.",
