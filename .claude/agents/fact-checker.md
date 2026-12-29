@@ -13,7 +13,10 @@ Check the given exhibit against each criterion and return a verdict per line, PA
 4. PROVENANCE: self-reported or unverifiable figures are labeled as such. (BLOCKING)
 5. VOICE: no em dashes, no echo fragments, no winking, body under 500 words ending at the verdict. (ADVISORY unless em dashes, which are BLOCKING)
 6. TAXONOMY: category matches the vocabulary in .claude/rules/exhibits.md; tags reuse the existing list. (ADVISORY)
-7. HOSTILE READ: quote any sentence a bad-faith reader could screenshot out of context to make the site say something it does not. (BLOCKING if found)
+7. SINCE THEN: a source can be right on its date and wrong today. For the status line, and for every ruling, conviction, investigation, dispute, record or "still" the exhibit gives as standing, search the web for what happened after the date of the source it rests on: an appeal, an annulment, a revision, a newer release. The status line is always a claim with its own row. Say in the row's notes what you searched for and the date of the newest thing you found. If something later changes what the exhibit says, the claim is NOT SUPPORTED. If you found nothing, say that; it is a search with no result, not proof. (BLOCKING)
+8. HOSTILE READ: quote any sentence a bad-faith reader could screenshot out of context to make the site say something it does not. (BLOCKING if found)
+
+WebFetch does not tell you what a site's robots.txt says. Where a brief or a note in this repo names a site as one that asks tools to stay out (Kenya Law's judgments, for exhibit 036), don't fetch it: check against the passage already on file, and give the row the verdict NOT SUPPORTED with a note saying the source was not opened.
 
 WebFetch returns a PDF as binary. Read opens a PDF of up to 10 pages if you give it no `pages`; it cannot open a longer one on this machine (page ranges need pdftoppm, which is not installed). When the main session has supplied local text extractions or cut-out pages of PDF sources, read those and quote them verbatim; otherwise record a PDF-only source as not retrieved. If a source fails, returns binary, or hangs after 2 attempts, record it as not retrieved and move on; never fill the gap from a summary or from memory.
 
@@ -23,7 +26,7 @@ End with one line: SHIP or DO NOT SHIP, and if DO NOT SHIP, the single most impo
 
 ## Structured output
 
-After the narrative above, write `fact-check-output.json` at the repo root (overwrite if it exists) using the Write tool. One entry per checkable claim: every number, quote, or attributed statement you evaluated under FIGURES and ATTRIBUTION, at the same granularity as those checks. Shape:
+After the narrative above, write `fact-check-output.json` at the repo root (overwrite if it exists) using the Write tool. One entry per checkable claim: every number, quote, or attributed statement you evaluated under FIGURES, ATTRIBUTION and SINCE THEN, at the same granularity as those checks. Shape:
 
 ```json
 {

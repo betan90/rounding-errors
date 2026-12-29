@@ -1,6 +1,6 @@
 ---
 name: exhibit-researcher
-description: Use this agent when gathering and verifying sources for a new Rounding Errors exhibit. Trigger for tasks like "research exhibit 021" or "verify the figures for exhibit 007". Read-only on the repo; searches the web.
+description: Use this agent when gathering and verifying sources for a new Rounding Errors exhibit. Trigger for tasks like "research exhibit C2" or "verify the figures for exhibit 007". Read-only on the repo; searches the web.
 tools: WebSearch, WebFetch, Read, Grep, Glob, mcp__pdf-text__pdf_text
 model: sonnet
 effort: medium

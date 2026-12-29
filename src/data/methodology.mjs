@@ -26,8 +26,8 @@ export const entries = {
     why: 'Copies the schema from a live exhibit, not from prose docs, because the docs once described a template the code no longer used.',
   },
   'agent:fact-checker': {
-    role: 'Starts with no memory of the drafting and checks every figure, date and quote against every listed source. Its only write is a JSON report.',
-    why: 'It found a research claim attributed to the wrong report in exhibit 006. The fix is on the corrections page.',
+    role: 'Starts with no memory of the drafting and checks every figure, date and quote against every listed source. It also searches for what happened after each source was written, where the exhibit says something still stands. Its only write is a JSON report.',
+    why: 'It found a research claim attributed to the wrong report in exhibit 006. The fix is on the corrections page. The search came in on 29 December 2026: exhibit 011 had said a conviction stood that was annulled 54 days before the exhibit went live, and both the fact-checker and DeepSeek had passed it.',
   },
   'agent:site-builder': {
     role: 'Copies an approved draft into the site, builds its chart component, and runs the build. Cannot commit.',
@@ -96,7 +96,7 @@ export const entries = {
   },
 
   'script:check-house-rules.mjs': {
-    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. In the deploy, from exhibit 031 on: a fact-check made after the last fix, with nothing left open unless the report says why. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
+    role: 'Checks the rules a script can judge: no em dashes, a 500-word body, numerals, 3 verdict rows, 1 gap row, the disclosure, a chart or a stated reason for none. In the deploy, from exhibit 031 on: a last fact-check report, with nothing left open unless the report says why. It can\'t tell whether the text changed after that report. For a lesson: every file it says a feature lives in exists, every source is a link, and the sections match the template.',
     why: 'Runs twice: in the hook at write time, and before every build, which catches files that arrived some other way.',
   },
   'script:guard-push.mjs': {
@@ -128,7 +128,7 @@ export const entries = {
     why: 'Model and effort are the 2 settings this pipeline changes without noticing. A repeated cell measures the noise, so a difference smaller than 2 runs of 1 setting counts as none. Headless and outside this folder, because agents launched from a session here were handed its CLAUDE.md and memory index, whatever checkout they read.',
   },
   'script:check-links.mjs': {
-    role: 'Fetches every source link in the exhibits, notes and lessons. A dead link stops the push. A redirect or a bot wall is a warning to check in a browser.',
+    role: 'Fetches every source link in the exhibits, notes and lessons. A dead link stops the push. A redirect or a bot wall is a warning to check in a browser. It reads each site\'s robots.txt first, and skips a page the site asks tools to leave alone.',
     why: 'Kept out of the build on purpose, so a publisher\'s slow server can\'t stop a deploy. Until 28 December 2026 it told the sites it was a Chrome browser. It now says it is a link checker, and more of them refuse it.',
   },
   'script:check-methodology.mjs': {
@@ -144,7 +144,7 @@ export const entries = {
     why: 'It runs the same pdftotext as fetch-sources.mjs, so an agent reads a PDF as the second opinion does. Its requests name the tool as their user agent: Nepal\'s journal site refused Node\'s default with a 403. It finds pdftotext through scripts/lib/pdftotext.mjs, which also looks in Git for Windows\' folders: its first call in an interactive session failed because pdftotext is on PATH only in Git Bash.',
   },
   'script:fetch-sources.mjs': {
-    role: 'Fetches the full text of every source an exhibit links to and records what it got in a manifest: fetched, failed, or placed by hand from a browser copy.',
+    role: 'Fetches the full text of every source an exhibit links to, except where the site\'s robots.txt asks tools to stay out, and records what it got in a manifest: fetched, failed, or placed by hand from a browser copy.',
     why: 'With the text of a source, the second opinion reads the source and not the fact-checker\'s excerpt. The texts stay off the repo because they are other publishers\' work; the manifest, with each text\'s size and hash, is tracked. Like the link checker, it said it was a Chrome browser until 28 December 2026 and now says what it is.',
   },
   'script:second-opinion.mjs': {
@@ -205,7 +205,7 @@ export const pipeline = [
   { step: 'Pick', text: 'A human picks the topic. Claude can propose one; the decision is the human\'s. For exhibit 035 the human left the choice to Claude.', uses: [] },
   { step: 'Research', text: 'The researcher finds primary sources and checks each figure. It reads a PDF through the pdf-text MCP server once a human has approved the server; until then it lists PDFs for conversion with pdftotext.', uses: ['agent:exhibit-researcher', 'mcp:pdf-text'] },
   { step: 'Draft', text: 'The drafter writes 1 file. A hook checks the voice and template rules as it lands, and another saves the brief and every version of the draft to reports/.', uses: ['agent:exhibit-drafter', 'hook:PostToolUse:check-house-rules.mjs', 'hook:SubagentStop:archive-drafts.mjs'] },
-  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends. The last run comes after the last fix: from exhibit 031 on, the deploy refuses an exhibit without it.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
+  { step: 'Check', text: 'The fact-checker checks every claim against every source and writes a JSON report. A hook dates the report from Claude Code\'s own clock as the run ends. The rule is that the last run comes after the last fix. From exhibit 031 on, the deploy refuses an exhibit without a last report, but can\'t tell whether a fix came after it.', uses: ['agent:fact-checker', 'hook:SubagentStop:stamp-checked-at.mjs'] },
   { step: 'Second opinion', text: 'The sources that can be fetched are fetched in full, and DeepSeek checks each claim against them, quoting what it relied on. A claim whose source can\'t be fetched goes with the fact-checker\'s passage. The 2 verdict sets are compared. No review has run since 24 December 2026: the account is out of credit, and author is too cheap to top it up.', uses: ['script:fetch-sources.mjs', 'script:second-opinion.sh', 'script:compare-reviews.sh'] },
   { step: 'Decide', text: 'Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes. Reports are archived in reports/ with each exhibit.', uses: [] },
   { step: 'Build', text: 'The site-builder wires the exhibit and its chart. The build runs every check first and fails on a blocking one.', uses: ['agent:site-builder', 'script:check-house-rules.mjs', 'script:check-methodology.mjs'] },
@@ -329,7 +329,7 @@ export const external = [
 export const offRepo = [
   { name: 'Claude Code memory', role: 'Notes Claude keeps between sessions on 1 machine: open audit items, lessons from past mistakes. The public record of the same things is the git history, the corrections page, and reports/.' },
   { name: '.env', role: 'Holds the DeepSeek API key. Never committed.' },
-  { name: 'Claude Code transcripts', role: 'Every session and agent run, saved by Claude Code under ~/.claude/projects/ and deleted after 30 days by default. 2 scripts copy parts of them into the repo. scripts/log-models.mjs copies each agent run\'s served model id, the effort each turn ran at, any model or effort named at launch, the task description, the Claude Code version, the run\'s duration and its tool calls by type into reports/model-log.jsonl. scripts/archive-drafts.mjs copies each drafter run\'s prompt, the brief as it read it, every version of the draft and its report into reports/NNN-slug/drafting/. Nothing else is copied out. Runs before 4 October 2026 were already deleted when logging began.' },
+  { name: 'Claude Code transcripts', role: 'Every session and agent run, saved by Claude Code under ~/.claude/projects/ and deleted after 30 days by default. 3 hooks and some 1-off scripts copy parts of them into the repo. scripts/log-models.mjs copies each agent run\'s served model id, the effort each turn ran at, any model or effort named at launch, the task description, the Claude Code version, the run\'s duration and its tool calls by type into reports/model-log.jsonl. scripts/archive-drafts.mjs copies each drafter run\'s prompt, the brief as it read it, every version of the draft and its report into reports/NNN-slug/drafting/. scripts/stamp-checked-at.mjs copies the time each fact-check report was written. For exhibits 035 and 037, scripts not kept in the repo took the times, tools and models in steps.json and the token counts in cost.json; the human\'s messages there are paraphrased. Runs before 4 October 2026 were already deleted when logging began.' },
   { name: 'Source texts', role: 'The full source texts the second opinion reads, in reports/*/sources/. Gitignored as other publishers\' work; each folder\'s manifest.json records what was fetched, its size and its sha256.' },
   { name: '.claude/settings.local.json', role: 'Per-machine permission settings. Never committed, so never read for this page.' },
   { name: 'Claude Duet', role: 'A Claude app in which Claude works on a cloud copy of this repo and pushes to it. Exhibits made there are researched, drafted and built there, not by the agents above, so the model log has no run for that work and its transcripts stay in the app. Each carries the claude-duet tag, which says so on its page.' },
@@ -476,7 +476,7 @@ export const eras = [
   },
   {
     name: 'A last check the deploy asks for',
-    changed: 'From exhibit 031 on, the deploy refuses an exhibit with no fact-check made after its last fix, or with a claim that check left open and nobody explained. It covers Claude Code and Claude Duet alike, because every deploy runs the same script on GitHub. The fact-checker agent also went back over the 7 exhibits from Claude Duet on 23 December 2026. Its first runs left 68 of 279 claims short of supported. The texts were fixed and checked again, and the corrections page lists what had been wrong. Exhibit 035 is the first whose main source was read off the screen in Chrome; its page shows which pages, when, and the screenshots. Claude picked its story too, and a label under its title says so.',
+    changed: 'From exhibit 031 on, the deploy refuses an exhibit with no last fact-check report, or with a claim that report left open and nobody explained. The rule is that the last check comes after the last fix. The deploy can\'t tell. It covers Claude Code and Claude Duet alike, because every deploy runs the same script on GitHub. The fact-checker agent also went back over the 7 exhibits from Claude Duet on 23 December 2026. Its first runs left 68 of 279 claims short of supported. The texts were fixed and checked again, and the corrections page lists what had been wrong. Exhibit 035 is the first whose main source was read off the screen in Chrome; its page shows which pages, when, and the screenshots. Claude picked its story too, and a label under its title says so.',
     why: 'The audit of 22 December 2026 found that 2 of the 7 had gone live with no fact-check and 1 before its own, and that nothing in the repo could tell. The human agreed to the rule, and asked for an exhibit made from something read in the browser and labelled as made with minimal human input.',
     commits: ['74faf9e'],
   },

@@ -16,17 +16,21 @@
 // text whose first line starts "[Read ", even if the page opens: that note says
 // who read the page, how and when, because a script gets no figures from it.
 //
+// A page the site's robots.txt asks tools to leave alone is not asked for
+// (scripts/lib/robots.mjs) and is recorded the same way, as failed or manual.
+//
 // Usage: node scripts/fetch-sources.mjs 017        (or 017-illegal-gdp, or --all;
 // C1 for a piece built on this machine and not published yet)
 
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { pdftotextPath } from './lib/pdftotext.mjs';
+import { robotsGuard, RobotsError } from './lib/robots.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const EXHIBITS = path.join(ROOT, 'src', 'content', 'exhibits');
@@ -35,6 +39,8 @@ const HEADERS = {
   'User-Agent': 'source-text-fetcher/1.0',
   Accept: 'text/html,application/xhtml+xml,application/pdf,application/json;q=0.9,*/*;q=0.8',
 };
+
+const guard = robotsGuard(HEADERS);
 
 function exhibitFiles(arg) {
   const all = readdirSync(EXHIBITS).filter((f) => /^(\d{3}|[CD][1-9]\d*)-.*\.md$/.test(f)).sort();
@@ -95,16 +101,25 @@ function toText(buf, type) {
 }
 
 async function viaFetch(url) {
-  const res = await fetch(url, { headers: HEADERS, redirect: 'follow', signal: AbortSignal.timeout(60000) });
+  const { res } = await guard.politeFetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return toText(Buffer.from(await res.arrayBuffer()), res.headers.get('content-type') ?? '');
 }
 
 // Some servers (PubMed Central, Eurostat) answer Node's fetch with a
 // challenge page or a dropped connection but serve curl normally.
-function viaCurl(url) {
-  const buf = execFileSync('curl', ['-sSL', '--fail', '--max-time', '90', '-A', HEADERS['User-Agent'], url], { maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] });
-  return toText(buf, '');
+// curl follows no redirect by itself here, so each address is asked about first.
+async function viaCurl(url) {
+  let at = url;
+  for (let hop = 0; hop <= 10; hop++) {
+    await guard.ask(at);
+    const run = spawnSync('curl', ['-s', '--fail', '--max-time', '90', '-A', HEADERS['User-Agent'], '-w', '%{stderr}%{redirect_url}', at], { maxBuffer: 64 * 1024 * 1024 });
+    if (run.status !== 0) throw new Error(`curl exit ${run.status}`);
+    const next = run.stderr.toString().trim();
+    if (!next) return toText(run.stdout, '');
+    at = next;
+  }
+  throw new Error('more than 10 redirects');
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -118,10 +133,11 @@ async function fetchText(url) {
     if (got.text.trim().length >= 200) return got;
     first = new Error(`only ${got.text.trim().length} characters of text`);
   } catch (err) {
+    if (err instanceof RobotsError) throw err;
     first = err;
   }
   try {
-    const got = viaCurl(url);
+    const got = await viaCurl(url);
     if (got.text.trim().length >= 200) return got;
   } catch {}
   throw first;
