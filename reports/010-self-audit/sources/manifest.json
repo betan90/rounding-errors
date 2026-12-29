@@ -19,13 +19,13 @@
     {
       "id": "03",
       "name": "Rounding Errors repository, src/data/corrections.ts",
-      "text": "When this exhibit was published on 2026-10-04, the log held 1 entry: exhibit 006, dated 2026-07-25, a finding attributed to GAO-03-172R that the report does not contain, traced to an uncited Wikipedia sentence and caught by the fact-checker's criterion 6 hostile read. Exhibit 003 had also been corrected, in commit f0c49f4 on 2026-08-03, and had no entry until 2026-10-05. The body counts both.",
+      "text": "When this exhibit was published on 2026-10-04, the log held 1 entry: exhibit 006, dated 2026-07-25, a finding attributed to GAO-03-172R that the report does not contain, traced to an uncited Wikipedia sentence and caught by the fact-checker's criterion 6 hostile read. Exhibit 003 had also been corrected, in commit bbaac23 on 2026-08-03, and had no entry until 2026-10-05. The body counts both.",
       "url": null,
       "status": "no-url"
     },
     {
       "id": "04",
-      "name": "Rounding Errors repository, commit f0c49f4",
+      "name": "Rounding Errors repository, commit bbaac23",
       "text": "\"Fix fact-checker findings across exhibits 001, 003, 004, 007.\" The fixes were applied after the archived reports were written, which is why 43 describes first drafts and not the current text.",
       "url": null,
       "status": "no-url"

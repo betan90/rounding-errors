@@ -29,12 +29,12 @@ const git = (args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', m
 const RETAG = { a960a03fda1e7a171: '013' };
 
 // Exhibits 001 and 002 went live as HTML pages on 2026-07-11, before the site
-// moved to Astro in 639a858, so git first adds their markdown files a day late.
+// moved to Astro in 551e450, so git first adds their markdown files a day late.
 const FIRST_FILE = { '001': 'index.html', '002': 'exhibit-002-argentina.html' };
 
 // First fact-checked on the day they went live, but after it, so the dates
-// alone don't show it. 011: live 09:54 UTC on 2026-10-04, checked in 59a0e0a
-// at 10:04. 026: live 09:34 UTC on 2026-12-15, the check applied in bf3624c at
+// alone don't show it. 011: live 09:54 UTC on 2026-10-04, checked in 2719b2c
+// at 10:04. 026: live 09:34 UTC on 2026-12-15, the check applied in 518b1ce at
 // 09:49. A later day is caught from the dates in MadeWith.astro.
 const CHECKED_LATE = ['011', '026'];
 
@@ -153,7 +153,7 @@ export function exhibitRecord({ exhibit, slug, file }) {
     .filter((f) => /^second-opinion(\.[\w-]+)?\.json$/.test(f))
     .map((f) => {
       const j = readJson(`${dir}/${f}`);
-      // Reviews from before the full-text change (59f09ad) carry no mode:
+      // Reviews from before the full-text change (b07125e) carry no mode:
       // each claim was read against the fact-checker's chosen passage.
       const fullText = j.claims.filter((c) => c.mode === 'full-text').length;
       // A source over second-opinion.mjs's limit was cut from the end until

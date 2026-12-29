@@ -376,7 +376,7 @@
       "id": 45,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/042-gavi-vaccine-bonus/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:45:42Z\" ... \"checkedAt\": \"2026-12-27T10:02:32Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 042 170be7a 2026-12-27 13:35:30 UTC Claude: Add exhibit 042: vaccinated children, reported to GAVI and found by surveys",
+      "passage": "\"checkedAt\": \"2026-12-27T09:45:42Z\" ... \"checkedAt\": \"2026-12-27T10:02:32Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 042 4c9df88 2026-12-27 13:35:30 UTC Claude: Add exhibit 042: vaccinated children, reported to GAVI and found by surveys",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 13 and 3 claims short, round 3 left none, and each of the 16 was compared with the current text and is settled there, 1 of them because round 2 passed it as it stood.",
       "carriedFrom": "round 4"

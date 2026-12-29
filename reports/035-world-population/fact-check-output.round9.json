@@ -601,7 +601,7 @@
       "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
       "passage": "\"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
       "verdict": "SUPPORTED",
-      "notes": "The committer's transcript shows it making commit 74faf9e, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then 9218b7d, which added a line to the site's history; \"the commit\" is the first."
+      "notes": "The committer's transcript shows it making commit ff2e559, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then b2e0a03, which added a line to the site's history; \"the commit\" is the first."
     },
     {
       "id": 76,
@@ -625,7 +625,7 @@
       "source": "Rounding Errors, this museum's own record (reports/035-world-population/steps.json); the session's transcripts, not public",
       "passage": "Deploy from 15:32:33 to 15:33:33: the exhibit is live ... \"at\": \"15:36:15\" ... Adds the model and cost lines to the label, with the price list as a source.",
       "verdict": "SUPPORTED",
-      "notes": "The page was live at 15:33:33 UTC on 23 December 2026, the 2 lines were first written into the file at 15:36:15, and the commit that published them, 947c8fd, was made at 23:59:32."
+      "notes": "The page was live at 15:33:33 UTC on 23 December 2026, the 2 lines were first written into the file at 15:36:15, and the commit that published them, 0fa4ced, was made at 23:59:32."
     },
     {
       "id": 79,
@@ -646,7 +646,7 @@
     {
       "id": 81,
       "claim": "disclosure: \"The main session was working on 8 exhibits\"",
-      "source": "Rounding Errors, this museum's own record (commit 74faf9e and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "source": "Rounding Errors, this museum's own record (commit ff2e559 and reports/035-world-population/cost.json); the session's transcripts, not public",
       "passage": "Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"usdForAll8Exhibits\": 37.6",
       "verdict": "SUPPORTED",
       "notes": "035 and 024 to 030 are 8, the public commit names them all, and the transcript shows work on them inside the window."
@@ -761,7 +761,7 @@
       "source": "Rounding Errors, this museum's own record (fact-check-output.round1.json to fact-check-output.round8.json)",
       "passage": "\"checkedAt\": \"2026-12-23T15:29:49.252Z\" ... \"checkedAt\": \"2026-12-23T23:57:47.685Z\" ... \"checkedAt\": \"2026-12-24T03:54:01.829Z\"",
       "verdict": "SUPPORTED",
-      "notes": "Rounds 1 to 5 checked the page's figures before it went live at 15:33 UTC on 23 December 2026, and rounds 6 and 7 checked the cost figures before 947c8fd, the commit that published them, at 23:59:32 that day. Round 8 and this run checked DeepSeek's counts and the reworded note while they were still uncommitted. The 2 things no link shows, the clock's old reading and the token counts, are named as such in the same disclosure."
+      "notes": "Rounds 1 to 5 checked the page's figures before it went live at 15:33 UTC on 23 December 2026, and rounds 6 and 7 checked the cost figures before 0fa4ced, the commit that published them, at 23:59:32 that day. Round 8 and this run checked DeepSeek's counts and the reworded note while they were still uncommitted. The 2 things no link shows, the clock's old reading and the token counts, are named as such in the same disclosure."
     },
     {
       "id": 96,
@@ -829,11 +829,11 @@
     },
     {
       "id": 104,
-      "claim": "corrections entry, how it got here: \"The line was in the first version, 74faf9e, published on 2026-12-23.\"",
+      "claim": "corrections entry, how it got here: \"The line was in the first version, ff2e559, published on 2026-12-23.\"",
       "source": "Rounding Errors, this museum's own record (drafting/2026-12-23-a1ba95c7a0f4fa0af/draft-1.md, fact-check-output.round5.json and steps.json)",
-      "passage": "For 1 July 2026 both institutions round to 8 billion. ... Commits exhibit 035 with the changes to 7 others (74faf9e). ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
+      "passage": "For 1 July 2026 both institutions round to 8 billion. ... Commits exhibit 035 with the changes to 7 others (ff2e559). ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
       "verdict": "SUPPORTED",
-      "notes": "The drafter's first version already has the line, round 5 quotes it from the page about 1 minute before commit 74faf9e, and the deploy that published that commit ended at 15:33:33 UTC on 23 December 2026."
+      "notes": "The drafter's first version already has the line, round 5 quotes it from the page about 1 minute before commit ff2e559, and the deploy that published that commit ended at 15:33:33 UTC on 23 December 2026."
     },
     {
       "id": 105,

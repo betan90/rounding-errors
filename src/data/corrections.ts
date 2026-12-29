@@ -116,7 +116,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "It had caught 2. On 2026-08-11 it marked not supported a line of exhibit 008, that the researchers who questioned Indonesia's figure had said nobody lied. On 2026-10-23 it did the same with a line of exhibit 017, that ONS does not explain a drop in its own figure. The fact-checker had passed both, and both were wrong. In the rerun it did not fully support 98 of the 407 claims, and 21 of those were corrected in December 2026. The fact-checker had passed 6 of the 21.",
     howItGotHere:
-      "The lines were written on 2026-10-23, in commits 59f09ad and d596c66, 80 minutes after DeepSeek's first objection to 017. Nothing on file shows that the 98 had been gone through.",
+      "The lines were written on 2026-10-23, in commits b07125e and a968f33, 80 minutes after DeepSeek's first objection to 017. Nothing on file shows that the 98 had been gone through.",
     whatItSaysNow:
       "The entry: 'DeepSeek got only the passage the fact-checker chose until 23 October 2026, and even so it marked down 2 wrong lines the fact-checker had passed, in exhibits 008 and 017.' The history row: 'Rerun on 407 claims, 331 of them with source texts, it did not fully support 98. 1 find was fixed that day', and '21 more were corrected in December 2026'.",
     caughtBy: 'The main session, on 2026-12-28, counting what had become of every claim DeepSeek had not supported.',
@@ -334,7 +334,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "Not every source could be fetched. For 221 of the 931 claims in the latest reviews of the exhibits made on the laptop, 001 to 023, 035 and 037, DeepSeek had only the fact-checker's passage, and was asked for no quote. That includes every claim of exhibits 004, 010 and 020. And the reviews have stopped: the account is out of credit, and author is too cheap to top it up.",
     howItGotHere:
-      "The line on /methodology/ came with the full-text reviews, in commit 59f09ad on 2026-10-23, the sidebar's in c4310ec on 2026-11-05, and the exhibit pages' in 93a4705 on 2026-12-11. All 3 described the usual case. The script's own entry on /methodology/ has said since 2026-10-23 that a claim whose source could not be fetched falls back to the passage.",
+      "The line on /methodology/ came with the full-text reviews, in commit b07125e on 2026-10-23, the sidebar's in 0ede0a0 on 2026-11-05, and the exhibit pages' in e7a15f8 on 2026-12-11. All 3 described the usual case. The script's own entry on /methodology/ has said since 2026-10-23 that a claim whose source could not be fetched falls back to the passage.",
     whatItSaysNow:
       "The sidebar: 'From October it read the full text of each cited source that could be fetched', and 'For a claim whose source could not be fetched, it had only the fact-checker's chosen passage.' The step and the history row on /methodology/ say the same, and so do the exhibit pages. The sidebar and the step also say that the reviews stopped on 24 December, and why.",
     caughtBy: 'The fact-checker, on 2026-12-29, checking the new line on DeepSeek.',
@@ -346,7 +346,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       'Neither institution does that. This site rounded their totals, 8,300,678,396 and 8,196,895,859. To 1 decimal they are 8.3 and 8.2 billion.',
     howItGotHere:
-      "The line was in the first version, 74faf9e, published on 2026-12-23. The fact-checker marked it supported in all 7 of its rounds, and noted each time that 'both figures' would be more exact.",
+      "The line was in the first version, ff2e559, published on 2026-12-23. The fact-checker marked it supported in all 7 of its rounds, and noted each time that 'both figures' would be more exact.",
     whatItSaysNow: "'For 1 July 2026 both totals round to 8 billion.' No figure changed.",
     caughtBy:
       "The main session, reading DeepSeek's dissents on exhibit 035 on 2026-12-24 (claim 15, reports/035-world-population/second-opinion.json). DeepSeek wrote that neither institution rounds to 8 billion, which is right, and that both round to 8.3, which is not.",
@@ -358,7 +358,7 @@ export const corrections: Correction[] = [
       "The ledger: 'Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report', with '$52.332 billion / $43.364 billion'. The body: 'The July report gives $43.364 billion for the same year.'",
     whatWasWrong:
       'The July report prints 2 totals for that year: $43.364 billion in the balance of payments and $46.495 billion in its table of exports by category. The ledger and the body gave the first and did not say which table it came from. The second was only in the source list.',
-    howItGotHere: 'Both lines were in the first version, dc4a3ef, published from Claude Duet on 2026-12-13.',
+    howItGotHere: 'Both lines were in the first version, 2463d2e, published from Claude Duet on 2026-12-13.',
     whatItSaysNow:
       "'Bangladesh Bank, exports in the balance of payments for all of 2022-23, June 2024 report / July 2024 report', and 'In the balance of payments, exports for all of 2022-23 are $52.332 billion in the June report and $43.364 billion in the July report.' No figure changed.",
     caughtBy:
@@ -371,7 +371,7 @@ export const corrections: Correction[] = [
       "'In theory the 2 numbers match, give or take freight and an exchange rate.' And: 'The Census Bureau estimated that in 2012 US exporters saved 574,644 hours of filing, worth $10.3 million.'",
     whatWasWrong:
       "The General Accounting Office's report, a source of this exhibit, says such comparisons can also mislead because of differences of concept and definition. The bureau's post says only 'It is estimated' and cites Labor Department data. It published the estimate and does not say who made it.",
-    howItGotHere: 'Both lines were in the first version, da148c4, on 2026-12-13.',
+    howItGotHere: 'Both lines were in the first version, 61bd62f, on 2026-12-13.',
     whatItSaysNow:
       "'In theory the 2 numbers match, give or take freight, an exchange rate and differences of definition.' And: 'By an estimate the Census Bureau published, US exporters saved 574,644 hours of filing in 2012, worth $10.3 million.' No figure changed.",
     caughtBy:
@@ -384,7 +384,7 @@ export const corrections: Correction[] = [
       "Of Península Ibérica en cifras: 'a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\"'. After that, 'the same pocketbook' and 'the joint pocketbook'.",
     whatWasWrong:
       "Nothing read for the exhibit calls it a pocketbook. The offices call it a publication. 'National data' is the source line under its table, not a mark on the publication.",
-    howItGotHere: 'All of it was in the first version, d788904, on 2026-12-18.',
+    howItGotHere: 'All of it was in the first version, f6956aa, on 2026-12-18.',
     whatItSaysNow:
       "'It appears, with \"National data\" as its source, in Península Ibérica en cifras, which the 2 national statistics offices publish together in 3 languages.' After that, 'the same publication' and 'the joint publication'. No figure changed.",
     caughtBy:
@@ -398,7 +398,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "For exhibit 023 it was Claude, by the entries of 2026-12-10 on the corrections page, and for the 9 exhibits DeepSeek read on 2026-12-24 it was Claude again. A person approves what gets published.",
     howItGotHere:
-      'The first line came with the plain-words version of those sections, commit 93a4705 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit c2751cf on 2026-10-10.',
+      'The first line came with the plain-words version of those sections, commit e7a15f8 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit 0898107 on 2026-10-10.',
     whatItSaysNow:
       "'Where DeepSeek and the fact-checker disagree, Claude looks again, going back to the source where one can settle it. A person approves what changes.' The Decide step: 'Claude looks again at each disagreement, going back to the source where one can settle it, and a human approves what changes.' On compare-reviews.mjs: 'The claims where the 2 reviewers disagree need a second look.'",
     caughtBy:
@@ -425,7 +425,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "Exhibits made in Claude Duet do not go through that pipeline, and the guard, a hook in Claude Code on the laptop, stopped none of the 17 commits that reached main from elsewhere between 2026-12-11 and 2026-12-21. The first commits of 026 to 030 are Claude's too. The log's first run is from 2026-10-04, 2 months before 024, so no run of theirs was deleted, and they were not written in Claude Code, where the hook runs. 011 and 026 were both checked on the day they went live, after they were live, and the section compared dates only.",
     howItGotHere:
-      'The history row was true when it was written, in cee895e on 2026-12-14, with 2 such exhibits. The sections come from 1 component for every exhibit. Commit 91aa9cd, the same day, taught it about Claude Duet in its summary and its first line, and not in the rest.',
+      'The history row was true when it was written, in 3193444 on 2026-12-14, with 2 such exhibits. The sections come from 1 component for every exhibit. Commit e41bb50, the same day, taught it about Claude Duet in its summary and its first line, and not in the rest.',
     whatItSaysNow:
       "A paragraph above the pipeline says it is the route in Claude Code, on the laptop, and what the first 7 exhibits from Claude Duet went live without. The guard's entry: 'It covers Claude Code on the laptop, not Claude Duet.' The history row runs to 030. The sections of 024 to 030 no longer carry the 2 lines, and those of 011 and 026 say the check ran after the exhibit was already live.",
     caughtBy: 'The repo-wide consistency audit of 2026-12-22 (findings 1, 9, 10 and 14, reports/audits/2026-12-22.md).',
@@ -436,9 +436,9 @@ export const corrections: Correction[] = [
     whatItSaid:
       "3 rows. The model log: 'What the SubagentStop hook writes'. The drafting archive: 'What the other SubagentStop hook writes' and '1 folder per exhibit from 012 on'. The transcripts: 'the 2 hooks above copy out what the site cites'.",
     whatWasWrong:
-      'There have been 3 SubagentStop hooks since 4c3fc68 on 2026-12-03, when stamp-checked-at.mjs arrived, and it reads the transcripts too. Exhibits 024 to 030, made in Claude Duet, have no drafting folder.',
+      'There have been 3 SubagentStop hooks since bb1c9fe on 2026-12-03, when stamp-checked-at.mjs arrived, and it reads the transcripts too. Exhibits 024 to 030, made in Claude Duet, have no drafting folder.',
     howItGotHere:
-      'The rows were written in 75d32a6 on 2026-11-14, when there were 2. 4c3fc68 updated the Hooks row at the top of the page and not these.',
+      'The rows were written in 4de1846 on 2026-11-14, when there were 2. bb1c9fe updated the Hooks row at the top of the page and not these.',
     whatItSaysNow:
       "Each row names its hook by script: log-models.mjs, archive-drafts.mjs and stamp-checked-at.mjs. The drafting archive has '1 folder per exhibit made in Claude Code from 012 on'.",
     caughtBy: 'The repo-wide consistency audit of 2026-12-22 (finding 15, reports/audits/2026-12-22.md).',
@@ -451,7 +451,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "The exhibit's sources say customs data only of the bank's figures. The 5.43% is the fall in another total in the same report, $36.64 billion, in its table of exports by category from the National Board of Revenue. The $33.675 billion fell 6.8%, from $36.139 billion, and the exhibit did not say that the report held both. 2 accounts moved, not the rest of the balance of payments. The IMF puts the bank's revision, not the gap between the offices, down to discrepancies between the bureau's shipment data and the actual export receipts, and says trade credit outflows were what came down with it. No listed source names the bureau's ministry. The bureau's website does serve its 2024 releases: the one for the same 10 months, on a page last updated on 25 November 2024, gives $36.61 billion, down 5.38%, and names the revenue board as its data source. The reports are the Monetary Policy Department's, the July table is number 17, and no fact-check had run on the exhibit.",
     howItGotHere:
-      "The June report's summary gives the 5.43% with no total beside it, and the exhibit set it against the balance of payments. The bureau's server sends an incomplete certificate chain, so this site's Node.js scripts refuse it while Chrome opens it (reports/024-bangladesh-exports/epb-certificate.txt); whether that is why the releases were called gone is not recorded. All of it was in the first version, dc4a3ef, published from Claude Duet on 2026-12-13 with neither check.",
+      "The June report's summary gives the 5.43% with no total beside it, and the exhibit set it against the balance of payments. The bureau's server sends an incomplete certificate chain, so this site's Node.js scripts refuse it while Chrome opens it (reports/024-bangladesh-exports/epb-certificate.txt); whether that is why the releases were called gone is not recorded. All of it was in the first version, 2463d2e, published from Claude Duet on 2026-12-13 with neither check.",
     whatItSaysNow:
       "'Bangladesh Bank, the central bank, compiles the balance of payments, and takes its exports from customs data.' 'The bank's June 2024 report put exports for the same 10 months at $33.675 billion in the balance of payments, down 6.8% on a year earlier.' A new paragraph gives the second total, its 5.43%, and the gap measured against it, $10.8 billion. 'The current and financial accounts moved too.' The IMF 'says it came with a downward revision of trade credit outflows', and the closing note opens 'Over 10 months, 2 offices of 1 government were $13.8 billion apart. The IMF put the central bank's revision down to discrepancies between the bureau's shipment data and the actual export receipts.' The ministry is gone. The bureau's own release is in the ledger, the sources and a new last paragraph, which begins 'The bureau has changed its number too.' The opening, 'Bangladesh publishes its exports twice', is now '2 offices publish Bangladesh's exports', since the exhibit gives 4 totals. The department, the table number and the disclosure are fixed. The last section adds that an IMF staff report completed on 2026-01-06, after talks that ended on 2025-11-13, said the handover was under way. The headline gap is still $13.8 billion, 29%, between the bureau's figure as the bank's May report reprinted it and the balance of payments.",
     caughtBy:
@@ -465,7 +465,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "The $11.5 billion is the gap between 2 counts of the goods going north, not the goods, and the 1 in 5 is a share of all US exports to Canada, not of the gap. Low-value shipments needed no document, 1 export dollar in 5 was recorded only by Canada, and the other 4 had their US record. The GAO says the memorandum was agreed at a meeting in Montreal, not that it was signed there. The 1986 gap was over a fifth, and from 1987 the Bureau's totals carried an estimate for the missing documents. The exhibit left out the undercount's high in its own sources: unrecorded exports to Canada of $16 billion in 1989, about 20% of the recorded ones, by the National Research Council's account as the GAO gives it. The paper is signed by a Bureau official, Bruce C. Walter, and does not say it speaks for the Bureau. Its 4 years run from 1970 to 1986, so only the first and the last are 16 years apart. The 1997 report is called 'Understatement of Export Merchandise Trade Data'. The Bureau's website prints a US total for 1986.",
     howItGotHere:
-      "All of it was in the first version, da148c4, on 2026-12-13, except the Montreal line and the missing $16 billion, which came that day in 81c2f17, the commit that added the GAO's report as a source. The exhibit was published from Claude Duet with no fact-check, and had none until 2026-12-23.",
+      "All of it was in the first version, 61bd62f, on 2026-12-13, except the Montreal line and the missing $16 billion, which came that day in dfaa53c, the commit that added the GAO's report as a source. The exhibit was published from Claude Duet with no fact-check, and had none until 2026-12-23.",
     whatItSaysNow:
       "The title: '$11.5 billion apart, with the papers missing on 1 export dollar in 5'. The body: 'Every shipment that crosses a border is meant to be counted twice', 'US export shipments above a low-value cutoff were meant to come with a document', and 'In a Memorandum of Understanding, at a meeting in Montreal on 29 July 1987, the 2 governments agreed to stop having the discrepancy.' The usefulness verdict: 'low by 1986, when US exports to Canada were understated by about a fifth. From 1987 the totals carried an estimate for the missing documents.' The closing note: 'For most of them the US government never received the export document.' The $16 billion is in the ledger, the sources and the body. The paper is Walter's, the report has its title, and the disclosure says only that the 1991 paper prints neither side's total. The 4 gaps did not change.",
     caughtBy:
@@ -479,7 +479,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "24,348 is the number of presumed victims in the investigation files, not the number of investigations opened. The ledger, the sources and the body had it right. No source says there are only 2 counts. INEGI presumes its homicides too, and leaving the word out made 1 count look established and the other not. 5,140 is the difference between 2 totals, not a group of people: some of the dead may be only in INEGI's count and others only in the SESNSP's. Nothing says the cross-check added the 1,499. On 20 September INEGI's own figure was preliminary as well. No listed source says how often the SESNSP's report comes out.",
     howItGotHere:
-      "The verdict, the 5,140 people and INEGI's homicides were in the first version, 105d72d, on 2026-12-15. The opening, 'still carried it', the cross-check line and the monthly reissue came with that day's fixes, bf3624c and 7ae379b, after its only fact-check. None of that check's 29 claims covered the verdict.",
+      "The verdict, the 5,140 people and INEGI's homicides were in the first version, 4295032, on 2026-12-15. The opening, 'still carried it', the cross-check line and the monthly reissue came with that day's fixes, 518b1ce and 5a9ff8b, after its only fact-check. None of that check's 29 claims covered the verdict.",
     whatItSaysNow:
       "'For presumed victims in the prosecutors' investigation files, the SESNSP's 24,348.' 'Mexico has at least 2 official murder counts.' INEGI 'counts presumed homicides'. 'Neither publication mentions the other, and neither says who is in one count and not the other.' 'INEGI's count rose by 1,499 between August and November. Its November release does not say why.' The closing note: 'The SESNSP's edition of 20 September 2026 marks its figures preliminary. INEGI's count was marked preliminary too until 10 November 2026.' The monthly reissue is gone, the disclosure lists the 24,348, the gaps and the 1,499 as arithmetic too, and a ledger label and 3 source entries are exact. No figure changed.",
     caughtBy:
@@ -493,7 +493,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "The offices gave that cause for the foreign-citizen part of the gap only: nearly 1.1 million of the 1.5 million, and nearly 1.0 million of the 1.4 million. Both times they called it probable, in October 2014 as 1 cause among others and in June 2024 with people who may have left. The sources do not explain the rest. The title read as Germany losing residents, when the census had come in below a running total. The 1.8% is a share of that total, not of the country, and the gap is what was left after corrections in both directions. The running total is a calculation and the residents' register is another count. No listed source says a person leaves the register only by reporting it.",
     howItGotHere:
-      "All of it was in the first version, 1b914bb, on 2026-12-18. The fact-check made before publication marked the lines on the cause supported (claims 17 and 24, reports/027-germany-census/fact-check-output.round1.json). The 2014 report's own 'probably' comes out of its PDF as scrambled letters.",
+      "All of it was in the first version, 718513d, on 2026-12-18. The fact-check made before publication marked the lines on the cause supported (claims 17 and 24, reports/027-germany-census/fact-check-output.round1.json). The 2014 report's own 'probably' comes out of its PDF as scrambled letters.",
     whatItSaysNow:
       "'Both times the offices gave a probable cause for the foreign-citizen part of the gap', dated October 2014 and June 2024, each with its hedge. The closing note: 'both times they named people who left without telling the registration office as a probable cause of the foreign-citizen part of that.' The title: '1.5 million fewer residents than assumed in 2011, 1.4 million fewer in 2022'. The body: 'On balance, about 1.5 million people, 1.8% of the running total, existed only on paper', 'just not by as many as the running total said', and 'Leave without mentioning it and the running total keeps counting you.' The verdict, the chart note, a ledger value and 3 source entries are fixed. No count changed.",
     caughtBy:
@@ -507,7 +507,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "Richardson's figure was the slope of a line, -0.14. The 1.14 is what Mandelbrot made of it in 1967. The ministry's own file said 1,215 km in all 10 editions read from April 2015 to February 2025. Spain's yearbook gave 987 km in 1912, 1930 and 1950, and 1,075 km in 1960 and 1965. So there are at least 7 official lengths, 332 km apart. The 1858 yearbook gives another, 798 km, 6 years before the treaty that drew the line. The study gives the reason Olivenza has no markers as its being left out of the agreements, and mentions the sovereignty without calling it the cause. The ministry's section ends with a source line, though none sits beside the length. November 2026 is the date of the file, not of a measurement. The 1988 yearbook's total was 1,945 km, and the 2,013 km was read in 4 yearbooks, not in every one from 2001 to 2008. Of the book, 1 chapter was read, not its references. The 20% is the book's own, not arithmetic.",
     howItGotHere:
-      "All of it was in the first version, d788904, on 2026-12-18. The first round of fact-checking that day passed the 1.14 as Richardson's. The second called it 'Richardson's D', and the exhibit took the phrase. The page it was read on gives both men's work.",
+      "All of it was in the first version, f6956aa, on 2026-12-18. The first round of fact-checking that day passed the 1.14 as Richardson's. The second called it 'Richardson's D', and the exhibit took the phrase. The page it was read on gives both men's work.",
     whatItSaysNow:
       "'For Portugal's land frontier his slope came to -0.14. In 1967 Benoit Mandelbrot read such slopes as a dimension, which makes Portugal's 1.14.' 'At least 7 official lengths for 1 border, 332 km apart.' 'Since the treaty, the Spanish editions linked here give 6 lengths', the ledger and the body have the 987, the 1,075 and the 1,215 km, and a new last paragraph gives the 798 km and why it is not counted. Olivenza was left 'out, and so unmarked. Portugal does not recognise Spanish sovereignty there.' 'None of the 12 gives a source beside it', the 85 km is 'more than the ministry gives now', the 2,013 km is the 2008 yearbook's, and the book 'names no textbook'. The yearbooks 'from 2009 to 2020 leave the table out', where the body said that later yearbooks dropped it. The closing note adds that neither agreement covers Olivenza. The ledger is 'by source', no longer 'by who measured it'. A new line says that none of the official lengths is published with the scale it was measured at. The yearbooks for 1858, 1950, 1965, 2001, 2004 and 2005, 2 archived editions of the ministry's file and 2 archived pages from Yale are linked. The disclosure says the 20% is the book's. The gap between the 2 current figures is still 85 km, 6.9%.",
     caughtBy:
@@ -521,7 +521,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "What the FAO called the basic conclusions were that catch statistics can and should be improved, and that this needs funding, collaboration and commitment. The closing note stopped before that. Coming straight after 130 million tonnes 'falling about 3 times as fast since', it read as the FAO agreeing with the trend it had reservations about. The FAO's figure is landings. The other is reported catch plus estimates of what was not reported, and the paper attaches high uncertainty to many of the reconstructions, so these are not 2 counts of the same catch. The paper's data end in 2010, so its 2 rates, slopes fitted to 1996 to 2010, say nothing of the years since. Some of the catch added back was caught illegally. The 50% and the 53% are the paper's own, not arithmetic. No listed source shows the FAO revising its series.",
     howItGotHere:
-      "All of it was in the first version, d788904, on 2026-12-18. The exhibit's own source entry said what the FAO agreed with. So did the passage quoted in the fact-check of the same day, which marked the 2 lines on it supported (claim 21).",
+      "All of it was in the first version, f6956aa, on 2026-12-18. The exhibit's own source entry said what the FAO agreed with. So did the passage quoted in the fact-check of the same day, which marked the 2 lines on it supported (claim 21).",
     whatItSaysNow:
       "The closing note: 'The FAO, in a statement reported by Nature, had reservations about the trends and agreed that catch statistics should be improved.' The body: 'It had \"technical reservations\" about the trends. The basic conclusions it agreed with were that catch statistics can and should be improved, and that this needs additional funding, international collaboration and country commitment.' The status: 'reported landings and an estimate of the full catch'. The 2 rates: 'fitted decline a year, 1996 to 2010', 'falling about 3 times as fast from then to 2010'. The body ends both in 2010. Rules broken: 'none in the count: discards are excluded from the FAO data by definition. Some of the catch added back was illegal.' The body: 'published a different figure', and 'Add estimates of all 4 kinds back and the 1996 peak becomes 130 million tonnes, 44 million more than reported. The paper attaches high uncertainty to many of the reconstructions.' The disclosure says which percentages are the paper's, and the line on the FAO's revisions is gone. No figure changed.",
     caughtBy:
@@ -563,11 +563,11 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "The opening could be read as each murder being counted twice. The only edition of the SESNSP's report that had been read was that of 20 September 2026, so 'still' was not shown. That report has a figure for each month of 2025. The SESNSP calls the victims presumed, and the 32 are 31 states and Mexico City. From 31 December 2025 to 20 September 2026 is 8 months and 20 days. INEGI said in August that the final figures would come in November, after a cross-check of homicides with the Health Secretariat. Its November release drops the word preliminary, but does not call its homicide figure final and says nothing of a cross-check on homicides.",
     howItGotHere:
-      'The exhibit was published from Claude Duet, in 105d72d, before its fact-check, and went live at 09:34:02 UTC. The fixes, in bf3624c and 7ae379b, went live at 10:11:22 UTC, 37 minutes later, with no entry on this page and no notice on the exhibit. This entry was added on 2026-12-23.',
+      'The exhibit was published from Claude Duet, in 4295032, before its fact-check, and went live at 09:34:02 UTC. The fixes, in 518b1ce and 5a9ff8b, went live at 10:11:22 UTC, 37 minutes later, with no entry on this page and no notice on the exhibit. This entry was added on 2026-12-23.',
     whatItSaysNow:
       "The opening: 'Mexico has 2 official murder counts.' The status: 'the prosecutors' 2025 figures were marked preliminary in their 20 September 2026 edition'. The chart note: 'The comparison is between 2 annual totals for 1 year, and the ledger already gives both'. The body: 'counts the presumed victims in investigation files opened by the prosecutors' offices of the 31 states and Mexico City', 'The year it describes ended on 31 December 2025', and INEGI's count as 'the one INEGI said it would cross-check with the Health Secretariat'. The November figure is 'no longer marked preliminary'. The counts and the gap did not change. The opening and the cross-check line were changed again on 2026-12-23, as that day's entry says.",
     caughtBy:
-      "The fact-checker's instructions, run in Claude Duet on 2026-12-15 (claims 3, 16 and 24 to 27, reports/026-mexico-homicides/fact-check-output.round1.json). The time on that report, 06:30 UTC, was typed by the session, not read from a clock. No claim covers the opening line; bf3624c's message lists it with the rest. The missing entry was caught by the repo-wide consistency audit of 2026-12-22 (finding 2, reports/audits/2026-12-22.md).",
+      "The fact-checker's instructions, run in Claude Duet on 2026-12-15 (claims 3, 16 and 24 to 27, reports/026-mexico-homicides/fact-check-output.round1.json). The time on that report, 06:30 UTC, was typed by the session, not read from a clock. No claim covers the opening line; 518b1ce's message lists it with the rest. The missing entry was caught by the repo-wide consistency audit of 2026-12-22 (finding 2, reports/audits/2026-12-22.md).",
   },
   {
     page: '/',
@@ -577,7 +577,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "scripts/second-opinion.mjs sent DeepSeek at most 300,000 characters of source text a claim and cut any longer source from the end, so for some claims it read only the start of a source. That happened in 4 exhibits' reviews: 6 of 29 claims for 011, 9 of 29 for 013, 27 of 53 for 015 and 35 of 54 for 023. In 023's the cut fell before the committee report's tables, and 29 of DeepSeek's 32 dissents were on claims it had no way to check.",
     howItGotHere:
-      "The limit and the cut came in with the full-text reviews, in commit 59f09ad on 2026-10-23, and the script's own comment said a long source was 'cut to fit'. The About line was written on 2026-11-05, in commit c4310ec, and no review was checked for cut claims until 023's.",
+      "The limit and the cut came in with the full-text reviews, in commit b07125e on 2026-10-23, and the script's own comment said a long source was 'cut to fit'. The About line was written on 2026-11-05, in commit 0ede0a0, and no review was checked for cut claims until 023's.",
     whatItSaysNow:
       "'Since October it reads the full text of each cited source, not the fact-checker's chosen passage; a source too long to send whole goes as the parts that best match the claim.' Since 2026-12-10 the script sends those parts, and each exhibit's 'How this exhibit was made' panel counts the claims that got only the start of a source in older reviews.",
     caughtBy: "The main session, reading DeepSeek's dissents on exhibit 023 on 2026-12-10.",
@@ -590,7 +590,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "A source over the script's limit of 300,000 characters a claim was cut from the end, so DeepSeek read only its start: for claims in the reviews of exhibits 011, 013, 015 and 023. The entry for the About sidebar, above, gives the counts.",
     howItGotHere:
-      "Both entries were written with the full-text reviews, in commit 59f09ad on 2026-10-23, and described the usual case. The cut was in the script's comment only.",
+      "Both entries were written with the full-text reviews, in commit b07125e on 2026-10-23, and described the usual case. The cut was in the script's comment only.",
     whatItSaysNow:
       "The second-opinion entry: 'A source too long to send whole (the script sends at most 300,000 characters a claim) goes as the parts that best match the claim's own quoted phrases, figures and rarer words, and the review records which parts went.' The fetch-sources entry: 'The second opinion reads whole sources, not the fact-checker's excerpts.'",
     caughtBy: "The main session, reading DeepSeek's dissents on exhibit 023 on 2026-12-10.",
@@ -614,9 +614,9 @@ export const corrections: Correction[] = [
     whatItSaid:
       "3 lines. The bit continues: 'Of exhibits 001 to 009, 4 have entries on the corrections page', naming 006, 003, 001 and 007. Who lied: 'A reader who followed every citation would have found nothing behind 8 claims, 6 of which happened to be correct.' The source entry for the git history: 'First commits: exhibits 001 to 003 on 2026-07-12'.",
     whatWasWrong:
-      "Exhibit 004 has had 2 entries on this page since 2026-11-14, so the count is 5. The verdict has said 'at least 8' since 2026-11-05 and the closing note since 2026-11-14, after the fact-check of 2026-11-05 found 2 more true claims with no listed source behind them. Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in 14d97cc and 660046a, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.",
+      "Exhibit 004 has had 2 entries on this page since 2026-11-14, so the count is 5. The verdict has said 'at least 8' since 2026-11-05 and the closing note since 2026-11-14, after the fact-check of 2026-11-05 found 2 more true claims with no listed source behind them. Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in be9cacd and 79de988, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.",
     howItGotHere:
-      "The count of 4 was right when written; the 004 entries came later, in 75d32a6, with no recount here. The sentence with the 8 was written in 23d7a6c, the fix of 2026-11-05 that changed the verdict to 'at least 8', so it was wrong when written, and the fix of 2026-11-14 changed only the closing note. The commit dates match the history of the markdown files, which starts at the migration, so 001 and 002 were 1 day late from the start.",
+      "The count of 4 was right when written; the 004 entries came later, in 4de1846, with no recount here. The sentence with the 8 was written in 11ce2b9, the fix of 2026-11-05 that changed the verdict to 'at least 8', so it was wrong when written, and the fix of 2026-11-14 changed only the closing note. The commit dates match the history of the markdown files, which starts at the migration, so 001 and 002 were 1 day late from the start.",
     whatItSaysNow:
       "'Of exhibits 001 to 009, 5 have entries on the corrections page', adding 'Exhibit 004 sourced a 1941 replication to Wikipedia alone, and labelled 2 case counts official records without having seen the records.' 'A reader who followed every citation would have found nothing behind at least 8 claims. Of the 8 above, 6 happened to be correct.' 'First commits: exhibits 001 and 002 on 2026-07-11, as HTML pages before the site moved to Astro, 003 on 2026-07-12'. The corrections source entry now also names 001's second entry and 004's 2. No conclusion changes: the archived checks for 001 to 006 are dated 2026-08-01 either way.",
     caughtBy: 'The repo-wide consistency audit of 2026-12-03 (findings 2, 3 and 4, reports/audits/2026-12-03.md).',
@@ -625,13 +625,13 @@ export const corrections: Correction[] = [
     page: '/corrections/',
     dateCorrected: new Date('2026-12-07'),
     whatItSaid:
-      "The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 639a858 on 2026-07-12'.",
+      "The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 551e450 on 2026-07-12'.",
     whatWasWrong:
-      '001 was first committed in 14d97cc and 002 in 660046a, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 639a858, on 2026-07-12, moved the site to Astro and added their markdown files.',
+      '001 was first committed in be9cacd and 002 in 79de988, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 551e450, on 2026-07-12, moved the site to Astro and added their markdown files.',
     howItGotHere:
       'Both dates match the history of the markdown files, which starts at the migration. The sections are built by src/lib/exhibitRecord.mjs, which looked only at that history.',
     whatItSaysNow:
-      "The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in 14d97cc on 2026-07-11, as index.html' and 'First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.",
+      "The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in be9cacd on 2026-07-11, as index.html' and 'First committed in 79de988 on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.",
     caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 4).',
   },
   {
@@ -639,10 +639,10 @@ export const corrections: Correction[] = [
     dateCorrected: new Date('2026-12-07'),
     whatItSaid: "The entry for scripts/log-models.mjs: 'No agent file sets an effort, so effort follows the session'.",
     whatWasWrong:
-      'Since commit c642c9c on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files. The same page said so elsewhere.',
-    howItGotHere: 'The line was written on 2026-10-30, when it was true, and c642c9c did not update it.',
+      'Since commit 4f5b28d on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files. The same page said so elsewhere.',
+    howItGotHere: 'The line was written on 2026-10-30, when it was true, and 4f5b28d did not update it.',
     whatItSaysNow:
-      "'No agent file set an effort before commit c642c9c, so effort followed the session ... 3 agent files have set effort: medium since that commit; the rest still follow the session.'",
+      "'No agent file set an effort before commit 4f5b28d, so effort followed the session ... 3 agent files have set effort: medium since that commit; the rest still follow the session.'",
     caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 5).',
   },
   {
@@ -650,8 +650,8 @@ export const corrections: Correction[] = [
     dateCorrected: new Date('2026-12-07'),
     whatItSaid: "The Models and effort row for .claude/agents: 'Each agent file names a model by alias on its model line. None names an effort level.'",
     whatWasWrong:
-      '3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit c642c9c on 2026-11-15.',
-    howItGotHere: 'The row was written in 75d32a6 on 2026-11-14, the day before, and c642c9c did not update it.',
+      '3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit 4f5b28d on 2026-11-15.',
+    howItGotHere: 'The row was written in 4de1846 on 2026-11-14, the day before, and 4f5b28d did not update it.',
     whatItSaysNow:
       "'Each agent file names a model by alias on its model line. 3 of them, the exhibit-researcher, the exhibit-drafter and the lesson-drafter, set effort: medium; the rest name no effort level and follow the session.'",
     caughtBy: 'The repo-wide consistency audit of 2026-12-03 (finding 5).',
@@ -662,9 +662,9 @@ export const corrections: Correction[] = [
     whatItSaid:
       "3 sentences said how long exhibit 011 was live before its fact-check. Its correction notice: 'This exhibit was corrected on 2026-10-04, hours after publishing'. Its disclosure: 'the fact-check pass ran hours after publishing'. The 2026-11-14 entry on this page under exhibit 001: 'Exhibit 011 was published without its fact-check pass, which ran hours later'.",
     whatWasWrong:
-      'It was 11 minutes. Deploy run 37193592917 put 011 live at 09:54:00 UTC on 2026-10-04. The fact-check and its 3 fixes were committed in 59a0e0a at 10:04:36 UTC, and deploy run 37194198744 put them live at 10:05:26 UTC. The error overstated the delay. 011 still went live without its check.',
+      'It was 11 minutes. Deploy run 37193592917 put 011 live at 09:54:00 UTC on 2026-10-04. The fact-check and its 3 fixes were committed in 2719b2c at 10:04:36 UTC, and deploy run 37194198744 put them live at 10:05:26 UTC. The error overstated the delay. 011 still went live without its check.',
     howItGotHere:
-      "The notice was written in 59a0e0a, the commit that made the fix, so it was wrong when it was published. The disclosure and the 001 entry repeated it in 75d32a6 on 2026-11-14. Neither commit timed the delay; the 2 deploy runs give it to the second.",
+      "The notice was written in 2719b2c, the commit that made the fix, so it was wrong when it was published. The disclosure and the 001 entry repeated it in 4de1846 on 2026-11-14. Neither commit timed the delay; the 2 deploy runs give it to the second.",
     whatItSaysNow:
       "The notice: 'corrected on 2026-10-04, 11 minutes after it went live'. The disclosure: 'the fact-check pass ran 11 minutes after it went live'. The 2026-11-14 entry, under exhibit 001 until 2026-12-10 and now under 011: 'which ran 11 minutes after it went live'. The notice now also lists 2026-11-14, when 011's disclosure was changed.",
     caughtBy:
@@ -674,15 +674,15 @@ export const corrections: Correction[] = [
     page: '/methodology/',
     dateCorrected: new Date('2026-11-30'),
     whatItSaid:
-      "Under 'Models that actually ran', the list of agent runs per exhibit credited 11 exhibits with runs that worked on notes and lessons: 001, 002, 003, 004, 006, 008, 009, 010, 011, 012 and 016. At its last deploy before the fix, 2c7ddb3, it read, among others, 'Exhibit 004: committer on claude-haiku-5-5 at medium ×4' and 'Exhibit 011: lesson-drafter on claude-opus-5-5 at medium · lesson-checker on claude-opus-5-5 at medium'.",
+      "Under 'Models that actually ran', the list of agent runs per exhibit credited 11 exhibits with runs that worked on notes and lessons: 001, 002, 003, 004, 006, 008, 009, 010, 011, 012 and 016. At its last deploy before the fix, a645ce7, it read, among others, 'Exhibit 004: committer on claude-haiku-5-5 at medium ×4' and 'Exhibit 011: lesson-drafter on claude-opus-5-5 at medium · lesson-checker on claude-opus-5-5 at medium'.",
     whatWasWrong:
       'None of those 24 runs researched, drafted, checked, built or published an exhibit. 7 were committer runs that published notes 002, 003 and 004; 17 researched, drafted, checked or committed lessons. Exhibits 001 to 009 and 011 have no logged runs at all.',
     howItGotHere:
-      "scripts/log-models.mjs tagged each run with the first 3-digit number in its task description, so 'Check lesson 011' became exhibit 011 and 'Push and deploy note 003' became exhibit 003. The first such row reached the page in commit 8c48ad5, deployed on 30 October 2026; the lesson runs of 14 and 15 November added the rest.",
+      "scripts/log-models.mjs tagged each run with the first 3-digit number in its task description, so 'Check lesson 011' became exhibit 011 and 'Push and deploy note 003' became exhibit 003. The first such row reached the page in commit d4b3735, deployed on 30 October 2026; the lesson runs of 14 and 15 November added the rest.",
     whatItSaysNow:
       "The tag comes from 'exhibit NNN' in the task when it is there; otherwise a task that mentions a note or a lesson tags no exhibit. The 24 rows were retagged by that rule, and the list shows runs for exhibits 010 and 012 to 019 only. Exhibit 013's research run, whose task named the exhibit by its subject, is now counted under 013.",
     caughtBy:
-      "Building each exhibit's 'How this exhibit was made' section on 2026-11-30, which reads the same tags (commit deefe3d).",
+      "Building each exhibit's 'How this exhibit was made' section on 2026-11-30, which reads the same tags (commit 3f093f6).",
   },
   {
     exhibit: '010',
@@ -754,7 +754,7 @@ export const corrections: Correction[] = [
     dateCorrected: new Date('2026-08-03'),
     whatItSaid: "'The University of Michigan had already tried to reproduce Sandler's rabbit results in 1941 and failed.' The source entry was Wikipedia's article on Benjamin P. Sandler.",
     whatWasWrong: 'The claim had no source but a Wikipedia sentence, and no primary source for the 1941 replication was found.',
-    howItGotHere: 'It came from a Wikipedia article used as a source, before the rule that Wikipedia is never cited. Commit f0c49f4 cut the sentence and the source entry on 2026-08-03, with no entry on this page.',
+    howItGotHere: 'It came from a Wikipedia article used as a source, before the rule that Wikipedia is never cited. Commit bbaac23 cut the sentence and the source entry on 2026-08-03, with no entry on this page.',
     whatItSaysNow: 'The sentence and the Wikipedia entry are gone. The paragraph opens with the Buncombe County Medical Society statement of 8 August 1948.',
     caughtBy: 'The fact-checker on 2026-08-01. The missing entry was caught by the repo-wide consistency audit of 2026-11-14 (finding 16).',
   },
@@ -778,7 +778,7 @@ export const corrections: Correction[] = [
     whatItSaid:
       "The title: '9 exhibits, 127 figures, 3 of them wrong'. The body: 'Every exhibit was checked before publishing'; 'Exhibit 007 credited the American promotion of the 10,000-step figure to a Surgeon General in the 1990s, and the only documented Surgeon General walking initiative dates to 2015'; '8 claims were true, independently verifiable, and cited to nothing'; 'A reader who followed a citation to the end would have failed to reach the source 16 times'; '2 exhibits have been corrected since publishing.' The status: 'the audit reruns with every exhibit'.",
     whatWasWrong:
-      "6 claims did not hold. The 007 claim was unsourced, not false: 007 now cites C. Everett Koop's Shape Up America!, founded 1994, so the errors are 2, both dates in 003. Exhibits 001 to 006 went live in July and their archived checks are dated 2026-08-01, after publishing; the second reviewer was added that day. Of the 8 claims with no support in their exhibit's source list, 6 were verified true and 2 only plausible, and 1 of those, Eurostat's sign-off in 001, was narrowed. Most of the 16 unretrieved sources were 403 responses to the fact-checker's fetch tool, which a reader in a browser gets past. The count of corrected exhibits had no scope, and commit f0c49f4 had also changed 001, 004 and 007 after publishing. The self-audit has been counted once, not rerun.",
+      "6 claims did not hold. The 007 claim was unsourced, not false: 007 now cites C. Everett Koop's Shape Up America!, founded 1994, so the errors are 2, both dates in 003. Exhibits 001 to 006 went live in July and their archived checks are dated 2026-08-01, after publishing; the second reviewer was added that day. Of the 8 claims with no support in their exhibit's source list, 6 were verified true and 2 only plausible, and 1 of those, Eurostat's sign-off in 001, was narrowed. Most of the 16 unretrieved sources were 403 responses to the fact-checker's fetch tool, which a reader in a browser gets past. The count of corrected exhibits had no scope, and commit bbaac23 had also changed 001, 004 and 007 after publishing. The self-audit has been counted once, not rerun.",
     howItGotHere:
       "The exhibit took the August reports' verdicts as findings: NOT SUPPORTED became wrong, and could not be fetched became could not be reached. It was not itself fact-checked before publishing, and had no archived check until 2026-11-05.",
     whatItSaysNow:
@@ -794,7 +794,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "No source in the exhibit documented a sign-off. Eurostat's statement of 21 July 2016 called the revision \"plausible\" on preliminary CSO information and committed to examining the methodology in more detail, as part of its standard review.",
     howItGotHere:
-      'The 2026-08-01 fact-check marked the claim not supported: a plausible institutional fact with no source in the list. The fix in commit f0c49f4 on 2026-08-03 narrowed the sentence and added the Eurostat statement as a source, with no entry on this page.',
+      'The 2026-08-01 fact-check marked the claim not supported: a plausible institutional fact with no source in the list. The fix in commit bbaac23 on 2026-08-03 narrowed the sentence and added the Eurostat statement as a source, with no entry on this page.',
     whatItSaysNow:
       "'Eurostat called the revision \"plausible\" and opened its standard methodology review.'",
     caughtBy:
@@ -812,7 +812,7 @@ export const corrections: Correction[] = [
     whatItSaysNow:
       "The table gives 7.0, 3.0 and 3.3 minutes, and says the first 012 run 'stopped responding after 7.0 minutes, never reported back, and was later interrupted by hand.' The disclosure dates the correction to 3 November.",
     caughtBy:
-      'The figures were fixed in commit 4505a7f on 3 November, which changed scripts/log-models.mjs to measure each run to its last response; the commit does not record what prompted it. The wrong date and the missing entry on this page were caught by the repo-wide consistency audit of 2026-11-04, finding 2. Archived at reports/audits/2026-11-04.md.',
+      'The figures were fixed in commit 6485683 on 3 November, which changed scripts/log-models.mjs to measure each run to its last response; the commit does not record what prompted it. The wrong date and the missing entry on this page were caught by the repo-wide consistency audit of 2026-11-04, finding 2. Archived at reports/audits/2026-11-04.md.',
   },
   {
     exhibit: '010',
@@ -824,7 +824,7 @@ export const corrections: Correction[] = [
     howItGotHere:
       'The 2026-10-05 correction fixed the count in the body and did not check the source entries that described the same record.',
     whatItSaysNow:
-      "'When this exhibit was published on 2026-10-04, the log held 1 entry: exhibit 006... Exhibit 003 had also been corrected, in commit f0c49f4 on 2026-08-03, and had no entry until 2026-10-05. The body counts both.'",
+      "'When this exhibit was published on 2026-10-04, the log held 1 entry: exhibit 006... Exhibit 003 had also been corrected, in commit bbaac23 on 2026-08-03, and had no entry until 2026-10-05. The body counts both.'",
     caughtBy:
       'A repo-wide consistency audit on 2026-10-10, which compared each exhibit\'s body against the text of its own source entries. The audit is archived at reports/audits/2026-10-10.md.',
   },
@@ -834,7 +834,7 @@ export const corrections: Correction[] = [
     whatItSaid:
       "'1 exhibit has been corrected since publishing. Exhibit 006 attributed a finding to a 2003 GAO report that does not contain it.'",
     whatWasWrong:
-      "Exhibit 003 had also been corrected after publishing, in commit f0c49f4 on 2026-08-03, for placing 2 provincial admissions 'within weeks' of Liaoning's when its own source dated them about a year later. That fix had no entry on this page, and exhibit 010 counted the entries on this page rather than the fixes in the repository.",
+      "Exhibit 003 had also been corrected after publishing, in commit bbaac23 on 2026-08-03, for placing 2 provincial admissions 'within weeks' of Liaoning's when its own source dated them about a year later. That fix had no entry on this page, and exhibit 010 counted the entries on this page rather than the fixes in the repository.",
     howItGotHere:
       "A self-audit that trusted the corrections log as its source of truth inherited the log's omission. The exhibit counted what was filed, which is the same gap between filing and counting that its own Who lied section describes.",
     whatItSaysNow:
@@ -864,7 +864,7 @@ export const corrections: Correction[] = [
     whatWasWrong:
       "The exhibit's own SinoInsider source, published January 2018, dates the Inner Mongolia disclosure to 7 January 2018. Liaoning's admission was January 2017. The gap was about a year, not weeks. Both figures, 40% and a third, were correct.",
     howItGotHere:
-      "The timeline compression was not caught at drafting. The fix was made in commit f0c49f4 without an entry here, and this entry was added on 2026-10-05, when a review of the About page found the gap. The same commit also narrowed the verdict row to Liaoning, as a precaution against a hostile read rather than because any fact-check finding called it wrong.",
+      "The timeline compression was not caught at drafting. The fix was made in commit bbaac23 without an entry here, and this entry was added on 2026-10-05, when a review of the About page found the gap. The same commit also narrowed the verdict row to Liaoning, as a precaution against a hostile read rather than because any fact-check finding called it wrong.",
     whatItSaysNow:
       "'Liaoning was not unique, it was just the one that confessed first. About a year later, in January 2018, Inner Mongolia admitted...' The verdict row is scoped: 'in Liaoning, confirmed, confessed to on the provincial record, and punished by China's own party disciplinary body.'",
     caughtBy:

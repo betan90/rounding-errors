@@ -330,7 +330,7 @@
       "id": 38,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:57:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 044 8d9c468 2026-12-27 13:35:30 UTC Claude: Add exhibit 044: France's unemployed and its registered job seekers",
+      "passage": "\"checkedAt\": \"2026-12-27T09:57:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 044 75f9c7e 2026-12-27 13:35:30 UTC Claude: Add exhibit 044: France's unemployed and its registered job seekers",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 7 and 2 claims short, round 3 left none, and each of the 9 was compared with the current text and is settled there."
     },

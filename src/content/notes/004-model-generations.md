@@ -9,7 +9,7 @@ disclosure: "Drafted with AI (Claude, in Claude Code), from the repository's own
 
 Note 002 sent exhibit 017's brief to the drafter 11 times, on 3 models. This time it went to 9 models across 4 generations, 2 drafts each at medium effort, and then to 7 of them at low, high, xhigh and max: 46 runs, 45 drafts.
 
-Every run was a headless Claude Code session in a plain copy of this repository at commit 642dcbe, from before 017 shipped. None of this folder's CLAUDE.md or memory, no hooks, no connectors. Each got the same prompt, brief and 2 example exhibits. The original 017 draft, written by Opus 5.5 at medium, is the reference.
+Every run was a headless Claude Code session in a plain copy of this repository at commit 0f40b09, from before 017 shipped. None of this folder's CLAUDE.md or memory, no hooks, no connectors. Each got the same prompt, brief and 2 example exhibits. The original 017 draft, written by Opus 5.5 at medium, is the reference.
 
 ## By model, at medium
 
@@ -145,7 +145,7 @@ The 45 drafts came to $35.43. Sonnet 5's failed max run adds $2.75. The cheapest
 
 ## A second brief
 
-To see whether any of this was 017's doing, the same 9 models at medium drafted exhibit 016 from its brief, in a copy of the repository at commit df00590, from before 016 shipped. 18 drafts, $6.50.
+To see whether any of this was 017's doing, the same 9 models at medium drafted exhibit 016 from its brief, in a copy of the repository at commit 9df4e57, from before 016 shipped. 18 drafts, $6.50.
 
 016's brief carried 4 claims that the fact-checker later corrected. The original 016 draft, by Opus 5.5 at medium, repeated all 4.
 

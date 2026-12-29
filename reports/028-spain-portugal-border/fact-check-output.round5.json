@@ -406,7 +406,7 @@
     {
       "id": 51,
       "claim": "Disclosure: \"Every figure was checked against the linked primary source before publishing, read from the text of each linked page or PDF on 18 December 2026.\"",
-      "source": "The same disclosure, and the version published on 2026-12-18 (028-d788904.md)",
+      "source": "The same disclosure, and the version published on 2026-12-18 (028-f6956aa.md)",
       "passage": "Those links and the links to the 1858, 2001, 2004 and 2005 yearbooks were added on 23 December 2026.",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The 1,215 km, the 798 km and the -0.14 are not in the published version and were read on 23 December, after publication; suggested wording: \"Every figure was checked against the linked primary source, read from the text of each linked page or PDF on 18 December 2026, before publishing, or on 23 December 2026 for the 1,215 km, the 798 km and the -0.14, which were added then.\""
@@ -438,7 +438,7 @@
     {
       "id": 55,
       "claim": "Disclosure: Those links (the Internet Archive's) and the links to the 1858, 2001, 2004 and 2005 yearbooks were added on 23 December 2026",
-      "source": "The version published on 2026-12-18 (028-d788904.md)",
+      "source": "The version published on 2026-12-18 (028-f6956aa.md)",
       "passage": "The 2001, 2004 and 2005 yearbooks, the other editions of Península Ibérica en cifras and the later yearbooks without the table were read on ine.es and are not linked.",
       "verdict": "SUPPORTED",
       "notes": "The published version has no web.archive.org link, no 1858 yearbook and no link to the other 3."

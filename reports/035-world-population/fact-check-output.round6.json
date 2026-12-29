@@ -601,7 +601,7 @@
       "source": "Rounding Errors, this museum's own record (reports/model-log.jsonl); the session's transcripts, not public",
       "passage": "\"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
       "verdict": "SUPPORTED",
-      "notes": "The committer's transcript shows it making commit 74faf9e, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then 9218b7d, which added a line to the site's history; \"the commit\" is the first."
+      "notes": "The committer's transcript shows it making commit ff2e559, \"Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030\", which added this page, and then b2e0a03, which added a line to the site's history; \"the commit\" is the first."
     },
     {
       "id": 76,
@@ -646,7 +646,7 @@
     {
       "id": 81,
       "claim": "disclosure: \"The main session was working on 8 exhibits\"",
-      "source": "Rounding Errors, this museum's own record (commit 74faf9e and reports/035-world-population/cost.json); the session's transcripts, not public",
+      "source": "Rounding Errors, this museum's own record (commit ff2e559 and reports/035-world-population/cost.json); the session's transcripts, not public",
       "passage": "Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"usdForAll8Exhibits\": 37.6",
       "verdict": "SUPPORTED",
       "notes": "035 and 024 to 030 are 8, the public commit names them all, and the transcript shows work on them inside the window."

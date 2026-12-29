@@ -241,7 +241,7 @@
       "id": 28,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/039-mozambique-debt/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:11:05Z\" ... 039 334c3a7 2026-12-27 13:35:30 UTC Claude: Add exhibit 039: Mozambique's 2015 debt, projected and restated",
+      "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:11:05Z\" ... 039 cb04ff1 2026-12-27 13:35:30 UTC Claude: Add exhibit 039: Mozambique's 2015 debt, projected and restated",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 9 and 1 claims short, round 3 left none, and each of the 10 was compared with the current text and is settled there."
     },

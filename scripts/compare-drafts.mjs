@@ -4,7 +4,7 @@
 // The question: with the brief held fixed, what does the model change, and
 // what does the effort level change? And when a new model arrives, what does
 // it change against the one before? 4 steps:
-//   1. node scripts/compare-drafts.mjs setup <name> --exhibit 017 --base 642dcbe --cells opus:low,opus:medium,...
+//   1. node scripts/compare-drafts.mjs setup <name> --exhibit 017 --base 0f40b09 --cells opus:low,opus:medium,...
 //      or setup <name> --like <earlier comparison> [--cells ...], which reuses
 //      the earlier comparison's exhibit, base commit, watch list and cells.
 //      Copies the repo as it was at --base (before the exhibit existed, so no

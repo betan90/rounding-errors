@@ -230,7 +230,7 @@
     {
       "id": 269,
       "claim": "src/data/corrections.ts, the entry on 011, lines 21 to 34: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
-      "source": "The live page at commit 061389b (fetched) and at 59a0e0a, 4 October 2026 (fetched); reports/011-greece/fact-check-output.json; reports/011-greece/second-opinion.json, .fulltext.json and .excerpts.json",
+      "source": "The live page at commit 0675631 (fetched) and at 2719b2c, 4 October 2026 (fetched); reports/011-greece/fact-check-output.json; reports/011-greece/second-opinion.json, .fulltext.json and .excerpts.json",
       "passage": "NOT INDEPENDENT. The fact-checker agent definition requires a checker who did not write the exhibit. This pass was run inline by the same session that drafted it ... \"reviewedAt\": \"2026-12-10T13:02:40.562Z\" ... None of the sources states that no court found the deficit figure wrong or that Eurostat never withdrew it",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING. Every quotation matches, the lines were there on 4 October, 11 August to 4 October is 54 days, and claims 23, 25 and 26 are as described. 2 faults. (1) 'The fact-checker and DeepSeek compared the conviction with that page': by its own report that check was run by the session that wrote the exhibit, as 020 says too, and that is part of how the error got here. Replace \"The fact-checker and DeepSeek\" with: \"The fact-check and DeepSeek\". (2) DeepSeek objected a third time, on 2026-12-10. Replace \"on 2026-10-04 and 2026-10-23,\" with: \"3 times from 2026-10-04,\"."
@@ -238,7 +238,7 @@
     {
       "id": 270,
       "claim": "src/data/corrections.ts, the entry on the / page and /methodology/ on DeepSeek, lines 280 to 292: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
-      "source": "The live files at commit 061389b (fetched) and at 0fa5482, 59f09ad, 9d17e50 and c4310ec (fetched); the latest second-opinion file of 001 to 023, 035 and 037 in reports/",
+      "source": "The live files at commit 0675631 (fetched) and at 9882655, b07125e, 51a9e16 and 0ede0a0 (fetched); the latest second-opinion file of 001 to 023, 035 and 037 in reports/",
       "passage": "dateCorrected: new Date('2026-12-28') ... That is every claim of exhibits 004, 010 and 020. ... caughtBy: 'The fact-checker, on 2026-12-29, checking the new line on DeepSeek.' ... A script downloads the full text of each source, then asks DeepSeek to check the same claims",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING. The quotations, the 2 commits and 221 of 931 hold. (1) The page would say 'Date corrected December 28, 2026' and 'Caught by: the fact-checker, on 2026-12-29'. Set dateCorrected to: new Date('2026-12-29'). (2) 004, 010 and 020 have 87 of the 221 claims, not all of them. Replace \"That is every claim of\" with: \"That includes every claim of\". (3) ADVISORY: the exhibit pages said it too, under 'How this exhibit was made', and that text has changed. Add to whatItSaid: \"The exhibit pages: 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.\" (4) Optional: 001 is labelled 'Built in claude.ai chat', so \"the exhibits made on the laptop, 001 to 023\" can be \"exhibits 001 to 023\"."
@@ -246,7 +246,7 @@
     {
       "id": 271,
       "claim": "src/data/corrections.ts, the entry on 020, lines 267 to 279: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
-      "source": "The live page at commit 061389b (fetched); src/content/exhibits/020-second-self-audit.md, ledgerNote and correctionNote; reports/011-greece/fact-check-output.json",
+      "source": "The live page at commit 0675631 (fetched); src/content/exhibits/020-second-self-audit.md, ledgerNote and correctionNote; reports/011-greece/fact-check-output.json",
       "passage": "dateCorrected: new Date('2026-12-28') ... caughtBy: 'The fact-checker, on 2026-12-29, checking the corrections on this page.' ... 011's report was written by the session that wrote the exhibit, not the fact-checker agent",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING. The 3 quotations match, and so do the 4 claims and their verdicts. (1) The entry is dated the day before the fault was caught; round 3, which found it, is stamped 2026-12-29T00:30Z. Set dateCorrected to new Date('2026-12-29') and the exhibit's correctionNote to: \"This exhibit was corrected on 2026-12-29. Details on the corrections page.\" (2) 'At least 4 claims it marked supported': 2 of the 4 are in 011, whose check the exhibit itself says was not the fact-checker's. Replace with: \"At least 4 claims marked supported on that pass were wrong or out of date, and went live\"."
@@ -254,7 +254,7 @@
     {
       "id": 272,
       "claim": "src/data/corrections.ts, the entry on 009, lines 240 to 253: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
-      "source": "The live page and chart at commit 061389b (fetched), and the chart at 9e46b72, 12 August 2026 (fetched); src/content/exhibits/009-nigeria.md; src/components/RebasingChart.astro; reports/009-nigeria/fact-check-output.json, claims 1, 9 and 13",
+      "source": "The live page and chart at commit 0675631 (fetched), and the chart at cd5c74b, 12 August 2026 (fetched); src/content/exhibits/009-nigeria.md; src/components/RebasingChart.astro; reports/009-nigeria/fact-check-output.json, claims 1, 9 and 13",
       "passage": "Analysts had expected the revision to add 40% to 60%. It added 89%, in naira. ... Direct fetch of the archive.org mirror failed (tool refuses web.archive.org outright) and the live afdb.org URL returned 403 Forbidden ... africacheck.org returned 403 Forbidden to the fetch tool ... dailytrust.com returned 403 Forbidden to the fetch tool",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING. The quotations, the sums, the 2 dates, the chart's comment and claim 9 hold. (1) The body has no 79% and no exchange rates. Replace the first sentence of whatItSaysNow with: \"The table's note, the chart and the body put the 89.2% in naira. The first 2 give the 79% in dollars and the exchange rates.\" (2) The sentence on what could not be opened explains why 'checked before publishing' was wrong, and the check of 12 August could not open 3 sources, among them the release the headline figures come from. The Financial Times was added 4 days later. Replace \"And 2 of the linked sources could not be opened, the Financial Times and Africa Check.\" with: \"And the archived check could not open the African Development Bank, Africa Check or Daily Trust.\""
@@ -262,7 +262,7 @@
     {
       "id": 273,
       "claim": "src/data/corrections.ts, the entry on /methodology/ on the rerun, lines 62 to 74: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
-      "source": "The live file at commit 061389b (fetched) and at 59f09ad (fetched); reports/017-illegal-gdp/second-opinion.round1.json and second-opinion.json; reports/008-indonesia, claim 14 in both reviews; the repo's own git log",
+      "source": "The live file at commit 0675631 (fetched) and at b07125e (fetched); reports/017-illegal-gdp/second-opinion.round1.json and second-opinion.json; reports/008-indonesia, claim 14 in both reviews; the repo's own git log",
       "passage": "\"reviewedAt\": \"2026-10-23T12:43:40.921Z\" ... \"id\": 11, \"verdict\": \"NOT SUPPORTED\" ... \"id\": 15, \"verdict\": \"NOT SUPPORTED\" ... \"reviewedAt\": \"2026-10-23T13:01:56.826Z\" ... 1792764160 +0800 commit: Give the DeepSeek second opinion the full source text ... 1792764217 +0800 commit: Add the full-text second opinion to /methodology's history",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "ADVISORY. The quotations, the 2 catches, the 98, the 21 and the 6 hold. DeepSeek's first objection to 017 was at 12:43:40 UTC and the commits at 14:02:40 and 14:03:37, so 79 and 80 minutes later. The hour counts from its second review, at 13:01:56, which data.json and 017's dissents file give as the first. Replace \"about an hour after\" with: \"80 minutes after\"."

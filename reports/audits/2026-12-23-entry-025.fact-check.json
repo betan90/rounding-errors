@@ -5,7 +5,7 @@
     {
       "id": 1,
       "claim": "Entry, what it said: the title, '$11.5 billion going north, 1 in 5 dollars with no paperwork'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "title: \"$11.5 billion going north, 1 in 5 dollars with no paperwork\"",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 2."
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "claim": "Entry, what it said: the body, 'Every shipment that crosses a border is counted twice'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "Every shipment that crosses a border is counted twice.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 59. The entry never says why this line was wrong; the replacement in claim 12 covers it."
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "claim": "Entry, what it said: the body, 'Each US export shipment was meant to come with a document'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "Each US export shipment was meant to come with a document, and a great many of those documents never reached the government.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 67, cut at the comma."
@@ -29,7 +29,7 @@
     {
       "id": 4,
       "claim": "Entry, what it said: the body, 'In a Memorandum of Understanding signed in Montreal on 29 July 1987, the 2 governments fixed the discrepancy by agreeing to stop having it.'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "In a Memorandum of Understanding signed in Montreal on 29 July 1987, the 2 governments fixed the discrepancy by agreeing to stop having it.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 73."
@@ -37,7 +37,7 @@
     {
       "id": 5,
       "claim": "Entry, what it said: the usefulness verdict, 'low before 1990, when US exports to Canada were understated by up to a fifth'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "low before 1990, when US exports to Canada were understated by up to a fifth.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 33."
@@ -45,7 +45,7 @@
     {
       "id": 6,
       "claim": "Entry, what it said: the closing note, 'The record of them leaving the United States mostly did not exist.'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "The goods reached Canada and were counted on the way in. The record of them leaving the United States mostly did not exist.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 35."
@@ -53,7 +53,7 @@
     {
       "id": 7,
       "claim": "Entry, what it said: the ledger note and the chart note gave the 4 gaps to 'the Census Bureau's 1991 paper'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "The gaps are for northbound trade as the Census Bureau's 1991 paper gives them ... none. The Census Bureau's 1991 paper gives the gap for 4 years, 1970, 1971, 1978 and 1986",
       "verdict": "SUPPORTED",
       "notes": "Both notes had the phrase, lines 25 and 36. Advisory: the body made the same slip, \"its own 1991 write-up\" (line 67), which was changed too and is not in the entry."
@@ -61,7 +61,7 @@
     {
       "id": 8,
       "claim": "Entry, what it said: the chart note put its points '16 years apart'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "a line drawn through 4 points 16 years apart would invent the years in between",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 36."
@@ -69,7 +69,7 @@
     {
       "id": 9,
       "claim": "Entry, what it said: the sources gave a sentence as the title of the Bureau's 1997 report",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "\\\"Comparison studies with partner countries, port audits and information from those involved in the export process\\\" (export underreporting note, with figures to 1995)",
       "verdict": "SUPPORTED",
       "notes": "Line 51 put the opening words of the report's summary where its title belongs; they were also misquoted (\"the export process\" for \"exports\"), which the entry could add."
@@ -77,7 +77,7 @@
     {
       "id": 10,
       "claim": "Entry, what it said: the disclosure, 'Neither side's published total for 1986 could be found at a primary source'",
-      "source": "The published version, git 863eec3 (saved as head-025-us-canada-trade.md)",
+      "source": "The published version, git 39d9665 (saved as head-025-us-canada-trade.md)",
       "passage": "Neither side's published total for 1986 could be found at a primary source, so the exhibit gives only the gap.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 54, cut at the comma."
@@ -156,11 +156,11 @@
     },
     {
       "id": 20,
-      "claim": "Entry, how it got here: \"All of it was in the first version, da148c4, on 2026-12-13, except the Montreal line, which came that day in 81c2f17.\"",
+      "claim": "Entry, how it got here: \"All of it was in the first version, 61bd62f, on 2026-12-13, except the Montreal line, which came that day in dfaa53c.\"",
       "source": "The git log saved by the main session on 2026-12-22 (evidence.txt, sections 3 and 16)",
-      "passage": "da148c4 | Claude | 2026-12-13T13:00:24Z | Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 81c2f17 | Claude | 2026-12-13T20:10:25Z | Exhibit 025: confirm the 1986 gap in GAO GGD-94-4, add it as a source",
+      "passage": "61bd62f | Claude | 2026-12-13T13:00:24Z | Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 dfaa53c | Claude | 2026-12-13T20:10:25Z | Exhibit 025: confirm the 1986 gap in GAO GGD-94-4, add it as a source",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "Both commits and the date hold (UTC), but the entry also lists the missing $16 billion, a figure \"in its own sources\" that only the GAO report has, and 81c2f17 is the commit that made the GAO report a source, so that omission cannot date from da148c4. The text of the first version was not available to this run, so the rest of \"all of it\" rests on the main session's git. Fix: \"All of it was in the first version, da148c4, on 2026-12-13, except the Montreal line and the missing $16 billion, which came that day in 81c2f17, the commit that added the GAO report as a source.\""
+      "notes": "Both commits and the date hold (UTC), but the entry also lists the missing $16 billion, a figure \"in its own sources\" that only the GAO report has, and dfaa53c is the commit that made the GAO report a source, so that omission cannot date from 61bd62f. The text of the first version was not available to this run, so the rest of \"all of it\" rests on the main session's git. Fix: \"All of it was in the first version, 61bd62f, on 2026-12-13, except the Montreal line and the missing $16 billion, which came that day in dfaa53c, the commit that added the GAO report as a source.\""
     },
     {
       "id": 21,
@@ -221,7 +221,7 @@
     {
       "id": 28,
       "claim": "Entry, what it says now: \"The 4 gaps did not change.\"",
-      "source": "src/content/exhibits/025-us-canada-trade.md, against git 863eec3",
+      "source": "src/content/exhibits/025-us-canada-trade.md, against git 39d9665",
       "passage": "\"$400 million / about 4.5%\" ... \"$2.3 billion / just over 7%\" ... \"$11.5 billion / over 20%\"",
       "verdict": "SUPPORTED",
       "notes": "The 3 rows, for 4 years, are the same in both versions, lines 12 to 17."

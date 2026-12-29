@@ -23,6 +23,6 @@ The C2 draft is written to C:\Users\betan\OneDrive\Desktop\rounding-errors\exhib
 **Figures to check**
 - **404:** in `verdictNote`, this is my subtraction, 463 minus 59.
 - **Checked by me:** I compared the main counts with `data.json`, and the 017 and 004 quotes with the repo files.
-- **Taken from the brief:** the 2 method page quotes as they stood in commit d596c66, and the deploy times. I had no git or Actions access.
+- **Taken from the brief:** the 2 method page quotes as they stood in commit a968f33, and the deploy times. I had no git or Actions access.
 
 **Before publishing:** `reports/C2-second-opinions/` is named in the sources, so that path has to change when the exhibit takes its number.

@@ -366,7 +366,7 @@
       "id": 42,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/043-energy-methane/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:55:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 043 d60afe0 2026-12-27 13:35:30 UTC Claude: Add exhibit 043: energy methane, estimated by the IEA and reported by countries",
+      "passage": "\"checkedAt\": \"2026-12-27T09:55:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 043 9ec7547 2026-12-27 13:35:30 UTC Claude: Add exhibit 043: energy methane, estimated by the IEA and reported by countries",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 10 and 4 claims short, round 3 left none, and each of the 14 was compared with the current text and is settled there, 3 of them because round 2 passed the line as it stood."
     },

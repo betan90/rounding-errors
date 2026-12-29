@@ -357,7 +357,7 @@
       "id": 41,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/041-doing-business-china/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:45:42Z\" ... \"checkedAt\": \"2026-12-27T10:01:20Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 041 9fb65cf 2026-12-27 13:35:30 UTC Claude: Add exhibit 041: China's rank in Doing Business 2018, printed and corrected",
+      "passage": "\"checkedAt\": \"2026-12-27T09:45:42Z\" ... \"checkedAt\": \"2026-12-27T10:01:20Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 041 ae19835 2026-12-27 13:35:30 UTC Claude: Add exhibit 041: China's rank in Doing Business 2018, printed and corrected",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 7 and 1 claims short, round 3 left none, and each of the 8 was compared with the current text and is settled there."
     },

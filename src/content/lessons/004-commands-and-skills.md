@@ -67,7 +67,7 @@ Typed as `/benchmark opus:medium`, step 2 gets `opus:medium` as `$ARGUMENTS`. Ty
 
 The repo has no recorded failure with a command. It has 1 command that was never built. `src/data/methodology.mjs`, era "The agent kit": "A planned /new-exhibit slash command was dropped, because each step wants its own tools and a fresh context."
 
-The steps went to subagents instead (lesson 002). The same era: "the work split into 5 agents, each with only the tools its job needs. The researcher can't write files. The committer only gets git." A 6th, the auditor, came in commit 6246d93.
+The steps went to subagents instead (lesson 002). The same era: "the work split into 5 agents, each with only the tools its job needs. The researcher can't write files. The committer only gets git." A 6th, the auditor, came in commit a3db1d7.
 
 ## Try it
 

@@ -2,7 +2,7 @@
 title: "The second opinion that mostly agreed with an empty string"
 date: 2026-08-03
 teaser: "Fact-checking · what a second AI reviewer actually caught, once you check its work"
-disclosure: "Drafted with Claude (Claude Code), from the repository's own fact-checker and second-opinion JSON reports (reports/*, generated 2026-08-01) and commit f0c49f4. Every count and date in this note was checked directly against those files, not recalled from memory. Editorial framing is mine. Added 23 December 2026: when this was written, every exhibit had been through both checks. The first 7 made in Claude Duet, 024 to 030, went live without the DeepSeek one. 024 and 025 went live with neither, and 026 before its fact-check. Corrected 29 December 2026: the section at the foot was added, because 12 more of the 27 disagreements turned out to be on lines that needed correcting."
+disclosure: "Drafted with Claude (Claude Code), from the repository's own fact-checker and second-opinion JSON reports (reports/*, generated 2026-08-01) and commit bbaac23. Every count and date in this note was checked directly against those files, not recalled from memory. Editorial framing is mine. Added 23 December 2026: when this was written, every exhibit had been through both checks. The first 7 made in Claude Duet, 024 to 030, went live without the DeepSeek one. 024 and 025 went live with neither, and 026 before its fact-check. Corrected 29 December 2026: the section at the foot was added, because 12 more of the 27 disagreements turned out to be on lines that needed correcting."
 ---
 
 ## The setup

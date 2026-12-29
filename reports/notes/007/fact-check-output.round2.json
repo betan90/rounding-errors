@@ -390,7 +390,7 @@
     {
       "id": 49,
       "claim": "The commit was made at 15:30:56 by Claude Haiku 5.5.",
-      "source": "this repository's git history, commit 74faf9e; reports/model-log.jsonl",
+      "source": "this repository's git history, commit ff2e559; reports/model-log.jsonl",
       "passage": "commit: Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
       "verdict": "SUPPORTED",
       "notes": "Carried over. Git stamps the commit 1798039856, which is 15:30:56 UTC."

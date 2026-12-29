@@ -5,7 +5,7 @@
     {
       "id": 1,
       "claim": "026 entry of 2026-12-23, whatItSaid: the usefulness verdict, 'For investigations opened, the SESNSP's 24,348.'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 35",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 35",
       "passage": "For investigations opened, the SESNSP's 24,348.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim from the version that was live before today's changes."
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "claim": "026 entry of 2026-12-23, whatItSaid: the opening, 'Mexico has 2 official murder counts.'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 57",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 57",
       "passage": "Mexico has 2 official murder counts.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim."
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "claim": "026 entry of 2026-12-23, whatItSaid: INEGI 'counts homicides among the deaths registered each year'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 59",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 59",
       "passage": "INEGI, the national statistics office, counts homicides among the deaths registered each year",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, and INEGI is the subject of the sentence."
@@ -29,7 +29,7 @@
     {
       "id": 4,
       "claim": "026 entry of 2026-12-23, whatItSaid: 'neither says which 5,140 people appear in one count and not the other'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 67",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 67",
       "passage": "Neither publication mentions the other, and neither says which 5,140 people appear in one count and not the other.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim."
@@ -37,7 +37,7 @@
     {
       "id": 5,
       "claim": "026 entry of 2026-12-23, whatItSaid: 'INEGI's count, the one INEGI said it would cross-check with the Health Secretariat, rose by 1,499 between August and November.'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 73",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 73",
       "passage": "INEGI's count, the one INEGI said it would cross-check with the Health Secretariat, rose by 1,499 between August and November.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim."
@@ -45,7 +45,7 @@
     {
       "id": 6,
       "claim": "026 entry of 2026-12-23, whatItSaid: the closing note, of the word preliminary: the SESNSP's edition of 20 September 2026 'still carried it'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 37",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 37",
       "passage": "INEGI dropped the preliminary label from its count on 10 November 2026. The SESNSP's edition of 20 September 2026 still carried it.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, and 'it' is the preliminary label, as the entry says."
@@ -53,7 +53,7 @@
     {
       "id": 7,
       "claim": "026 entry of 2026-12-23, whatItSaid: the disclosure, 'The SESNSP reissues the report each month'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, line 52",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, line 52",
       "passage": "The SESNSP reissues the report each month, and no later edition was checked, so a later one may revise the 23,612 or the 736.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim as a fragment, with the entry's full stop outside the quote."
@@ -69,7 +69,7 @@
     {
       "id": 9,
       "claim": "026 entry of 2026-12-23, whatWasWrong: The ledger, the sources and the body had it right.",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 863eec3, lines 16, 18, 49 and 59",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 39d9665, lines 16, 18, 49 and 59",
       "passage": "SESNSP, presumed victims of homicidio doloso in investigation files, 2025 | SESNSP, victims of feminicidio, 2025 | counts the presumed victims in investigation files",
       "verdict": "SUPPORTED",
       "notes": "All 3 places counted victims and not investigations, which is the point; the feminicidio row lacked 'presumed', and the entry covers that as the ledger label that is now exact."
@@ -124,19 +124,19 @@
     },
     {
       "id": 16,
-      "claim": "026 entry of 2026-12-23, howItGotHere: The verdict, the 5,140 people and INEGI's homicides were in the first version, 105d72d, on 2026-12-15.",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, lines 35, 59 and 67",
+      "claim": "026 entry of 2026-12-23, howItGotHere: The verdict, the 5,140 people and INEGI's homicides were in the first version, 4295032, on 2026-12-15.",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, lines 35, 59 and 67",
       "passage": "For investigations opened, the SESNSP's 24,348. | counts homicides among the deaths registered each year | neither says which 5,140 people appear in one count and not the other.",
       "verdict": "SUPPORTED",
       "notes": "All 3 are word for word in the first version, which was committed at 09:33:00 UTC that day."
     },
     {
       "id": 17,
-      "claim": "026 entry of 2026-12-23, howItGotHere: The opening, 'still', the cross-check and the monthly reissue came with that day's fixes, bf3624c and 7ae379b, after its only fact-check.",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d (lines 5, 37 and 73), at bf3624c (lines 37, 57 and 73) and at 7ae379b (line 52)",
+      "claim": "026 entry of 2026-12-23, howItGotHere: The opening, 'still', the cross-check and the monthly reissue came with that day's fixes, 518b1ce and 5a9ff8b, after its only fact-check.",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032 (lines 5, 37 and 73), at 518b1ce (lines 37, 57 and 73) and at 5a9ff8b (line 52)",
       "passage": "the prosecutors' is still marked preliminary | The SESNSP's is still marked preliminary. | INEGI's count, the one that went through a second check, rose by 1,499 on the way to final. | The SESNSP's edition of 20 September 2026 still carried it. | Mexico has 2 official murder counts. | The SESNSP reissues the report each month",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "The opening and the cross-check line came with bf3624c and the monthly reissue with 7ae379b, but 'still' was already in the first version, in the status and the closing note, as the entry of 2026-12-15 says; only the wording 'still carried it' is new, so use 'The opening, 'still carried it', the cross-check line and the monthly reissue came with that day's fixes, bf3624c and 7ae379b, after its only fact-check.'"
+      "notes": "The opening and the cross-check line came with 518b1ce and the monthly reissue with 5a9ff8b, but 'still' was already in the first version, in the status and the closing note, as the entry of 2026-12-15 says; only the wording 'still carried it' is new, so use 'The opening, 'still carried it', the cross-check line and the monthly reissue came with that day's fixes, 518b1ce and 5a9ff8b, after its only fact-check.'"
     },
     {
       "id": 18,
@@ -197,15 +197,15 @@
     {
       "id": 25,
       "claim": "026 entry of 2026-12-23, whatItSaysNow: The monthly reissue is gone, and a ledger label and 3 source entries are exact.",
-      "source": "src/content/exhibits/026-mexico-homicides.md, working tree, lines 18, 41, 45, 49 and 52, against 863eec3",
+      "source": "src/content/exhibits/026-mexico-homicides.md, working tree, lines 18, 41, 45, 49 and 52, against 39d9665",
       "passage": "SESNSP, presumed victims of feminicidio in investigation files, 2025 | Estadísticas de Defunciones Registradas (EDR) 2025, preliminary | Estadísticas de Defunciones Registradas (EDR) 2025, Reporte de Resultados 52/26 | national table, page 2 of the PDF | The figures are marked preliminary and no later edition was checked",
       "verdict": "SUPPORTED",
-      "notes": "1 label and 3 source entries differ from 863eec3, each now matches its source, and 'reissues' is nowhere in the file."
+      "notes": "1 label and 3 source entries differ from 39d9665, each now matches its source, and 'reissues' is nowhere in the file."
     },
     {
       "id": 26,
       "claim": "026 entry of 2026-12-23, whatItSaysNow: No figure changed.",
-      "source": "src/content/exhibits/026-mexico-homicides.md, working tree, against 863eec3",
+      "source": "src/content/exhibits/026-mexico-homicides.md, working tree, against 39d9665",
       "passage": "On 10 November the figure, no longer marked preliminary, was 29,488, which is 1,499 more than INEGI's own August number and 5,140 more than the prosecutors' files.",
       "verdict": "SUPPORTED",
       "notes": "27,989, 29,488, 23,612, 736, 24,348, 5,140, 5,876, 1,499, 17.4% and 19.9% are the same in both; the PDF page number went from 1 to 2, which is a reference and not a figure."
@@ -221,15 +221,15 @@
     {
       "id": 28,
       "claim": "026 entry of 2026-12-23, caughtBy: the fact-checker on 2026-12-23 (claims 7, 17, 19, 20, 29, 30, 34, 35, 37 and 38, reports/026-mexico-homicides/fact-check-output.round2.json), for the rest",
-      "source": "reports/026-mexico-homicides/fact-check-output.round2.json, claim 38; src/content/exhibits/026-mexico-homicides.md, line 52, against 863eec3",
+      "source": "reports/026-mexico-homicides/fact-check-output.round2.json, claim 38; src/content/exhibits/026-mexico-homicides.md, line 52, against 39d9665",
       "passage": "True but incomplete, since the 24,348, the 5,140, the 5,876 and the 1,499 are printed in no source either; use 'The 24,348, the gaps, the 1,499 and the percentages are arithmetic on those figures.'",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "The 10 numbers are exactly the claims round 2 left short, but the change made for claim 38, the disclosure's arithmetic sentence, is described nowhere in the entry and is the only change since 863eec3 that is missing, apart from the correction notice itself; in whatItSaysNow use 'The monthly reissue is gone, the disclosure lists the 24,348, the gaps and the 1,499 as arithmetic too, and a ledger label and 3 source entries are exact.'"
+      "notes": "The 10 numbers are exactly the claims round 2 left short, but the change made for claim 38, the disclosure's arithmetic sentence, is described nowhere in the entry and is the only change since 39d9665 that is missing, apart from the correction notice itself; in whatItSaysNow use 'The monthly reissue is gone, the disclosure lists the 24,348, the gaps and the 1,499 as arithmetic too, and a ledger label and 3 source entries are exact.'"
     },
     {
       "id": 29,
       "claim": "026 entry of 2026-12-15, whatItSaid: the opening, 'Mexico counts its murders twice.'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, line 57",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, line 57",
       "passage": "Mexico counts its murders twice.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim from the first version."
@@ -237,7 +237,7 @@
     {
       "id": 30,
       "claim": "026 entry of 2026-12-15, whatItSaid: the status, 'both 2025 counts stand, and the prosecutors' is still marked preliminary'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, line 5",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, line 5",
       "passage": "live: both 2025 counts stand, and the prosecutors' is still marked preliminary",
       "verdict": "SUPPORTED",
       "notes": "Verbatim after 'live:'."
@@ -245,7 +245,7 @@
     {
       "id": 31,
       "claim": "026 entry of 2026-12-15, whatItSaid: the chart note, 'Each office publishes 1 total for 2025, so a chart would be 2 bars restating the ledger'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, line 38",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, line 38",
       "passage": "none. Each office publishes 1 total for 2025, so a chart would be 2 bars restating the ledger",
       "verdict": "SUPPORTED",
       "notes": "Verbatim after 'none.'."
@@ -253,7 +253,7 @@
     {
       "id": 32,
       "claim": "026 entry of 2026-12-15, whatItSaid: the body, 'counts the victims in investigation files that the 32 state prosecutors' offices opened and reported'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, line 59",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, line 59",
       "passage": "counts the victims in investigation files that the 32 state prosecutors' offices opened and reported",
       "verdict": "SUPPORTED",
       "notes": "Verbatim."
@@ -261,7 +261,7 @@
     {
       "id": 33,
       "claim": "026 entry of 2026-12-15, whatItSaid: the body, 'The year it describes ended 9 months earlier', and INEGI's count as 'the one that went through a second check'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, line 73",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, line 73",
       "passage": "The year it describes ended 9 months earlier. INEGI's count, the one that went through a second check, rose by 1,499 on the way to final.",
       "verdict": "SUPPORTED",
       "notes": "Both quotes are verbatim and the second is said of INEGI's count."
@@ -269,7 +269,7 @@
     {
       "id": 34,
       "claim": "026 entry of 2026-12-15, whatItSaid: INEGI's November figure was labelled final.",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d, lines 14, 37, 45 and 63",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032, lines 14, 37, 45 and 63",
       "passage": "INEGI, the same, final (10 November 2026) | INEGI's count was final on 10 November 2026. | On 10 November the final figure was 29,488",
       "verdict": "SUPPORTED",
       "notes": "The label was in the ledger, the closing note, a source entry and the body."
@@ -277,7 +277,7 @@
     {
       "id": 35,
       "claim": "026 entry of 2026-12-15, whatWasWrong: The opening could be read as each murder being counted twice.",
-      "source": "Commit message of bf3624c, as recorded by the main session on 2026-12-22",
+      "source": "Commit message of 518b1ce, as recorded by the main session on 2026-12-22",
       "passage": "Opening line no longer reads as double-counting;",
       "verdict": "SUPPORTED",
       "notes": "It is the reason the fixing commit gives."
@@ -324,24 +324,24 @@
     },
     {
       "id": 41,
-      "claim": "026 entry of 2026-12-15, howItGotHere: published from Claude Duet, in 105d72d, before its fact-check, live at 09:34:02 UTC; the fixes, in bf3624c and 7ae379b, live at 10:11:22 UTC, 37 minutes later",
+      "claim": "026 entry of 2026-12-15, howItGotHere: published from Claude Duet, in 4295032, before its fact-check, live at 09:34:02 UTC; the fixes, in 518b1ce and 5a9ff8b, live at 10:11:22 UTC, 37 minutes later",
       "source": "GitHub Actions deploy runs, as recorded by the main session on 2026-12-22 and quoted in reports/audits/2026-12-22-fixes.fact-check.json, claim 10",
       "passage": "49515679477\t7ae379b\t2026-12-15T10:10:49Z\t2026-12-15T10:11:22Z\tsuccess | 49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess",
       "verdict": "SUPPORTED",
-      "notes": "The 2 runs finished 37 minutes 20 seconds apart, and bf3624c, at 09:49:44 UTC, falls between them; I read the record and not the runs."
+      "notes": "The 2 runs finished 37 minutes 20 seconds apart, and 518b1ce, at 09:49:44 UTC, falls between them; I read the record and not the runs."
     },
     {
       "id": 42,
       "claim": "026 entry of 2026-12-15, howItGotHere: with no entry on this page and no notice on the exhibit. This entry was added on 2026-12-23.",
-      "source": "reports/audits/2026-12-22.md, finding 2; src/data/corrections.ts and the exhibit at 863eec3",
+      "source": "reports/audits/2026-12-22.md, finding 2; src/data/corrections.ts and the exhibit at 39d9665",
       "passage": "src/data/corrections.ts has no entry for 026, and 026 has no correctionNote.",
       "verdict": "SUPPORTED",
-      "notes": "At 863eec3 the log has no 026 entry and the exhibit has no correctionNote; both are in today's working tree."
+      "notes": "At 39d9665 the log has no 026 entry and the exhibit has no correctionNote; both are in today's working tree."
     },
     {
       "id": 43,
       "claim": "026 entry of 2026-12-15, whatItSaysNow: 'Mexico has 2 official murder counts.' and 'the one INEGI said it would cross-check with the Health Secretariat', with the last line 'The opening and the cross-check line were changed again on 2026-12-23, as that day's entry says.'",
-      "source": "src/content/exhibits/026-mexico-homicides.md at bf3624c, lines 57 and 73, and in the working tree, lines 58 and 74",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 518b1ce, lines 57 and 73, and in the working tree, lines 58 and 74",
       "passage": "Mexico has 2 official murder counts. | INEGI's count, the one INEGI said it would cross-check with the Health Secretariat, rose by 1,499 between August and November. | Mexico has at least 2 official murder counts. | INEGI's count rose by 1,499 between August and November. Its November release does not say why.",
       "verdict": "SUPPORTED",
       "notes": "Both quotes are what the fixes of 15 December put there, they are the only 2 in this field that the exhibit no longer has, and the new last line says so."
@@ -352,7 +352,7 @@
       "source": "src/content/exhibits/026-mexico-homicides.md, working tree, lines 5 and 38",
       "passage": "live: the prosecutors' 2025 figures were marked preliminary in their 20 September 2026 edition | none. The comparison is between 2 annual totals for 1 year, and the ledger already gives both",
       "verdict": "SUPPORTED",
-      "notes": "Both are verbatim and unchanged since bf3624c; if the status is ever reworded, this quote has to follow."
+      "notes": "Both are verbatim and unchanged since 518b1ce; if the status is ever reworded, this quote has to follow."
     },
     {
       "id": 45,
@@ -365,7 +365,7 @@
     {
       "id": 46,
       "claim": "026 entry of 2026-12-15, whatItSaysNow: The counts and the gap did not change.",
-      "source": "src/content/exhibits/026-mexico-homicides.md at 105d72d and at 7ae379b, lines 12 to 26",
+      "source": "src/content/exhibits/026-mexico-homicides.md at 4295032 and at 5a9ff8b, lines 12 to 26",
       "passage": "5,140 / 17.4% of INEGI's count | 5,876 / 19.9% of INEGI's count",
       "verdict": "SUPPORTED",
       "notes": "All 7 ledger values are the same in both versions; only 4 labels differ."
@@ -388,8 +388,8 @@
     },
     {
       "id": 49,
-      "claim": "026 entry of 2026-12-15, caughtBy: No claim covers the opening line; bf3624c's message lists it with the rest.",
-      "source": "reports/026-mexico-homicides/fact-check-output.round1.json; commit message of bf3624c, as recorded by the main session on 2026-12-22",
+      "claim": "026 entry of 2026-12-15, caughtBy: No claim covers the opening line; 518b1ce's message lists it with the rest.",
+      "source": "reports/026-mexico-homicides/fact-check-output.round1.json; commit message of 518b1ce, as recorded by the main session on 2026-12-22",
       "passage": "Opening line no longer reads as double-counting; INEGI's November figure is",
       "verdict": "SUPPORTED",
       "notes": "None of round 1's 29 claims quotes the opening, and the message names it first and then the other fixes."

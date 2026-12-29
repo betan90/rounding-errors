@@ -390,7 +390,7 @@
     {
       "id": 49,
       "claim": "The commit was made at 15:30:56 by Claude Haiku 5.5.",
-      "source": "this repository's git history, commit 74faf9e; reports/model-log.jsonl",
+      "source": "this repository's git history, commit ff2e559; reports/model-log.jsonl",
       "passage": "commit: Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
       "verdict": "SUPPORTED",
       "notes": "Carried over. Git stamps the commit 1798039856, which is 15:30:56 UTC."
@@ -513,7 +513,7 @@
       "source": "reports/035-world-population/steps.json",
       "passage": "The transcripts are not public, and Claude Code deletes them after 30 days.",
       "verdict": "SUPPORTED",
-      "notes": "Carried over. steps.json has been in git since commit 8c57508; its new part, nextDay, has to go in the same commit as this update."
+      "notes": "Carried over. steps.json has been in git since commit fa046ad; its new part, nextDay, has to go in the same commit as this update."
     },
     {
       "id": 65,
@@ -670,7 +670,7 @@
     {
       "id": 84,
       "claim": "disclosure: \"The fact-checker agent ran on it on 24 December 2026, before publication. Its findings were applied, most of them in its own wording, and checked again. Its reports are in reports/notes/007/.\"",
-      "source": "reports/notes/007/fact-check-output.round1.json and fact-check-output.round2.json; this repository's git history, commit 8c57508",
+      "source": "reports/notes/007/fact-check-output.round1.json and fact-check-output.round2.json; this repository's git history, commit fa046ad",
       "passage": "\"checkedAt\": \"2026-12-24T00:25:56.944Z\" ... \"checkedAt\": \"2026-12-24T00:47:07.969Z\"",
       "verdict": "SUPPORTED",
       "notes": "Changed since round 2 to the wording I gave then. Both reports are stamped before the commit that published the note, which git stamps 1798073839, 00:57:19 UTC on 24 December."
@@ -798,7 +798,7 @@
     {
       "id": 100,
       "claim": "disclosure: \"Updated on 24 December 2026, the day it was published: DeepSeek has since read the exhibit, and the section on that, round 8 of the fact-check and the lines that mention either are new.\"",
-      "source": "this repository's git history, commit 8c57508; the changes to the note since that commit",
+      "source": "this repository's git history, commit fa046ad; the changes to the note since that commit",
       "passage": "commit: Add note 007: how exhibit 035 was made, step by step",
       "verdict": "SUPPORTED",
       "notes": "New. The note was published just before 01:00 UTC on 24 December. I compared the old lines with the new: every changed line is on DeepSeek or round 8, except the picture's description, which says the same in other words. Optional, at the end: The fact-checker agent read the new lines before they went live."

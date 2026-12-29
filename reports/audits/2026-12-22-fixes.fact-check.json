@@ -7,7 +7,7 @@
       "id": 1,
       "claim": "Change 1, methodology.astro: 'The first 7 went live without a second opinion, 2 of them with no fact-check and 1 before its own. Each one's page says what it had.'",
       "source": "evidence.txt sections 1 and 16; disclosures of 024 to 030",
-      "passage": "49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess | bf3624c author 2026-12-15T09:49:44Z committed 2026-12-15T09:49:44Z",
+      "passage": "49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess | 518b1ce author 2026-12-15T09:49:44Z committed 2026-12-15T09:49:44Z",
       "verdict": "SUPPORTED",
       "notes": "024 and 025 had none and 026's was applied 15 minutes 42 seconds after it went live, so the count now matches AboutMe, 030 and the '/' entry."
     },
@@ -143,7 +143,7 @@
       "id": 18,
       "claim": "Change 22, '/' entry: 'The lines described the only route there was until 2026-12-11, when the first commits from off the laptop reached main.'",
       "source": "evidence.txt section 16; the laptop's git log of HEAD and of origin/main",
-      "passage": "93a4705 author 2026-12-11T13:51:32Z committed 2026-12-11T23:40:28Z deployed 2026-12-11T23:40:57Z | pull --ff-only: Fast-forward",
+      "passage": "e7a15f8 author 2026-12-11T13:51:32Z committed 2026-12-11T23:40:28Z deployed 2026-12-11T23:40:57Z | pull --ff-only: Fast-forward",
       "verdict": "SUPPORTED",
       "notes": "The laptop's log shows main moving only by its own 68 pushes until 1 fetch brought in these 17 commits, so they are the first from anywhere else."
     },
@@ -151,7 +151,7 @@
       "id": 19,
       "claim": "Change 22, '/' entry: 'The first exhibit from Claude Duet went live on 2026-12-13. The commits that brought it in marked its exhibits and added a row to /methodology's history.'",
       "source": "evidence.txt sections 9 and 16",
-      "passage": "dc4a3ef author 2026-12-13T00:30:04Z committed 2026-12-13T00:30:04Z deployed 2026-12-13T00:31:22Z | cee895e | Claude | 2026-12-14T15:16:00Z | Add the Claude Duet exhibits to /methodology's history",
+      "passage": "2463d2e author 2026-12-13T00:30:04Z committed 2026-12-13T00:30:04Z deployed 2026-12-13T00:31:22Z | 3193444 | Claude | 2026-12-14T15:16:00Z | Add the Claude Duet exhibits to /methodology's history",
       "verdict": "SUPPORTED",
       "notes": "True, though 'it' now follows 'the first exhibit' and means Claude Duet."
     },
@@ -190,7 +190,7 @@
     {
       "id": 24,
       "claim": "Change 27, 026 entry of 2026-12-15, whatItSaid: 'counts the victims in investigation files that the 32 state prosecutors' offices opened and reported'",
-      "source": "old/026-first-version-105d72d.md, line 59",
+      "source": "old/026-first-version-4295032.md, line 59",
       "passage": "counts the victims in investigation files that the 32 state prosecutors' offices opened and reported",
       "verdict": "SUPPORTED",
       "notes": "Verbatim from the first version."
@@ -213,11 +213,11 @@
     },
     {
       "id": 27,
-      "claim": "Change 30, 026 entry of 2026-12-15, caughtBy: 'The change to the opening line is recorded only in bf3624c.'",
-      "source": "evidence.txt section 7 (message of bf3624c); the entry's own whatItSaid and whatItSaysNow",
+      "claim": "Change 30, 026 entry of 2026-12-15, caughtBy: 'The change to the opening line is recorded only in 518b1ce.'",
+      "source": "evidence.txt section 7 (message of 518b1ce); the entry's own whatItSaid and whatItSaysNow",
       "passage": "Opening line no longer reads as double-counting;",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "bf3624c's message does list it, but the same entry records the change too, so 'only' is wrong on its face; 'No claim covers the opening line; bf3624c's message lists it with the rest' would hold."
+      "notes": "518b1ce's message does list it, but the same entry records the change too, so 'only' is wrong on its face; 'No claim covers the opening line; 518b1ce's message lists it with the rest' would hold."
     },
     {
       "id": 28,

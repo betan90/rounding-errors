@@ -53,7 +53,7 @@
     {
       "id": 7,
       "claim": "ledgerNote: \"and 1 attribution in 007, all since fixed\"",
-      "source": "Rounding Errors repository, reports/007-10000-steps; commit f0c49f4",
+      "source": "Rounding Errors repository, reports/007-10000-steps; commit bbaac23",
       "passage": "\"verdict\": \"NOT SUPPORTED\", \"notes\": \"The listed source has no URL and names no individual; independent search found no primary documentation of a 1990s Surgeon General promotion...\"",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The line was fixed, since 007 now names Koop and Shape Up America! with a source, but the fix shows the attribution was substantively right and only unsourced, so calling it an error on the facts is not supported."
@@ -173,10 +173,10 @@
     {
       "id": 22,
       "claim": "Body: \"2 exhibits have been corrected since publishing.\"",
-      "source": "Rounding Errors repository, src/data/corrections.ts; commit f0c49f4",
+      "source": "Rounding Errors repository, src/data/corrections.ts; commit bbaac23",
       "passage": "exhibit: '010', dateCorrected: new Date('2026-10-10') ... exhibit: '010', dateCorrected: new Date('2026-10-05') ... exhibit: '011', dateCorrected: new Date('2026-10-04') ... exhibit: '003', dateCorrected: new Date('2026-08-03') ... exhibit: '006', dateCorrected: new Date('2026-07-25')",
       "verdict": "NOT SUPPORTED",
-      "notes": "As written, this is a standing claim, and the log now lists 4 corrected exhibits (003, 006, 010, 011); even limited to 001 to 009, 007 was published 2026-08-01 and its attribution was fixed in f0c49f4 on 2026-08-03, which this body itself reports ('Both have been fixed'), so the count is at least 3."
+      "notes": "As written, this is a standing claim, and the log now lists 4 corrected exhibits (003, 006, 010, 011); even limited to 001 to 009, 007 was published 2026-08-01 and its attribution was fixed in bbaac23 on 2026-08-03, which this body itself reports ('Both have been fixed'), so the count is at least 3."
     },
     {
       "id": 23,
@@ -196,16 +196,16 @@
     },
     {
       "id": 25,
-      "claim": "Source 4 and body: commit f0c49f4, \"Fix fact-checker findings across exhibits 001, 003, 004, 007\", made after the archived reports, on 2026-08-03",
-      "source": "Rounding Errors repository, commit f0c49f4",
-      "passage": "\"23984b4efd6a519866541f550e88a0a155e5c19f f0c49f4a6709e1ccc553b81d683f2408cb77e434 betan90 <e-mail removed> 1785734506 +0800\tcommit: Fix fact-checker findings across exhibits 001, 003, 004, 007\"",
+      "claim": "Source 4 and body: commit bbaac23, \"Fix fact-checker findings across exhibits 001, 003, 004, 007\", made after the archived reports, on 2026-08-03",
+      "source": "Rounding Errors repository, commit bbaac23",
+      "passage": "\"0eeeb33d6fe17226944ed5724b78fa3a7456743b bbaac23b23e8f16998228e227aea3a639b6ee692 betan90 <e-mail removed> 1785734506 +0800\tcommit: Fix fact-checker findings across exhibits 001, 003, 004, 007\"",
       "verdict": "SUPPORTED",
       "notes": "Epoch 1785734506 is 2026-08-03 05:21 UTC, after the 2026-08-01 reports for 001 to 007; read from .git/logs/HEAD because git show was not available to this checker."
     },
     {
       "id": 26,
       "claim": "Body and disclosure: \"So 43 counts first-draft claims, not the text on the site today.\"",
-      "source": "Rounding Errors repository, commit f0c49f4 and git reflog",
+      "source": "Rounding Errors repository, commit bbaac23 and git reflog",
       "passage": "\"commit: Add exhibit 006: DARE, effect size 0.023 against $750M/year\" [1784955227, 2026-07-25] ... \"checkedAt\": \"2026-08-01T00:00:00Z\"",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "Correct that the reports predate later fixes, but for 001 to 006 the 2026-08-01 reports checked text that was already published, so those claims were not first drafts."
@@ -216,7 +216,7 @@
       "source": "Rounding Errors repository, src/data/corrections.ts (git history)",
       "passage": "\"commit: Add exhibit 010: the museum's own fact-check record...\" [1791104854] ... \"commit: Fact-check exhibit 011, fix 3 findings, log the correction\" [1791108276] ... \"commit: Log the 003 and 010 corrections, fix About-page overstatements\" [1791184548]",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "Commit order is consistent: 010 on 2026-10-04, 011's entry logged later that day, and the 003 entry added 2026-10-05. The file content at a998be4 could not be shown without git, so the 1-entry state is inferred, not read."
+      "notes": "Commit order is consistent: 010 on 2026-10-04, 011's entry logged later that day, and the 003 entry added 2026-10-05. The file content at b1bece4 could not be shown without git, so the 1-entry state is inferred, not read."
     },
     {
       "id": 28,

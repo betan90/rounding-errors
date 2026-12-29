@@ -72,7 +72,7 @@
     {
       "id": "08",
       "name": "Rounding Errors repository, CLAUDE.md, reports/ and the GitHub Actions deploy runs",
-      "text": "CLAUDE.md: \"Every exhibit gets a fact-check pass\" and \"a DeepSeek second opinion against the full source texts\". When this exhibit was published, in 45af9c9, reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6. Exhibit 026 went live at 09:34:02 UTC on 15 December 2026, in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477.",
+      "text": "CLAUDE.md: \"Every exhibit gets a fact-check pass\" and \"a DeepSeek second opinion against the full source texts\". When this exhibit was published, in e2630d8, reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6. Exhibit 026 went live at 09:34:02 UTC on 15 December 2026, in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477.",
       "url": null,
       "status": "no-url"
     }

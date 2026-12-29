@@ -198,7 +198,7 @@
       "id": 25,
       "claim": "Spain and Portugal was pitched as 027 and Germany as 028. Germany was ready first and went live as 027, so Spain and Portugal is 028.",
       "source": "nightly pitch posts; live pages 027 and 028; git log (not a listed source)",
-      "passage": "1b914bb 2026-12-18 01:35:28 +0000 Claude | Add exhibit 027: Germany's census against its running population total ... d788904 2026-12-18 13:59:15 +0000 Claude | Add exhibits 028 and 029",
+      "passage": "718513d 2026-12-18 01:35:28 +0000 Claude | Add exhibit 027: Germany's census against its running population total ... f6956aa 2026-12-18 13:59:15 +0000 Claude | Add exhibits 028 and 029",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The numbering is supported; 'ready first' rests on commit order, which supports it but git is not in the exhibit's source list."
     },

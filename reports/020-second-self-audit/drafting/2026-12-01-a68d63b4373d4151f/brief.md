@@ -59,8 +59,8 @@ There is no field for "wrong". The 4 are claims where the checker's note says th
 - Note the 017 error is a miscount. The museum's text undercounted a phrase in its own source, the kind of error it exhibits in other institutions.
 
 ### When each exhibit was checked: git and the deploy log (not checkedAt)
-- For exhibits 012 to 019, every fact-check file (all rounds and the final) was first committed in the same commit that first added the exhibit: 012 4c45864, 013 897bca8, 014 33e5a3e, 015 735297f, 016 642dcbe, 017 0fa5482, 018 a4756da, 019 d933f5e. Deploys are manual (workflow_dispatch) and come after the commit, so every pass for 012 to 019 finished before the exhibit went live.
-- Exhibit 011 is the exception. It was added in b1787ca and went live with deploy run 37193592917 (commit 84eae87), finished 2026-10-04T09:54:00Z. Its fact-check and the 3 fixes came in 59a0e0a ("Fact-check exhibit 011, fix 3 findings, log the correction"), live with run 37194198744, finished 10:05:26Z. The corrections log entry for 011 (2026-10-04) says: "The exhibit was published without the fact-check pass CLAUDE.md requires for every exhibit." The drafter may say 011 went live before its fact-check. Do NOT give a duration (see PENDING).
+- For exhibits 012 to 019, every fact-check file (all rounds and the final) was first committed in the same commit that first added the exhibit: 012 7ce5ce4, 013 0f07ade, 014 2752485, 015 b46c25d, 016 0f40b09, 017 9882655, 018 6252369, 019 c30cc41. Deploys are manual (workflow_dispatch) and come after the commit, so every pass for 012 to 019 finished before the exhibit went live.
+- Exhibit 011 is the exception. It was added in 75bf703 and went live with deploy run 37193592917 (commit c6a151d), finished 2026-10-04T09:54:00Z. Its fact-check and the 3 fixes came in 2719b2c ("Fact-check exhibit 011, fix 3 findings, log the correction"), live with run 37194198744, finished 10:05:26Z. The corrections log entry for 011 (2026-10-04) says: "The exhibit was published without the fact-check pass CLAUDE.md requires for every exhibit." The drafter may say 011 went live before its fact-check. Do NOT give a duration (see PENDING).
 
 ### Corrections log, src/data/corrections.ts (tracked)
 - 15 entries in all. By target: exhibit 010: 5; exhibit 001: 2; exhibit 004: 2; exhibits 003, 006, 007, 011: 1 each; note 003: 1; page /methodology/: 1.
@@ -71,9 +71,9 @@ There is no field for "wrong". The 4 are claims where the checker's note says th
 ### The timestamps
 - Across all 35 archived fact-check reports for exhibits 001 to 019 (every committed version), 30 carry a `checkedAt` exactly on the hour or at midnight (for example "2026-10-05T12:00:00Z", "2026-08-01T00:00:00Z"). The other 5: 014's 3 files carry millisecond precision ("2026-10-10T02:24:58.575Z"), 011 has "10:05:00Z", and 018's final has "19:30:00Z". Each file has exactly 1 committed version.
 - For exhibits 011 to 019 (26 files), 8 are stamped later than the commit that contains them, by 3.6 to 10.0 hours:
-  - 012: 3 files, "2026-10-05T12:00:00Z" against commit 4c45864 at 07:40Z.
-  - 016: the final, "16:00:00Z" against 642dcbe at 12:25Z.
-  - 017: 4 files, round1 "18:00", round2 "20:00", round3 "22:00", final "23:00" UTC, against 0fa5482 at 13:02Z.
+  - 012: 3 files, "2026-10-05T12:00:00Z" against commit 7ce5ce4 at 07:40Z.
+  - 016: the final, "16:00:00Z" against 0f40b09 at 12:25Z.
+  - 017: 4 files, round1 "18:00", round2 "20:00", round3 "22:00", final "23:00" UTC, against 9882655 at 13:02Z.
   - A file cannot be checked after it was committed, so these 8 timestamps are not when the check ran.
   - 011's stamp (10:05:00Z) is 24 seconds after its commit (10:04:36Z). That is within minute rounding, so it is not counted.
 - Why: .claude/agents/fact-checker.md line 31 asks for `"checkedAt": "<ISO 8601 timestamp>"`, and line 4 gives the agent `tools: Read, Grep, Glob, WebFetch, WebSearch, Write`. It has no shell, so it cannot run a clock command. The drafter may say none of its 6 tools reports the time; that is the main session's reading of the tool list, so state it literally. Do not explain 014's millisecond stamps; nothing on file explains them.
@@ -89,7 +89,7 @@ Caveat for the caption: claim counts differ between passes, and 011 has 1 pass o
 ## PENDING HUMAN DECISION (do not use in the draft)
 
 - Exhibit 011's disclosure says "the fact-check pass ran hours after publishing". Its correctionNote says "corrected on 2026-10-04, hours after publishing". The 2026-11-14 corrections entry on 001 says 011's pass "ran hours later". Git and the deploy log put it 11 minutes after 011 went live (09:54:00Z to 10:05:26Z), and 26 minutes after its first commit. If the human rules it wrong, it is a correction to 011 and to the log, and may then become a beat here. Until then the draft says only that 011 went live before its fact-check.
-- Exhibit 010 dates its checks by checkedAt: its source note says "checkedAt timestamps are 2026-08-01 for exhibits 001 to 007, 2026-08-12 for 008 and 009", and its chart caption says the bars were "checked on 2026-08-01" and "2026-08-12". Those stamps are "T00:00:00Z" (and 009 "T18:00:00Z"). 010's conclusion that 001 to 006 were checked after publishing has other support (006 was published in 2b198a5 and fixed after a fact-check in 83af94f, both on 2026-07-25), but the dates themselves rest on the same field. Do not claim 010 was wrong. The fact-checker should look at it.
+- Exhibit 010 dates its checks by checkedAt: its source note says "checkedAt timestamps are 2026-08-01 for exhibits 001 to 007, 2026-08-12 for 008 and 009", and its chart caption says the bars were "checked on 2026-08-01" and "2026-08-12". Those stamps are "T00:00:00Z" (and 009 "T18:00:00Z"). 010's conclusion that 001 to 006 were checked after publishing has other support (006 was published in 4028d6f and fixed after a fact-check in 63421cc, both on 2026-07-25), but the dates themselves rest on the same field. Do not claim 010 was wrong. The fact-checker should look at it.
 
 ## CUT (do not use)
 

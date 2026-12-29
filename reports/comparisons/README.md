@@ -13,7 +13,7 @@ The script is `scripts/compare-drafts.mjs`. In Claude Code, `/benchmark` runs th
 
 - The brief: exhibit 017's, as the drafter read it on 23 October 2026 (`inputs/brief.md` in each comparison).
 - The prompt: the original drafter's prompt, with only its paths changed (`inputs/original-prompt.md`, `prompts/rNN.md`).
-- The repository the drafter sees: a plain copy at commit 642dcbe, from before 017 shipped, with that commit's CLAUDE.md, its 2 example exhibits (015 and 016) and its drafter instructions (`inputs/agents.json`). The copy has no `.git`, so nothing later than 642dcbe can be read from it.
+- The repository the drafter sees: a plain copy at commit 0f40b09, from before 017 shipped, with that commit's CLAUDE.md, its 2 example exhibits (015 and 016) and its drafter instructions (`inputs/agents.json`). The copy has no `.git`, so nothing later than 0f40b09 can be read from it.
 - Nothing else reaches the run. The copy sits outside this folder, in the system temp folder, so no CLAUDE.md or Claude Code memory of this project is loaded. `--restricted` and `--strict-mcp-config` keep out settings, hooks and connectors, and the drafter has its own 4 tools: Read, Write, Glob, Grep.
 - The measurements: `collect`, the same for every comparison.
 
@@ -47,7 +47,7 @@ Commit the comparison folder (`plan.json`, `inputs/`, `prompts/`, `drafts/`, `ru
 
 ## The 29 October grid
 
-The first comparison ran another way. The main session launched 11 drafter agents, each pointed at a git worktree at 642dcbe. Claude Code handed every one of them this folder's live CLAUDE.md and the index of its Claude Code memory, whatever checkout it was told to read: `context` in its `results.json` shows the same 2 files, with the same hashes, for all 11. The memory index had a line saying the 016 and 017 briefs had caused 2 caught errors, with the advice to "count on line-joined PDF text". Haiku at max cut the brief's count of "probably false" and gave the reason that it was "counted on line-joined PDF text". The context was the same for all 11, so they compare with each other. Against a headless run they compare with that line noted against them.
+The first comparison ran another way. The main session launched 11 drafter agents, each pointed at a git worktree at 0f40b09. Claude Code handed every one of them this folder's live CLAUDE.md and the index of its Claude Code memory, whatever checkout it was told to read: `context` in its `results.json` shows the same 2 files, with the same hashes, for all 11. The memory index had a line saying the 016 and 017 briefs had caused 2 caught errors, with the advice to "count on line-joined PDF text". Haiku at max cut the brief's count of "probably false" and gave the reason that it was "counted on line-joined PDF text". The context was the same for all 11, so they compare with each other. Against a headless run they compare with that line noted against them.
 
 ## Adding a brief
 

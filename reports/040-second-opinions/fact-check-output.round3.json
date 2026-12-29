@@ -34,7 +34,7 @@
       "id": 6,
       "claim": "ledger: \"Errors reported on the method page that day\": \"1, fixed that day\"",
       "source": "Rounding Errors, methodology page, as it stood from 23 October to December 2026; git history",
-      "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. ... a8b9567 2026-10-23 14:02:45 UTC Source 002's 2013 date, link 012 and 015 to the documents",
+      "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. ... e2f6a01 2026-10-23 14:02:45 UTC Source 002's 2013 date, link 012 and 015 to the documents",
       "verdict": "SUPPORTED",
       "notes": "The page reports 1, and the commit that sourced exhibit 002's date is of the same day, 52 seconds before the page's own.",
       "carriedFrom": "round 1"
@@ -87,7 +87,7 @@
     {
       "id": 17,
       "claim": "verdict Rules broken: \"No written rule said, until December 2026, that an objection must be answered.\"",
-      "source": "CLAUDE.md at commit d596c66 and on main, github.com/betan90/rounding-errors",
+      "source": "CLAUDE.md at commit a968f33 and on main, github.com/betan90/rounding-errors",
       "passage": "claims whose source could not be fetched fall back to the fact-checker's passage",
       "verdict": "SUPPORTED",
       "notes": "Neither version says what must happen to a claim DeepSeek does not support, though from 10 October to 24 December the method page did say \"A human reads the disagreements and decides what changes\", which a critic will set beside this line.",
@@ -122,11 +122,11 @@
     },
     {
       "id": 27,
-      "claim": "source 3: commit d596c66, 14:03:37 UTC on 23 October 2026, and the 2 quotes from the method page",
-      "source": "https://github.com/betan90/rounding-errors/commit/d596c66",
+      "claim": "source 3: commit a968f33, 14:03:37 UTC on 23 October 2026, and the 2 quotes from the method page",
+      "source": "https://github.com/betan90/rounding-errors/commit/a968f33",
       "passage": "through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. ... Most of its dissents turn out to be about the excerpt, not the facts.",
       "verdict": "SUPPORTED",
-      "notes": "Both are on the live page word for word, but only the first is in the linked commit; the second came in with df00590, 6 hours earlier, and the source line could say so.",
+      "notes": "Both are on the live page word for word, but only the first is in the linked commit; the second came in with 9df4e57, 6 hours earlier, and the source line could say so.",
       "carriedFrom": "round 1"
     },
     {
@@ -151,7 +151,7 @@
       "id": 30,
       "claim": "source 6: run 39958033226, exhibit 017 live at 13:03:49 UTC on 23 October 2026; run 39966458975, the method page's sentence live at 14:05:32 UTC the same day",
       "source": "https://github.com/betan90/rounding-errors/actions",
-      "passage": "run 39958033226 commit 0fa5482 success created 2026-10-23T13:03:06Z jobs: build finished 2026-10-23T13:03:34Z; deploy finished 2026-10-23T13:03:49Z ... run 39966458975 commit d596c66 success created 2026-10-23T14:03:59Z jobs: build finished 2026-10-23T14:05:19Z; deploy finished 2026-10-23T14:05:32Z",
+      "passage": "run 39958033226 commit 9882655 success created 2026-10-23T13:03:06Z jobs: build finished 2026-10-23T13:03:34Z; deploy finished 2026-10-23T13:03:49Z ... run 39966458975 commit a968f33 success created 2026-10-23T14:03:59Z jobs: build finished 2026-10-23T14:05:19Z; deploy finished 2026-10-23T14:05:32Z",
       "verdict": "SUPPORTED",
       "notes": "GitHub's pages for the 2 runs show the same commits, start minutes and durations (44 s and 1m 33s), but the linked page opens on December's runs, so it should link the run pages.",
       "carriedFrom": "round 1"
@@ -195,7 +195,7 @@
     {
       "id": 42,
       "claim": "body: \"The method page published the result within the hour: \\\"Rerun on 407 claims, it found 1\\\".\"",
-      "source": "https://github.com/betan90/rounding-errors/commit/d596c66; GitHub Actions deploy runs",
+      "source": "https://github.com/betan90/rounding-errors/commit/a968f33; GitHub Actions deploy runs",
       "passage": "Rerun on 407 claims, it found 1 ... \"reviewedAt\": \"2026-10-23T14:01:16.589Z\", ... deploy finished 2026-10-23T14:05:32Z",
       "verdict": "SUPPORTED",
       "notes": "The page was live 44 minutes after the first of the 16 reviews and 4 minutes after the last.",
@@ -204,7 +204,7 @@
     {
       "id": 43,
       "claim": "body: \"It was counting errors the fact-checker had missed.\"",
-      "source": "https://github.com/betan90/rounding-errors/commit/d596c66",
+      "source": "https://github.com/betan90/rounding-errors/commit/a968f33",
       "passage": "it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1",
       "verdict": "SUPPORTED",
       "notes": "The sentence before the 1 sets that test, and the fact-checker had passed the claim the 1 refers to (002#12).",
@@ -213,7 +213,7 @@
     {
       "id": 47,
       "claim": "body: \"2 of the 6 are 1 line, printed twice in exhibit 017.\"",
-      "source": "Rounding Errors, exhibit 017 as first published (0fa5482)",
+      "source": "Rounding Errors, exhibit 017 as first published (9882655)",
       "passage": "ONS publishes both 2010 figures and does not attribute the difference between them. ... ONS does not attribute the difference.",
       "verdict": "SUPPORTED",
       "notes": "Claims 13 and 17 are the body and the ledger note, the same statement in 2 wordings, and both are still on the live page.",
@@ -376,7 +376,7 @@
       "id": 70,
       "claim": "body: \"It had been annulled 54 days before the exhibit went live.\"",
       "source": "International Statistical Institute, 15 September 2026; American Statistical Association, 16 September 2026; git history",
-      "passage": "The Supreme Court of Greece (Areios Pagos) recognised in its decision 922/2026 (11/8/2026) ... In a decision issued August 11, the court annulled Georgiou's 2017 conviction ... b1787ca 2026-10-04 09:38:35 UTC Add exhibit 011",
+      "passage": "The Supreme Court of Greece (Areios Pagos) recognised in its decision 922/2026 (11/8/2026) ... In a decision issued August 11, the court annulled Georgiou's 2017 conviction ... 75bf703 2026-10-04 09:38:35 UTC Add exhibit 011",
       "verdict": "SUPPORTED",
       "notes": "From 11 August to 4 October 2026 is 54 days.",
       "carriedFrom": "round 1"
@@ -393,7 +393,7 @@
     {
       "id": 77,
       "claim": "chart caption: \"The method page put that day's finds at 1. That 1 was fixed and reread the same day, so it has no brick.\"",
-      "source": "https://github.com/betan90/rounding-errors/commit/d596c66; reports/002-argentina/second-opinion.fulltext.json",
+      "source": "https://github.com/betan90/rounding-errors/commit/a968f33; reports/002-argentina/second-opinion.fulltext.json",
       "passage": "Rerun on 407 claims, it found 1 ... Source 07 (dated September 2013) confirms the 2013 charging by Judge Bonadío.",
       "verdict": "SUPPORTED",
       "notes": "Exhibit 002's claim 12 is SUPPORTED in the review of 14:00:35 UTC, so none of 002's 4 bricks is the 1.",
@@ -411,7 +411,7 @@
     {
       "id": 80,
       "claim": "title: \"407 claims reread, 1 error reported, 21 claims corrected\"",
-      "source": "reports/*/second-opinion.fulltext.json; src/data/methodology.mjs at commit d596c66 (raw.githubusercontent.com); src/data/corrections.ts",
+      "source": "reports/*/second-opinion.fulltext.json; src/data/methodology.mjs at commit a968f33 (raw.githubusercontent.com); src/data/corrections.ts",
       "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. / In the rerun it did not fully support 98 of the 407 claims, and 21 of those were corrected in December 2026.",
       "verdict": "SUPPORTED",
       "notes": "Grep over the 16 reviews of 23 October gives 331 + 76 = 407 rows, the method page reported 1, and all 21 ids dated 2026-12-28 were opened in the raw review, the fact-check report and the corrections log.",
@@ -474,10 +474,10 @@
     {
       "id": 89,
       "claim": "verdictNote: \"Until 28 December 2026 the files said which claims DeepSeek had doubted. For at least 150 of them, nothing on file said, claim by claim, what had become of the doubt.\"",
-      "source": "reports/C2-second-opinions/data.json; the public repository at commit 061389b (api.github.com, git tree); src/content/notes/001-second-opinion.md; src/data/corrections.ts",
+      "source": "reports/C2-second-opinions/data.json; the public repository at commit 0675631 (api.github.com, git tree); src/content/notes/001-second-opinion.md; src/data/corrections.ts",
       "passage": "\"28 December 2026\": 211, / Nothing on file shows that the 98 had been gone through. / There is no record of a decision on any of them.",
       "verdict": "SUPPORTED",
-      "notes": "211 objections on 001 to 023, less 30 changed before 28 December and the 20 that 023's disclosure sorts into 2 groups, leaves 161; the public tree at 061389b has no dissents file before exhibit 024, and note 001, the other disclosures and the audits give groups or totals.",
+      "notes": "211 objections on 001 to 023, less 30 changed before 28 December and the 20 that 023's disclosure sorts into 2 groups, leaves 161; the public tree at 0675631 has no dissents file before exhibit 024, and note 001, the other disclosures and the audits give groups or totals.",
       "carriedFrom": "round 2"
     },
     {
@@ -510,7 +510,7 @@
     {
       "id": 94,
       "claim": "source 3: \"Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page.\"",
-      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/d596c66/src/data/methodology.mjs",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/a968f33/src/data/methodology.mjs",
       "passage": "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page.",
       "verdict": "SUPPORTED",
       "notes": "Word for word in the history row \"A second opinion that reads the source\" at that commit.",
@@ -518,11 +518,11 @@
     },
     {
       "id": 95,
-      "claim": "source 3: \"In another row of the same history, since commit df00590 that morning: \\\"Most of its dissents turn out to be about the excerpt, not the facts.\\\"\"",
-      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/df00590/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/commits/df00590",
+      "claim": "source 3: \"In another row of the same history, since commit 9df4e57 that morning: \\\"Most of its dissents turn out to be about the excerpt, not the facts.\\\"\"",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/9df4e57/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/commits/9df4e57",
       "passage": "Most of its dissents turn out to be about the excerpt, not the facts. / 2026-10-23T08:21:27Z",
       "verdict": "SUPPORTED",
-      "notes": "The sentence is in the row \"A second model\" at df00590 and still there at d596c66, and df00590 is dated 08:21:27 UTC that day.",
+      "notes": "The sentence is in the row \"A second model\" at 9df4e57 and still there at a968f33, and 9df4e57 is dated 08:21:27 UTC that day.",
       "carriedFrom": "round 2"
     },
     {
@@ -531,7 +531,7 @@
       "source": "https://api.github.com/repos/betan90/rounding-errors/actions/runs/39958033226 and /jobs; https://api.github.com/repos/betan90/rounding-errors/actions/runs/39966458975 and /jobs",
       "passage": "2026-10-23T13:03:49Z / 2026-10-23T14:05:32Z",
       "verdict": "SUPPORTED",
-      "notes": "Those are the times the 2 deploy jobs completed, the runs are for commits 0fa5482 and d596c66, and both html_url values match the exhibit's links.",
+      "notes": "Those are the times the 2 deploy jobs completed, the runs are for commits 9882655 and a968f33, and both html_url values match the exhibit's links.",
       "carriedFrom": "round 2"
     },
     {
@@ -582,7 +582,7 @@
     {
       "id": 104,
       "claim": "body: \"At 14:05:32 the method page went live saying that, from excerpts, DeepSeek \\\"never caught an error the fact-checker missed\\\".\"",
-      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/d596c66/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/actions/runs/39966458975",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/a968f33/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/actions/runs/39966458975",
       "passage": "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. / 2026-10-23T14:05:32Z",
       "verdict": "SUPPORTED",
       "notes": "The quoted words are in the page's history row, and the deploy of that commit completed at 14:05:32 UTC.",
@@ -712,7 +712,7 @@
     {
       "id": 120,
       "claim": "verdictNote: \"The 1 and the 21 come from the same day's reading of the same 407 claims, and both were in the same repository.\"; body: \"A second Claude agent sorted 60 of the 463 without seeing the first sort. 50 matched.\"",
-      "source": "src/data/methodology.mjs and reports/017-illegal-gdp/second-opinion.fulltext.json at commit d596c66 (raw.githubusercontent.com); reports/C2-second-opinions/sample.json and sample-check.json; the second agent's final report, run af1ef7ab3e13f0855, not public",
+      "source": "src/data/methodology.mjs and reports/017-illegal-gdp/second-opinion.fulltext.json at commit a968f33 (raw.githubusercontent.com); reports/C2-second-opinions/sample.json and sample-check.json; the second agent's final report, run af1ef7ab3e13f0855, not public",
       "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. / \"reviewedAt\": \"2026-10-23T13:23:40.883Z\" / corrections.ts names 028#25 as a DeepSeek dissent that changed the text. The changed wording alone would have put it in that group. / Both were changed on 2026-12-24, and corrections.ts names this dissent.",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The first sentence, the 60 and the 50 hold and the agent opened none of the first sort's files, but its own report lists 1 of the 60 answers, 028#25, as seen by accident; replace the second with \"A second Claude agent sorted 60 of the 463, 59 without seeing the answer. 50 matched.\""
@@ -721,7 +721,7 @@
       "id": 121,
       "claim": "disclosure: \"Every figure was checked against the primary source, which in this exhibit means this site's own files, its git history and its deploy runs rather than an outside institution, linked where it is online.\"",
       "source": "src/content/exhibits/C2-second-opinions.md, sources",
-      "passage": "url: \"https://github.com/betan90/rounding-errors/tree/main/reports\" / url: \"https://github.com/betan90/rounding-errors/commit/d596c66\" / url: \"https://betan90.github.io/rounding-errors/corrections/\" / url: \"https://github.com/betan90/rounding-errors/blob/main/scripts/second-opinion.mjs\"",
+      "passage": "url: \"https://github.com/betan90/rounding-errors/tree/main/reports\" / url: \"https://github.com/betan90/rounding-errors/commit/a968f33\" / url: \"https://betan90.github.io/rounding-errors/corrections/\" / url: \"https://github.com/betan90/rounding-errors/blob/main/scripts/second-opinion.mjs\"",
       "verdict": "SUPPORTED",
       "notes": "All 9 sources have a link, and the missing ones were round 1's only objection; the December files behind the links to reports/ and to the corrections page are online once they go out in the same push."
     },

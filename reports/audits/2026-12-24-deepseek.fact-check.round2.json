@@ -206,7 +206,7 @@
     {
       "id": 26,
       "claim": "corrections.ts, /methodology/ entry of 2026-12-24, what it said: \"The 'How this exhibit was made' sections, whose text is kept in the same file as the methodology page's\", and the 3 old lines quoted from the second opinion, the Decide step and compare-reviews.mjs",
-      "source": "src/data/methodology.mjs as of 863eec3, lines 238, 205 and 160, read in a saved copy; changes2.diff, lines 199 to 205",
+      "source": "src/data/methodology.mjs as of 39d9665, lines 238, 205 and 160, read in a saved copy; changes2.diff, lines 199 to 205",
       "passage": "Where DeepSeek and the fact-checker disagree, a person reads both. | A human reads the disagreements and decides what changes. Reports are archived in reports/ with each exhibit. | A human reads only where the 2 reviewers disagree.",
       "verdict": "SUPPORTED",
       "notes": "All 3 quotes are exact, the opening no longer says \"every exhibit\", and no other page in src says that a person reads the disagreements."
@@ -221,11 +221,11 @@
     },
     {
       "id": 28,
-      "claim": "corrections.ts, same entry, how it got here: \"The first line came with the plain-words version of those sections, commit 93a4705 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit c2751cf on 2026-10-10.\"",
+      "claim": "corrections.ts, same entry, how it got here: \"The first line came with the plain-words version of those sections, commit e7a15f8 on 2026-12-11, the day after the entries that say otherwise. The other 2 are as old as the methodology page, commit 0898107 on 2026-10-10.\"",
       "source": "git log -S for each of the 3 lines, run by the main session on 2026-12-24 and read in its transcript, which is not public; reports/audits/2026-12-22-fixes.fact-check.round1.json, line 210",
-      "passage": "a person reads both: | 93a4705 2026-12-11 Claude; | == A human reads the disagreements | c2751cf 2026-10-10T23:01:07+08:00 Add /methodology, built from the repo and checked before every build | == A human reads only where the 2 reviewers disagree | c2751cf 2026-10-10T23:01:07+08:00",
+      "passage": "a person reads both: | e7a15f8 2026-12-11 Claude; | == A human reads the disagreements | 0898107 2026-10-10T23:01:07+08:00 Add /methodology, built from the repo and checked before every build | == A human reads only where the 2 reviewers disagree | 0898107 2026-10-10T23:01:07+08:00",
       "verdict": "SUPPORTED",
-      "notes": "Git names these 2 commits for the 3 lines, and c2751cf is the commit that added the page."
+      "notes": "Git names these 2 commits for the 3 lines, and 0898107 is the commit that added the page."
     },
     {
       "id": 29,
@@ -302,7 +302,7 @@
     {
       "id": 38,
       "claim": "corrections.ts, 024 entry of 2026-12-24, what it said: \"The ledger: 'Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report', with '$52.332 billion / $43.364 billion'. The body: 'The July report gives $43.364 billion for the same year.'\"",
-      "source": "changes2.diff, lines 28 and 36; a saved copy of 024's first version, dc4a3ef, lines 25, 26 and 69",
+      "source": "changes2.diff, lines 28 and 36; a saved copy of 024's first version, 2463d2e, lines 25, 26 and 69",
       "passage": "label: \"Bangladesh Bank, exports for all of 2022-23, June 2024 report / July 2024 report\" | value: \"$52.332 billion / $43.364 billion\" | The July report gives $43.364 billion for the same year.",
       "verdict": "SUPPORTED",
       "notes": "All 3 quotes are exact."
@@ -317,9 +317,9 @@
     },
     {
       "id": 40,
-      "claim": "corrections.ts, 024 entry, how it got here: \"Both lines were in the first version, dc4a3ef, published from Claude Duet on 2026-12-13.\"",
-      "source": "A saved copy of dc4a3ef, lines 25, 26 and 69; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public; its list of deploy runs saved on 2026-12-22",
-      "passage": "== 024-bangladesh-exports / exports for all of 2022-23 | dc4a3ef 2026-12-13T00:30:04Z Add exhibit 024: Bangladesh exports, 2 offices $13.8 billion apart | 49046100362 dc4a3ef 2026-12-13T00:31:22Z 2026-12-13T00:32:13Z success",
+      "claim": "corrections.ts, 024 entry, how it got here: \"Both lines were in the first version, 2463d2e, published from Claude Duet on 2026-12-13.\"",
+      "source": "A saved copy of 2463d2e, lines 25, 26 and 69; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public; its list of deploy runs saved on 2026-12-22",
+      "passage": "== 024-bangladesh-exports / exports for all of 2022-23 | 2463d2e 2026-12-13T00:30:04Z Add exhibit 024: Bangladesh exports, 2 offices $13.8 billion apart | 49046100362 2463d2e 2026-12-13T00:31:22Z 2026-12-13T00:32:13Z success",
       "verdict": "SUPPORTED",
       "notes": "Both lines are in the first version word for word, and it was deployed that day."
     },
@@ -357,11 +357,11 @@
     },
     {
       "id": 45,
-      "claim": "corrections.ts, 025 entry, how it got here: \"Both lines were in the first version, da148c4, on 2026-12-13.\"",
+      "claim": "corrections.ts, 025 entry, how it got here: \"Both lines were in the first version, 61bd62f, on 2026-12-13.\"",
       "source": "git log -S for a string from each line, run by the main session on 2026-12-24 and read in its transcript, which is not public",
-      "passage": "== 025-us-canada-trade / 574,644 | da148c4 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 | == 025-us-canada-trade / give or take freight | da148c4 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986",
+      "passage": "== 025-us-canada-trade / 574,644 | 61bd62f 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986 | == 025-us-canada-trade / give or take freight | 61bd62f 2026-12-13T13:00:24Z Add exhibit 025: US and Canada, $11.5 billion of northbound trade apart in 1986",
       "verdict": "SUPPORTED",
-      "notes": "For both strings git names da148c4 and no later commit; no copy of that version was saved, so its exact wording was not read."
+      "notes": "For both strings git names 61bd62f and no later commit; no copy of that version was saved, so its exact wording was not read."
     },
     {
       "id": 46,
@@ -382,7 +382,7 @@
     {
       "id": 48,
       "claim": "corrections.ts, 028 entry of 2026-12-24, what it said: \"Of Península Ibérica en cifras: 'a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\"'. After that, 'the same pocketbook' and 'the joint pocketbook'.\"",
-      "source": "changes2.diff, lines 77 and 80; a saved copy of 028's first version, d788904, lines 91 and 103",
+      "source": "changes2.diff, lines 77 and 80; a saved copy of 028's first version, f6956aa, lines 91 and 103",
       "passage": "a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\". | The same pocketbook puts Spain's international land border at 1,962 km | every edition of the joint pocketbook from 2018 to 2023.",
       "verdict": "SUPPORTED",
       "notes": "All 3 quotes are exact, apart from the capital that opens the second in the text."
@@ -397,9 +397,9 @@
     },
     {
       "id": 50,
-      "claim": "corrections.ts, 028 entry, how it got here: \"All of it was in the first version, d788904, on 2026-12-18.\"",
-      "source": "A saved copy of d788904, lines 91 and 103; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public",
-      "passage": "It appears in Península Ibérica en cifras, a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\". | == 028-spain-portugal-border / pocketbook | d788904 2026-12-18T13:59:15Z Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
+      "claim": "corrections.ts, 028 entry, how it got here: \"All of it was in the first version, f6956aa, on 2026-12-18.\"",
+      "source": "A saved copy of f6956aa, lines 91 and 103; git log -S, run by the main session on 2026-12-24 and read in its transcript, which is not public",
+      "passage": "It appears in Península Ibérica en cifras, a pocketbook the 2 national statistics offices publish together in 3 languages, marked \"National data\". | == 028-spain-portugal-border / pocketbook | f6956aa 2026-12-18T13:59:15Z Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
       "verdict": "SUPPORTED",
       "notes": "All 3 uses are in the first version word for word."
     },

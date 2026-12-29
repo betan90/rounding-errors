@@ -70,7 +70,7 @@
     {
       "id": 9,
       "claim": "Model, 036: \"Opus 5.6 for the build and the checks, by its own account\"",
-      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/e1965c6; reports/036-kenya-census/steps.json",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/02f50b1; reports/036-kenya-census/steps.json",
       "passage": "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com> ... Both fact-checks were started with no model or effort of their own named, so by default they ran on the exhibit session's settings.",
       "verdict": "SUPPORTED",
       "notes": "Both are Claude Duet's own account, as the cell says. Neither covers the nightly pitch, which claim 78 takes up."
@@ -262,8 +262,8 @@
     {
       "id": 33,
       "claim": "035, 15:30:56, 15:32:23 and 15:33:33: committed, pushed, live",
-      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/74faf9e; https://api.github.com/repos/betan90/rounding-errors/activity; reports/035-world-population/steps.json",
-      "passage": "2026-12-23T15:30:56Z ... 2026-12-23T15:32:23Z push refs/heads/main 863eec3 9218b7d ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/ff2e559; https://api.github.com/repos/betan90/rounding-errors/activity; reports/035-world-population/steps.json",
+      "passage": "2026-12-23T15:30:56Z ... 2026-12-23T15:32:23Z push refs/heads/main 39d9665 b2e0a03 ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
       "verdict": "SUPPORTED",
       "notes": "Read on GitHub's public API. The first 2 times are not in steps.json, which claim 83 takes up."
     },
@@ -302,7 +302,7 @@
     {
       "id": 38,
       "claim": "036, 03:04:04 to 03:16:40: versions 2, 3 and 4, 2 rounds, the commit and the question",
-      "source": "reports/036-kenya-census/steps.json; https://api.github.com/repos/betan90/rounding-errors/commits/e1965c6",
+      "source": "reports/036-kenya-census/steps.json; https://api.github.com/repos/betan90/rounding-errors/commits/02f50b1",
       "passage": "Edits 4 lines before the first fact-check. ... 2026-12-24T03:16:07Z",
       "verdict": "SUPPORTED",
       "notes": "19 seconds, 379 and 72, 283 and 59, 39 and 5, 45 and 2 are each in the right row, and the commit's time is git's."
@@ -311,7 +311,7 @@
       "id": 39,
       "claim": "036, 04:58:59 to 05:02:20: the yes, the line for pages made there, the push and the deploy",
       "source": "reports/036-kenya-census/steps.json; https://api.github.com/repos/betan90/rounding-errors/actions/runs/51514015626",
-      "passage": "Commits that line (2abfbb4, at 05:01:25), pushes both commits to main (70c297e to 2abfbb4) and starts the deploy. ... updated_at: 2026-12-24T05:02:20Z",
+      "passage": "Commits that line (72f13d9, at 05:01:25), pushes both commits to main (b9ab688 to 72f13d9) and starts the deploy. ... updated_at: 2026-12-24T05:02:20Z",
       "verdict": "SUPPORTED",
       "notes": "GitHub has the same commit time, a push at 05:01:27 and the deploy from 05:01:32 to 05:02:20."
     },

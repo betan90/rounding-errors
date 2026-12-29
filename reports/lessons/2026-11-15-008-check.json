@@ -18,7 +18,7 @@
       "claim": "simpler: the CLAUDE.md sentence did the same job from 30 October, \"whenever it was remembered\"",
       "kind": "repo",
       "verdict": "NOT SUPPORTED",
-      "evidence": "Every exhibit-researcher and exhibit-drafter run after de2237d carries \"requestedEffort\":\"medium\": reports/model-log.jsonl:71 (018 draft), :77 (019 research), :78 (019 draft). No run in the log shows the sentence forgotten; the only researcher/drafter runs with requestedEffort null after 30 October are none. (The tracked log has dates only; the untracked transcript puts the 018 draft's first turn at 2026-10-30T09:00:20Z, after de2237d at 08:52:29Z.) The phrase implies lapses the log does not record. Also, every one of those runs also had the 4-or-5-facts prompt rule from the same commit, so the log cannot credit the effort sentence alone.",
+      "evidence": "Every exhibit-researcher and exhibit-drafter run after 3a1d3be carries \"requestedEffort\":\"medium\": reports/model-log.jsonl:71 (018 draft), :77 (019 research), :78 (019 draft). No run in the log shows the sentence forgotten; the only researcher/drafter runs with requestedEffort null after 30 October are none. (The tracked log has dates only; the untracked transcript puts the 018 draft's first turn at 2026-10-30T09:00:20Z, after 3a1d3be at 08:52:29Z.) The phrase implies lapses the log does not record. Also, every one of those runs also had the 4-or-5-facts prompt rule from the same commit, so the log cannot credit the effort sentence alone.",
       "fix": "\"The 1 sentence in CLAUDE.md that told the main session to launch these agents at medium did the same job from 30 October: all 3 researcher and drafter runs since were launched at medium. The setting in the file removes the need to remember.\" Then fix the second sentence per the next claim."
     },
     {
@@ -132,16 +132,16 @@
       "evidence": "sub-agents: the effort field \"Overrides the session effort level\""
     },
     {
-      "claim": "Commit de2237d, 30 October, added to CLAUDE.md: \"Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more\"",
+      "claim": "Commit 3a1d3be, 30 October, added to CLAUDE.md: \"Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more\"",
       "kind": "repo",
       "verdict": "SUPPORTED",
-      "evidence": "git show de2237d -- CLAUDE.md (2026-10-30 16:52:29 +0800): '+... Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more; the other agents follow the session.'"
+      "evidence": "git show 3a1d3be -- CLAUDE.md (2026-10-30 16:52:29 +0800): '+... Launch the exhibit-researcher and the exhibit-drafter at medium effort (the Agent tool's `effort`) unless the human asks for more; the other agents follow the session.'"
     },
     {
       "claim": "The 3 researcher and drafter runs after it, 018's draft and 019's research and draft, each carry \"requestedEffort\":\"medium\"",
       "kind": "repo",
       "verdict": "SUPPORTED",
-      "evidence": "reports/model-log.jsonl:71, :77, :78 each \"requestedEffort\":\"medium\"; no other exhibit-researcher or exhibit-drafter line after 30 October. The tracked log gives only the date for :71; the order against de2237d comes from the untracked subagent transcript (first turn 2026-10-30T09:00:20Z vs commit 08:52:29Z)."
+      "evidence": "reports/model-log.jsonl:71, :77, :78 each \"requestedEffort\":\"medium\"; no other exhibit-researcher or exhibit-drafter line after 30 October. The tracked log gives only the date for :71; the order against 3a1d3be comes from the untracked subagent transcript (first turn 2026-10-30T09:00:20Z vs commit 08:52:29Z)."
     },
     {
       "claim": "019's research took 170 seconds",
@@ -217,7 +217,7 @@
       "claim": "The line exists because of lesson 002's failure",
       "kind": "repo",
       "verdict": "SUPPORTED",
-      "evidence": "src/content/lessons/002-subagents.md:85-89 (What went wrong: the 018 research at max); de2237d message: 'add note 003 on the 39-minute research run ... the researcher and the drafter launch at medium effort'"
+      "evidence": "src/content/lessons/002-subagents.md:85-89 (What went wrong: the 018 research at max); 3a1d3be message: 'add note 003 on the 39-minute research run ... the researcher and the drafter launch at medium effort'"
     },
     {
       "claim": "On 30 October no agent file set an effort and the session was at max",
@@ -241,7 +241,7 @@
       "claim": "\"The fix was the CLAUDE.md sentence.\"",
       "kind": "repo",
       "verdict": "NOT SUPPORTED",
-      "evidence": "de2237d changed 1 CLAUDE.md paragraph with 4 rules: research prompts ask for 4 or 5 facts, medium effort at launch, a run past about 10 minutes gets checked, walled pages fetched by the main session. Note 003:43-51 'What changes' lists all 4; lesson 002:89 says \"CLAUDE.md now says research prompts ask for 4 or 5 facts, and the researcher and drafter are launched at medium effort ... A research run past about 10 minutes gets told to report what it has.\" Since note 003 says the log can't separate prompt size from effort, naming the effort sentence alone as the fix contradicts the caveat the lesson just quoted. The same applies to 'What it does here', which sets 019's 170 seconds beside the effort sentence; that run also had the 4-or-5-facts rule.",
+      "evidence": "3a1d3be changed 1 CLAUDE.md paragraph with 4 rules: research prompts ask for 4 or 5 facts, medium effort at launch, a run past about 10 minutes gets checked, walled pages fetched by the main session. Note 003:43-51 'What changes' lists all 4; lesson 002:89 says \"CLAUDE.md now says research prompts ask for 4 or 5 facts, and the researcher and drafter are launched at medium effort ... A research run past about 10 minutes gets told to report what it has.\" Since note 003 says the log can't separate prompt size from effort, naming the effort sentence alone as the fix contradicts the caveat the lesson just quoted. The same applies to 'What it does here', which sets 019's 170 seconds beside the effort sentence; that run also had the 4-or-5-facts rule.",
       "fix": "\"The fix was a CLAUDE.md paragraph: 4 or 5 facts per research prompt, the researcher and drafter at medium, and a check on any run past 10 minutes.\""
     },
     {

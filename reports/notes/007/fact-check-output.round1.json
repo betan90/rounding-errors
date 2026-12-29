@@ -390,7 +390,7 @@
     {
       "id": 49,
       "claim": "The commit was made at 15:30:56 by Claude Haiku 5.5.",
-      "source": "this repository's git history, commit 74faf9e; reports/model-log.jsonl",
+      "source": "this repository's git history, commit ff2e559; reports/model-log.jsonl",
       "passage": "commit: Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030 ... \"agent\":\"committer\",\"task\":\"Commit and push exhibit 035 and the final checks\",\"exhibit\":\"035\",\"comparison\":false,\"models\":[\"claude-haiku-5-5\"]",
       "verdict": "SUPPORTED",
       "notes": "Git stamps the commit 1798039856, which is 15:30:56 UTC."
@@ -401,7 +401,7 @@
       "source": "https://api.github.com/repos/betan90/rounding-errors/actions/runs/51369908820",
       "passage": "run_started_at: 2026-12-23T15:32:33Z ... updated_at: 2026-12-23T15:33:33Z",
       "verdict": "SUPPORTED",
-      "notes": "GitHub lists the run as completed with success on commit 9218b7d; from 01:00:22 to 15:33:33 is 14 hours 33 minutes 11 seconds."
+      "notes": "GitHub lists the run as completed with success on commit b2e0a03; from 01:00:22 to 15:33:33 is 14 hours 33 minutes 11 seconds."
     },
     {
       "id": 51,

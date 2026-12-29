@@ -102,7 +102,7 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ## Session 9 (23 October): exhibits 016 and 017
 
-*Not written up yet. The commits are 642dcbe and 0fa5482 (the 2 exhibits), 59f09ad, a8b9567 and d596c66 (the second opinion reading full source texts), and df00590 ("How it got here" on /methodology).*
+*Not written up yet. The commits are 0f40b09 and 9882655 (the 2 exhibits), b07125e, e2f6a01 and a968f33 (the second opinion reading full source texts), and 9df4e57 ("How it got here" on /methodology).*
 
 ---
 
@@ -120,4 +120,4 @@ Sessions 2 onward were drafted with Claude from the git history, the archived re
 
 ## After session 10 (3 November to 9 December)
 
-*Not written up yet. What happened, from git: exhibits 018 and 019 (a4756da, d933f5e, 3 November); the model-generation benchmarks and note 004 (627decb to 5df82c1, 5 November); the pivot to lessons and /stack (75d32a6, 14 November); lessons 008 to 012, the deploy guard and the model-log backfill (c642c9c, 858bec6, 15 November); the exhibits leading again, each ending with how it was made (deefe3d, 30 November); exhibit 020 and the fact-checker's clock (e0007b4, 4c3fc68, 3 December); exhibit 021, the pdf-text MCP server, lesson 013 and note 005 (41df64a, 3ef8dbf, 33f5712, 9 December). /methodology's "How it got here" gives the reasons for each tooling change.*
+*Not written up yet. What happened, from git: exhibits 018 and 019 (6252369, c30cc41, 3 November); the model-generation benchmarks and note 004 (4e99b5c to 3ee2446, 5 November); the pivot to lessons and /stack (4de1846, 14 November); lessons 008 to 012, the deploy guard and the model-log backfill (4f5b28d, fc8f8df, 15 November); the exhibits leading again, each ending with how it was made (3f093f6, 30 November); exhibit 020 and the fact-checker's clock (ed04b30, bb1c9fe, 3 December); exhibit 021, the pdf-text MCP server, lesson 013 and note 005 (2643808, ec0ff78, 19859e5, 9 December). /methodology's "How it got here" gives the reasons for each tooling change.*

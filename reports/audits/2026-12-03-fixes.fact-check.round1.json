@@ -7,17 +7,17 @@
       "id": 1,
       "claim": "010 source entry (git history): \"First commits: exhibits 001 and 002 on 2026-07-11, as HTML pages before the site moved to Astro, 003 on 2026-07-12, 004 on 2026-07-13, 005 on 2026-07-17, 006 on 2026-07-25, 007 on 2026-08-01, 008 and 009 on 2026-08-12.\"",
       "source": "Rounding Errors repository, git history of src/content/exhibits/ (fixes-evidence.txt; .git/logs/HEAD)",
-      "passage": "14d97cc 2026-07-11T18:39:53+08:00 Initial commit: exhibit 001 (Ireland) ... 660046a 2026-07-11T23:01:02+08:00 Add exhibit 002: Argentina, with cross-exhibit nav ... 639a858 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections ... 037fa73 2026-07-13T08:18:54+08:00 Add exhibit 004: US ice cream/polio correlation, with chart",
+      "passage": "be9cacd 2026-07-11T18:39:53+08:00 Initial commit: exhibit 001 (Ireland) ... 79de988 2026-07-11T23:01:02+08:00 Add exhibit 002: Argentina, with cross-exhibit nav ... 551e450 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections ... bce19d4 2026-07-13T08:18:54+08:00 Add exhibit 004: US ice cream/polio correlation, with chart",
       "verdict": "SUPPORTED",
-      "notes": "index.html and exhibit-002-argentina.html were first added on 2026-07-11, 003-china.md first in 639a858 on 2026-07-12, and the reflog epochs for 004 to 009 fall on the stated days in both UTC and +08:00."
+      "notes": "index.html and exhibit-002-argentina.html were first added on 2026-07-11, 003-china.md first in 551e450 on 2026-07-12, and the reflog epochs for 004 to 009 fall on the stated days in both UTC and +08:00."
     },
     {
       "id": 2,
       "claim": "010 source entry (corrections.ts): \"Exhibits 001 and 007 have entries added on 2026-11-05, and 004 has 2 added on 2026-11-14.\"",
       "source": "Rounding Errors repository, src/data/corrections.ts (fixes-evidence.txt)",
-      "passage": "23d7a6c 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes",
+      "passage": "11ce2b9 2026-11-05T22:42:17+08:00 Correct exhibits 010, 007 and 001; archive 010's fact-check ... $ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 4de1846 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes",
       "verdict": "SUPPORTED",
-      "notes": "Both 004 entries arrived in 75d32a6 (the only commit changing that string's count) and 001's 2026-08-03 entry in 23d7a6c, though the line leaves out 001's second entry, also added on 2026-11-14."
+      "notes": "Both 004 entries arrived in 4de1846 (the only commit changing that string's count) and 001's 2026-08-03 entry in 11ce2b9, though the line leaves out 001's second entry, also added on 2026-11-14."
     },
     {
       "id": 3,
@@ -79,9 +79,9 @@
       "id": 10,
       "claim": "010 entry, whatWasWrong: \"Exhibit 004 has had 2 entries on this page since 2026-11-14, so the count is 5.\"",
       "source": "Rounding Errors repository, src/data/corrections.ts and its git history (fixes-evidence.txt)",
-      "passage": "$ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 75d32a6 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes",
+      "passage": "$ git log --format=\"%h %cI %s\" -S\"exhibit: '004'\" -- src/data/corrections.ts ... 4de1846 2026-11-14T17:12:07+08:00 Pivot the site to teaching Claude Code: lessons, /stack, Fable 5.2 benchmark, audit fixes",
       "verdict": "SUPPORTED",
-      "notes": "Both 004 entries arrived in 75d32a6 on 2026-11-14 (09:12Z), and the audit dates its deploy to the same day."
+      "notes": "Both 004 entries arrived in 4de1846 on 2026-11-14 (09:12Z), and the audit dates its deploy to the same day."
     },
     {
       "id": 11,
@@ -93,11 +93,11 @@
     },
     {
       "id": 12,
-      "claim": "010 entry, whatWasWrong: \"Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in 14d97cc and 660046a, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.\"",
+      "claim": "010 entry, whatWasWrong: \"Exhibits 001 and 002 were first committed on 2026-07-11, as HTML pages, in be9cacd and 79de988, and went live that day; 2026-07-12 is when the site moved to Astro and their markdown files were added.\"",
       "source": "Rounding Errors repository, git history; GitHub pages-build-deployment runs (fixes-evidence.txt)",
-      "passage": "29157149444 head 660046a created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... $ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/001-ireland.md ... 639a858 2026-07-12T21:17:14+08:00",
+      "passage": "29157149444 head 79de988 created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head be9cacd created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... $ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/001-ireland.md ... 551e450 2026-07-12T21:17:14+08:00",
       "verdict": "SUPPORTED",
-      "notes": "Both HTML commits and their successful Pages runs fall on 2026-07-11 in UTC and +08:00, and both .md files were first added in 639a858, the Astro migration."
+      "notes": "Both HTML commits and their successful Pages runs fall on 2026-07-11 in UTC and +08:00, and both .md files were first added in 551e450, the Astro migration."
     },
     {
       "id": 13,
@@ -109,17 +109,17 @@
     },
     {
       "id": 14,
-      "claim": "010 entry, howItGotHere: \"The 004 entries came later, in 75d32a6, with no recount here, and the fixes of 2026-11-05 and 2026-11-14 changed 2 of the 3 places that state the 8.\"",
+      "claim": "010 entry, howItGotHere: \"The 004 entries came later, in 4de1846, with no recount here, and the fixes of 2026-11-05 and 2026-11-14 changed 2 of the 3 places that state the 8.\"",
       "source": "Rounding Errors repository, src/data/corrections.ts; reports/audits/2026-12-03.md",
       "passage": "The verdict was fixed on 2026-11-05 and the closing note on 2026-11-14; this is the third copy of the same count, and the usual miss.",
       "verdict": "SUPPORTED",
-      "notes": "75d32a6 added the 004 entries without touching 010's count, and the verdict and closing note were changed on the 2 stated dates."
+      "notes": "4de1846 added the 004 entries without touching 010's count, and the verdict and closing note were changed on the 2 stated dates."
     },
     {
       "id": 15,
       "claim": "010 entry, howItGotHere: \"The commit dates match the history of the markdown files, which starts at the migration, so 001 and 002 were a day late from the start.\"",
       "source": "Rounding Errors repository, git history (fixes-evidence.txt)",
-      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/002-argentina.md ... 639a858 2026-07-12T21:17:14+08:00 ... $ git log --diff-filter=A --format=\"%h %cI\" -- exhibit-002-argentina.html ... 660046a 2026-07-11T23:01:02+08:00",
+      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- src/content/exhibits/002-argentina.md ... 551e450 2026-07-12T21:17:14+08:00 ... $ git log --diff-filter=A --format=\"%h %cI\" -- exhibit-002-argentina.html ... 79de988 2026-07-11T23:01:02+08:00",
       "verdict": "SUPPORTED",
       "notes": "The old 2026-07-12 matches the .md history, and the HTML commits a day earlier always existed, so the line was wrong from the start."
     },
@@ -141,17 +141,17 @@
     },
     {
       "id": 18,
-      "claim": "/corrections/ entry, whatItSaid: \"The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 639a858 on 2026-07-12'.\"",
+      "claim": "/corrections/ entry, whatItSaid: \"The 2026-11-14 entry on exhibit 001: 'Exhibit 001 went live on 2026-07-12'. The 'How this exhibit was made' sections of exhibits 001 and 002: 'First committed in 551e450 on 2026-07-12'.\"",
       "source": "Rounding Errors repository, committed corrections.ts (scratchpad clone of HEAD); reports/audits/2026-12-03.md",
-      "passage": "\"Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. ... The built pages for both say \"First committed in 639a858 on 2026-07-12\", the Astro migration",
+      "passage": "\"Exhibit 001 went live on 2026-07-12 and its archived check is dated 2026-08-01. ... The built pages for both say \"First committed in 551e450 on 2026-07-12\", the Astro migration",
       "verdict": "SUPPORTED",
       "notes": "The committed entry and the audit's reading of the built panels match the quotes."
     },
     {
       "id": 19,
-      "claim": "/corrections/ entry, whatWasWrong: \"001 was first committed in 14d97cc and 002 in 660046a, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 639a858, on 2026-07-12, moved the site to Astro and added their markdown files.\"",
+      "claim": "/corrections/ entry, whatWasWrong: \"001 was first committed in be9cacd and 002 in 79de988, both on 2026-07-11 as HTML pages, and both went live that day through GitHub Pages runs 29149774934 and 29157149444. 551e450, on 2026-07-12, moved the site to Astro and added their markdown files.\"",
       "source": "Rounding Errors repository, git history; GitHub pages-build-deployment runs (fixes-evidence.txt)",
-      "passage": "29157149444 head 660046a created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... 639a858 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections",
+      "passage": "29157149444 head 79de988 created 2026-07-11T15:00:45Z updated 2026-07-11T15:01:19Z success ... 29149774934 head be9cacd created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success ... 551e450 2026-07-12T21:17:14+08:00 Migrate site to Astro with content collections",
       "verdict": "SUPPORTED",
       "notes": "The run IDs, heads, success status and dates match the gh output."
     },
@@ -165,9 +165,9 @@
     },
     {
       "id": 21,
-      "claim": "/corrections/ entry, whatItSaysNow: \"The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in 14d97cc on 2026-07-11, as index.html' and 'First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.\"",
+      "claim": "/corrections/ entry, whatItSaysNow: \"The entry: 'Exhibit 001 went live on 2026-07-11'. The sections: 'First committed in be9cacd on 2026-07-11, as index.html' and 'First committed in 79de988 on 2026-07-11, as exhibit-002-argentina.html'. 001's archived check is dated 2026-08-01 either way.\"",
       "source": "src/data/corrections.ts (working tree); dist/exhibits/001-ireland/index.html; dist/exhibits/002-argentina/index.html",
-      "passage": "Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/14d97cc5be11051935090647d31427033cfd4e82\">14d97cc</a> on 2026-07-11, as <code>index.html</code> ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/660046a58c8cb248408b55bf9033b32f62911226\">660046a</a> on 2026-07-11, as <code>exhibit-002-argentina.html</code>",
+      "passage": "Exhibit 001 went live on 2026-07-11 and its archived check is dated 2026-08-01. ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/be9cacd32a2b5c10458329b3da2af77731eb82d0\">be9cacd</a> on 2026-07-11, as <code>index.html</code> ... First committed in <a class=\"inline\" href=\"https://github.com/betan90/rounding-errors/commit/79de9888cfab29a12bbe8ef5e4853de5615c3e25\">79de988</a> on 2026-07-11, as <code>exhibit-002-argentina.html</code>",
       "verdict": "SUPPORTED",
       "notes": "The working-tree entry and both built pages say exactly this."
     },
@@ -189,11 +189,11 @@
     },
     {
       "id": 24,
-      "claim": "/methodology/ entry, whatWasWrong: \"Since commit c642c9c on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files.\"",
+      "claim": "/methodology/ entry, whatWasWrong: \"Since commit 4f5b28d on 2026-11-15, the exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium in their agent files.\"",
       "source": "Rounding Errors repository, .claude/agents/ and git history (fixes-evidence.txt)",
-      "passage": "$ git log --format=\"%h %aI %cI\" -S\"effort: medium\" -- .claude/agents/ ... c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "passage": "$ git log --format=\"%h %aI %cI\" -S\"effort: medium\" -- .claude/agents/ ... 4f5b28d 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
       "verdict": "SUPPORTED",
-      "notes": "c642c9c is the only commit that changed 'effort: medium' in .claude/agents/, dated 2026-11-15 in UTC (00:19Z) and +08:00, and exactly those 3 files carry it."
+      "notes": "4f5b28d is the only commit that changed 'effort: medium' in .claude/agents/, dated 2026-11-15 in UTC (00:19Z) and +08:00, and exactly those 3 files carry it."
     },
     {
       "id": 25,
@@ -205,11 +205,11 @@
     },
     {
       "id": 26,
-      "claim": "/methodology/ entry, howItGotHere: \"The line was written on 2026-10-30, when it was true, and c642c9c did not update it.\"",
+      "claim": "/methodology/ entry, howItGotHere: \"The line was written on 2026-10-30, when it was true, and 4f5b28d did not update it.\"",
       "source": "Rounding Errors repository, git history of src/data/methodology.mjs (fixes-evidence.txt); reports/audits/2026-12-03.md",
-      "passage": "$ git log --format=\"%h %cI\" -S\"No agent file sets an effort\" -- src/data/methodology.mjs ... 60f43e1 2026-10-30T12:56:02+08:00 ... 4fb4f2b 2026-10-30T12:55:41+08:00 ... True when written, stale since 15 November.",
+      "passage": "$ git log --format=\"%h %cI\" -S\"No agent file sets an effort\" -- src/data/methodology.mjs ... a73b341 2026-10-30T12:56:02+08:00 ... 6fbfba4 2026-10-30T12:55:41+08:00 ... True when written, stale since 15 November.",
       "verdict": "SUPPORTED",
-      "notes": "Both commits that changed the phrase's count are dated 2026-10-30 (the second is the eras row copy at :302 of HEAD), and the line was unchanged at 8a532eb."
+      "notes": "Both commits that changed the phrase's count are dated 2026-10-30 (the second is the eras row copy at :302 of HEAD), and the line was unchanged at b396813."
     },
     {
       "id": 27,
@@ -237,19 +237,19 @@
     },
     {
       "id": 30,
-      "claim": "/stack/ entry, whatWasWrong: \"3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit c642c9c on 2026-11-15.\"",
+      "claim": "/stack/ entry, whatWasWrong: \"3 do. The exhibit-researcher, the exhibit-drafter and the lesson-drafter have set effort: medium since commit 4f5b28d on 2026-11-15.\"",
       "source": "Rounding Errors repository, .claude/agents/ and git history (fixes-evidence.txt)",
-      "passage": "c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... $ grep -l \"^effort:\" .claude/agents/*.md ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
+      "passage": "4f5b28d 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... $ grep -l \"^effort:\" .claude/agents/*.md ... .claude/agents/exhibit-drafter.md ... .claude/agents/exhibit-researcher.md ... .claude/agents/lesson-drafter.md",
       "verdict": "SUPPORTED",
-      "notes": "Exactly 3 files set effort, all from c642c9c."
+      "notes": "Exactly 3 files set effort, all from 4f5b28d."
     },
     {
       "id": 31,
-      "claim": "/stack/ entry, howItGotHere: \"The row was written in 75d32a6 on 2026-11-14, the day before, and c642c9c did not update it.\"",
+      "claim": "/stack/ entry, howItGotHere: \"The row was written in 4de1846 on 2026-11-14, the day before, and 4f5b28d did not update it.\"",
       "source": "Rounding Errors repository, git history of src/data/stack.mjs (fixes-evidence.txt)",
-      "passage": "$ git log --format=\"%h %cI\" -S\"None names an effort level\" -- src/data/stack.mjs ... 75d32a6 2026-11-14T17:12:07+08:00",
+      "passage": "$ git log --format=\"%h %cI\" -S\"None names an effort level\" -- src/data/stack.mjs ... 4de1846 2026-11-14T17:12:07+08:00",
       "verdict": "SUPPORTED",
-      "notes": "75d32a6 is the only commit that changed the phrase, on 2026-11-14, a day before c642c9c, and the row was unchanged at HEAD."
+      "notes": "4de1846 is the only commit that changed the phrase, on 2026-11-14, a day before 4f5b28d, and the row was unchanged at HEAD."
     },
     {
       "id": 32,
@@ -271,7 +271,7 @@
       "id": 34,
       "claim": "corrections.ts 2026-11-14 entry on 001, as changed: \"Exhibit 001 went live on 2026-07-11\"",
       "source": "GitHub pages-build-deployment runs (fixes-evidence.txt)",
-      "passage": "29149774934 head 14d97cc created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success",
+      "passage": "29149774934 head be9cacd created 2026-07-11T10:42:26Z updated 2026-07-11T10:43:07Z success",
       "verdict": "SUPPORTED",
       "notes": "001's first deploy succeeded on 2026-07-11, which matches its date field."
     },
@@ -279,7 +279,7 @@
       "id": 35,
       "claim": "methodology.mjs log-models.mjs why: \"No agent file set an effort until 15 November 2026, so effort followed the session\"",
       "source": "Rounding Errors repository, git history (fixes-evidence.txt); src/pages/methodology.astro:215; CLAUDE.md; reports/model-log.jsonl",
-      "passage": "c642c9c 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... Until 14 November 2026 no agent file named an effort level, so every run below followed whatever the session was set to ... {\"date\":\"2026-11-14\",\"agent\":\"lesson-drafter\",\"task\":\"Draft lesson 010 writing an agent\"",
+      "passage": "4f5b28d 2026-11-15T08:19:37+08:00 2026-11-15T08:19:37+08:00 ... Until 14 November 2026 no agent file named an effort level, so every run below followed whatever the session was set to ... {\"date\":\"2026-11-14\",\"agent\":\"lesson-drafter\",\"task\":\"Draft lesson 010 writing an agent\"",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "15 November is the commit date, but the same /methodology page (methodology.astro:215) says 'Until 14 November 2026', CLAUDE.md says 'since 14 November 2026', and the lesson-drafter was running from its then-uncommitted file on 2026-11-14, so the page now gives 2 dates for 1 event."
     },
@@ -293,19 +293,19 @@
     },
     {
       "id": 37,
-      "claim": "001 'How this exhibit was made': \"First committed in 14d97cc on 2026-07-11, as index.html\"",
+      "claim": "001 'How this exhibit was made': \"First committed in be9cacd on 2026-07-11, as index.html\"",
       "source": "dist/exhibits/001-ireland/index.html; git history (fixes-evidence.txt)",
-      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- index.html ... 14d97cc 2026-07-11T18:39:53+08:00",
+      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- index.html ... be9cacd 2026-07-11T18:39:53+08:00",
       "verdict": "SUPPORTED",
-      "notes": "The built page renders this line, and index.html was first added in 14d97cc, 'Initial commit: exhibit 001 (Ireland)'."
+      "notes": "The built page renders this line, and index.html was first added in be9cacd, 'Initial commit: exhibit 001 (Ireland)'."
     },
     {
       "id": 38,
-      "claim": "002 'How this exhibit was made': \"First committed in 660046a on 2026-07-11, as exhibit-002-argentina.html\"",
+      "claim": "002 'How this exhibit was made': \"First committed in 79de988 on 2026-07-11, as exhibit-002-argentina.html\"",
       "source": "dist/exhibits/002-argentina/index.html; git history (fixes-evidence.txt)",
-      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- exhibit-002-argentina.html ... 660046a 2026-07-11T23:01:02+08:00",
+      "passage": "$ git log --diff-filter=A --format=\"%h %cI\" -- exhibit-002-argentina.html ... 79de988 2026-07-11T23:01:02+08:00",
       "verdict": "SUPPORTED",
-      "notes": "The built page renders this line, and the file was first added in 660046a, which is 15:01Z on 2026-07-11."
+      "notes": "The built page renders this line, and the file was first added in 79de988, which is 15:01Z on 2026-07-11."
     }
   ]
 }

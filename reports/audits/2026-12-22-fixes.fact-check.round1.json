@@ -161,7 +161,7 @@
       "source": "Disclosures of 025 and 026; evidence.txt sections 3 and 5",
       "passage": "The fact-checker agent and the DeepSeek second opinion did not run on this exhibit. | The fact-checker agent ran on 15 December 2026, after publication, and its findings were applied the same day.",
       "verdict": "SUPPORTED",
-      "notes": "reports/ at 45af9c9 has no fact-check for 024 or 025 and no DeepSeek file; that 026's check came after it went live rests on its disclosure, note 006 and the fix at 09:49:44 UTC, because the report's own typed time, 06:30 UTC, is earlier than the exhibit."
+      "notes": "reports/ at e2630d8 has no fact-check for 024 or 025 and no DeepSeek file; that 026's check came after it went live rests on its disclosure, note 006 and the fix at 09:49:44 UTC, because the report's own typed time, 06:30 UTC, is earlier than the exhibit."
     },
     {
       "id": 21,
@@ -181,7 +181,7 @@
     },
     {
       "id": 23,
-      "claim": "030, new source entry: in 45af9c9 reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6; runs 49508877163 and 49515679477",
+      "claim": "030, new source entry: in e2630d8 reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6; runs 49508877163 and 49515679477",
       "source": "evidence.txt sections 1 and 5",
       "passage": "reports/026-mexico-homicides/fact-check-output.round1.json | reports/027-germany-census/fact-check-output.round1.json | reports/028-spain-portugal-border/fact-check-output.round1.json | reports/028-spain-portugal-border/fact-check-output.round2.json | reports/029-global-fish-catch/fact-check-output.round1.json",
       "verdict": "SUPPORTED",
@@ -207,7 +207,7 @@
       "id": 26,
       "claim": "corrections.ts, '/' entry, howItGotHere: 'The lines described the only route there was until 2026-12-13.'",
       "source": "evidence.txt section 3; reports/audits/2026-12-22.md",
-      "passage": "93a4705 | Claude | 2026-12-11T13:51:32Z | Explain each step of \"How this exhibit was made\" in plain words | 17 were made in Claude Duet (93a4705 to 863eec3)",
+      "passage": "e7a15f8 | Claude | 2026-12-11T13:51:32Z | Explain each step of \"How this exhibit was made\" in plain words | 17 were made in Claude Duet (e7a15f8 to 39d9665)",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "2026-12-13 is right for exhibits, but the quoted push and deploy line was already untrue on 2026-12-11, the date the '/methodology/' entry gives for the first of the 17 commits that reached main from elsewhere."
     },
@@ -239,7 +239,7 @@
       "id": 30,
       "claim": "corrections.ts, '/methodology/' entry: the guard 'stopped none of the 17 commits that reached main from elsewhere between 2026-12-11 and 2026-12-21'",
       "source": "evidence.txt section 3",
-      "passage": "93a4705 | Claude | 2026-12-11T13:51:32Z | 863eec3 | Claude | 2026-12-21T15:39:53Z",
+      "passage": "e7a15f8 | Claude | 2026-12-11T13:51:32Z | 39d9665 | Claude | 2026-12-21T15:39:53Z",
       "verdict": "SUPPORTED",
       "notes": "17 commits are listed, all by Claude, and those are the first and last dates."
     },
@@ -255,17 +255,17 @@
       "id": 32,
       "claim": "corrections.ts, '/methodology/' entry, and the CHECKED_LATE comment in exhibitRecord.mjs: 011 and 026 were checked on the day they went live, after they were live (011 live 09:54, checked 10:04; 026 live 09:34, check applied 09:49 UTC)",
       "source": "evidence.txt sections 1, 2, 3 and 15",
-      "passage": "37193592917\t84eae87\t2026-10-04T09:53:28Z\t2026-10-04T09:54:00Z\tsuccess | 59a0e0a | 2026-10-04T18:04:36+08:00 | Fact-check exhibit 011, fix 3 findings, log the correction | bf3624c | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
+      "passage": "37193592917\t84eae87\t2026-10-04T09:53:28Z\t2026-10-04T09:54:00Z\tsuccess | 2719b2c | 2026-10-04T18:04:36+08:00 | Fact-check exhibit 011, fix 3 findings, log the correction | 518b1ce | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
       "verdict": "SUPPORTED",
       "notes": "18:04:36+08:00 is 10:04:36 UTC, and all 4 times match."
     },
     {
       "id": 33,
-      "claim": "corrections.ts, '/methodology/' entry, howItGotHere: the history row was written in cee895e on 2026-12-14; 91aa9cd, the same day, taught the panel about Claude Duet 'in its summary and its first line, and not in the rest'",
+      "claim": "corrections.ts, '/methodology/' entry, howItGotHere: the history row was written in 3193444 on 2026-12-14; e41bb50, the same day, taught the panel about Claude Duet 'in its summary and its first line, and not in the rest'",
       "source": "evidence.txt sections 8 and 9",
-      "passage": "91aa9cd 2026-12-14T15:15:54Z Tag exhibits made in Claude Duet: 024 and 025, and new ones by default | cee895e | Claude | 2026-12-14T15:16:00Z | Add the Claude Duet exhibits to /methodology's history",
+      "passage": "e41bb50 2026-12-14T15:15:54Z Tag exhibits made in Claude Duet: 024 and 025, and new ones by default | 3193444 | Claude | 2026-12-14T15:16:00Z | Add the Claude Duet exhibits to /methodology's history",
       "verdict": "SUPPORTED",
-      "notes": "The only visible lines the diff of 91aa9cd changes are the summary and noRunsPlain."
+      "notes": "The only visible lines the diff of e41bb50 changes are the summary and noRunsPlain."
     },
     {
       "id": 34,
@@ -277,16 +277,16 @@
     },
     {
       "id": 35,
-      "claim": "corrections.ts, '/stack/' entry: 3 SubagentStop hooks since 4c3fc68 on 2026-12-03, 2 when the rows were written in 75d32a6 on 2026-11-14, and no drafting folder for 024 to 030",
+      "claim": "corrections.ts, '/stack/' entry: 3 SubagentStop hooks since bb1c9fe on 2026-12-03, 2 when the rows were written in 4de1846 on 2026-11-14, and no drafting folder for 024 to 030",
       "source": "evidence.txt sections 6, 10, 11 and 12",
-      "passage": "-- 75d32a6 (2026-11-14) | -- HEAD (2026-12-21) | fact-checker | node \"$CLAUDE_PROJECT_DIR/scripts/stamp-checked-at.mjs\" --hook",
+      "passage": "-- 4de1846 (2026-11-14) | -- HEAD (2026-12-21) | fact-checker | node \"$CLAUDE_PROJECT_DIR/scripts/stamp-checked-at.mjs\" --hook",
       "verdict": "SUPPORTED",
       "notes": "Hooks, dates, folders and the quoted old rows all match."
     },
     {
       "id": 36,
       "claim": "corrections.ts, 024 entry, whatItSaid: the quoted lines, the Statistics Department credit, table 18, and a disclosure that did not mention the fact-checker",
-      "source": "old/024-before-fix.md and old/024-first-version-dc4a3ef.md",
+      "source": "old/024-before-fix.md and old/024-first-version-2463d2e.md",
       "passage": "Both start from customs records. | The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.",
       "verdict": "SUPPORTED",
       "notes": "Each quote and each described line is in the earlier versions."
@@ -326,7 +326,7 @@
     {
       "id": 41,
       "claim": "corrections.ts, 029 entry, whatWasWrong: the closing note stopped before what the FAO called the basic conclusions, and 'read as the FAO agreeing with the trend it had reservations about'",
-      "source": "old/029-first-version-d788904.md; 029-sciam.txt",
+      "source": "old/029-first-version-f6956aa.md; 029-sciam.txt",
       "passage": "The FAO, in a statement reported by Nature, agreed with the paper's basic conclusions.",
       "verdict": "SUPPORTED",
       "notes": "The old line followed 'falling about 3 times as fast since' and gave none of the FAO's own definition."
@@ -358,7 +358,7 @@
     {
       "id": 45,
       "claim": "corrections.ts, 026 entry of 2026-12-15, whatItSaid: the quoted opening, status, chart note and body lines, and 'INEGI's November figure was labelled final'",
-      "source": "old/026-first-version-105d72d.md",
+      "source": "old/026-first-version-4295032.md",
       "passage": "Mexico counts its murders twice. | INEGI, the same, final (10 November 2026)",
       "verdict": "SUPPORTED",
       "notes": "All 6 quotes and the label are in the first version."
@@ -382,7 +382,7 @@
     {
       "id": 48,
       "claim": "corrections.ts, 026 entry of 2026-12-15, caughtBy: 'claims 3, 16 and 24 to 27', given for the whole list of fixes",
-      "source": "evidence.txt section 7 (message of bf3624c); reports/026-mexico-homicides/fact-check-output.round1.json",
+      "source": "evidence.txt section 7 (message of 518b1ce); reports/026-mexico-homicides/fact-check-output.round1.json",
       "passage": "Opening line no longer reads as double-counting; INEGI's November figure is | (the SESNSP publishes monthly figures); presumed victims, 31 states and",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The 6 claims cover everything listed except the opening line, which no numbered claim mentions, and the entry omits that 'victims' became 'presumed victims', the other half of claim 16."
@@ -423,7 +423,7 @@
       "id": 53,
       "claim": "methodology.astro: 'The first 7 went live without a second opinion, and 2 of them without a fact-check.'",
       "source": "evidence.txt sections 1 and 3",
-      "passage": "49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess | bf3624c | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
+      "passage": "49508877163\t105d72d\t2026-12-15T09:33:08Z\t2026-12-15T09:34:02Z\tsuccess | 518b1ce | Claude | 2026-12-15T09:49:44Z | Apply the fact-checker's findings to exhibit 026",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "3 went live without one, because 026's came after it was live, and AboutMe, 030 and the '/' entry all count 026 separately."
     },
@@ -479,7 +479,7 @@
       "id": 60,
       "claim": "methodology.mjs, claudeDuet.publish: 'Nothing goes live until a person says yes, here in the Claude Duet chat. The session that made the exhibit then saves it to the repo and starts the deploy.'",
       "source": "src/content/notes/006-claude-duet-pipeline.md, line 12; evidence.txt sections 1 and 3",
-      "passage": "commits to a cloud copy of this repo, and publishes when I say so. | 1b914bb | Claude | 2026-12-18T01:35:28Z | 50221505751\t1b914bb\t2026-12-18T04:01:29Z",
+      "passage": "commits to a cloud copy of this repo, and publishes when I say so. | 718513d | Claude | 2026-12-18T01:35:28Z | 50221505751\t1b914bb\t2026-12-18T04:01:29Z",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "The yes is sourced, but saving after it is not: note 006 has the commit first, and 027's is dated 2 hours 26 minutes before its deploy."
     },

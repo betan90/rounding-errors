@@ -5,7 +5,7 @@
     {
       "id": 1,
       "claim": "Entry, what it said: 'Both start from customs records', and in the closing note 'Both offices started from customs records.'",
-      "source": "The first version, git dc4a3ef (saved as 024-dc4a3ef.md), and the published version, git 863eec3 (saved as head-024-bangladesh-exports.md)",
+      "source": "The first version, git 2463d2e (saved as 024-2463d2e.md), and the published version, git 39d9665 (saved as head-024-bangladesh-exports.md)",
       "passage": "Both start from customs records. || Both offices started from customs records.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim in both versions, lines 61 and 37."
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "claim": "Entry, what it said: 'The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.'",
-      "source": "git dc4a3ef and 863eec3, as saved",
+      "source": "git 2463d2e and 39d9665, as saved",
       "passage": "The bank's June 2024 report put exports for the same 10 months at $33.675 billion, down 5.43%.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim in both versions, line 65."
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "claim": "Entry, what it said: 'The rest of the balance of payments moved with it', the IMF 'says it also lowered trade credit in the financial account', and 'by the IMF's account the difference was between what was shipped and what was paid for.'",
-      "source": "git dc4a3ef and 863eec3, as saved",
+      "source": "git 2463d2e and 39d9665, as saved",
       "passage": "The rest of the balance of payments moved with it. || and says it also lowered trade credit in the financial account. || by the IMF's account the difference was between what was shipped and what was paid for.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim in both versions, lines 67, 73 and 37."
@@ -29,7 +29,7 @@
     {
       "id": 4,
       "claim": "Entry, what it said: 'under the commerce ministry', and in the disclosure 'The bureau's own website no longer serves its releases from 2024'",
-      "source": "git dc4a3ef and 863eec3, as saved",
+      "source": "git 2463d2e and 39d9665, as saved",
       "passage": "The Export Promotion Bureau, under the commerce ministry, releases monthly figures. || The bureau's own website no longer serves its releases from 2024, so its figures are taken from the bank's May 2024 report, which reprints them with the bureau as the source.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim in both versions, lines 61 and 56."
@@ -37,7 +37,7 @@
     {
       "id": 5,
       "claim": "Entry, what it said: 'The sources credited the June and July reports to the bank's Statistics Department and put the July balance of payments in table 18. The disclosure said the DeepSeek second opinion did not run, and did not mention the fact-checker.'",
-      "source": "git dc4a3ef and 863eec3, as saved",
+      "source": "git 2463d2e and 39d9665, as saved",
       "passage": "- name: \"Bangladesh Bank, Statistics Department\" || table 18, exports f.o.b. including EPZ of 43,364 for 2022-23 (revised) and 40,810 for 2023-24 (provisional) (p. 31). || The DeepSeek second opinion did not run on this exhibit.",
       "verdict": "SUPPORTED",
       "notes": "Lines 44, 48, 49 and 56 in both versions, and a search of both finds no mention of a fact-check."
@@ -53,7 +53,7 @@
     {
       "id": 7,
       "claim": "Entry, what was wrong: 'The 5.43% is the fall in another total in the same report, $36.64 billion, in its table of exports by category from the National Board of Revenue. The $33.675 billion fell 6.8%, from $36.139 billion, and the exhibit did not say that the report held both.'",
-      "source": "Bangladesh Bank, June 2024, table 12 (p. 22) and table 18 (p. 31); git 863eec3, as saved",
+      "source": "Bangladesh Bank, June 2024, table 12 (p. 22) and table 18 (p. 31); git 39d9665, as saved",
       "passage": "12. Category-wise breakdown of exports1 [...] 36637.38 [...] 38742.24 [...] Source: National Baord of Revenue [...] +12.51 -5.43 || July-April [...] of FY23R [...] 36139 59740 -2358 5892 8250 -2492 || July-April [...] of FY24P [...] 33675 52373 -3054 5182 8236 -3599",
       "verdict": "SUPPORTED",
       "notes": "36,637.38 over 38,742.24 is down 5.43% and 33,675 over 36,139 is down 6.82%, and the old text gives the first percentage beside the second total without naming another."
@@ -101,7 +101,7 @@
     {
       "id": 13,
       "claim": "Entry, how it got here: 'The June report's summary gives the 5.43% with no total beside it, and the exhibit set it against the balance of payments.'",
-      "source": "Bangladesh Bank, June 2024, p. 2; git 863eec3, as saved",
+      "source": "Bangladesh Bank, June 2024, p. 2; git 39d9665, as saved",
       "passage": "Merchandise commodity exports fell by 5.43 percent (y-o-y) during July-April of FY24.1 Merchandise imports declined by 13.05 percent during July-April of FY24 compared to the same period of the previous fiscal year.",
       "verdict": "SUPPORTED",
       "notes": "The summary goes straight from the percentage to imports, and line 65 of the old text puts it beside the $33.675 billion."
@@ -117,18 +117,18 @@
     {
       "id": 15,
       "claim": "Entry, how it got here: 'whether that is why the releases were called gone is not recorded'",
-      "source": "git dc4a3ef, as saved; src/ and reports/, searched for the bureau's website",
+      "source": "git 2463d2e, as saved; src/ and reports/, searched for the bureau's website",
       "passage": "The bureau's own website no longer serves its releases from 2024, so its figures are taken from the bank's May 2024 report, which reprints them with the bureau as the source.",
       "verdict": "SUPPORTED",
       "notes": "The first version states it without a reason, and the search finds none anywhere else."
     },
     {
       "id": 16,
-      "claim": "Entry, how it got here: 'All of it was in the first version, dc4a3ef, published from Claude Duet on 2026-12-13 with neither check.'",
-      "source": "git dc4a3ef, as saved; reports/audits/2026-12-22-fixes.fact-check.json; reports/audits/2026-12-22.md (the table under finding 1)",
-      "passage": "dc4a3ef author 2026-12-13T00:30:04Z committed 2026-12-13T00:30:04Z deployed 2026-12-13T00:31:22Z || | 024 | none | no | none | no DeepSeek, but not the missing fact-check (finding 4) |",
+      "claim": "Entry, how it got here: 'All of it was in the first version, 2463d2e, published from Claude Duet on 2026-12-13 with neither check.'",
+      "source": "git 2463d2e, as saved; reports/audits/2026-12-22-fixes.fact-check.json; reports/audits/2026-12-22.md (the table under finding 1)",
+      "passage": "2463d2e author 2026-12-13T00:30:04Z committed 2026-12-13T00:30:04Z deployed 2026-12-13T00:31:22Z || | 024 | none | no | none | no DeepSeek, but not the missing fact-check (finding 4) |",
       "verdict": "SUPPORTED",
-      "notes": "Every phrase in claims 1 to 5 is in the saved copy of dc4a3ef; the commit and deploy times are quoted from the audit-fixes check, since I have no tool for git."
+      "notes": "Every phrase in claims 1 to 5 is in the saved copy of 2463d2e; the commit and deploy times are quoted from the audit-fixes check, since I have no tool for git."
     },
     {
       "id": 17,
@@ -173,7 +173,7 @@
     {
       "id": 22,
       "claim": "Entry, what it says now: 'The opening, 'Bangladesh publishes its exports twice', is now '2 offices publish Bangladesh's exports', since the exhibit gives 4 totals.'",
-      "source": "git 863eec3, as saved; src/content/exhibits/024-bangladesh-exports.md",
+      "source": "git 39d9665, as saved; src/content/exhibits/024-bangladesh-exports.md",
       "passage": "Bangladesh publishes its exports twice. || 2 offices publish Bangladesh's exports.",
       "verdict": "SUPPORTED",
       "notes": "Line 61 then and line 72 now, and the 4 totals for the 10 months are $47.47 billion, $33.675 billion, $36.64 billion and $36.608 billion."
@@ -200,7 +200,7 @@
       "source": "Bangladesh Bank, May 2024 (p. 23) and June 2024 (p. 31); src/content/exhibits/024-bangladesh-exports.md",
       "passage": "3916.99 [...] 51542.70 || 33675 52373 -3054 5182 8236 -3599 || $13.8 billion / 29%",
       "verdict": "SUPPORTED",
-      "notes": "47,471.77 minus 33,675 is 13,796.77, or 29.06%, and the ledger row is the same as in 863eec3."
+      "notes": "47,471.77 minus 33,675 is 13,796.77, or 29.06%, and the ledger row is the same as in 39d9665."
     },
     {
       "id": 26,

@@ -3,7 +3,7 @@
 //
 // CLAUDE.md's rule is that publishing goes through the committer agent, after
 // a human says "commit and push". It was a request until 14 November 2026,
-// when the main session pushed commit 8eaf5c5 itself to fix a failed deploy.
+// when the main session pushed commit d356503 itself to fix a failed deploy.
 // This makes it a check: the hook runs before every Bash or PowerShell call,
 // and a `git push` that would reach main is denied unless the call comes from
 // the committer.

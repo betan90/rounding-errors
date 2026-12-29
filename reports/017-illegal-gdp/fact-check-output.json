@@ -577,7 +577,7 @@
     {
       "id": 79,
       "claim": "corrections entry on 017, whatItSaid: \"Of the 2 figures for 2010, £5.6 billion and £4,370m: 'ONS does not attribute the difference.' The disclosure called the comparison with 40 weeks of 52 'this site's arithmetic, not ONS's'. The MNC8 figures were from the release of 31 October 2025, which the exhibit called the last.\"",
-      "source": "exhibit 017 as deployed at 061389b on 2026-12-27 (saved copy, site-061389b); ONS v11 CSV (fetched live)",
+      "source": "exhibit 017 as deployed at 0675631 on 2026-12-27 (saved copy, site-0675631); ONS v11 CSV (fetched live)",
       "passage": "ONS does not attribute the difference. This site’s arithmetic: £4,370m is 78% of £5.6bn, and 40 weeks is 77% of 52. / The comparison of 78% with 40 weeks of 52 is this site's arithmetic, not ONS's. / MNC8 was last released on 31 October 2025. / \"Release date\",\"31-10-2025\"",
       "verdict": "SUPPORTED",
       "notes": "All 3 lines are on the page as it was live, the quotes are verbatim, and v11 is the release of 31 October 2025."
@@ -650,7 +650,7 @@
     {
       "id": 88,
       "claim": "corrections entry on /methodology/, whatItSaid: \"The auditor checks 'each exhibit against its own sources and the corrections log'. The foot of every exhibit, under 'How this exhibit was made', said it too: 'Every 4 sessions an auditor agent rechecks the whole site against its own sources and reports what no longer holds'.\"",
-      "source": "the site as deployed at 061389b on 2026-12-27 (saved copy, site-061389b: methodology/index.html and the 40 pages in exhibits/); src/components/MadeWith.astro, line 563",
+      "source": "the site as deployed at 0675631 on 2026-12-27 (saved copy, site-0675631: methodology/index.html and the 40 pages in exhibits/); src/components/MadeWith.astro, line 563",
       "passage": "each exhibit against its own sources and the corrections log / Every 4 sessions an auditor agent rechecks the whole site against its own sources and reports what no longer holds / (fixes.length > 0 || r.audits.length > 0 || r.comparisons.length > 0 || writeups.length > 0) && (",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING. Both quotes are verbatim, but the second is not on every exhibit. Its step shows only when an exhibit has a correction, an audit finding, a comparison or a write-up, which was 21 of the 40 pages on the deployed site. Fix, for the opening of the second sentence: 21 of the 40 exhibit pages, under 'How this exhibit was made', said it too:",
@@ -659,7 +659,7 @@
     {
       "id": 89,
       "claim": "corrections entry on /methodology/, whatWasWrong: \"The auditor is not asked to read the sources again. It checks that each exhibit agrees with what its own source list says, and that every source link still opens. A source that has changed since passes both.\"",
-      "source": ".claude/agents/auditor.md, checks 3 and 10, now, at 642dcbe (.worktrees/017-model-effort) and at 863eec3 (saved copy, site-863eec3); scripts/check-links.mjs",
+      "source": ".claude/agents/auditor.md, checks 3 and 10, now, at 0f40b09 (.worktrees/017-model-effort) and at 39d9665 (saved copy, site-39d9665); scripts/check-links.mjs",
       "passage": "`npm run check:links`. BROKEN is a finding. / Within each exhibit changed since the last audit (all exhibits on a first audit): do the body, ledger, verdict, verdictNote and the `text` of each source agree on every count and claim they share?",
       "verdict": "SUPPORTED",
       "notes": "Nothing in the agent file asks for a source to be opened and read, now or in the copies of 23 October and 21 December. Check 10 covers the exhibits changed since the last audit, which is enough for the sentence, because an exhibit nobody edits cannot drift from its own list."
@@ -667,10 +667,10 @@
     {
       "id": 90,
       "claim": "corrections entry on /methodology/, howItGotHere: \"The first line is as old as the page, 2026-10-10. The second came on 2026-12-11.\"",
-      "source": "the changelog on /methodology/ as deployed at 061389b on 2026-12-27 (saved copy, site-061389b); src/data/methodology.mjs at 642dcbe (.worktrees/017-model-effort, line 42) and at 863eec3 (saved copy, site-863eec3, line 256)",
-      "passage": "2026-10-10 · 6246d93 Fix 5 audit findings, log the 010 correction, audit every 4 sessions .claude/agents/auditor.md · .claude/settings.json · .github/workflows/deploy.yml · CLAUDE.md · scripts/audit-due.mjs · src/data/methodology.mjs / each exhibit against its own sources and the corrections log / 2026-12-11 · 93a4705 Explain each step of \"How this exhibit was made\" in plain words CLAUDE.md · scripts/check-methodology.mjs · src/data/methodology.mjs / auditor agent rechecks the whole site against its own sources",
+      "source": "the changelog on /methodology/ as deployed at 0675631 on 2026-12-27 (saved copy, site-0675631); src/data/methodology.mjs at 0f40b09 (.worktrees/017-model-effort, line 42) and at 39d9665 (saved copy, site-39d9665, line 256)",
+      "passage": "2026-10-10 · a3db1d7 Fix 5 audit findings, log the 010 correction, audit every 4 sessions .claude/agents/auditor.md · .claude/settings.json · .github/workflows/deploy.yml · CLAUDE.md · scripts/audit-due.mjs · src/data/methodology.mjs / each exhibit against its own sources and the corrections log / 2026-12-11 · e7a15f8 Explain each step of \"How this exhibit was made\" in plain words CLAUDE.md · scripts/check-methodology.mjs · src/data/methodology.mjs / auditor agent rechecks the whole site against its own sources",
       "verdict": "SUPPORTED",
-      "notes": "6246d93 added the auditor on 2026-10-10, 1 commit after the page and the same day, and the first line is word for word in the copy of 23 October, with 1 commit to that file in between, on the page's history. 93a4705 wrote the plain-words steps on 2026-12-11, and the second line is in the copy of 21 December. I have no tool that opens a commit, so git log -S on each sentence is still the direct proof."
+      "notes": "a3db1d7 added the auditor on 2026-10-10, 1 commit after the page and the same day, and the first line is word for word in the copy of 23 October, with 1 commit to that file in between, on the page's history. e7a15f8 wrote the plain-words steps on 2026-12-11, and the second line is in the copy of 21 December. I have no tool that opens a commit, so git log -S on each sentence is still the direct proof."
     },
     {
       "id": 91,
@@ -683,7 +683,7 @@
     {
       "id": 92,
       "claim": "corrections entry on /methodology/, whatItSaysNow: \"'Each exhibit against what its own source list says and the corrections log', and at the foot of every exhibit: 'an auditor agent checks that the whole site still agrees with itself and that every source link still opens'.\"",
-      "source": "src/data/methodology.mjs, lines 42 and 267; src/components/MadeWith.astro, line 563; the site as deployed at 061389b (saved copy, site-061389b)",
+      "source": "src/data/methodology.mjs, lines 42 and 267; src/components/MadeWith.astro, line 563; the site as deployed at 0675631 (saved copy, site-0675631)",
       "passage": "each exhibit against what its own source list says and the corrections log / an auditor agent checks that the whole site still agrees with itself and that every source link still opens / (fixes.length > 0 || r.audits.length > 0 || r.comparisons.length > 0 || writeups.length > 0) && (",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "BLOCKING, for the reason in row 88: the step is not at the foot of every exhibit. Both quotes match the file. Fix: The auditor checks 'each exhibit against what its own source list says and the corrections log'. The exhibit pages that have the line now say: 'an auditor agent checks that the whole site still agrees with itself and that every source link still opens'.",

@@ -28,7 +28,7 @@ Exemplars: src/content/exhibits/020-second-self-audit.md (same shape and same ki
 
 ### 1. The rerun of 23 October 2026 (all times UTC)
 - 16 exhibits, 001 to 009 and 011 to 017. 407 claims. 98 objections. Files: reports/NNN-slug/second-opinion.fulltext.json. The reviews are timed 13:21:06 to 14:01:16.
-- The method page, https://betan90.github.io/rounding-errors/methodology/, gained this in its history row "A second opinion that reads the source", word for word: "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page." Commit d596c66, 14:03:37. Live at 14:05:32 (deploy run 39966458975). The words stood until 28 December, when the row was corrected.
+- The method page, https://betan90.github.io/rounding-errors/methodology/, gained this in its history row "A second opinion that reads the source", word for word: "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page." Commit a968f33, 14:03:37. Live at 14:05:32 (deploy run 39966458975). The words stood until 28 December, when the row was corrected.
 - So the published 1 counted errors the fact-checker had missed. 20 of the 98 objections were to claims corrected on 28 December. The fact-checker had passed 6 of those 20 as supported and had doubted the other 14. On the method page's own test the count is therefore 6 more, not 20 more. Say this plainly, in the ledger note or the body, so nobody can say the 1 and the 20 are different things.
 - The 20, by exhibit: 1 on 001, 3 on 002, 4 on 003, 3 on 004, 2 on 006, 1 on 007, 3 on 008, 1 on 009, 2 on 017. The 6 the fact-checker had passed: 1 on 002, 3 on 008, 2 on 017.
 
@@ -36,7 +36,7 @@ Exemplars: src/content/exhibits/020-second-self-audit.md (same shape and same ki
 - The line, in the body: "ONS does not attribute the difference." (The Office for National Statistics had published 2 figures for the UK's prostitution market in 2010, £5.6 billion and £4,370 million.) The same line was also in the note under the table, so it is 2 of the claims.
 - The fact-checker marked it supported in all 4 of its rounds.
 - 13:01:56: DeepSeek, with only the fact-checker's passage, marked it NOT SUPPORTED.
-- 13:02:54: the exhibit was committed (0fa5482). 13:03:49: it was live (deploy run 39958033226).
+- 13:02:54: the exhibit was committed (9882655). 13:03:49: it was live (deploy run 39958033226).
 - 13:23:40: DeepSeek, now with the full sources, marked it NOT SUPPORTED again and wrote that the claim "contradicts the sources".
 - 14:03:37: the method page said DeepSeek had never caught an error the fact-checker missed.
 - From the first objection to that sentence is 61 minutes 41 seconds. "About an hour" is right.
@@ -98,7 +98,7 @@ Exemplars: src/content/exhibits/020-second-self-audit.md (same shape and same ki
 
 1. "Rounding Errors repository, reports/*/second-opinion.fulltext.json": the 16 reviews of 23 October 2026, 407 claims, 98 objections; the 2 on exhibit 017's line, and the words "contradicts the sources" (reports/017-illegal-gdp, claim 13). URL https://github.com/betan90/rounding-errors/tree/main/reports
 2. "Rounding Errors repository, reports/*/second-opinion-dissents.json and reports/C2-second-opinions/data.json": what became of each of the 463, and every count here, with the script that makes them. No separate URL, or the same.
-3. "Rounding Errors, methodology page" as it stood from 23 October to 28 December: commit d596c66, with the 2 quoted sentences. URL https://github.com/betan90/rounding-errors/commit/d596c66
+3. "Rounding Errors, methodology page" as it stood from 23 October to 28 December: commit a968f33, with the 2 quoted sentences. URL https://github.com/betan90/rounding-errors/commit/a968f33
 4. "Rounding Errors, note 001": URL https://betan90.github.io/rounding-errors/notes/001-second-opinion/
 5. "Rounding Errors, exhibits 003, 004, 008, 011 and 017": the lines, as first published, and the corrections page, https://betan90.github.io/rounding-errors/corrections/
 6. "GitHub Actions deploy runs": 39958033226 (017 live 13:03:49 UTC), 39966458975 (the method page live 14:05:32 UTC), 31555141661 (008 live 01:54:54 UTC on 12 August). URL https://github.com/betan90/rounding-errors/actions

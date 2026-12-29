@@ -173,17 +173,17 @@
     },
     {
       "id": 22,
-      "claim": "sources, repository: CLAUDE.md's 2 quoted phrases; at 45af9c9 reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6",
-      "source": "CLAUDE.md, line 30; reports/audits/2026-12-22.md, table under finding 1; the state of reports/ at 45af9c9 as given by the session that launched this check",
+      "claim": "sources, repository: CLAUDE.md's 2 quoted phrases; at e2630d8 reports/ held no fact-check for 024 or 025, 1 round each for 026, 027 and 029, 2 rounds for 028, and no DeepSeek review for any of the 6",
+      "source": "CLAUDE.md, line 30; reports/audits/2026-12-22.md, table under finding 1; the state of reports/ at e2630d8 as given by the session that launched this check",
       "passage": "Every exhibit gets a fact-check pass | a DeepSeek second opinion against the full source texts | | 024 | none | no | none | | | 025 | none | no | none | | 1 round, after it went live: 29 claims | 1 round: 24 claims | 2 rounds: 24 claims | 1 round: 23 claims",
       "verdict": "SUPPORTED",
-      "notes": "Both phrases are verbatim; I can't run git, but the audit's table, made 1 commit later at 863eec3, agrees with every count."
+      "notes": "Both phrases are verbatim; I can't run git, but the audit's table, made 1 commit later at 39d9665, agrees with every count."
     },
     {
       "id": 23,
       "claim": "sources, repository: exhibit 026 went live at 09:34:02 UTC on 15 December 2026, in deploy run 49508877163, and its fact-check's fixes at 10:11:22 UTC, in run 49515679477",
       "source": "reports/audits/2026-12-22.md, finding 2",
-      "passage": "105d72d went live at 09:34:02Z on 2026-12-15 (run 49508877163). The fact-check came after it, and the fixes in bf3624c and 7ae379b went live at 10:11:22Z (run 49515679477).",
+      "passage": "4295032 went live at 09:34:02Z on 2026-12-15 (run 49508877163). The fact-check came after it, and the fixes in 518b1ce and 5a9ff8b went live at 10:11:22Z (run 49515679477).",
       "verdict": "SUPPORTED",
       "notes": "Both runs and both times match the audit; I did not open the runs themselves."
     },
@@ -271,7 +271,7 @@
       "id": 34,
       "claim": "body: Spain and Portugal was pitched as 027 and Germany as 028. Germany went live first, as 027, so Spain and Portugal is 028.",
       "source": "Nightly pitch posts and commits, as quoted in round 1, claims 9 and 25; src/content/notes/006-claude-duet-pipeline.md, line 25",
-      "passage": "1b914bb 2026-12-18 01:35:28 +0000 Claude | Add exhibit 027: Germany's census against its running population total ... d788904 2026-12-18 13:59:15 +0000 Claude | Add exhibits 028 and 029 | Germany was pitched as 028 and published as 027, so Spain and Portugal took 028.",
+      "passage": "718513d 2026-12-18 01:35:28 +0000 Claude | Add exhibit 027: Germany's census against its running population total ... f6956aa 2026-12-18 13:59:15 +0000 Claude | Add exhibits 028 and 029 | Germany was pitched as 028 and published as 027, so Spain and Portugal took 028.",
       "verdict": "SUPPORTED",
       "notes": "The 2 commits are 12 hours apart, Germany first, and note 006 gives the same account."
     },
@@ -294,7 +294,7 @@
     {
       "id": 37,
       "claim": "disclosure and correctionNote: the verdict on rules, and the source behind it, date from 23 December 2026; the exhibit was corrected on 2026-12-23",
-      "source": "030-45af9c9.md, the version committed on 18 December, line 34; src/data/corrections.ts, lines 145 and 146",
+      "source": "030-e2630d8.md, the version committed on 18 December, line 34; src/data/corrections.ts, lines 145 and 146",
       "passage": "none. Each exhibit's page shows its sources, and each figure that changed is explained there. | exhibit: '030', dateCorrected: new Date('2026-12-23')",
       "verdict": "SUPPORTED",
       "notes": "The committed version has neither the new verdict nor the repository source, and the log's entry carries the same date."

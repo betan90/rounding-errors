@@ -221,7 +221,7 @@
       "id": 31,
       "mode": "passage",
       "verdict": "SUPPORTED",
-      "reasoning": "The passage lists exactly those six tools (Read, Grep, Glob, WebFetch, WebSearch, Write) with no Bash, and ties that tools line to commit 23984b4 dated 2026-08-01, matching the claim.",
+      "reasoning": "The passage lists exactly those six tools (Read, Grep, Glob, WebFetch, WebSearch, Write) with no Bash, and ties that tools line to commit 0eeeb33 dated 2026-08-01, matching the claim.",
       "servedBy": "deepseek-flash"
     },
     {
@@ -298,7 +298,7 @@
       "id": 42,
       "mode": "passage",
       "verdict": "PARTIALLY SUPPORTED",
-      "reasoning": "The passage confirms commit 59a0e0a (fact-check exhibit 011, fixes) and deploy run 37194198744, but does not address the other commits, deploy timing claims, or that Exhibit 011 was added in b1787ca.",
+      "reasoning": "The passage confirms commit 2719b2c (fact-check exhibit 011, fixes) and deploy run 37194198744, but does not address the other commits, deploy timing claims, or that Exhibit 011 was added in 75bf703.",
       "servedBy": "deepseek-flash"
     },
     {

@@ -62,7 +62,7 @@ const args = [
 const child = spawn('claude', args, { cwd: plan.copy, stdio: ['pipe', 'pipe', 'pipe'] });
 ```
 
-`--agents` takes a JSON file of agent definitions, which the documentation allows with `--print`, and `--agent` makes the drafter the session's agent. `--session-id` is a fresh UUID per run, saved in the comparison's `plan.json`. The prompt goes in on stdin. `cwd` is a plain copy of the repo at the comparison's base commit (642dcbe for 017), with no `.git`, in the system temp folder.
+`--agents` takes a JSON file of agent definitions, which the documentation allows with `--print`, and `--agent` makes the drafter the session's agent. `--session-id` is a fresh UUID per run, saved in the comparison's `plan.json`. The prompt goes in on stdin. `cwd` is a plain copy of the repo at the comparison's base commit (0f40b09 for 017), with no `.git`, in the system temp folder.
 
 The copy sits outside this folder for a recorded reason. On 29 October 2026 the first benchmark ran as agents launched from a session here, and every one was handed this folder's live CLAUDE.md and memory index, whatever checkout it was told to read (`reports/comparisons/README.md`). Outside the folder, with `--restricted` and `--strict-mcp-config`, a run sees only the copy.
 

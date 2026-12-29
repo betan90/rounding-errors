@@ -310,7 +310,7 @@
       "at": "15:30:44",
       "by": "committer",
       "model": "claude-haiku-5-5",
-      "did": "Commits exhibit 035 with the changes to 7 others (74faf9e).",
+      "did": "Commits exhibit 035 with the changes to 7 others (ff2e559).",
       "done": "15:31:00",
       "seconds": 16,
       "toolCalls": 3
@@ -319,7 +319,7 @@
       "at": "15:31:43",
       "by": "committer",
       "model": "claude-haiku-5-5",
-      "did": "Commits the history row (9218b7d), checks the links, pushes and starts the deploy.",
+      "did": "Commits the history row (b2e0a03), checks the links, pushes and starts the deploy.",
       "done": "15:33:41",
       "seconds": 118,
       "toolCalls": 5,

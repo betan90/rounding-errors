@@ -358,7 +358,7 @@
       "id": 42,
       "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
       "source": "Rounding Errors, this museum's own record (reports/038-colombia-coca/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
-      "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 038 625c41a 2026-12-27 13:35:29 UTC Claude: Add exhibit 038: Colombia's coca, by the US and by the UN",
+      "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 038 5d43e7c 2026-12-27 13:35:29 UTC Claude: Add exhibit 038: Colombia's coca, by the US and by the UN",
       "verdict": "SUPPORTED",
       "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 10 and 5 claims short, round 3 left none, and each of the 15 was compared with the current text and is settled there.",
       "carriedFrom": "round 4"

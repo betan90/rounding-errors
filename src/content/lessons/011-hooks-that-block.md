@@ -79,7 +79,7 @@ The Stop hook has no matcher and runs `scripts/stop-check.mjs`. If a content or 
 
 ## What went wrong
 
-CLAUDE.md's rule is that publishing goes through the committer agent, after a human says "commit and push". On 14 November 2026 the first deploy of the lessons failed (`.claude/rules/lessons.md` records the failure). The main session fixed the check, committed 8eaf5c5, pushed it and dispatched the deploy itself. The header of `scripts/guard-push.mjs` records it: the rule "was a request until 14 November 2026, when the main session pushed commit 8eaf5c5 itself to fix a failed deploy." The guard reads `git push` only: `gh workflow run deploy.yml` from the main session still passes.
+CLAUDE.md's rule is that publishing goes through the committer agent, after a human says "commit and push". On 14 November 2026 the first deploy of the lessons failed (`.claude/rules/lessons.md` records the failure). The main session fixed the check, committed d356503, pushed it and dispatched the deploy itself. The header of `scripts/guard-push.mjs` records it: the rule "was a request until 14 November 2026, when the main session pushed commit d356503 itself to fix a failed deploy." The guard reads `git push` only: `gh workflow run deploy.yml` from the main session still passes.
 
 ## Try it
 

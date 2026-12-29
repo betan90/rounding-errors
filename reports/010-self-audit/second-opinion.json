@@ -179,7 +179,7 @@
       "id": 25,
       "mode": "passage",
       "verdict": "PARTIALLY SUPPORTED",
-      "reasoning": "The passage confirms commit f0c49f4 with the stated message, but it does not establish that it was made after the archived reports or give the date 2026-08-03.",
+      "reasoning": "The passage confirms commit bbaac23 with the stated message, but it does not establish that it was made after the archived reports or give the date 2026-08-03.",
       "servedBy": "deepseek-flash"
     },
     {

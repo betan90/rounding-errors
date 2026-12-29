@@ -414,7 +414,7 @@
     {
       "id": 52,
       "claim": "Disclosure: \"Every figure was checked against the linked primary source, read from the text of each linked page or PDF on 18 December 2026, before publishing, or on 23 December 2026 for the 987 km, the 1,075 km, the 1,215 km, the 798 km and the -0.14, which were added then.\"",
-      "source": "The version published on 2026-12-18 (git d788904, saved as 028-d788904.md)",
+      "source": "The version published on 2026-12-18 (git f6956aa, saved as 028-f6956aa.md)",
       "passage": "Every figure was checked against the linked primary source before publishing, read from the text of each linked page or PDF on 18 December 2026.",
       "verdict": "SUPPORTED",
       "notes": "I read the published version through: none of the 5 figures is in it and the other sourced figures are, so the split by date is right."
@@ -454,7 +454,7 @@
     {
       "id": 57,
       "claim": "Disclosure: \"The ministry's older editions were read in the Internet Archive too. Those links and the links to the yearbooks for 1858, 1950, 1965, 2001, 2004 and 2005 were added on 23 December 2026.\"",
-      "source": "The version published on 2026-12-18 (git d788904, saved as 028-d788904.md)",
+      "source": "The version published on 2026-12-18 (git f6956aa, saved as 028-f6956aa.md)",
       "passage": "The 2001, 2004 and 2005 yearbooks, the other editions of Península Ibérica en cifras and the later yearbooks without the table were read on ine.es and are not linked.",
       "verdict": "SUPPORTED",
       "notes": "The published version has no web.archive.org link and none to these 6 yearbooks, and the 12 archive captures are on disk."

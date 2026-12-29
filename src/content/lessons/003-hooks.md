@@ -95,7 +95,7 @@ The matcher's file pattern covers `src/content/lessons/`, so this file is in its
 
 The hooks exist because something already had. `src/data/methodology.mjs`, era "Rules the harness enforces": "Rules written as requests kept getting broken."
 
-The hook has 2 limits, both written into `scripts/check-house-rules.mjs` in the commit that added it (d0602ca). First: "decision "block" on PostToolUse does not undo the write; it hands the reason to Claude as feedback it must deal with before moving on." The file stays on disk as written. The backstop is npm's `prebuild`, which runs the same check over every file and fails the build on a blocking line (CLAUDE.md, "Build conventions"). Second: the hook never calls `process.exit()`, because "on Windows it can cut off stdout before the pipe drains, and Claude would see nothing."
+The hook has 2 limits, both written into `scripts/check-house-rules.mjs` in the commit that added it (75c2968). First: "decision "block" on PostToolUse does not undo the write; it hands the reason to Claude as feedback it must deal with before moving on." The file stays on disk as written. The backstop is npm's `prebuild`, which runs the same check over every file and fails the build on a blocking line (CLAUDE.md, "Build conventions"). Second: the hook never calls `process.exit()`, because "on Windows it can cut off stdout before the pipe drains, and Claude would see nothing."
 
 ## Try it
 

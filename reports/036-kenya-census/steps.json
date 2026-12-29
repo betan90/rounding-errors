@@ -1206,7 +1206,7 @@
       "at": "03:16:06",
       "by": "exhibit session",
       "with": "shell",
-      "did": "Adds a line to each of the 2 unsupported claims in the report saying why it stands, checks for em dashes, and commits the exhibit on a local branch (e1965c6, at 03:16:07). Not pushed.",
+      "did": "Adds a line to each of the 2 unsupported claims in the report saying why it stands, checks for em dashes, and commits the exhibit on a local branch (02f50b1, at 03:16:07). Not pushed.",
       "done": "03:16:08"
     },
     {
@@ -1248,7 +1248,7 @@
       "at": "05:01:17",
       "by": "exhibit session",
       "with": "shell",
-      "did": "Commits that line (2abfbb4, at 05:01:25), pushes both commits to main (70c297e to 2abfbb4) and starts the deploy.",
+      "did": "Commits that line (72f13d9, at 05:01:25), pushes both commits to main (b9ab688 to 72f13d9) and starts the deploy.",
       "done": "05:01:40"
     },
     {

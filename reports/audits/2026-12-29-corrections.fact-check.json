@@ -37,7 +37,7 @@
     },
     {
       "id": 278,
-      "claim": "src/data/corrections.ts, the entry on /methodology/ (the rerun): \"The lines were written on 2026-10-23, in commits 59f09ad and d596c66, 80 minutes after DeepSeek's first objection to 017.\"",
+      "claim": "src/data/corrections.ts, the entry on /methodology/ (the rerun): \"The lines were written on 2026-10-23, in commits b07125e and a968f33, 80 minutes after DeepSeek's first objection to 017.\"",
       "source": "reports/017-illegal-gdp/second-opinion.round1.json, claims 11 and 15; .git/logs/HEAD, lines 50 and 52",
       "passage": "\"reviewedAt\": \"2026-10-23T12:43:40.921Z\" ... \"id\": 11, \"verdict\": \"NOT SUPPORTED\" ... \"id\": 15, \"verdict\": \"NOT SUPPORTED\" ... 1792764160 +0800 commit: Give the DeepSeek second opinion the full source text ... 1792764217 +0800 commit: Add the full-text second opinion to /methodology's history",
       "verdict": "SUPPORTED",
@@ -57,20 +57,20 @@
       "source": "reports/011-greece/fact-check-output.json, claims 23 and 25; reports/017-illegal-gdp/fact-check-output.round1.json, claims 11 and 15",
       "passage": "The felony charge alleged the defendants conspired with Eurostat and the IMF to artificially inflate the deficit ... \"verdict\": \"SUPPORTED\" ... made irreversible by the Supreme Court in June 2018 ... \"verdict\": \"SUPPORTED\" ... body: \"ONS does not attribute the difference. ... \"verdict\": \"SUPPORTED\" ... ledgerNote: \"ONS publishes both 2010 figures and does not attribute the difference between them.\" ... \"verdict\": \"SUPPORTED\"",
       "verdict": "SUPPORTED",
-      "notes": "All 4 are on the live page (061389b), and the line no longer credits 011's check to the fact-checker."
+      "notes": "All 4 are on the live page (0675631), and the line no longer credits 011's check to the fact-checker."
     },
     {
       "id": 281,
-      "claim": "src/data/corrections.ts, the entry on /: \"That includes every claim of exhibits 004, 010 and 020.\"; \"And on each exhibit page, under 'How this exhibit was made': 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.\"; \"The line on /methodology/ came with the full-text reviews, in commit 59f09ad on 2026-10-23, the sidebar's in c4310ec on 2026-11-05, and the exhibit pages' in 93a4705 on 2026-12-11. All 3 described the usual case.\"; \"The step and the history row on /methodology/ say the same, and so do the exhibit pages.\"",
-      "source": "the live exhibit pages; the repo at 061389b, src/components/MadeWith.astro line 463 and reports/*/sources/manifest.json; commits 59f09ad, c4310ec and 93a4705; the latest reviews of 004, 010 and 020; src/data/methodology.mjs, lines 209, 249 and 402",
+      "claim": "src/data/corrections.ts, the entry on /: \"That includes every claim of exhibits 004, 010 and 020.\"; \"And on each exhibit page, under 'How this exhibit was made': 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.\"; \"The line on /methodology/ came with the full-text reviews, in commit b07125e on 2026-10-23, the sidebar's in 0ede0a0 on 2026-11-05, and the exhibit pages' in e7a15f8 on 2026-12-11. All 3 described the usual case.\"; \"The step and the history row on /methodology/ say the same, and so do the exhibit pages.\"",
+      "source": "the live exhibit pages; the repo at 0675631, src/components/MadeWith.astro line 463 and reports/*/sources/manifest.json; commits b07125e, 0ede0a0 and e7a15f8; the latest reviews of 004, 010 and 020; src/data/methodology.mjs, lines 209, 249 and 402",
       "passage": "(r.sources || r.reviews.length > 0) && ( ... The DeepSeek second opinion did not run on this exhibit. ... A script downloads the full text of each source, then asks DeepSeek to check the same claims ... Date: Thu, 5 Nov 2026 22:42:09 +0800 ... Date: Fri, 11 Dec 2026 13:51:32 +0000 ... Where a source is out of reach, DeepSeek gets only the passage the fact-checker quoted.",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "BLOCKING: the sentence was on 33 of the 40 live exhibit pages, not on each. The step shows only where reports/ holds a manifest or a review; at 061389b 036, 038, 039 and 041 to 044 held neither, and their live pages have no DeepSeek step. Replace \"on each exhibit page\" with \"on 33 exhibit pages\". The other parts hold: 87 of the 87 claims of 004, 010 and 020 were judged from the passage, the 3 commits and days are right, and the new lines are in place."
+      "notes": "BLOCKING: the sentence was on 33 of the 40 live exhibit pages, not on each. The step shows only where reports/ holds a manifest or a review; at 0675631 036, 038, 039 and 041 to 044 held neither, and their live pages have no DeepSeek step. Replace \"on each exhibit page\" with \"on 33 exhibit pages\". The other parts hold: 87 of the 87 claims of 004, 010 and 020 were judged from the passage, the 3 commits and days are right, and the new lines are in place."
     },
     {
       "id": 282,
       "claim": "src/data/corrections.ts, the entry on 004: \"DeepSeek marked it not supported the same day, and the line stayed.\"",
-      "source": "reports/004-icecream-polio/second-opinion.json, claim 4; the live page (061389b), src/content/exhibits/004-icecream-polio.md line 53",
+      "source": "reports/004-icecream-polio/second-opinion.json, claim 4; the live page (0675631), src/content/exhibits/004-icecream-polio.md line 53",
       "passage": "\"reviewedAt\": \"2026-08-01T07:09:04.789Z\" ... \"verdict\": \"NOT SUPPORTED\" ... The passage mentions a drop in soft drink and ice cream sales, but does not quantify it as ~90%, nor does it attribute it to Sandler's self-report or specify a lack of independent measurement. ... Sugar consumption in the state reportedly fell by around 90%.",
       "verdict": "SUPPORTED",
       "notes": "The fact-check has the same day, 2026-08-01, and the sentence is still on the live page."
@@ -78,7 +78,7 @@
     {
       "id": 283,
       "claim": "src/data/corrections.ts, the entries on 010 and 020: \"The sources were not read again to see.\"",
-      "source": "the live pages (061389b), src/content/exhibits/010-self-audit.md line 46 and 020-second-self-audit.md line 51, disclosures",
+      "source": "the live pages (0675631), src/content/exhibits/010-self-audit.md line 46 and 020-second-self-audit.md line 51, disclosures",
       "passage": "the counts come from parsing reports/*/fact-check-output.json and reports/*/second-opinion.json directly ... the counts come from parsing reports/*/fact-check-output*.json directly",
       "verdict": "SUPPORTED",
       "notes": "Both disclosures give the reports as the source of the counts, and neither says that the exhibits' own sources were read again."

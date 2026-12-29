@@ -5,7 +5,7 @@
     {
       "id": 1,
       "claim": "Entry, what it said: 'For Portugal's land frontier his D came to 1.14, which Benoit Mandelbrot later read as a dimension', with a ledger row for 'Richardson's D'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "For Portugal's land frontier his D came to 1.14, which Benoit Mandelbrot later read as a dimension. ... label: \"Richardson's D for Portugal's land frontier\"",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, lines 95 and 29."
@@ -13,7 +13,7 @@
     {
       "id": 2,
       "claim": "Entry, what it said: the last section, 'Spain has published 3 lengths for the border'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "Spain has published 3 lengths for the border: 1,232 km, 1,292 km and 1,234 km.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 103, cut at the colon."
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "claim": "Entry, what it said: the verdict, '4 official lengths for 1 border, 87 km apart'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "fine for a textbook. 4 official lengths for 1 border, 87 km apart.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 39."
@@ -29,7 +29,7 @@
     {
       "id": 4,
       "claim": "Entry, what it said: the 1926 convention 'left the lands of Olivenza unmarked, because Portugal does not recognise Spanish sovereignty there'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "A 2022 study of its markers records that the 1926 convention left the lands of Olivenza unmarked, because Portugal does not recognise Spanish sovereignty there.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 85."
@@ -37,7 +37,7 @@
     {
       "id": 5,
       "claim": "Entry, what it said: the ministry's file gives 1,234 km 'and names no source'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "It gives the border as 1,234 km and names no source.",
       "verdict": "SUPPORTED",
       "notes": "Verbatim, line 89."
@@ -45,7 +45,7 @@
     {
       "id": 6,
       "claim": "Entry, what it said: Portugal's figure is 85 km 'more than Spain's newest figure', and 'the old yearbooks' gave 2,013 km",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "That is 85 km, about 6.9%, more than Spain's newest figure. ... 51 km below the 2,013 km the old yearbooks gave the peninsula's land borders alone.",
       "verdict": "SUPPORTED",
       "notes": "Both verbatim, line 91."
@@ -53,7 +53,7 @@
     {
       "id": 7,
       "claim": "Entry, what it said: of the 20%, the book 'gives no source'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "It gives no source for the 20%. ... The book gives no source for the 20 percent.",
       "verdict": "SUPPORTED",
       "notes": "The words are in the body, line 97, and in the source line, line 77."
@@ -61,7 +61,7 @@
     {
       "id": 8,
       "claim": "Entry, what it said: the chart note, 'the ledger already gives all of them', and the 2,013 km in the '2001 to 2008 yearbooks'",
-      "source": "The published version, git d788904 (saved as 028-d788904.md)",
+      "source": "The published version, git f6956aa (saved as 028-f6956aa.md)",
       "passage": "There are 4 official lengths for 1 border, and the ledger already gives all of them ... Spain, peninsula land borders only, 2001 to 2008 yearbooks",
       "verdict": "SUPPORTED",
       "notes": "Both verbatim, lines 42 and 27."
@@ -148,9 +148,9 @@
     },
     {
       "id": 19,
-      "claim": "Entry, how it got here: \"All of it was in the first version, d788904, on 2026-12-18.\"",
+      "claim": "Entry, how it got here: \"All of it was in the first version, f6956aa, on 2026-12-18.\"",
       "source": "The git log saved by the main session on 2026-12-22 (evidence.txt, section 3), and the published version itself",
-      "passage": "d788904 | Claude | 2026-12-18T13:59:15Z | Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
+      "passage": "f6956aa | Claude | 2026-12-18T13:59:15Z | Add exhibits 028 and 029: Spain and Portugal's border, and the world's fish catch",
       "verdict": "SUPPORTED",
       "notes": "I read that version through, and every line quoted under what it said is in it."
     },
@@ -165,7 +165,7 @@
     {
       "id": 21,
       "claim": "Entry, how it got here: \"The second called it 'Richardson's D', and the exhibit took the phrase.\"",
-      "source": "reports/028-spain-portugal-border/fact-check-output.round2.json, claim 26, and the published version, git d788904",
+      "source": "reports/028-spain-portugal-border/fact-check-output.round2.json, claim 26, and the published version, git f6956aa",
       "passage": "1.14 is right, but it is Richardson's D in L(d) = M * d^(1-D), not a rate ... label: \"Richardson's D for Portugal's land frontier\"",
       "verdict": "SUPPORTED",
       "notes": "Round 2 read \"the rate came to 1.14\" and \"Richardson's dimension\", and the published version has \"his D\" and \"Richardson's D\" in their place."
@@ -229,7 +229,7 @@
     {
       "id": 29,
       "claim": "Entry, what it says now: \"The yearbooks 'from 2009 to 2020 leave the table out', where the body said that later yearbooks dropped it.\"",
-      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git f6956aa",
       "passage": "The yearbooks from 2009 to 2020 leave the table out. // Later yearbooks dropped the table.",
       "verdict": "SUPPORTED",
       "notes": "Line 130 now and line 87 then; this was round 3's claim 11, missing from the entry last time."
@@ -237,7 +237,7 @@
     {
       "id": 30,
       "claim": "Entry, what it says now: \"The closing note adds that neither agreement covers Olivenza.\"",
-      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git f6956aa",
       "passage": "The line was drawn by a treaty in 1864 and a convention in 1926. Neither covers Olivenza. // The treaties that drew the line date from 1864 and 1926.",
       "verdict": "SUPPORTED",
       "notes": "Line 47 now and line 41 then; this was round 3's claim 28, missing from the entry last time."
@@ -245,7 +245,7 @@
     {
       "id": 31,
       "claim": "Entry, what it says now: \"The ledger is 'by source', no longer 'by who measured it'.\"",
-      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git d788904",
+      "source": "src/content/exhibits/028-spain-portugal-border.md and the published version, git f6956aa",
       "passage": "The numbers: the land border between Spain and Portugal, by source // The numbers: the land border between Spain and Portugal, by who measured it",
       "verdict": "SUPPORTED",
       "notes": "Both verbatim, line 10 in each version."
@@ -269,7 +269,7 @@
     {
       "id": 34,
       "claim": "Entry, what it says now: \"The gap between the 2 current figures is still 85 km, 6.9%.\"",
-      "source": "src/content/exhibits/028-spain-portugal-border.md, against git d788904",
+      "source": "src/content/exhibits/028-spain-portugal-border.md, against git f6956aa",
       "passage": "value: \"85 km / 6.9%\"",
       "verdict": "SUPPORTED",
       "notes": "The value is the same in both versions, line 27 now and line 21 then; Portugal's figure was last readable in the 2023 edition, as the ledger label shows."
@@ -317,7 +317,7 @@
     {
       "id": 40,
       "claim": "The page's own rule, applied to this entry: \"every fix made to a published exhibit, note or page is logged here, not folded quietly into an edit\"",
-      "source": "src/pages/corrections.astro, line 39, and the published version, git d788904, line 80",
+      "source": "src/pages/corrections.astro, line 39, and the published version, git f6956aa, line 80",
       "passage": "The percentages are arithmetic on the published figures.",
       "verdict": "PARTIALLY SUPPORTED",
       "notes": "Comparing the 2 versions line by line leaves 1 unlogged fix: the published disclosure called both percentages arithmetic, but the 20% is the book's own; the exhibit says so since today (line 122), 029's entry logs the same slip, and I found it in round 5 (claim 56) without saying then that the log needed it. Suggested wording: at the end of line 120, \"The disclosure: 'The percentages are arithmetic on the published figures.'\"; at the end of line 122, \"The 20% is the book's own, not arithmetic.\"; in line 126, before its last sentence, \"The disclosure says the 20% is the book's.\"; and at the end of line 128, \"in the statistics office's scans of its old yearbooks, and the slip in the disclosure.\""

@@ -409,7 +409,7 @@
     "factCheckerRoundsThatPassedIt": 4,
     "deepSeekPassage": "2026-10-23T13:01:56Z",
     "commit": [
-      "0fa5482",
+      "9882655",
       "2026-10-23T13:02:54Z"
     ],
     "live": [
@@ -418,7 +418,7 @@
     ],
     "deepSeekFullText": "2026-10-23T13:23:40Z",
     "methodPageSaysNeverCaught": [
-      "d596c66",
+      "a968f33",
       "2026-10-23T14:03:37Z"
     ],
     "methodPageLive": [
@@ -432,7 +432,7 @@
     ],
     "deepSeekPassage": "2026-08-11T23:41:45Z",
     "commit": [
-      "d05881e",
+      "bc3cf4e",
       "2026-08-12T01:53:36Z"
     ],
     "live": [

@@ -221,11 +221,11 @@
     },
     {
       "id": 28,
-      "claim": "corrections.ts, same entry, howItGotHere: \"The line came with the plain-words version of those sections, commit 93a4705 on 2026-12-11, the day after the entries that say otherwise.\"",
+      "claim": "corrections.ts, same entry, howItGotHere: \"The line came with the plain-words version of those sections, commit e7a15f8 on 2026-12-11, the day after the entries that say otherwise.\"",
       "source": "reports/audits/2026-12-22-fixes.fact-check.round1.json, line 210; src/data/corrections.ts, lines 221 and 234",
-      "passage": "93a4705 | Claude | 2026-12-11T13:51:32Z | Explain each step of \"How this exhibit was made\" in plain words | dissents on exhibit 023 on 2026-12-10.",
+      "passage": "e7a15f8 | Claude | 2026-12-11T13:51:32Z | Explain each step of \"How this exhibit was made\" in plain words | dissents on exhibit 023 on 2026-12-10.",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "The commit, its date, its subject and the 2 earlier entries trace, but I have no tool that opens a commit, so that this sentence arrived in it is not checked; no rewording is needed if git log -S \"a person reads both\" -- src/data/methodology.mjs names 93a4705."
+      "notes": "The commit, its date, its subject and the 2 earlier entries trace, but I have no tool that opens a commit, so that this sentence arrived in it is not checked; no rewording is needed if git log -S \"a person reads both\" -- src/data/methodology.mjs names e7a15f8."
     },
     {
       "id": 29,

@@ -63,9 +63,9 @@
       "id": 8,
       "claim": "Chart caption: 'For exhibits 012 to 019 the first pass was a check of the draft. For exhibit 011 it was the only pass, run after the exhibit went live. Each bar is its own check, not a point in a series.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "run 37194198744 head 59a0e0a2ffbe263066adeff8ebcb30c5db012683 event workflow_dispatch started 2026-10-04T10:04:48Z finished 2026-10-04T10:05:26Z success\nrun 37193592917 head 84eae873751e0c47472584088ccbff65162fcb77 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
+      "passage": "run 37194198744 head 2719b2c83035067b8b85e6ea72832f47169d9bae event workflow_dispatch started 2026-10-04T10:04:48Z finished 2026-10-04T10:05:26Z success\nrun 37193592917 head c6a151d1d4ee1acf906c7a2a13226271a14fb929 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
       "verdict": "SUPPORTED",
-      "notes": "011 went live at 09:54Z in the deploy of 84eae87, before 59a0e0a (10:04:36Z) added its only report, and every 012 to 019 report was in its exhibit's first commit."
+      "notes": "011 went live at 09:54Z in the deploy of c6a151d, before 2719b2c (10:04:36Z) added its only report, and every 012 to 019 report was in its exhibit's first commit."
     },
     {
       "id": 9,
@@ -135,7 +135,7 @@
       "id": 17,
       "claim": "Body: 'For 012 to 019, every fact-check report went into the same commit as the exhibit, and deploys follow commits, so the first pass checked drafts.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "reports/017-illegal-gdp/fact-check-output.round1.json | commits touching file: 1 | added in 0fa5482 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T18:00:00Z",
+      "passage": "reports/017-illegal-gdp/fact-check-output.round1.json | commits touching file: 1 | added in 9882655 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T18:00:00Z",
       "verdict": "SUPPORTED",
       "notes": "Section 1 of the evidence shows each of the 8 commits adding its exhibit with all of its fact-check files, section 4 shows 1 commit touching each file, and every listed deploy is event workflow_dispatch."
     },
@@ -177,13 +177,13 @@
       "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey; git history",
       "passage": "The archive page gives no file dates and I could not read file timestamps with the tools available; this date is unverified by me and the caller must confirm it from the zip listing or cut it. ... No listed source says what most people remember; the letter only supports that the row-limit story entered the record after 'It is reported'.",
       "verdict": "PARTIALLY SUPPORTED",
-      "notes": "Both claims are NOT SUPPORTED in the final report committed in 33e5a3e, 'most people remember' is in the archived draft-1, and neither phrase is in 014 today, but the text of 014 as first committed and the list of commits touching it are not in the evidence file; the main session reports running git show 33e5a3e on it, which this checker could not rerun."
+      "notes": "Both claims are NOT SUPPORTED in the final report committed in 2752485, 'most people remember' is in the archived draft-1, and neither phrase is in 014 today, but the text of 014 as first committed and the list of commits touching it are not in the evidence file; the main session reports running git show 2752485 on it, which this checker could not rerun."
     },
     {
       "id": 23,
       "claim": "ledgerNote: '011's report was written by the session that wrote the exhibit, not the fact-checker agent, and is stamped 10:05:00, 24 seconds after its commit at 10:04:36.'",
       "source": "Rounding Errors repository, src/data/corrections.ts; git history and the GitHub Actions deploy runs",
-      "passage": "NOT INDEPENDENT. The fact-checker agent definition requires a checker who did not write the exhibit. This pass was run inline by the same session that drafted it ... reports/011-greece/fact-check-output.json | commits touching file: 1 | added in 59a0e0a at 2026-10-04T18:04:36+08:00 (2026-10-04T10:04:36.000Z) | checkedAt 2026-10-04T10:05:00Z",
+      "passage": "NOT INDEPENDENT. The fact-checker agent definition requires a checker who did not write the exhibit. This pass was run inline by the same session that drafted it ... reports/011-greece/fact-check-output.json | commits touching file: 1 | added in 2719b2c at 2026-10-04T18:04:36+08:00 (2026-10-04T10:04:36.000Z) | checkedAt 2026-10-04T10:05:00Z",
       "verdict": "SUPPORTED",
       "notes": "The report's independence field and the corrections entry confirm authorship, the model log has no fact-checker run for 011, and 10:05:00 minus 10:04:36 is 24 seconds (reflog epoch 1791108276 is 10:04:36Z)."
     },
@@ -207,7 +207,7 @@
       "id": 26,
       "claim": "Gap row 'Fact-checker reports for 012 to 019 stamped later than the commit that contains them: 8 of 24'; body '8 are stamped later than the commit that contains them, by 3.6 to 10.0 hours: 3 in 012, 1 in 016 and 4 in 017'; sources 'gaps of 3.6 to 10.0 hours'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "reports/012-reinhart-rogoff/fact-check-output.json | commits touching file: 1 | added in 4c45864 at 2026-10-05T15:40:23+08:00 (2026-10-05T07:40:23.000Z) | checkedAt 2026-10-05T12:00:00Z ... reports/016-spinach/fact-check-output.json | commits touching file: 1 | added in 642dcbe at 2026-10-23T20:25:11+08:00 (2026-10-23T12:25:11.000Z) | checkedAt 2026-10-23T16:00:00Z ... reports/017-illegal-gdp/fact-check-output.json | commits touching file: 1 | added in 0fa5482 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T23:00:00Z",
+      "passage": "reports/012-reinhart-rogoff/fact-check-output.json | commits touching file: 1 | added in 7ce5ce4 at 2026-10-05T15:40:23+08:00 (2026-10-05T07:40:23.000Z) | checkedAt 2026-10-05T12:00:00Z ... reports/016-spinach/fact-check-output.json | commits touching file: 1 | added in 0f40b09 at 2026-10-23T20:25:11+08:00 (2026-10-23T12:25:11.000Z) | checkedAt 2026-10-23T16:00:00Z ... reports/017-illegal-gdp/fact-check-output.json | commits touching file: 1 | added in 9882655 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T23:00:00Z",
       "verdict": "SUPPORTED",
       "notes": "Of the 24 files, 8 are late (012 x3 by 4h19m37s, 016 final by 3h34m49s = 3.58 h, 017 x4 by 4h57m06s to 9h57m06s = 9.95 h), the other 16 early, and the reflog epochs confirm every commit time."
     },
@@ -215,7 +215,7 @@
       "id": 27,
       "claim": "Body: 'Exhibit 017's 4 read 18:00, 20:00, 22:00 and 23:00 UTC. The commit containing all 4 was made at 13:02 UTC.'",
       "source": "Rounding Errors repository, reports/011-greece through reports/019-japan-wage-survey; git history",
-      "passage": "\"checkedAt\": \"2026-10-23T18:00:00Z\", ... \"checkedAt\": \"2026-10-23T20:00:00Z\", ... \"checkedAt\": \"2026-10-23T22:00:00Z\", ... \"checkedAt\": \"2026-10-23T23:00:00Z\", ... 0fa54826c46b2f7eac3d4b93fde8f6edf9bc84f8 author 2026-10-23T21:02:54+08:00",
+      "passage": "\"checkedAt\": \"2026-10-23T18:00:00Z\", ... \"checkedAt\": \"2026-10-23T20:00:00Z\", ... \"checkedAt\": \"2026-10-23T22:00:00Z\", ... \"checkedAt\": \"2026-10-23T23:00:00Z\", ... 9882655c6e848f026e5667df57504a3a2c15a931 author 2026-10-23T21:02:54+08:00",
       "verdict": "SUPPORTED",
       "notes": "round1, round2, round3 and final match, and reflog epoch 1792760574 is 13:02:54 UTC."
     },
@@ -223,7 +223,7 @@
       "id": 28,
       "claim": "Body: 'A report cannot record a check made after the commit that contains it, so these 8 stamps are not when the checks ran.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "reports/017-illegal-gdp/fact-check-output.round3.json | commits touching file: 1 | added in 0fa5482 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T22:00:00Z",
+      "passage": "reports/017-illegal-gdp/fact-check-output.round3.json | commits touching file: 1 | added in 9882655 at 2026-10-23T21:02:54+08:00 (2026-10-23T13:02:54.000Z) | checkedAt 2026-10-23T22:00:00Z",
       "verdict": "SUPPORTED",
       "notes": "Each of the 8 files was touched by exactly 1 commit, so its content, stamp included, existed at that commit's time."
     },
@@ -231,9 +231,9 @@
       "id": 29,
       "claim": "Body: 'The other on-the-hour stamps fall before their commits. They are unverifiable, not shown wrong.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "reports/016-spinach/fact-check-output.round1.json | commits touching file: 1 | added in 642dcbe at 2026-10-23T20:25:11+08:00 (2026-10-23T12:25:11.000Z) | checkedAt 2026-10-23T12:00:00Z ... reports/018-pele-goals/fact-check-output.round1.json | commits touching file: 1 | added in a4756da at 2026-11-03T22:43:16+08:00 (2026-11-03T14:43:16.000Z) | checkedAt 2026-10-30T15:00:00Z",
+      "passage": "reports/016-spinach/fact-check-output.round1.json | commits touching file: 1 | added in 0f40b09 at 2026-10-23T20:25:11+08:00 (2026-10-23T12:25:11.000Z) | checkedAt 2026-10-23T12:00:00Z ... reports/018-pele-goals/fact-check-output.round1.json | commits touching file: 1 | added in 6252369 at 2026-11-03T22:43:16+08:00 (2026-11-03T14:43:16.000Z) | checkedAt 2026-10-30T15:00:00Z",
       "verdict": "SUPPORTED",
-      "notes": "The 12 other on-the-hour stamps for 012 to 019 precede their commits; under a wider reading, 001 to 009's precede 711040a (2026-08-16T01:59:33Z, 'track reports/') and 010's 12:00Z precedes 23d7a6c (2026-11-05T14:42:17Z), from reflog messages rather than per-file git output."
+      "notes": "The 12 other on-the-hour stamps for 012 to 019 precede their commits; under a wider reading, 001 to 009's precede 711040a (2026-08-16T01:59:33Z, 'track reports/') and 010's 12:00Z precedes 11ce2b9 (2026-11-05T14:42:17Z), from reflog messages rather than per-file git output."
     },
     {
       "id": 30,
@@ -241,15 +241,15 @@
       "source": "Rounding Errors repository, .claude/agents/fact-checker.md",
       "passage": "\"checkedAt\": \"<ISO 8601 timestamp>\",",
       "verdict": "SUPPORTED",
-      "notes": "Line 31 of the agent file, and git log -S in the evidence shows the field added in 23984b4 and not changed since."
+      "notes": "Line 31 of the agent file, and git log -S in the evidence shows the field added in 0eeeb33 and not changed since."
     },
     {
       "id": 31,
-      "claim": "Body: 'Since 1 August its file has listed 6 tools: Read, Grep, Glob, WebFetch, WebSearch and Write. Bash is not among them.'; sources 'The tools line of .claude/agents/fact-checker.md last changed in 23984b4 on 2026-08-01.'",
+      "claim": "Body: 'Since 1 August its file has listed 6 tools: Read, Grep, Glob, WebFetch, WebSearch and Write. Bash is not among them.'; sources 'The tools line of .claude/agents/fact-checker.md last changed in 0eeeb33 on 2026-08-01.'",
       "source": "Rounding Errors repository, .claude/agents/fact-checker.md; git history",
-      "passage": "tools: Read, Grep, Glob, WebFetch, WebSearch, Write ... 23984b4 2026-08-01T08:19:14+08:00 Add DeepSeek second-opinion reviewer for fact-checker output\n+tools: Read, Grep, Glob, WebFetch, WebSearch, Write",
+      "passage": "tools: Read, Grep, Glob, WebFetch, WebSearch, Write ... 0eeeb33 2026-08-01T08:19:14+08:00 Add DeepSeek second-opinion reviewer for fact-checker output\n+tools: Read, Grep, Glob, WebFetch, WebSearch, Write",
       "verdict": "SUPPORTED",
-      "notes": "Line 4 today, and the git log -L history shows 23984b4 (reflog epoch 1785543554, 00:19:14Z, 1 August in both UTC and +08:00) as the last change to that line."
+      "notes": "Line 4 today, and the git log -L history shows 0eeeb33 (reflog epoch 1785543554, 00:19:14Z, 1 August in both UTC and +08:00) as the last change to that line."
     },
     {
       "id": 32,
@@ -271,7 +271,7 @@
       "id": 34,
       "claim": "verdictNote: 'The dates are another matter: 8 of the fact-checker's reports say they were checked after the commits that contain them. Git timed the commits.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "reports/012-reinhart-rogoff/fact-check-output.round1.json | commits touching file: 1 | added in 4c45864 at 2026-10-05T15:40:23+08:00 (2026-10-05T07:40:23.000Z) | checkedAt 2026-10-05T12:00:00Z",
+      "passage": "reports/012-reinhart-rogoff/fact-check-output.round1.json | commits touching file: 1 | added in 7ce5ce4 at 2026-10-05T15:40:23+08:00 (2026-10-05T07:40:23.000Z) | checkedAt 2026-10-05T12:00:00Z",
       "verdict": "SUPPORTED",
       "notes": "Scoped to the fact-checker's reports, the count is exactly 8; 011's late stamp, by the main session, falls outside that scope and is disclosed in the ledgerNote, which settles round 2's point."
     },
@@ -287,9 +287,9 @@
       "id": 36,
       "claim": "verdictNote 'This exhibit counted 340, all but 011's of drafts.'; verdict 'a count of drafts, apart from 011's 29: 276 of 340 cleared on the first pass'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "run 37193592917 head 84eae873751e0c47472584088ccbff65162fcb77 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
+      "passage": "run 37193592917 head c6a151d1d4ee1acf906c7a2a13226271a14fb929 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
       "verdict": "SUPPORTED",
-      "notes": "011's 29 were checked after the 09:54Z deploy of 84eae87, and the other 311 first-pass claims sit in reports committed with their exhibits before any deploy of them."
+      "notes": "011's 29 were checked after the 09:54Z deploy of c6a151d, and the other 311 first-pass claims sit in reports committed with their exhibits before any deploy of them."
     },
     {
       "id": 37,
@@ -303,9 +303,9 @@
       "id": 38,
       "claim": "Body: 'Exhibit 011 went live before its fact-check pass, with 2 claims its own source list did not back. The corrections page logged both the same day.'",
       "source": "Rounding Errors repository, src/data/corrections.ts; git history and the GitHub Actions deploy runs",
-      "passage": "exhibit: '011', ... dateCorrected: new Date('2026-10-04'), ... Two claims had no backing in the exhibit's own source list. ... run 37193592917 head 84eae873751e0c47472584088ccbff65162fcb77 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
+      "passage": "exhibit: '011', ... dateCorrected: new Date('2026-10-04'), ... Two claims had no backing in the exhibit's own source list. ... run 37193592917 head c6a151d1d4ee1acf906c7a2a13226271a14fb929 event workflow_dispatch started 2026-10-04T09:53:28Z finished 2026-10-04T09:54:00Z success",
       "verdict": "SUPPORTED",
-      "notes": "011 first went live at 09:54Z (head 84eae87, child of b1787ca), and the entry dated 2026-10-04 came in 59a0e0a at 10:04:36Z the same day."
+      "notes": "011 first went live at 09:54Z (head c6a151d, child of 75bf703), and the entry dated 2026-10-04 came in 2719b2c at 10:04:36Z the same day."
     },
     {
       "id": 39,
@@ -333,11 +333,11 @@
     },
     {
       "id": 42,
-      "claim": "Sources: git 'every fact-check file was first committed in the commit that first added the exhibit: 4c45864, 897bca8, 33e5a3e, 735297f, 642dcbe, 0fa5482, a4756da, d933f5e. Deploys are manual and follow the commit. Commit times against the late stamps: 4c45864 at 07:40Z, 642dcbe at 12:25Z, 0fa5482 at 13:02Z ... Exhibit 011 was added in b1787ca and went live with deploy run 37193592917; its fact-check and fixes came in 59a0e0a at 10:04:36Z, live with run 37194198744.'",
+      "claim": "Sources: git 'every fact-check file was first committed in the commit that first added the exhibit: 7ce5ce4, 0f07ade, 2752485, b46c25d, 0f40b09, 9882655, 6252369, c30cc41. Deploys are manual and follow the commit. Commit times against the late stamps: 7ce5ce4 at 07:40Z, 0f40b09 at 12:25Z, 9882655 at 13:02Z ... Exhibit 011 was added in 75bf703 and went live with deploy run 37193592917; its fact-check and fixes came in 2719b2c at 10:04:36Z, live with run 37194198744.'",
       "source": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "passage": "run 37194198744 head 59a0e0a2ffbe263066adeff8ebcb30c5db012683 event workflow_dispatch started 2026-10-04T10:04:48Z finished 2026-10-04T10:05:26Z success ... 59a0e0a2ffbe263066adeff8ebcb30c5db012683 author 2026-10-04T18:04:36+08:00 committer 2026-10-04T18:04:36+08:00 Fact-check exhibit 011, fix 3 findings, log the correction",
+      "passage": "run 37194198744 head 2719b2c83035067b8b85e6ea72832f47169d9bae event workflow_dispatch started 2026-10-04T10:04:48Z finished 2026-10-04T10:05:26Z success ... 2719b2c83035067b8b85e6ea72832f47169d9bae author 2026-10-04T18:04:36+08:00 committer 2026-10-04T18:04:36+08:00 Fact-check exhibit 011, fix 3 findings, log the correction",
       "verdict": "SUPPORTED",
-      "notes": "Hashes and times match .git/logs/HEAD; run 37193592917's head is 84eae87, the commit after b1787ca, and no listed run falls between b1787ca (09:38:35Z) and it; the run data are the main session's gh output, which this checker could not rerun."
+      "notes": "Hashes and times match .git/logs/HEAD; run 37193592917's head is c6a151d, the commit after 75bf703, and no listed run falls between 75bf703 (09:38:35Z) and it; the run data are the main session's gh output, which this checker could not rerun."
     },
     {
       "id": 43,

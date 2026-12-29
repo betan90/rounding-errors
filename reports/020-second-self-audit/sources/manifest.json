@@ -19,7 +19,7 @@
     {
       "id": "03",
       "name": "Rounding Errors repository, git history and the GitHub Actions deploy runs",
-      "text": "For exhibits 012 to 019, every fact-check file was first committed in the commit that first added the exhibit: 4c45864, 897bca8, 33e5a3e, 735297f, 642dcbe, 0fa5482, a4756da, d933f5e. Deploys are manual and follow the commit. Commit times against the late stamps: 4c45864 at 07:40Z, 642dcbe at 12:25Z, 0fa5482 at 13:02Z, giving gaps of 3.6 to 10.0 hours. Exhibit 011 was added in b1787ca and went live with deploy run 37193592917; its fact-check and fixes came in 59a0e0a at 10:04:36Z, live with run 37194198744. The tools line of .claude/agents/fact-checker.md last changed in 23984b4 on 2026-08-01.",
+      "text": "For exhibits 012 to 019, every fact-check file was first committed in the commit that first added the exhibit: 7ce5ce4, 0f07ade, 2752485, b46c25d, 0f40b09, 9882655, 6252369, c30cc41. Deploys are manual and follow the commit. Commit times against the late stamps: 7ce5ce4 at 07:40Z, 0f40b09 at 12:25Z, 9882655 at 13:02Z, giving gaps of 3.6 to 10.0 hours. Exhibit 011 was added in 75bf703 and went live with deploy run 37193592917; its fact-check and fixes came in 2719b2c at 10:04:36Z, live with run 37194198744. The tools line of .claude/agents/fact-checker.md last changed in 0eeeb33 on 2026-08-01.",
       "url": null,
       "status": "no-url"
     },

@@ -333,7 +333,7 @@
       "source": "reports/037-singapore-haze-index/log.json; reports/model-log.jsonl; https://api.github.com/repos/betan90/rounding-errors/actions/runs/51607549187",
       "passage": "Pushes both commits and starts the deploy. ... The page is live. Run 51607549187",
       "verdict": "SUPPORTED",
-      "notes": "The run's head commit is f376911, the second of the 2 commits, and the committer ran on claude-haiku-5-5.",
+      "notes": "The run's head commit is 3c4d0b4, the second of the 2 commits, and the committer ran on claude-haiku-5-5.",
       "carriedFrom": "round 1"
     },
     {

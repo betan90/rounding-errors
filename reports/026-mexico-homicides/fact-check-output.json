@@ -343,7 +343,7 @@
       "id": 43,
       "claim": "Correction note: This exhibit was corrected on 2026-12-15, 37 minutes after it went live, because its fact-check ran after publication, and on 2026-12-23.",
       "source": "src/data/corrections.ts and reports/audits/2026-12-22.md (finding 2), repo records rather than a listed source",
-      "passage": "The exhibit was published from Claude Duet, in 105d72d, before its fact-check, and went live at 09:34:02 UTC. The fixes, in bf3624c and 7ae379b, went live at 10:11:22 UTC, 37 minutes later",
+      "passage": "The exhibit was published from Claude Duet, in 4295032, before its fact-check, and went live at 09:34:02 UTC. The fixes, in 518b1ce and 5a9ff8b, went live at 10:11:22 UTC, 37 minutes later",
       "verdict": "SUPPORTED",
       "notes": "09:34:02 to 10:11:22 is 37 minutes 20 seconds and the log has an entry for each date; I did not open the deploy runs themselves."
     }

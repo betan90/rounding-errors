@@ -2844,7 +2844,7 @@
       "with": "a script",
       "did": "Name 037 on the method page and commit the exhibit locally.",
       "done": "14:42:37",
-      "got": "Commit 262882f"
+      "got": "Commit 7d67300"
     },
     {
       "at": "14:42:46",
@@ -2868,7 +2868,7 @@
       "with": "a script",
       "did": "Add the history entry with the right line endings and commit it.",
       "done": "14:43:29",
-      "got": "Commit f376911"
+      "got": "Commit 3c4d0b4"
     },
     {
       "at": "14:43:25",

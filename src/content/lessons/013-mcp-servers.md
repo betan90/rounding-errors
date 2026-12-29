@@ -87,9 +87,9 @@ It first worked through Claude Code in a headless session, not an agent (`report
 
 ## What went wrong
 
-Nepal's journal site answered the server's download with a 403: it refuses Node's default user agent. The request now sends `'User-Agent': 'pdf-text-mcp/1.0'` (commit 3ef8dbf).
+Nepal's journal site answered the server's download with a 403: it refuses Node's default user agent. The request now sends `'User-Agent': 'pdf-text-mcp/1.0'` (commit ec0ff78).
 
-The first call in an interactive session, on 9 December, failed with "spawnSync pdftotext ENOENT". On this machine pdftotext comes with Git for Windows, on PATH only in Git Bash, where the headless test ran. `scripts/lib/pdftotext.mjs` now also looks in Git for Windows' folders (commit 3ef8dbf). A new session's identical call returned page 2 (`reports/lessons/2026-12-08-013-mcp-test.json`).
+The first call in an interactive session, on 9 December, failed with "spawnSync pdftotext ENOENT". On this machine pdftotext comes with Git for Windows, on PATH only in Git Bash, where the headless test ran. `scripts/lib/pdftotext.mjs` now also looks in Git for Windows' folders (commit ec0ff78). A new session's identical call returned page 2 (`reports/lessons/2026-12-08-013-mcp-test.json`).
 
 ## Try it
 

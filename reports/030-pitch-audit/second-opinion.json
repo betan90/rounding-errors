@@ -323,7 +323,7 @@
         "08"
       ],
       "verdict": "SUPPORTED",
-      "reasoning": "The passage states that 105d72d went live at 09:34:02Z on 2026-12-15 in run 49508877163, and that the fact-check's fixes went live at 10:11:22Z in run 49515679477, matching the claim's times and run numbers.",
+      "reasoning": "The passage states that 4295032 went live at 09:34:02Z on 2026-12-15 in run 49508877163, and that the fact-check's fixes went live at 10:11:22Z in run 49515679477, matching the claim's times and run numbers.",
       "servedBy": "deepseek-flash"
     },
     {
