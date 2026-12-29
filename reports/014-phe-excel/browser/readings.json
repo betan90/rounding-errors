@@ -1,0 +1,14 @@
+{
+  "exhibit": "014",
+  "tool": "Claude in Chrome",
+  "readings": [
+    {
+      "page": "UK Covid-19 Inquiry, Module 7 Report: Test, Trace and Isolate, web edition",
+      "url": "https://covid19.public-inquiry.uk/reports/module-7-report-test-trace-isolate/",
+      "readAt": "2026-12-28T15:36:47Z",
+      "read": "Uses of each word in the page's 507,090 characters of visible text. Excel: 0; spreadsheet: 0; 15,841: 0; 16,000: 0; XLS: 0; file size: 0; technical issue, error or problem: 0; Public Health England: 37; October 2020: 19, none of them about the missing results",
+      "why": "The site refuses scripts. Its robots.txt allows the page.",
+      "check": "A second search at 15:37 UTC, of everything in the page and not only what it shows, 761,888 characters, gave 0 for the same words."
+    }
+  ]
+}

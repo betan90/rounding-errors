@@ -1,0 +1,231 @@
+{
+  "exhibit": "017",
+  "checkedAt": "2026-12-28T02:06:26.538Z",
+  "checkedAtTyped": "2026-12-28T02:10:00Z",
+  "claims": [
+    {
+      "id": 56,
+      "claim": "status: \"still published: ONS series MNC8, as released on 30 October 2026, runs 1985 to 2025\"",
+      "source": "ONS series MNC8 (series page and CSV, both fetched live; now.csv)",
+      "passage": "\"Title\",\"12.2 Prostitution CP NSA £m\" \"CDID\",\"MNC8\" \"Release date\",\"30-10-2026\" ... \"1985\",\"1078\" ... \"2025\",\"6546\"",
+      "verdict": "SUPPORTED",
+      "notes": "The live page and the live CSV both give 30 October 2026, and the CSV runs from 1985 to 2025."
+    },
+    {
+      "id": 57,
+      "claim": "ledgerTitle: \"The numbers: illegal activity in the UK national accounts, 2014 to 2026\"",
+      "source": "ONS 2014 (sources/01.txt); ONS series MNC8 CSV (fetched live)",
+      "passage": "Authors: Joshua Abramsky & Steve Drew, Office for National Statistics Date: 29 May 2014 / \"Release date\",\"30-10-2026\"",
+      "verdict": "SUPPORTED",
+      "notes": "The range runs from ONS's method of May 2014 to the MNC8 release of October 2026."
+    },
+    {
+      "id": 58,
+      "claim": "ledger gap row: \"Prostitution spending, 2010: ONS FOI reply of 2015 / series MNC8 of 2026\": \"£5.6bn / £4,371m\"",
+      "source": "ONS FOI reply \"Illegal Production (N2)\" (fetched live; sources/03.txt); ONS series MNC8 CSV (fetched live)",
+      "passage": "6 November 2015 / Prostitution is accounted for in COICOP 12.2 in HHFCE. The value for 2010 is £5.6bn (current prices), which is 0.4% of GDP. / \"Release date\",\"30-10-2026\" / \"2010\",\"4371\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures are COICOP 12.2 household spending at current prices, and both years are right."
+    },
+    {
+      "id": 59,
+      "claim": "ledger row: \"Prostitution spending, 2019 / 2020 / 2025 (MNC8 of 2026)\": \"£5,929m / £4,064m / £6,546m\"",
+      "source": "ONS series MNC8 CSV (fetched live; now.csv)",
+      "passage": "\"2019\",\"5929\" \"2020\",\"4064\" \"2025\",\"6546\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 values match the live CSV."
+    },
+    {
+      "id": 60,
+      "claim": "ledgerNote: \"ONS publishes both 2010 figures.\"",
+      "source": "ONS FOI reply (fetched live); ONS series MNC8 CSV (fetched live)",
+      "passage": "The value for 2010 is £5.6bn (current prices) / \"2010\",\"4371\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both were live on ons.gov.uk today, and the reply carries no withdrawal or correction notice."
+    },
+    {
+      "id": 61,
+      "claim": "ledgerNote: \"For every new version of MNC8 its page gives the same reason: \\\"Scheduled update/revision\\\".\"",
+      "source": "ONS, previous versions of MNC8 (fetched live; prev.html); ONS, \"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016 (fetched live; not in the exhibit's source list)",
+      "passage": "Reason for update / Scheduled update/revision / The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. / The revisions equate to a reduction of 23.0% to current price levels in all periods.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The quote is right for all 11 rows of the page of old files, but straight after \"ONS publishes both 2010 figures\" it reads as the only reason ONS gives, and ONS published the cause and size of the 2016 cut on 30 June 2016. Fix, for the last 2 sentences of the ledgerNote: ONS publishes both 2010 figures and the main reason they differ: for Blue Book 2016 it cut the assumed weeks worked per year from 52 to 40. The page of old files gives 1 reason for all 11 updates: \"Scheduled update/revision\"."
+    },
+    {
+      "id": 62,
+      "claim": "body: \"An ONS freedom of information reply of November 2015 gives prostitution in 2010 as \\\"£5.6bn (current prices)\\\". Series MNC8 now gives £4,371m.\"",
+      "source": "ONS FOI reply (fetched live; sources/03.txt); ONS series MNC8 CSV (fetched live)",
+      "passage": "6 November 2015 / The value for 2010 is £5.6bn (current prices), which is 0.4% of GDP. / \"2010\",\"4371\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures and the month match today. Advisory: \"now\" goes stale at ONS's next release, which is the fault this correction is about; \"Series MNC8 (2026) gives £4,371m.\" has the same 5 words."
+    },
+    {
+      "id": 63,
+      "claim": "body: \"ONS keeps the old files. The release of 30 October 2015 has 2010 at £5,580m.\"",
+      "source": "ONS, previous versions of MNC8 (fetched live; prev.html); v1 CSV (fetched live; v1.csv)",
+      "passage": "Provides files to download data as it existed for this dataset on previous dates. / \"Release date\",\"30-10-2015\" / \"2010\",\"5580\"",
+      "verdict": "SUPPORTED",
+      "notes": "The page lists 11 superseded files and this is the oldest, so \"the old files\" are the ones since 30 October 2015; nothing from 2014 is on the list."
+    },
+    {
+      "id": 64,
+      "claim": "body: \"The next, out with Blue Book 2016 on 29 July, has £4,336m.\"",
+      "source": "ONS, previous versions of MNC8 (fetched live); v2 CSV (fetched live; v2.csv); ONS Blue Book 2016 page (fetched live)",
+      "passage": "Date superseded / 29 July 2016 / \"Release date\",\"29-07-2016\" / \"2010\",\"4336\" / Release date: 29 July 2016",
+      "verdict": "SUPPORTED",
+      "notes": "ONS's own list has v1 superseded on 29 July 2016 and v2 is dated the same day, so no release came between them, and the Blue Book 2016 page gives that date too."
+    },
+    {
+      "id": 65,
+      "claim": "body: \"This site's arithmetic: that is 78%, and 40 weeks is 77% of 52.\"",
+      "source": "ONS v1 and v2 CSVs (fetched live); ONS, \"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016, section 6 (fetched live on www.ons.gov.uk and cy.ons.gov.uk; not in the exhibit's source list)",
+      "passage": "\"2010\",\"5580\" / \"2010\",\"4336\" / The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. / The revisions equate to a reduction of 23.0% to current price levels in all periods.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The sums hold (4336/5580 is 77.7%, 40/52 is 76.9%), but the line offers as this site's own inference what ONS had already published, both the cause and the size. BLOCKING. Fix, 13 words for 13: ONS had cut assumed weeks from 52 to 40, \"a reduction of 23.0%\". It needs a source entry: name \"Office for National Statistics\"; text \"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016, section 6: \"The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40.\" \"The revisions equate to a reduction of 23.0% to current price levels in all periods.\"; url https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/changestonationalaccountsbluebook2016improvementstohouseholdexpenditureestimates"
+    },
+    {
+      "id": 66,
+      "claim": "disclosure: \"The comparison of 78% with 40 weeks of 52 is this site's arithmetic, not ONS's.\"",
+      "source": "ONS, \"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016, section 6 (fetched live; not in the exhibit's source list)",
+      "passage": "The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. / The revisions equate to a reduction of 23.0% to current price levels in all periods.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The 78% is this site's, but \"not ONS's\" is wrong for the rest: ONS itself set 40 weeks against 52 and gave the effect on the level. BLOCKING. The sentence is older than this change and was covered by row 13. Fix: The 52 to 40 weeks and the 23.0% are ONS's. That the releases of 2015 and 2016 differ by 22.3% for 2010 is this site's arithmetic."
+    },
+    {
+      "id": 67,
+      "claim": "body: \"The release of 30 October 2026 has £5,929m for 2019, £4,064m for 2020 and £6,546m for 2025.\"",
+      "source": "ONS series MNC8 CSV (fetched live; now.csv)",
+      "passage": "\"Release date\",\"30-10-2026\" / \"2019\",\"5929\" \"2020\",\"4064\" \"2025\",\"6546\"",
+      "verdict": "SUPPORTED",
+      "notes": "The date and all 3 values match, and the sentence gives no cause for the 2020 fall."
+    },
+    {
+      "id": 68,
+      "claim": "body: \"The one before had 2019 at £5,993m.\"",
+      "source": "ONS v11 CSV (fetched live; v11.csv); ONS, previous versions of MNC8 (fetched live)",
+      "passage": "\"Release date\",\"31-10-2025\" / \"2019\",\"5993\" / Date superseded / 30 October 2026",
+      "verdict": "SUPPORTED",
+      "notes": "v11, released on 31 October 2025, is the file ONS lists as superseded on 30 October 2026, so it is the one before."
+    },
+    {
+      "id": 69,
+      "claim": "source entry: \"Time series MNC8, \\\"12.2 Prostitution CP NSA £m\\\", dataset BB, released 30 October 2026: household final consumption expenditure on prostitution, current prices, 1985 to 2025. Supports the chart, the 2010 value of £4,371m, and 2019 £5,929m, 2020 £4,064m, 2025 £6,546m.\"",
+      "source": "ONS series MNC8 (series page and CSV, both fetched live); ONS FOI reply (fetched live)",
+      "passage": "\"Title\",\"12.2 Prostitution CP NSA £m\" \"CDID\",\"MNC8\" \"Source dataset ID\",\"BB\" \"Release date\",\"30-10-2026\" / \"2010\",\"4371\" \"2019\",\"5929\" \"2020\",\"4064\" \"2025\",\"6546\" / Prostitution is accounted for in COICOP 12.2 in HHFCE.",
+      "verdict": "SUPPORTED",
+      "notes": "Title, dataset, date, span and all 4 values match, and the FOI reply ties COICOP 12.2 to household final consumption expenditure."
+    },
+    {
+      "id": 70,
+      "claim": "source entry: \"Previous versions of series MNC8, 11 superseded files, each with the reason \\\"Scheduled update/revision\\\". 2010 is £5,580m in the release of 30 October 2015 and £4,336m in the next, of 29 July 2016. 2019 is £5,993m in the release of 31 October 2025.\"",
+      "source": "ONS, previous versions of MNC8 (fetched live; prev.html); v1, v2 and v11 CSVs (fetched live)",
+      "passage": "Superseded files / Reason for update / Date superseded / Scheduled update/revision / \"Release date\",\"30-10-2015\" \"2010\",\"5580\" / \"Release date\",\"29-07-2016\" \"2010\",\"4336\" / \"Release date\",\"31-10-2025\" \"2019\",\"5993\"",
+      "verdict": "SUPPORTED",
+      "notes": "The page lists v1 to v11, all 11 with that reason, and the 3 dates and 3 values match the files."
+    },
+    {
+      "id": 71,
+      "claim": "source entry: \"UK National Accounts, The Blue Book: 2016, released 29 July 2016. Supports that date.\"",
+      "source": "ONS Blue Book 2016 page (fetched live; bb2016.html)",
+      "passage": "UK National Accounts, The Blue Book: 2016 / Release date: 29 July 2016",
+      "verdict": "SUPPORTED",
+      "notes": "The page gives that title and that date."
+    },
+    {
+      "id": 72,
+      "claim": "disclosure: \"The MNC8 figures were brought up to the release of 30 October 2026 on 28 December 2026.\"",
+      "source": "ONS series MNC8 CSV (fetched live); the exhibit and its chart",
+      "passage": "\"Release date\",\"30-10-2026\"",
+      "verdict": "SUPPORTED",
+      "notes": "The status, ledger, body, source entry and chart all carry the values of that release, and the date is today's."
+    },
+    {
+      "id": 73,
+      "claim": "correctionNote: \"This exhibit was corrected on 2026-12-28. Details on the corrections page.\"",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '017', dateCorrected: new Date('2026-12-28'),",
+      "verdict": "SUPPORTED",
+      "notes": "The log has 1 entry for 017 and it carries that date."
+    },
+    {
+      "id": 74,
+      "claim": "chart DATA block: var mnc8 = 41 points, [1985,1078] ... [2025,6546]",
+      "source": "ONS series MNC8 CSV (fetched live; now.csv)",
+      "passage": "\"1985\",\"1078\" \"1986\",\"1136\" \"1987\",\"1200\" \"1988\",\"1290\" \"1989\",\"1409\" \"1990\",\"1532\" \"1991\",\"1665\" \"1992\",\"1740\" \"1993\",\"1793\" \"1994\",\"1828\" \"1995\",\"1894\" \"1996\",\"1971\" \"1997\",\"2079\" \"1998\",\"2193\" \"1999\",\"2360\" \"2000\",\"2538\" \"2001\",\"2733\" \"2002\",\"2915\" \"2003\",\"3107\" \"2004\",\"3301\" \"2005\",\"3483\" \"2006\",\"3677\" \"2007\",\"3905\" \"2008\",\"4115\" \"2009\",\"4228\" \"2010\",\"4371\" \"2011\",\"4509\" \"2012\",\"4673\" \"2013\",\"4794\" \"2014\",\"4902\" \"2015\",\"5013\" \"2016\",\"5274\" \"2017\",\"5479\" \"2018\",\"5660\" \"2019\",\"5929\" \"2020\",\"4064\" \"2021\",\"4851\" \"2022\",\"6089\" \"2023\",\"6194\" \"2024\",\"6290\" \"2025\",\"6546\"",
+      "verdict": "SUPPORTED",
+      "notes": "Compared 1 by 1: all 41 pairs match, none is missing, and none is rounded or interpolated."
+    },
+    {
+      "id": 75,
+      "claim": "chart aria-label: \"1985 to 2025, in millions of pounds, with 41 annual data points ... rises from 1,078 in 1985 to 4,371 in 2010 and 5,929 in 2019, falls to 4,064 in 2020, then rises to 6,546 in 2025 ... A separate red point at 5,600 in 2010 shows the figure given in an ONS freedom of information reply of November 2015, which is 1,229 above the series value for 2010.\"",
+      "source": "ONS series MNC8 CSV (fetched live); ONS FOI reply (fetched live)",
+      "passage": "\"1985\",\"1078\" ... \"2010\",\"4371\" ... \"2019\",\"5929\" \"2020\",\"4064\" ... \"2025\",\"6546\" / 6 November 2015 / The value for 2010 is £5.6bn (current prices)",
+      "verdict": "SUPPORTED",
+      "notes": "The CSV has 41 rows, it rises every year from 1985 to 2019 and every year from 2020 to 2025, and 5600 - 4371 = 1229."
+    },
+    {
+      "id": 76,
+      "claim": "chart caption: \"Source: ONS, series MNC8, released 30 October 2026.\"; code comment: \"£ million, annual, 1985 to 2025. Released 30 October 2026.\" and \"41 points, as published. Nothing is interpolated, rounded or filled.\"",
+      "source": "ONS series MNC8 (series page and CSV, both fetched live)",
+      "passage": "\"Title\",\"12.2 Prostitution CP NSA £m\" \"CDID\",\"MNC8\" \"Release date\",\"30-10-2026\"",
+      "verdict": "SUPPORTED",
+      "notes": "The date, unit, span and number of points match the file."
+    },
+    {
+      "id": 77,
+      "claim": "chart: value labels 4,371 (2010), 5,929 (2019), 4,064 (2020) and 6,546 (2025); axis years 1985 to 2025; the red dashed line drawn from 4371; \"UNITED KINGDOM, 1985 TO 2025\"",
+      "source": "ONS series MNC8 CSV (fetched live); src/components/IllegalGdpChart.astro",
+      "passage": "\"2010\",\"4371\" \"2019\",\"5929\" \"2020\",\"4064\" \"2025\",\"6546\" / var yMax=7000, x0=1985, x1=2025;",
+      "verdict": "SUPPORTED",
+      "notes": "Each label sits at its own year and value, the axis ends where the file ends, and no figure of the 2025 release is left in the component."
+    },
+    {
+      "id": 78,
+      "claim": "chart: no annotation attributes a cause to the 2020 fall (only the value label \"4,064\")",
+      "source": "src/components/IllegalGdpChart.astro",
+      "passage": "halo(text(X(2020),Y(4064)+19,'4,064',{anchor:'middle',size:11,fill:INK,weight:700}));",
+      "verdict": "SUPPORTED",
+      "notes": "The label is the only 2020 element, and neither the caption nor the aria-label gives a cause."
+    },
+    {
+      "id": 79,
+      "claim": "corrections entry, whatItSaid: \"'MNC8 was last released on 31 October 2025', with 2010 at £4,370m, 2019 at £5,993m, 2020 at £4,130m and 2024 at £6,431m, and a chart to 2024. Of the 2 figures for 2010: 'ONS does not attribute the difference.'\"",
+      "source": "the last build of the old text (dist/exhibits/017-illegal-gdp/index.html); reports/017-illegal-gdp/fact-check-output.round4.json, rows 13, 15, 43 and 46",
+      "passage": "ONS does not attribute the difference. This site’s arithmetic: £4,370m is 78% of £5.6bn, and 40 weeks is 77% of 52. / MNC8 was last released on 31 October 2025. It shows £5,993m for 2019, £4,130m for 2020 and £6,431m for 2024.",
+      "verdict": "SUPPORTED",
+      "notes": "Both quotes are verbatim from the old page, the 4 figures match it, and row 46 of round 4 has the chart ending at 2024."
+    },
+    {
+      "id": 80,
+      "claim": "corrections entry, whatWasWrong: \"ONS released the series again on 30 October 2026, 7 days after the exhibit went live. That release goes to 2025 and changes 19 of the 40 years the chart plotted, 2019 to £5,929m and 2020 to £4,064m among them.\"",
+      "source": "ONS series MNC8 CSV and v11 CSV (both fetched live)",
+      "passage": "\"Release date\",\"30-10-2026\" / \"2004\",\"3301\" \"2007\",\"3905\" \"2019\",\"5929\" \"2020\",\"4064\" \"2024\",\"6290\" / \"Release date\",\"31-10-2025\" / \"2004\",\"3302\" \"2007\",\"3901\" \"2019\",\"5993\" \"2020\",\"4130\" \"2024\",\"6431\"",
+      "verdict": "SUPPORTED",
+      "notes": "23 to 30 October is 7 days, and comparing the 2 files year by year gives 19 changed values of 40: 2004, and every year from 2007 to 2024."
+    },
+    {
+      "id": 81,
+      "claim": "corrections entry, whatWasWrong: \"And the exhibit left out what ONS does publish: its old files. The release of 30 October 2015 has £5,580m for 2010. The next, of 29 July 2016, has £4,336m.\"",
+      "source": "ONS v1 and v2 CSVs (fetched live); ONS, \"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016, section 6 (fetched live; not cited in the entry)",
+      "passage": "\"Release date\",\"30-10-2015\" \"2010\",\"5580\" / \"Release date\",\"29-07-2016\" \"2010\",\"4336\" / The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. / The revisions equate to a reduction of 23.0% to current price levels in all periods.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The dates and figures are right, but the entry misses what was wrong with the line it quotes: ONS does attribute the difference, and had since 30 June 2016. BLOCKING. Fix, from \"And the exhibit\" on: And ONS does attribute the difference. Its article of 30 June 2016 on Blue Book 2016 says the assumed weeks worked per year were cut from 52 to 40, 'a reduction of 23.0% to current price levels in all periods'. Its old files show the drop: £5,580m for 2010 in the release of 30 October 2015, £4,336m in the next, of 29 July 2016."
+    },
+    {
+      "id": 82,
+      "claim": "corrections entry, howItGotHere: \"The figures matched ONS on 2026-10-23, the day the exhibit was published. Nothing here looks at a source again after that. The old files are linked from the page the series is on, and nobody opened them.\"",
+      "source": "reports/017-illegal-gdp/sources/05.txt and manifest.json (fetched 2026-10-23T13:18:24Z); scripts/check-links.mjs; reports/017-illegal-gdp/second-opinion.fulltext.json, claim 13",
+      "passage": "\"Release date\",\"31-10-2025\" ... \"2010\",\"4370\" / View previous versions / Fetches every source URL in the exhibits, notes and lessons and reports which still / Source 04 explicitly says the prostitution HHFCE estimates were reduced by a factor reflecting 12 weeks of holiday per year (40 of 52 weeks), so the claim that ONS \"does not attribute the difference\" contradicts the sources",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The first sentence and the link hold, but every audit fetches each source URL again to see that it answers, no log shows who opened what, and the entry leaves out that DeepSeek disputed the line on the day. Fix: The figures matched ONS on 2026-10-23, the day the exhibit was published. After that the only routine check on a source is that its link still opens. The line on the difference was in the first draft. The fact-checker marked it supported in all 4 rounds. DeepSeek did not, citing Blue Book 2016 (claim 13, reports/017-illegal-gdp/second-opinion.fulltext.json), and the line stayed. No report on the exhibit before 2026-12-28 mentions the article or the old files."
+    },
+    {
+      "id": 83,
+      "claim": "corrections entry, whatItSaysNow: \"The chart, the ledger and the body give the release of 30 October 2026, by its date: 2010 at £4,371m, 2019 at £5,929m, 2020 at £4,064m and 2025 at £6,546m. The body and a source entry give the 2 old files, and the Blue Book 2016 release that came out with the second. The 78% is now the second file against the first. It did not change.\"",
+      "source": "src/content/exhibits/017-illegal-gdp.md; ONS series MNC8, v1 and v2 CSVs (fetched live)",
+      "passage": "Prostitution spending, 2010: ONS FOI reply of 2015 / series MNC8 of 2026 / Series MNC8 now gives £4,371m. / \"2010\",\"4371\" \"2019\",\"5929\" \"2020\",\"4064\" \"2025\",\"6546\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The figures are right and both ratios round to 78% (78.0% before, 77.7% now), but the ledger gives only the year, the body gives 2010 as \"now\", and the old files and Blue Book 2016 are 2 source entries, not 1. Fix, once rows 61, 62, 65 and 66 are applied: The chart, the ledger and the body name the release they use, that of 30 October 2026: 2010 at £4,371m, 2019 at £5,929m, 2020 at £4,064m and 2025 at £6,546m. The body and the ledger note give ONS's reason, 52 weeks cut to 40, and the body gives the 23.0% and the 2 old files. 3 new source entries have the article, the old files and Blue Book 2016. The comparison of 78% with 40 weeks of 52, which the exhibit called its own arithmetic, is gone."
+    }
+  ]
+}

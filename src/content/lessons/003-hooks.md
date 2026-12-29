@@ -32,6 +32,8 @@ updates:
     text: "The repo has 9 hooks on 5 events: a SessionStart hook that backfills the model log (15 November) and a SubagentStop hook that dates each fact-check report from Claude Code's own clock (3 December) were added."
   - date: 2026-12-23
     text: "Exhibits 024 to 030 and note 006 were written in Claude Duet, a Claude app, and not in Claude Code, which is where the rule-check hook runs; the build checked them."
+  - date: 2026-12-28
+    text: "The SessionStart hook audit-due.mjs also fetches GitHub's main, says how far behind this copy is, and counts new exhibits as well as sessions. Exhibits made in Claude Duet start no session here, so they had brought an audit no closer."
 changed:
   - version: "2.1.311"
     text: "Fixed `SubagentStop` hooks running about twice a minute for each running subagent instead of once when it finishes"

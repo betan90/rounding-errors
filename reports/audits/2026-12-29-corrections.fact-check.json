@@ -1,0 +1,95 @@
+{
+  "exhibit": "corrections",
+  "checkedAt": "2026-12-29T03:44:52.171Z",
+  "checkedAtTyped": "2026-12-29T05:00:00Z",
+  "claims": [
+    {
+      "id": 274,
+      "claim": "src/content/exhibits/011-greece.md, source entry for News Release 62/2012: \"Greece's 2009 deficit at 15.6% of GDP, 0.2 points less than in October 2011.\"",
+      "source": "Eurostat, News Release 62/2012, 23 April 2012 (saved copy, lines 573, 591, 640 to 642 and 688)",
+      "passage": "from the October 2011 to the April 2012 notification ... Revision in deficit/surplus and debt ratios    0.0   0.2               0.3   0.1   0.1   0.1 ... Greece    - due to revision of deficit/surplus or debt   0.0   0.2               0.3   0.1   0.1   0.1 ... * Revisions to deficit/surplus ratios: a positive sign means an improved government balance relative to GDP, and a negative sign a worsening. ... Greece: The decrease in the deficit for 2009 and 2010",
+      "verdict": "SUPPORTED",
+      "notes": "The columns are 2008, 2009 and 2010, so 2009 is 0.2, and a positive sign is a smaller deficit."
+    },
+    {
+      "id": 275,
+      "claim": "src/content/exhibits/005-scared-straight.md, body, and src/data/corrections.ts, the entry on 005: \"33 after Finckenauer's book\"",
+      "source": "CrimeSolutions (reports/005-scared-straight/sources/02.txt); Open Library, record of Scared straight! and the panacea phenomenon (fetched); BroadwayWorld, 5 June 2015 (saved copy)",
+      "passage": "one study (Finckenauer 1982) was excluded because of randomization problems. ... Scared straight! and the panacea phenomenon ... James O. Finckenauer ... 1982 ... premieres its ninth and final 11-episode season on Thursday, June 25",
+      "verdict": "SUPPORTED",
+      "notes": "2015 less 1982 is 33, and the body and the log have the same words."
+    },
+    {
+      "id": 276,
+      "claim": "src/data/methodology.mjs, history row: \"21 more were corrected in December 2026, most of them when Claude went back over DeepSeek's objections.\"",
+      "source": "reports/C2-second-opinions/data.json, octoberRerun.correctedLate; src/data/corrections.ts, the caughtBy lines and line 72",
+      "passage": "\"001#7\", \"002#7\", \"002#10\", \"002#11\", \"003#4\", \"003#6\", \"003#11\", \"003#14\", \"004#1\", \"004#2\", \"004#4\", \"006#12\", \"006#13\", \"007#1\", \"008#5\", \"008#13\", \"008#14\", \"009#9\", \"011#26\", \"017#13\", \"017#17\" ... '21 more were corrected in December 2026'",
+      "verdict": "SUPPORTED",
+      "notes": "21 are listed; the log credits 18 to going back over the objections, and 011#26, 017#13 and 017#17 to other checks. The log's quote of the first 7 words still matches."
+    },
+    {
+      "id": 277,
+      "claim": "src/data/corrections.ts, the entry on 011: \"The fact-check and DeepSeek compared the conviction with that page, and passed it.\" and \"DeepSeek did object to 'Eurostat has never withdrawn it' (claim 26), 3 times from 2026-10-04, because no source says so.\"",
+      "source": "reports/011-greece/fact-check-output.json, claim 25; second-opinion.json (2026-10-04), second-opinion.fulltext.json (2026-10-23) and second-opinion.excerpts.json (2026-12-10), claims 25 and 26",
+      "passage": "The Court, however, convicted him on the third count of not putting up the 2009 EDP figures for approval by the former ELSTAT Board and imposed a two-year suspended prison sentence. ... The passage mentions acquittal and continued submissions but never states that no court found the number wrong or that Eurostat never withdrew it. ... The sources never state that \"no court found the number wrong\" or that \"Eurostat has never withdrawn it,\" ... None of the sources states that no court found the deficit figure wrong or that Eurostat never withdrew it",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 25 is supported in the fact-check and in both DeepSeek reviews made with the whole page. Claim 26 is not supported in all 3 reviews, each time for want of a source that says it."
+    },
+    {
+      "id": 278,
+      "claim": "src/data/corrections.ts, the entry on /methodology/ (the rerun): \"The lines were written on 2026-10-23, in commits 59f09ad and d596c66, 80 minutes after DeepSeek's first objection to 017.\"",
+      "source": "reports/017-illegal-gdp/second-opinion.round1.json, claims 11 and 15; .git/logs/HEAD, lines 50 and 52",
+      "passage": "\"reviewedAt\": \"2026-10-23T12:43:40.921Z\" ... \"id\": 11, \"verdict\": \"NOT SUPPORTED\" ... \"id\": 15, \"verdict\": \"NOT SUPPORTED\" ... 1792764160 +0800 commit: Give the DeepSeek second opinion the full source text ... 1792764217 +0800 commit: Add the full-text second opinion to /methodology's history",
+      "verdict": "SUPPORTED",
+      "notes": "The commits are at 14:02:40 and 14:03:37 UTC, 79 and 80 minutes after the review."
+    },
+    {
+      "id": 279,
+      "claim": "src/data/corrections.ts, the entry on 009: \"And the archived check could not open the African Development Bank, Africa Check or Daily Trust.\" and \"The table's note and the chart say that the 89.2% is in naira, and give the 79% in dollars and the 2 exchange rates. The body says 89%, in naira.\"",
+      "source": "reports/009-nigeria/fact-check-output.json, claims 1, 9 and 13; src/content/exhibits/009-nigeria.md, lines 19 and 82; src/components/RebasingChart.astro",
+      "passage": "Direct fetch of the archive.org mirror failed (tool refuses web.archive.org outright) and the live afdb.org URL returned 403 Forbidden ... africacheck.org returned 403 Forbidden to the fetch tool ... dailytrust.com returned 403 Forbidden to the fetch tool ... In naira the increase was 89.2%, from N42.4 trillion to N80.2 trillion. The 2 dollar figures are 79% apart, because the totals were converted at different rates, about 148 and 157 naira to the dollar. ... It added 89%, in naira.",
+      "verdict": "SUPPORTED",
+      "notes": "The check names all 3 sites as refusing it, and each place on the page says what the entry gives it."
+    },
+    {
+      "id": 280,
+      "claim": "src/data/corrections.ts, the entry on 020: \"At least 4 claims marked supported on that pass were wrong or out of date, and went live\"",
+      "source": "reports/011-greece/fact-check-output.json, claims 23 and 25; reports/017-illegal-gdp/fact-check-output.round1.json, claims 11 and 15",
+      "passage": "The felony charge alleged the defendants conspired with Eurostat and the IMF to artificially inflate the deficit ... \"verdict\": \"SUPPORTED\" ... made irreversible by the Supreme Court in June 2018 ... \"verdict\": \"SUPPORTED\" ... body: \"ONS does not attribute the difference. ... \"verdict\": \"SUPPORTED\" ... ledgerNote: \"ONS publishes both 2010 figures and does not attribute the difference between them.\" ... \"verdict\": \"SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 are on the live page (061389b), and the line no longer credits 011's check to the fact-checker."
+    },
+    {
+      "id": 281,
+      "claim": "src/data/corrections.ts, the entry on /: \"That includes every claim of exhibits 004, 010 and 020.\"; \"And on each exhibit page, under 'How this exhibit was made': 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.\"; \"The line on /methodology/ came with the full-text reviews, in commit 59f09ad on 2026-10-23, the sidebar's in c4310ec on 2026-11-05, and the exhibit pages' in 93a4705 on 2026-12-11. All 3 described the usual case.\"; \"The step and the history row on /methodology/ say the same, and so do the exhibit pages.\"",
+      "source": "the live exhibit pages; the repo at 061389b, src/components/MadeWith.astro line 463 and reports/*/sources/manifest.json; commits 59f09ad, c4310ec and 93a4705; the latest reviews of 004, 010 and 020; src/data/methodology.mjs, lines 209, 249 and 402",
+      "passage": "(r.sources || r.reviews.length > 0) && ( ... The DeepSeek second opinion did not run on this exhibit. ... A script downloads the full text of each source, then asks DeepSeek to check the same claims ... Date: Thu, 5 Nov 2026 22:42:09 +0800 ... Date: Fri, 11 Dec 2026 13:51:32 +0000 ... Where a source is out of reach, DeepSeek gets only the passage the fact-checker quoted.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING: the sentence was on 33 of the 40 live exhibit pages, not on each. The step shows only where reports/ holds a manifest or a review; at 061389b 036, 038, 039 and 041 to 044 held neither, and their live pages have no DeepSeek step. Replace \"on each exhibit page\" with \"on 33 exhibit pages\". The other parts hold: 87 of the 87 claims of 004, 010 and 020 were judged from the passage, the 3 commits and days are right, and the new lines are in place."
+    },
+    {
+      "id": 282,
+      "claim": "src/data/corrections.ts, the entry on 004: \"DeepSeek marked it not supported the same day, and the line stayed.\"",
+      "source": "reports/004-icecream-polio/second-opinion.json, claim 4; the live page (061389b), src/content/exhibits/004-icecream-polio.md line 53",
+      "passage": "\"reviewedAt\": \"2026-08-01T07:09:04.789Z\" ... \"verdict\": \"NOT SUPPORTED\" ... The passage mentions a drop in soft drink and ice cream sales, but does not quantify it as ~90%, nor does it attribute it to Sandler's self-report or specify a lack of independent measurement. ... Sugar consumption in the state reportedly fell by around 90%.",
+      "verdict": "SUPPORTED",
+      "notes": "The fact-check has the same day, 2026-08-01, and the sentence is still on the live page."
+    },
+    {
+      "id": 283,
+      "claim": "src/data/corrections.ts, the entries on 010 and 020: \"The sources were not read again to see.\"",
+      "source": "the live pages (061389b), src/content/exhibits/010-self-audit.md line 46 and 020-second-self-audit.md line 51, disclosures",
+      "passage": "the counts come from parsing reports/*/fact-check-output.json and reports/*/second-opinion.json directly ... the counts come from parsing reports/*/fact-check-output*.json directly",
+      "verdict": "SUPPORTED",
+      "notes": "Both disclosures give the reports as the source of the counts, and neither says that the exhibits' own sources were read again."
+    },
+    {
+      "id": 284,
+      "claim": "The 20 entries of src/data/corrections.ts dated 2026-12-28 stay right when each dateCorrected becomes 2026-12-29.",
+      "source": "src/data/corrections.ts, lines 21 to 292; src/content/notes/001-second-opinion.md, lines 5 and 28; reports/audits/2026-12-28.md, findings 2 and the finding on the auditor's line",
+      "passage": "with a section at its foot, 'Added on 28 December 2026', that says it was wrong about the noise ... ## Added on 28 December 2026 ... Corrected 28 December 2026: the section at the foot was added ... ONS released its series again on 2026-10-30, and the 4 audits after that did not mention it. ... 4 audits ran after ONS's release of 30 October, and none noticed it. ... Exhibit 010's title had the same fault, and is corrected on the same day.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "2 sentences change. BLOCKING unless they move together: line 85 quotes note 001's heading, so the quote, the heading (line 28) and the note's disclosure (line 5) all go from 28 to 29 December. ADVISORY: by the 29th there are 5 audits after 2026-10-30, and the fifth, of 28 December, does mention ONS's release; in line 57 replace \"the 4 audits after that\" with \"the next 4 audits\". \"Corrected on the same day\" in 020 stays right, because 010 moves too, and every other day named is a day of work. The move also puts right the 4 entries whose caughtBy is 2026-12-29."
+    }
+  ]
+}

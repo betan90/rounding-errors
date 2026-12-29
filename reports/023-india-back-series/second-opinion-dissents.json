@@ -1,0 +1,43 @@
+{
+  "exhibit": "023",
+  "review": "second-opinion.excerpts.json",
+  "reviewedAt": "2026-12-10T11:15:21.895Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 54,
+  "supported": 34,
+  "notFullySupported": 20,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 18,
+      "claims": [
+        2,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        18,
+        24,
+        35,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        54
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 2,
+      "claims": {
+        "11": "The committee's table of 7 years was not among the parts sent.",
+        "17": "The same table has the 10.78% for 2010-11."
+      }
+    }
+  }
+}

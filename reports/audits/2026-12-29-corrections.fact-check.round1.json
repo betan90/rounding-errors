@@ -1,0 +1,271 @@
+{
+  "exhibit": "corrections",
+  "checkedAt": "2026-12-29T03:31:20.333Z",
+  "checkedAtTyped": "2026-12-29T05:00:00Z",
+  "claims": [
+    {
+      "id": 241,
+      "claim": "src/content/exhibits/011-greece.md, status: \"Eurostat gives 15.4% today; the conviction of the man whose office produced it was annulled in August 2026\"",
+      "source": "Eurostat, database gov_10dd_edpt1, Greece (saved reply, and fetched from the API); International Statistical Institute, 15 September 2026 (saved copy, and fetched)",
+      "passage": "\"updated\":\"2026-10-21T11:00:00+0200\",\"value\":{\"0\":-6.0,\"1\":-6.8,\"2\":-10.3,\"3\":-15.4,\"4\":-11.4} ... The Supreme Court of Greece (Areios Pagos) recognised in its decision 922/2026 (11/8/2026) that the conviction of the former president of the Hellenic Statistical Authority (ELSTAT), Andreas Georgiou, for breach of duty was erroneous. ... The Supreme Court thus annulled the conviction of Andreas Georgiou",
+      "verdict": "SUPPORTED",
+      "notes": "The reply covers 2006 to 2010, so 2009 is the fourth value, and the live API gives the same. A search on 29 December 2026 found nothing on the case after September."
+    },
+    {
+      "id": 242,
+      "claim": "011 verdictNote: \"Eurostat has since moved the last number too, by tenths: 15.6% in 2012, 15.4% today.\"",
+      "source": "Eurostat, News Releases 62/2012 and 149/2012 (saved copies); database gov_10dd_edpt1",
+      "passage": "(% of GDP)              -4.5         -15.6        -23 521              -9.1 ... (% of GDP)             -4.5         -15.6        -23 732              -9.4 ... \"3\":-15.4",
+      "verdict": "SUPPORTED",
+      "notes": "In the extraction Greece's row runs into Spain's: the -15.6 is Greece's 2009, and 36,103 over 231,642 million euro is 15.6%."
+    },
+    {
+      "id": 243,
+      "claim": "011 body: \"Eurostat's 2009 figure is 15.4% today.\"",
+      "source": "Eurostat, database gov_10dd_edpt1 (saved reply, and fetched from the API)",
+      "passage": "\"updated\":\"2026-10-21T11:00:00+0200\",\"value\":{\"0\":-6.0,\"1\":-6.8,\"2\":-10.3,\"3\":-15.4,\"4\":-11.4}",
+      "verdict": "SUPPORTED",
+      "notes": "-15.4 for 2009, read twice."
+    },
+    {
+      "id": 244,
+      "claim": "011 body: \"The public accusation was that Georgiou and 2 managers \\\"conspired among themselves, and with international agencies (i.e. Eurostat and the IMF), to artificially inflate the public deficit figures\\\". The criminal charge put the damage at €171 billion, later over €200 billion.\"",
+      "source": "International Statistical Institute, November 2019 (reports/011-greece/sources/05.txt)",
+      "passage": "Public accusations, mainly articulated by some former members of the Board but also involving some senior political figures, were made against the ELSTAT President and two other senior ELSTAT managers claiming that they had conspired among themselves, and with international agencies (i.e. Eurostat and the IMF), to artificially inflate the public deficit figures ... for allegedly inflating the 2009 deficit, thereby causing damage amounting to €171 billion to the Greek economy ... causing the Greek State damage amounting to over 200 billion euro (the latter figure was revised upwards as the proceedings continued)",
+      "verdict": "SUPPORTED",
+      "notes": "The quote is exact and given as an accusation, and the acquittal follows in the same paragraph."
+    },
+    {
+      "id": 245,
+      "claim": "011 sources, ISI 2019: \"the 2016 defamation conviction, which the Supreme Court annulled in December 2017;\"",
+      "source": "International Statistical Institute, November 2019 (reports/011-greece/sources/05.txt)",
+      "passage": "Mr Georgiou was also convicted in 2016 of defaming the former Director of National Accounts in NSSG/ELSTAT (2006-2010) ... As a result, the Supreme Court annulled the conviction in December 2017 and ordered that a new trial be held. However, the statute of limitations on the alleged offence had expired and this criminal case against Mr Georgiou was closed.",
+      "verdict": "SUPPORTED",
+      "notes": "Year, court and month match, and no second criminal trial followed."
+    },
+    {
+      "id": 246,
+      "claim": "011 sources: \"News Release 62/2012, 23 April 2012: Greece's 2009 deficit at 15.6% of GDP. The change is \\\"mainly due to recording on an accrual basis of transactions related to financial support to banks, previously recorded on a cash basis.\\\"\"",
+      "source": "Eurostat, News Release 62/2012, Annex 1 (saved copy)",
+      "passage": "Main revisions between the October 2011 and the April 2012 notifications ... Greece: The decrease in the deficit for 2009 and 2010 is mainly due to recording on an accrual basis of transactions related to financial support to banks, previously recorded on a cash basis. ... Revision in deficit/surplus and debt ratios    0.0   0.2               0.3   0.1   0.1   0.1 ... Greece",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The quote is exact, but the release gives it as the reason for a decrease since October 2011, 0.2 points in its table. The only earlier figure on the page is 15.4%, so 'The change' reads as the rise to 15.6%, which the release does not explain. Row 158 of the last check said it did, and was wrong. Replace the text with: \"News Release 62/2012, 23 April 2012: Greece's 2009 deficit at 15.6% of GDP, 0.2 points less than in October 2011.\""
+    },
+    {
+      "id": 247,
+      "claim": "011 sources: \"Database, government deficit and debt (gov_10dd_edpt1), last updated on 21 October 2026 and read on 29 December 2026: Greece's 2009 deficit at 15.4% of GDP.\"",
+      "source": "Eurostat, database gov_10dd_edpt1 (saved reply, and fetched from the API)",
+      "passage": "\"label\":\"Government deficit/surplus, debt and associated data\",\"source\":\"ESTAT\",\"updated\":\"2026-10-21T11:00:00+0200\"",
+      "verdict": "SUPPORTED",
+      "notes": "Dataset, date of update and value match."
+    },
+    {
+      "id": 248,
+      "claim": "011 disclosure: \"The 5 EU documents that are PDFs return unreadable binary to automated fetchers\"",
+      "source": "src/content/exhibits/011-greece.md, sources",
+      "passage": "COM_2010_report_greek ... 2-22042010-BP-EN.PDF ... 2-15112010-AP-EN.PDF ... 2-23042012-AP-EN.PDF ... GREECE-EN.PDF ... databrowser/view/gov_10dd_edpt1/default/table?lang=en",
+      "verdict": "SUPPORTED",
+      "notes": "5 of the 6 EU entries are PDFs; the sixth is the database."
+    },
+    {
+      "id": 249,
+      "claim": "src/content/exhibits/002-argentina.md, Fraud detected: \"in 2024 a criminal court convicted 2 officials of abuse of authority and destroying public records, over the index of 2006 and 2007.\"",
+      "source": "Infobae, 2 July 2026 (saved copy)",
+      "passage": "condenó el 7 de agosto de 2024 a Moreno y Paglieri como autores de abuso de autoridad , en concurso ideal con destrucción e inutilización de registros públicos ... La causa analizó la manipulación del Índice de Precios al Consumidor del INDEC entre 2006 y 2007",
+      "verdict": "SUPPORTED",
+      "notes": "Year, court, number, offences and period match. A search on 29 December 2026 found no ruling after September, so the next sentence, that the case is still before the courts, stands too."
+    },
+    {
+      "id": 250,
+      "claim": "002 verdictNote: \"This one is a single index that 2 officials were convicted over.\"",
+      "source": "Infobae, 2 July 2026 (saved copy)",
+      "passage": "La causa analizó la manipulación del Índice de Precios al Consumidor del INDEC entre 2006 y 2007",
+      "verdict": "SUPPORTED",
+      "notes": "1 index and 2 convictions; the verdict row above it says the case is still before the courts."
+    },
+    {
+      "id": 251,
+      "claim": "002 sources, Buenos Aires Times: \"the NGO that filed the complaint dated tampering with INDEC's figures \\\"as from January 2007.\\\"\"",
+      "source": "Buenos Aires Times (saved copy)",
+      "passage": "In addition, the NGO filing the complaint had also warned about tampering with the INDEC inflation figures as from January 2007.",
+      "verdict": "SUPPORTED",
+      "notes": "The date is given as the NGO's, and the quoted words match."
+    },
+    {
+      "id": 252,
+      "claim": "002 sources, Infobae, 25 September 2026: \"Its subheading says the appeals court's decision left the conviction without effect; its text, like the report of 2 July, has the trial court ruling again.\"",
+      "source": "Infobae, 25 September 2026 and 2 July 2026 (saved copies)",
+      "passage": "En la presentación cuestionó la resolución de Casación que dejó sin efecto la condena del ex secretario de Comerio por abuso de autoridad ... por lo que el Tribunal Oral Federal 2 deberá dictar un nuevo pronunciamiento ... no declaró prescripta la acción penal ni dejó sin efecto las condenas, pero anuló la resolución mediante la cual el Tribunal Oral Federal 2 porteño había rechazado ese planteo y devolvió el expediente para que emita un nuevo pronunciamiento",
+      "verdict": "SUPPORTED",
+      "notes": "La Nación of 15 September 2026 says the same of the trial court."
+    },
+    {
+      "id": 253,
+      "claim": "src/content/exhibits/003-china.md, ledgerNote: \"Its first national figure, in January 2016, was 67.7 trillion.\"",
+      "source": "National Bureau of Statistics, statement of 19 January 2016 (saved copy, and fetched)",
+      "passage": "初步核算，全年国内生产总值 676708 亿元，按可比价格计算，比上年增长 6.9%",
+      "verdict": "SUPPORTED",
+      "notes": "676,708 in 100 million yuan is 67.67 trillion."
+    },
+    {
+      "id": 254,
+      "claim": "003 sources: \"Statement on the economy in 2015, 19 January 2016 (in Chinese): the first figure\"",
+      "source": "National Bureau of Statistics, statement of 19 January 2016 (saved copy, and fetched at the listed address)",
+      "passage": "2015年国民经济运行稳中有进、稳中有好 ... 2016年1月19日 ... 初步核算，全年国内生产总值676708亿元",
+      "verdict": "SUPPORTED",
+      "notes": "The address opens on the statement, with this date and figure."
+    },
+    {
+      "id": 255,
+      "claim": "003 verdictNote: \"a province that admitted in 2017 that its own were false,\"",
+      "source": "Caixin Global, 18 January 2017 (saved copy)",
+      "passage": "The governor of Liaoning province, the only area in China in a recession, now says three years of recent economic figures were inflated ... The fictional reports in Liaoning puffed up data comparison bases and were partly blamed for the province’s failure to meet last year’s growth targets for indicators such as gross domestic product (GDP)",
+      "verdict": "SUPPORTED",
+      "notes": "Year and province match, and the governor tied the false data to the province's GDP base."
+    },
+    {
+      "id": 256,
+      "claim": "003 body: \"The party's notice gives responsibility for vote-buying in the province's elections,\"",
+      "source": "Central Commission for Discipline Inspection, 10 August 2016 (saved copy, and fetched)",
+      "passage": "对辽宁省有关选举发生拉票贿选问题负有主要领导责任和直接责任",
+      "verdict": "SUPPORTED",
+      "notes": "Responsibility, not the act, and the page names nobody."
+    },
+    {
+      "id": 257,
+      "claim": "src/content/exhibits/005-scared-straight.md, body: \"33 after Finckenauer's trial,\"",
+      "source": "Office of Justice Programs, Juvenile Awareness Project - Evaluation Report, J O Finckenauer (https://www.ojp.gov/ncjrs/virtual-library/abstracts/juvenile-awareness-project-evaluation-report-0, fetched); BroadwayWorld, 5 June 2015 (saved copy)",
+      "passage": "1979 ... FOR PROJECT EVALUATION PURPOSES, 46 EXPERIMENTALS AND 35 CONTROLS WERE STUDIED. ... THE SUCCESS RATE (NO RECORDED OFFENSES) OF THE CONTROLS WAS 88.6 PERCENT, WHILE THAT OF THE EXPERIMENTALS WAS 58.7 PERCENT. ... premieres its ninth and final 11-episode season on Thursday, June 25",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. 2015 less 33 is 1982, the year of Finckenauer's book. The trial's result, the same 41% and 11%, is in his evaluation report of 1979. The last check proposed these words without having opened the abstract. Replace with: \"33 after Finckenauer's book,\" and use the same words in the entry on 005 in src/data/corrections.ts."
+    },
+    {
+      "id": 258,
+      "claim": "src/content/exhibits/009-nigeria.md, body: \"On its 2024 figures Nigeria was Africa's fourth largest economy, behind South Africa, Egypt and Algeria, because the currency had depreciated faster than the arithmetic could compensate. The IMF's figures for 2025 and 2026 put it third, ahead of Algeria.\"",
+      "source": "International Monetary Fund, World Economic Outlook, October 2026 (API fetched; saved reply)",
+      "passage": "\"2023\":487.347,\"2024\":252.109,\"2025\":290.491,\"2026\":386.671,\"2027\":467.9 ... \"2023\":248.087,\"2024\":269.14,\"2025\":284.456,\"2026\":331.894,\"2027\":338.923",
+      "verdict": "SUPPORTED",
+      "notes": "Fourth in 2024 and third in 2025 and 2026. Optional: \"estimates\" for \"figures\", since 2026 was not over when they were published."
+    },
+    {
+      "id": 259,
+      "claim": "009 sources, IMF: \"For 2024: South Africa $401.1bn, Egypt $383.1bn, Algeria $269.1bn, Nigeria $252.1bn. For 2025: Nigeria $290.5bn, Algeria $284.5bn. For 2026: South Africa $489.1bn, Egypt $442.9bn, Nigeria $386.7bn, Algeria $331.9bn.\"",
+      "source": "International Monetary Fund, World Economic Outlook, October 2026 (API fetched; saved reply)",
+      "passage": "\"2024\":401.076,\"2025\":427.141,\"2026\":489.083 ... \"2024\":383.105,\"2025\":364.638,\"2026\":442.886 ... \"2024\":269.14,\"2025\":284.456,\"2026\":331.894 ... \"2024\":252.109,\"2025\":290.491,\"2026\":386.671",
+      "verdict": "SUPPORTED",
+      "notes": "All 10 figures match, and the IMF's own index names the source as World Economic Outlook (October 2026)."
+    },
+    {
+      "id": 260,
+      "claim": "src/content/exhibits/010-self-audit.md, verdictNote: \"this museum's own scoreboard has 2 entries under fraud: an Argentine court's conviction of 2 officials, and a Liaoning governor's admission.\"",
+      "source": "src/content/exhibits/001-ireland.md through 009-nigeria.md, verdict rows",
+      "passage": "in 2024 a criminal court convicted 2 officials of abuse of authority and destroying public records, over the index of 2006 and 2007. ... in Liaoning, confirmed by its governor on the provincial record.",
+      "verdict": "SUPPORTED",
+      "notes": "The other 7 rows say none, or none required."
+    },
+    {
+      "id": 261,
+      "claim": "010 body: \"It also gave an expulsion over vote-buying and bribes as the punishment for false data,\"",
+      "source": "src/data/corrections.ts, the 003 entry of 2026-12-28; Central Commission for Discipline Inspection, 10 August 2016 (saved copy)",
+      "passage": "The consequences were real and are documented by China's own Communist Party disciplinary process ... 对辽宁省有关选举发生拉票贿选问题负有主要领导责任和直接责任 ... 利用职权和职务影响为他人谋取利益并收受财物，涉嫌受贿犯罪",
+      "verdict": "SUPPORTED",
+      "notes": "Both reasons are in the notice, and it says nothing of data."
+    },
+    {
+      "id": 262,
+      "claim": "src/content/exhibits/020-second-self-audit.md, title: \"9 exhibits, 340 claim checks, 4 called wrong\"",
+      "source": "reports/011-greece/fact-check-output.json and reports/012-reinhart-rogoff to reports/019-japan-wage-survey, fact-check-output.round1.json",
+      "passage": "The phrase appears 4 times; the fourth, on cannabis being the only UK-produced drug, breaks across a line ... Both numbers given are right but the count is not ... so these 3 counters publish at least 7, not 5. ... so 'all along' is contradicted for 2004 to 2016.",
+      "verdict": "SUPPORTED",
+      "notes": "Counted in the 9 files: 29, 32, 29, 31, 47, 40, 43, 48 and 41 verdicts make 340. The 4 are 017 claim 34, 018 claims 15 and 16, and 019 claim 34, each marked not supported."
+    },
+    {
+      "id": 263,
+      "claim": "020 verdictNote: \"Going back to the sources in December 2026 found at least 4 more that were wrong or out of date among the 276, 2 in 011 and 2 in 017.\"",
+      "source": "reports/011-greece/fact-check-output.json, claims 23 and 25; reports/017-illegal-gdp/fact-check-output.round1.json, claims 11 and 15",
+      "passage": "The felony charge alleged the defendants conspired with Eurostat and the IMF to artificially inflate the deficit ... \"verdict\": \"SUPPORTED\" ... made irreversible by the Supreme Court in June 2018 ... \"verdict\": \"SUPPORTED\" ... body: \"ONS does not attribute the difference. ... \"verdict\": \"SUPPORTED\" ... ledgerNote: \"ONS publishes both 2010 figures and does not attribute the difference between them.\" ... \"verdict\": \"SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "The 9 files have 276 verdicts of SUPPORTED, these 4 among them, and all 4 lines have been corrected. Optional: \"Checking again\" for \"Going back to the sources\", since the annulment and the ONS article were in no source the pages listed."
+    },
+    {
+      "id": 264,
+      "claim": "src/components/AboutMe.astro: \"For a claim whose source could not be fetched, it had only the fact-checker's chosen passage.\"",
+      "source": "scripts/second-opinion.mjs",
+      "passage": "A claim whose sources couldn't be fetched falls back to passage mode: the claim and the fact-checker's passage, as before.",
+      "verdict": "SUPPORTED",
+      "notes": "By my count that was 221 of 931 claims in the latest reviews of 001 to 023, 035 and 037. Where the fact-checker had no passage either, as for claim 9 of 009, DeepSeek had nothing to read."
+    },
+    {
+      "id": 265,
+      "claim": "src/data/methodology.mjs: \"A claim whose source can\\'t be fetched goes with the fact-checker\\'s passage. The 2 verdict sets\"",
+      "source": "scripts/second-opinion.mjs",
+      "passage": "A claim whose sources couldn't be fetched falls back to passage mode",
+      "verdict": "SUPPORTED",
+      "notes": "The step says what the script does."
+    },
+    {
+      "id": 266,
+      "claim": "src/data/methodology.mjs: \"Where a source is out of reach, DeepSeek gets only the passage the fact-checker quoted.\"",
+      "source": "scripts/second-opinion.mjs",
+      "passage": "const passage = entry.passage && entry.passage.trim() ? entry.passage : \"(no passage was retrieved)\";",
+      "verdict": "SUPPORTED",
+      "notes": "This is the text of the panel on the exhibit pages (madeWith.secondOpinion), and it matches the script. See row 270: the log does not mention the change."
+    },
+    {
+      "id": 267,
+      "claim": "src/data/methodology.mjs: \"Rerun on 407 claims, 331 of them with source texts, it did not fully support 98.\"",
+      "source": "reports/001-ireland to reports/017-illegal-gdp, second-opinion.fulltext.json (16 files)",
+      "passage": "\"mode\": \"full-text\" ... \"mode\": \"passage\" ... \"verdict\": \"NOT SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "Counted: 331 and 76 make 407, and 98 verdicts are short of supported, 81 of them not supported."
+    },
+    {
+      "id": 268,
+      "claim": "src/data/methodology.mjs: \"21 more were corrected in December 2026, when Claude went back over the claims DeepSeek had not supported.\"",
+      "source": "reports/C2-second-opinions/data.json, octoberRerun.correctedLate; src/data/corrections.ts, the entries on 017 and 011",
+      "passage": "\"011#26\", \"017#13\", \"017#17\" ... The main session, which saw the newer release on 2026-12-24 while trying out a check on whether the sources of published exhibits have moved, and the fact-checker, which found the article of 30 June 2016 on 2026-12-28 while checking the update.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. 21 is right. But the log credits 3 of them to other checks: the 2 lines of 017 to the fact-checker checking an update, and the 1 of 011 to the fact-checker on 29 December. Replace with: \"21 more were corrected in December 2026, most of them when Claude went back over DeepSeek's objections.\" 1 word fewer, and the log's quote of the first half still matches."
+    },
+    {
+      "id": 269,
+      "claim": "src/data/corrections.ts, the entry on 011, lines 21 to 34: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
+      "source": "The live page at commit 061389b (fetched) and at 59a0e0a, 4 October 2026 (fetched); reports/011-greece/fact-check-output.json; reports/011-greece/second-opinion.json, .fulltext.json and .excerpts.json",
+      "passage": "NOT INDEPENDENT. The fact-checker agent definition requires a checker who did not write the exhibit. This pass was run inline by the same session that drafted it ... \"reviewedAt\": \"2026-12-10T13:02:40.562Z\" ... None of the sources states that no court found the deficit figure wrong or that Eurostat never withdrew it",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. Every quotation matches, the lines were there on 4 October, 11 August to 4 October is 54 days, and claims 23, 25 and 26 are as described. 2 faults. (1) 'The fact-checker and DeepSeek compared the conviction with that page': by its own report that check was run by the session that wrote the exhibit, as 020 says too, and that is part of how the error got here. Replace \"The fact-checker and DeepSeek\" with: \"The fact-check and DeepSeek\". (2) DeepSeek objected a third time, on 2026-12-10. Replace \"on 2026-10-04 and 2026-10-23,\" with: \"3 times from 2026-10-04,\"."
+    },
+    {
+      "id": 270,
+      "claim": "src/data/corrections.ts, the entry on the / page and /methodology/ on DeepSeek, lines 280 to 292: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
+      "source": "The live files at commit 061389b (fetched) and at 0fa5482, 59f09ad, 9d17e50 and c4310ec (fetched); the latest second-opinion file of 001 to 023, 035 and 037 in reports/",
+      "passage": "dateCorrected: new Date('2026-12-28') ... That is every claim of exhibits 004, 010 and 020. ... caughtBy: 'The fact-checker, on 2026-12-29, checking the new line on DeepSeek.' ... A script downloads the full text of each source, then asks DeepSeek to check the same claims",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The quotations, the 2 commits and 221 of 931 hold. (1) The page would say 'Date corrected December 28, 2026' and 'Caught by: the fact-checker, on 2026-12-29'. Set dateCorrected to: new Date('2026-12-29'). (2) 004, 010 and 020 have 87 of the 221 claims, not all of them. Replace \"That is every claim of\" with: \"That includes every claim of\". (3) ADVISORY: the exhibit pages said it too, under 'How this exhibit was made', and that text has changed. Add to whatItSaid: \"The exhibit pages: 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.\" (4) Optional: 001 is labelled 'Built in claude.ai chat', so \"the exhibits made on the laptop, 001 to 023\" can be \"exhibits 001 to 023\"."
+    },
+    {
+      "id": 271,
+      "claim": "src/data/corrections.ts, the entry on 020, lines 267 to 279: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
+      "source": "The live page at commit 061389b (fetched); src/content/exhibits/020-second-self-audit.md, ledgerNote and correctionNote; reports/011-greece/fact-check-output.json",
+      "passage": "dateCorrected: new Date('2026-12-28') ... caughtBy: 'The fact-checker, on 2026-12-29, checking the corrections on this page.' ... 011's report was written by the session that wrote the exhibit, not the fact-checker agent",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The 3 quotations match, and so do the 4 claims and their verdicts. (1) The entry is dated the day before the fault was caught; round 3, which found it, is stamped 2026-12-29T00:30Z. Set dateCorrected to new Date('2026-12-29') and the exhibit's correctionNote to: \"This exhibit was corrected on 2026-12-29. Details on the corrections page.\" (2) 'At least 4 claims it marked supported': 2 of the 4 are in 011, whose check the exhibit itself says was not the fact-checker's. Replace with: \"At least 4 claims marked supported on that pass were wrong or out of date, and went live\"."
+    },
+    {
+      "id": 272,
+      "claim": "src/data/corrections.ts, the entry on 009, lines 240 to 253: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
+      "source": "The live page and chart at commit 061389b (fetched), and the chart at 9e46b72, 12 August 2026 (fetched); src/content/exhibits/009-nigeria.md; src/components/RebasingChart.astro; reports/009-nigeria/fact-check-output.json, claims 1, 9 and 13",
+      "passage": "Analysts had expected the revision to add 40% to 60%. It added 89%, in naira. ... Direct fetch of the archive.org mirror failed (tool refuses web.archive.org outright) and the live afdb.org URL returned 403 Forbidden ... africacheck.org returned 403 Forbidden to the fetch tool ... dailytrust.com returned 403 Forbidden to the fetch tool",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The quotations, the sums, the 2 dates, the chart's comment and claim 9 hold. (1) The body has no 79% and no exchange rates. Replace the first sentence of whatItSaysNow with: \"The table's note, the chart and the body put the 89.2% in naira. The first 2 give the 79% in dollars and the exchange rates.\" (2) The sentence on what could not be opened explains why 'checked before publishing' was wrong, and the check of 12 August could not open 3 sources, among them the release the headline figures come from. The Financial Times was added 4 days later. Replace \"And 2 of the linked sources could not be opened, the Financial Times and Africa Check.\" with: \"And the archived check could not open the African Development Bank, Africa Check or Daily Trust.\""
+    },
+    {
+      "id": 273,
+      "claim": "src/data/corrections.ts, the entry on /methodology/ on the rerun, lines 62 to 74: every quotation of what the site said, and every statement of what was wrong, how it got here and what it says now",
+      "source": "The live file at commit 061389b (fetched) and at 59f09ad (fetched); reports/017-illegal-gdp/second-opinion.round1.json and second-opinion.json; reports/008-indonesia, claim 14 in both reviews; the repo's own git log",
+      "passage": "\"reviewedAt\": \"2026-10-23T12:43:40.921Z\" ... \"id\": 11, \"verdict\": \"NOT SUPPORTED\" ... \"id\": 15, \"verdict\": \"NOT SUPPORTED\" ... \"reviewedAt\": \"2026-10-23T13:01:56.826Z\" ... 1792764160 +0800 commit: Give the DeepSeek second opinion the full source text ... 1792764217 +0800 commit: Add the full-text second opinion to /methodology's history",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The quotations, the 2 catches, the 98, the 21 and the 6 hold. DeepSeek's first objection to 017 was at 12:43:40 UTC and the commits at 14:02:40 and 14:03:37, so 79 and 80 minutes later. The hour counts from its second review, at 13:01:56, which data.json and 017's dissents file give as the first. Replace \"about an hour after\" with: \"80 minutes after\"."
+    }
+  ]
+}

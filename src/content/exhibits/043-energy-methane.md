@@ -72,7 +72,7 @@ sources:
     text: "Natural gas explained: \"natural gas is colorless, odorless, and tasteless\", and its largest component is methane."
     url: "https://www.eia.gov/energyexplained/natural-gas/"
     urlLabel: "eia.gov"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source on 27 December 2026. \"A little over half\" is this site's arithmetic: 1 divided by 1.8. The regional figures are read off the bars of the IEA's chart, to the nearest million tonnes. Its 2026 tracker, checked the same day, compares China's and Australia's coal methane with their national reports but gives no world comparison. The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source on 27 December 2026. \"A little over half\" is this site's arithmetic: 1 divided by 1.8. The regional figures are read off the bars of the IEA's chart, to the nearest million tonnes. Its 2026 tracker, checked the same day, compares China's and Australia's coal methane with their national reports but gives no world comparison. The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up."
 ---
 
 ## The incident

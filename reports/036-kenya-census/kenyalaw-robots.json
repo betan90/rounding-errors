@@ -1,0 +1,38 @@
+{
+  "exhibit": "036",
+  "what": "The lines of Kenya Law's robots.txt that matter for the 2 judgments exhibit 036 cites and for the site's search page. Only the lines are kept here, not the file.",
+  "url": "https://kenyalaw.org/robots.txt",
+  "read": [
+    {
+      "at": "2026-12-24T10:21Z",
+      "by": "Claude Code, by script"
+    },
+    {
+      "at": "2026-12-24T14:47Z",
+      "by": "Claude Code, by script"
+    },
+    {
+      "at": "2026-12-24T15:10Z",
+      "by": "Claude Code, by script, at https://new.kenyalaw.org/robots.txt. The same as at kenyalaw.org, byte for byte"
+    },
+    {
+      "at": "2026-12-28T05:25Z",
+      "by": "Claude Code, by script. The same as on 24 December, byte for byte"
+    }
+  ],
+  "bytes": 6851,
+  "sha256": "7822c226d7195f21f1fcd618f883116fa302fa15e253885fcfd9a1819f55ee0c",
+  "forEveryTool": {
+    "line 25": "User-agent: *",
+    "line 26": "Content-Signal: ai-train=no, search=yes, ai-input=no",
+    "line 46": "Disallow: /search/",
+    "line 50": "Disallow: /akn/ke/judgment/"
+  },
+  "the2SearchBots": {
+    "line 169": "User-agent: OAI-SearchBot",
+    "line 170": "Content-Signal: ai-train=no, search=yes, ai-input=yes",
+    "line 192": "User-agent: Claude-SearchBot",
+    "line 193": "Content-Signal: ai-train=no, search=yes, ai-input=yes"
+  },
+  "whatAiInputMeans": "ai-input: inputting content into one or more AI models (e.g., retrieval augmented generation, grounding, or other real-time taking of content for generative AI search answers)."
+}

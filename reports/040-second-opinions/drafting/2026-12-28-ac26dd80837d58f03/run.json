@@ -1,0 +1,52 @@
+{
+  "run": "ac26dd80837d58f03",
+  "date": "2026-12-28",
+  "task": "Draft exhibit C2 from the research brief",
+  "models": [
+    "claude-opus-5-6"
+  ],
+  "effort": [
+    "medium"
+  ],
+  "claudeCode": "2.1.355",
+  "brief": {
+    "from": "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\236777615637\\scratchpad\\C2\\exhibit-C2-brief.md",
+    "whole": true
+  },
+  "drafts": 3,
+  "editsNotApplied": [],
+  "opened": [
+    "C:\\Users\\betan\\AppData\\Local\\Temp\\claude\\s\\236777615637\\scratchpad\\C2\\exhibit-C2-brief.md",
+    ".claude/rules/exhibits.md",
+    "src/content/exhibits/020-second-self-audit.md",
+    "src/content/exhibits/010-self-audit.md",
+    "CLAUDE.md",
+    "reports/C2-second-opinions/data.json",
+    "src/content/exhibits/030-pitch-audit.md",
+    "src/content/notes/001-second-opinion.md",
+    "reports/002-argentina/second-opinion-dissents.json",
+    "reports/C2-second-opinions/data.mjs",
+    "exhibit-C2-second-opinions.md"
+  ],
+  "searched": [
+    "Grep it found 1|about the excerpt, not the facts|second-opinion-dissents|DeepSeek raised|objection",
+    "Grep wasn't noise|disagree",
+    "Glob reports/C2-second-opinions/**",
+    "Glob src/content/exhibits/030-*.md",
+    "Grep 2,516|2,498",
+    "Grep contradicts the sources|does not attribute the difference",
+    "Grep does not attribute|NOT SUPPORTED",
+    "Grep \"claim\":|\"id\": (7|10|11),",
+    "Grep undated|exhibit: '002'|exhibit: \"002\"|exhibit 002",
+    "Grep ^draft:",
+    "Grep \"id\": 12,",
+    "Grep undated|14:00:35|October 23|2026-10-23",
+    "Grep 2026-10-23",
+    "Grep Argentina|002"
+  ],
+  "wrote": [
+    "Write exhibit-C2-second-opinions.md",
+    "Write exhibit-C2-second-opinions.md",
+    "Write exhibit-C2-second-opinions.md"
+  ]
+}

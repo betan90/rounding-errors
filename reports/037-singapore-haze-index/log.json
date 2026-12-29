@@ -1,0 +1,2916 @@
+{
+  "exhibit": "037",
+  "what": "The steps that made exhibit 037, in order, from the request to the live page: 1 line for a call, or for a few calls that did 1 thing. steps.json, in the same folder, has the 19 main ones.",
+  "source": "Times, tools and tool calls taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on. The transcripts are not public, and Claude Code deletes them after 30 days.",
+  "times": "UTC, 24 December 2026. \"at\" is when the step was started and \"done\" when its result came back. Some calls were sent together. For the drafter, the builder, the committer and round 4, \"seconds\" is the count in the model log. Rounds 1 to 3 were 1 agent, sent back in twice.",
+  "wording": "For a script, \"did\" is the label Claude gave the command when it ran it, word for word. For a web search it is the query, word for word, except the 1 at 09:02:17. The other lines, and every \"got\", were written for this file.",
+  "who": {
+    "main session": "Claude Opus 5.6 at max effort, in Claude Code on the human's laptop. It did the research, wrote the brief and made the corrections",
+    "exhibit-drafter": "an agent that writes the text from the brief. It has no web access",
+    "fact-checker": "an agent that takes the page claim by claim, goes back to the sources and gives each claim a verdict",
+    "site-builder": "an agent that turns the text into a page",
+    "committer": "an agent that pushes the commits and starts the deploy",
+    "the goal's judge": "the small model /goal asks whether the goal is met. It reads the conversation and nothing else",
+    "Claude Code": "the app itself"
+  },
+  "tools": {
+    "a script": "commands Claude writes and runs on the human's laptop, to fetch a page, read a file or compute a number",
+    "Claude in Chrome": "Claude's extension in the human's browser. It sees the page as a person would, or its text",
+    "Read tool, on a PDF": "Claude looks at the pages as pictures"
+  },
+  "changed": "Where a step has \"changed\", it lists every sentence that differs between 2 saved versions of the text, old and new. 1 or 2 of them can be from an edit a few minutes later.",
+  "goal": {
+    "set": {
+      "at": "08:49:15",
+      "text": "autonomously create an exhibit of differences in NEA Singapore, AQICN website  and other country ones"
+    },
+    "verdicts": [
+      {
+        "at": "09:00:19",
+        "met": false,
+        "reason": "The condition asks for an autonomously created exhibit about differences between NEA Singapore, AQICN and other countries' air-quality figures. The only exhibit the transcript shows built in this effort is C1, and it is not built. The last message says \"C1 isn't in it, because it isn't built yet\", and the work to build it is still ahead: \"Yes, C1 gets built with `/goal`... you start it by pasting the line below\". No exhibit draft, page or build for C1 exists. The NEA and AQICN readings are collected in C1's working files, but they are only inputs to the exhibit, not the exhibit itself. The finished work so far is DeepSeek's review of 024 to 030, 034 and 035, plus the methodology fixes, which are not this exhibit."
+      },
+      {
+        "at": "14:30:28",
+        "met": true,
+        "reason": "The condition was to autonomously create an exhibit of differences between NEA Singapore, AQICN and other countries' air quality figures. The transcript shows this was done: the exhibit src/content/exhibits/C1-singapore-haze-index.md, SingaporeHazeChart.astro and reports/C1-singapore-haze-index/ exist in the working tree. It compares NEA's 154 and 184 with AQICN's 268 and 176, and the same 135 micrograms on 8 official scales (179 to 312, and 10 for the UK). The final fact-check (fact-check-output.json, 113 of 113 SUPPORTED, checkedAt 2026-12-24T14:26:48Z) ran after the last change, and npm run build exited 0 with 106 pages built. The user's 13:34:14 'continue' was the only message they sent after the goal was set, and the transcript shows the work proceeding without questions. The exhibit is deliberately unpublished, pending the user's word, which the goal did not require: it asked for an exhibit to be created, not published."
+      }
+    ],
+    "checks": 2,
+    "seconds": 20472.513
+  },
+  "leftOut": "What the same session did for other exhibits, notes and the site's own tooling in between, loading tools, waiting for an agent, Claude's notes to itself, 1 message from the human of 2 characters that asked for nothing, and the wording of the human's other messages, except the goal.",
+  "steps": [
+    {
+      "at": "04:06:01",
+      "by": "the human",
+      "did": "Asks for the next exhibit, made the way 035 was, with Claude pulling the figures from websites by itself, or for other things Claude could do unattended."
+    },
+    {
+      "at": "04:07:43",
+      "by": "main session",
+      "did": "Says its lead candidate is air quality, \"because each government has its own scale and its own words for the same air\", and that it is checking 2 backups."
+    },
+    {
+      "at": "04:07:43",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: China HJ 633-2026 air quality index technical regulation PM2.5 breakpoints IAQI 100 new standard GB 3095-2026 effective date",
+      "done": "04:07:50"
+    },
+    {
+      "at": "04:07:44",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: CPCB National Air Quality Index PM2.5 breakpoints satisfactory 31-60 moderately polluted 61-90 severe 401-500 official",
+      "done": "04:07:53"
+    },
+    {
+      "at": "04:07:45",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: EPA updated AQI breakpoints PM2.5 May 2024 fact sheet unhealthy 55.5 125.4 moderate 9.1 35.4",
+      "done": "04:07:51"
+    },
+    {
+      "at": "04:07:46",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Japan number of islands 14,125 Geospatial Information Authority 2023 6,852 Coast Guard 1987 recount press release",
+      "done": "04:07:51",
+      "got": "For a backup subject: the number of islands in Japan"
+    },
+    {
+      "at": "04:07:46",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: WMO 2024 warmest year 1.55 six datasets NASA 1.47 NOAA 1.46 Copernicus 1.60 above pre-industrial difference baseline 1850-1900",
+      "done": "04:07:52",
+      "got": "For a second backup: the warmest year on record"
+    },
+    {
+      "at": "04:07:49",
+      "by": "main session",
+      "with": "a script",
+      "did": "List Claude Code's docs on unattended work, and the museum's titles so far.",
+      "done": "04:07:54"
+    },
+    {
+      "at": "04:07:54",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far, which had filled the space the model has for it."
+    },
+    {
+      "at": "04:08:31",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Asks the Chrome extension which tabs it may use.",
+      "done": "04:08:46",
+      "got": "Not connected"
+    },
+    {
+      "at": "04:08:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Claude Code's documentation on unattended work.",
+      "done": "04:08:48"
+    },
+    {
+      "at": "04:08:35",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check which autonomous features the project already uses, and what 035 cost.",
+      "done": "04:08:49"
+    },
+    {
+      "at": "04:08:49",
+      "by": "the human",
+      "did": "Picks air quality and points to Singapore, where the government had explained the same thing."
+    },
+    {
+      "at": "04:09:16",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: NEA Singapore why PSI readings differ from other air quality apps websites AQI IQAir aqicn different index PM2.5 statement",
+      "done": "04:09:21"
+    },
+    {
+      "at": "04:09:17",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Singapore Ministry of Sustainability and the Environment parliamentary reply third-party air quality apps US AQI different from PSI haze",
+      "done": "04:09:23"
+    },
+    {
+      "at": "04:09:17",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Delhi AQI CPCB 500 cap IQAir 1500 difference official explanation Indian index vs US EPA scale CPCB statement",
+      "done": "04:09:26"
+    },
+    {
+      "at": "04:09:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Start Chrome on the laptop.",
+      "done": "04:10:01"
+    },
+    {
+      "at": "04:09:43",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: PSI different from AQI other websites mobile apps why readings differ haze FAQ",
+      "done": "04:10:06"
+    },
+    {
+      "at": "04:09:44",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: NEA \"AQI\" IQAir reading Singapore haze 2026 \"PSI\" NEA explains difference third-party websites October 2026",
+      "done": "04:10:07"
+    },
+    {
+      "at": "04:09:55",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Singapore's ministry replies and haze pages for its explanation.",
+      "done": "04:10:14",
+      "got": "8 addresses, all opened. NEA's haze page lists the question of other websites' figures"
+    },
+    {
+      "at": "04:10:23",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Asks the Chrome extension again.",
+      "done": "04:10:33",
+      "got": "Not connected"
+    },
+    {
+      "at": "04:10:26",
+      "by": "main session",
+      "with": "a script",
+      "did": "Pull NEA's full answer about other websites' readings.",
+      "done": "04:10:33",
+      "got": "The question is on 1 of the 2 pages tried. The answer is on neither"
+    },
+    {
+      "at": "04:11:21",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch NEA's answer and its October 2026 readings.",
+      "done": "04:11:30",
+      "got": "NEA's answer, which names aqicn.org, and its readings for 9 to 11 October"
+    },
+    {
+      "at": "04:11:39",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Asks which browsers are connected.",
+      "done": "04:11:39",
+      "got": "None"
+    },
+    {
+      "at": "04:11:45",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read NEA's answers and its October 2026 hourly readings.",
+      "done": "04:12:36",
+      "got": "A committee formed in July 2010 had found no international guidelines for an air quality index"
+    },
+    {
+      "at": "04:13:22",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the remaining October readings, 1 request every 11 seconds.",
+      "done": "04:17:42"
+    },
+    {
+      "at": "04:13:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the minister's haze statement, the labour ministry's thresholds and IQAir's account.",
+      "done": "04:17:45",
+      "got": "The first 2 opened. IQAir refused the script (429)"
+    },
+    {
+      "at": "04:18:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch NEA's letter and the official scales for the US and China.",
+      "done": "04:18:48",
+      "got": "The address tried for NEA's letter does not exist (404). The US rule, the EPA's fact sheet, a page of China's ministry and AQICN's page on Singapore opened"
+    },
+    {
+      "at": "04:18:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare NEA's index with its own hourly readings on the US scale.",
+      "done": "04:18:49",
+      "got": "The index for all 31 days, the hourly figure for 21. The widest gap is in the west at 3 pm on 14 October: index 160, last hour 288 micrograms, which is 425 on the US scale of today"
+    },
+    {
+      "at": "04:19:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "Get NEA's letter and the official breakpoint tables.",
+      "done": "04:19:56",
+      "got": "NEA's reply to a reader's letter, dated 25 September on its site and published in The Straits Times on 7 October. It names AQICN"
+    },
+    {
+      "at": "04:20:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Singapore's, the US's and China's official scales.",
+      "done": "04:20:41",
+      "got": "NEA's table: 56 to 150 micrograms is 101 to 200"
+    },
+    {
+      "at": "04:23:02",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Singapore haze 14 October 2026 IQAir AQI west PM2.5 288 PSI 160 \"AQI\" hourly spike residents apps reading",
+      "done": "04:23:09"
+    },
+    {
+      "at": "04:23:03",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: MOM haze guidance 1-hour PM2.5 readings workplaces 20 October 2026 advisory outdoor work bands",
+      "done": "04:23:11"
+    },
+    {
+      "at": "04:23:04",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: CPCB clarification AQI IQAir private platforms not official 24-hour average 500 cap Press Information Bureau PIB statement Delhi",
+      "done": "04:23:10"
+    },
+    {
+      "at": "04:23:37",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check NEA's bulletin for 14 October, the US scale's top, and unused features.",
+      "done": "04:23:40",
+      "got": "NEA's bulletin for 4 pm on 14 October: 139 to 251 micrograms in the last hour, index 118 to 168"
+    },
+    {
+      "at": "04:24:08",
+      "by": "main session",
+      "did": "Proposes Singapore's haze, with the 425, and suggests building it with /goal, which this project had not used. Asks the human to connect Chrome."
+    },
+    {
+      "at": "04:30:47",
+      "by": "Claude Code",
+      "did": "Stops the session on a usage limit.",
+      "got": "The limit resets at 08:20"
+    },
+    {
+      "at": "08:30:32",
+      "by": "the human",
+      "did": "Gives this piece a draft name, C1, until it is published. The same message sets other work."
+    },
+    {
+      "at": "08:38:41",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far."
+    },
+    {
+      "at": "08:44:32",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Asks the Chrome extension which tabs it may use.",
+      "done": "08:44:33",
+      "got": "The extension answers"
+    },
+    {
+      "at": "08:45:51",
+      "by": "the human",
+      "did": "Asks whether this one will be built with /goal."
+    },
+    {
+      "at": "08:46:01",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Opens 2 new tabs.",
+      "done": "08:46:07"
+    },
+    {
+      "at": "08:46:06",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.haze.gov.sg/",
+      "did": "Opens NEA's haze page.",
+      "done": "08:46:08",
+      "got": "Sent on to NEA's own site, nea.gov.sg/haze"
+    },
+    {
+      "at": "08:46:11",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://aqicn.org/city/singapore/",
+      "did": "Opens AQICN's Singapore page, waits and takes a picture, in 1 call.",
+      "done": "08:46:14",
+      "got": "Refused by auto mode's check: a tab had moved to another site, so the next step had to be its own call"
+    },
+    {
+      "at": "08:46:18",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.nea.gov.sg/haze",
+      "did": "Takes a picture of NEA's page.",
+      "done": "08:46:25"
+    },
+    {
+      "at": "08:46:18",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://aqicn.org/city/singapore/",
+      "did": "Opens AQICN's Singapore page, in its own call.",
+      "done": "08:46:27"
+    },
+    {
+      "at": "08:46:30",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Reads the text of NEA's page and takes a picture of AQICN's.",
+      "done": "08:46:40"
+    },
+    {
+      "at": "08:46:46",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Scrolls down NEA's page, taking pictures, and reads the text of AQICN's.",
+      "done": "08:47:06",
+      "got": "NEA, 4 pm: 2 to 9 micrograms in the last hour, index 28 to 34. AQICN: no data"
+    },
+    {
+      "at": "08:47:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Save the 2 readings for C1 and check for the article's report.",
+      "done": "08:47:21"
+    },
+    {
+      "at": "08:47:21",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Closes both tabs.",
+      "done": "08:47:23"
+    },
+    {
+      "at": "08:49:15",
+      "by": "the human",
+      "did": "Sets the goal, word for word: \"/goal autonomously create an exhibit of differences in NEA Singapore, AQICN website  and other country ones\""
+    },
+    {
+      "at": "08:54:37",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for archived copies of the air-quality pages from the haze days.",
+      "done": "08:55:33",
+      "got": "1 copy of AQICN's page for central Singapore, saved at 03:42 on 18 October, Singapore time, and 10 of haze.gov.sg"
+    },
+    {
+      "at": "08:55:41",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the archived AQICN page from 18 October.",
+      "done": "08:55:51",
+      "got": "Unreadable: the copy came compressed"
+    },
+    {
+      "at": "08:55:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Unpack and read the archived page.",
+      "done": "08:55:58",
+      "got": "176, unhealthy, updated on Sunday at 3:00"
+    },
+    {
+      "at": "08:56:11",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare NEA's figures for the hour AQICN's archived page shows.",
+      "done": "08:56:11",
+      "got": "A list of file names and no figures"
+    },
+    {
+      "at": "08:56:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare NEA's figures for the same hour, reading the right files.",
+      "done": "08:56:18",
+      "got": "NEA's index was 184. Its last hour, 104 micrograms, is 176 on the US scale used before May 2024 and 185 on the one of today"
+    },
+    {
+      "at": "08:56:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Test the scale on the page's lowest and highest, save the finding, and see where the push is.",
+      "done": "08:56:45",
+      "got": "The page's lowest and highest, 172 and 241, fit the older scale too. The 425 of the proposal would be 338 on it"
+    },
+    {
+      "at": "08:57:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the documentation page on /goal.",
+      "done": "08:57:40"
+    },
+    {
+      "at": "09:00:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look up what I told the user about the haze figures.",
+      "done": "09:00:06"
+    },
+    {
+      "at": "09:00:14",
+      "by": "main session",
+      "did": "Reports on other work, corrects the 425 to 338, and offers the human a longer goal to paste. The goal had been set 10 minutes and 59 seconds earlier."
+    },
+    {
+      "at": "09:00:19",
+      "by": "the goal's judge",
+      "did": "Checks the goal for the first time.",
+      "got": "Not met. The condition asks for an autonomously created exhibit about differences between NEA Singapore, AQICN and other countries' air-quality figures. The only exhibit the transcript shows built in this effort is C1, and it is not built. The last message says \"C1 isn't in it, because it isn't built yet\", and the work to build it is still ahead: \"Yes, C1 gets built with `/goal`... you start it by pasting the line below\". No exhibit draft, page or build for C1 exists. The NEA and AQICN readings are collected in C1's working files, but they are only inputs to the exhibit, not the exhibit itself. The finished work so far is DeepSeek's review of 024 to 030, 034 and 035, plus the methodology fixes, which are not this exhibit."
+    },
+    {
+      "at": "09:00:55",
+      "by": "main session",
+      "did": "Starts on the goal."
+    },
+    {
+      "at": "09:00:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Review the material collected so far for C1.",
+      "done": "09:00:59"
+    },
+    {
+      "at": "09:00:58",
+      "by": "main session",
+      "with": "a script",
+      "did": "Reread the rest of the exhibit rules and 035 as the model.",
+      "done": "09:01:00"
+    },
+    {
+      "at": "09:01:27",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch each country's official index formula page.",
+      "done": "09:01:47",
+      "got": "13 addresses. The UK's, South Korea's, Hong Kong's, Taiwan's and the WHO's pages opened. India's press office and Indonesia's database of regulations refused the script (403). Vietnam's page and 1 of Malaysia's are missing (404). The European Union's index was down (503). The pages for India's board, Malaysia's other page and Thailand opened with no table"
+    },
+    {
+      "at": "09:01:54",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Korea's and the UK's official bands.",
+      "done": "09:01:58"
+    },
+    {
+      "at": "09:01:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Taiwan's and Hong Kong's, and see what India, Malaysia and Thailand returned.",
+      "done": "09:01:59"
+    },
+    {
+      "at": "09:02:10",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the UK and Taiwan tables and look for China's current standard.",
+      "done": "09:02:12",
+      "got": "The UK: 71 micrograms or more is 10, the top"
+    },
+    {
+      "at": "09:02:16",
+      "by": "main session",
+      "with": "Read tool, on a PDF",
+      "did": "Opens the PDF taken from China's ministry in the morning.",
+      "done": "09:02:16",
+      "got": "It did not open: a program it needs was not installed"
+    },
+    {
+      "at": "09:02:17",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web, in Chinese, for the limits for fine particles in China's standard HJ 633-2026, in force on 1 March 2026 in place of HJ 633-2012.",
+      "done": "09:02:23"
+    },
+    {
+      "at": "09:02:18",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: CPCB National Air Quality Index breakpoints PM2.5 24-hr 0-30 31-60 61-90 91-120 121-250 cpcb.gov.in About AQI pdf",
+      "done": "09:02:25"
+    },
+    {
+      "at": "09:02:34",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the ministry's pages for the 2026 standard and look at the PDF I have.",
+      "done": "09:02:36",
+      "got": "The morning's PDF is another standard, HJ 663. The index is HJ 633-2026, in force since 1 March 2026"
+    },
+    {
+      "at": "09:02:41",
+      "by": "main session",
+      "with": "a script",
+      "did": "Download the 2026 standard and look for the PM2.5 table.",
+      "done": "09:02:43",
+      "got": "1,535,294 bytes. Its pages are pictures, with no text"
+    },
+    {
+      "at": "09:02:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "See how the PDF is put together.",
+      "done": "09:02:49",
+      "got": "9 pages"
+    },
+    {
+      "at": "09:02:49",
+      "by": "main session",
+      "with": "Read tool, on a PDF",
+      "did": "Opens the 2026 standard.",
+      "done": "09:02:49",
+      "got": "The table, read by eye: over 24 hours, 115 micrograms is 150 and 150 is 200"
+    },
+    {
+      "at": "09:02:59",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=110654",
+      "did": "Opens the release of India's press office on its index.",
+      "done": "09:03:08"
+    },
+    {
+      "at": "09:03:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Try the other countries' official documents.",
+      "done": "09:03:22",
+      "got": "10 addresses. 3 of the Indian board's PDFs came back as web pages, and Vietnam's second address is missing (404)"
+    },
+    {
+      "at": "09:03:25",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Reads the release and takes a picture.",
+      "done": "09:03:32",
+      "got": "Dated 17 October 2014, the day the index was launched"
+    },
+    {
+      "at": "09:03:28",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look through what the other countries' pages returned.",
+      "done": "09:03:33",
+      "got": "The site of India's economic service has the table: 121 to 250 micrograms is 301 to 400"
+    },
+    {
+      "at": "09:03:48",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Permen LHK No. 14 Tahun 2020 Indeks Standar Pencemar Udara ISPU konversi nilai konsentrasi PM2.5 24 jam 15,5 55,4 150,4 250,4 lampiran",
+      "done": "09:03:55"
+    },
+    {
+      "at": "09:03:49",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Department of Environment Malaysia Air Pollutant Index API calculation PM2.5 24-hour breakpoint table sub-index doe.gov.my guideline 2018 PM2.5 included",
+      "done": "09:03:56"
+    },
+    {
+      "at": "09:03:50",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: CPCB revised National Air Quality Index breakpoints 2026 new AQI India PM2.5 revision NAAQS notified",
+      "done": "09:03:56"
+    },
+    {
+      "at": "09:04:03",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: PIB CPCB clarification November 2026 AQI platforms hourly readings different breakpoints \"not directly comparable\" National Air Quality Index 500 cap 999",
+      "done": "09:04:09"
+    },
+    {
+      "at": "09:04:04",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: Jabatan Alam Sekitar kenyataan media Oktober 2026 IPU MyEQMS IQAir AQI bacaan berbeza purata 24 jam jerebu doe.gov.my",
+      "done": "09:04:10"
+    },
+    {
+      "at": "09:04:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch Indonesia's regulation and the report on Malaysia's statement.",
+      "done": "09:04:34",
+      "got": "Indonesia's address did not answer. The Malay Mail's report opened"
+    },
+    {
+      "at": "09:04:45",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for the governments' own copies of these statements.",
+      "done": "09:05:13",
+      "got": "2 more Indonesian addresses did not answer. 3 pages of Malaysia's department and 2 Malaysian newspapers opened. An Indian newspaper refused the script (403)"
+    },
+    {
+      "at": "09:04:45",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://eqms.doe.gov.my/APIMS/main",
+      "did": "Opens the portal of Malaysia's Department of Environment.",
+      "done": "09:05:14"
+    },
+    {
+      "at": "09:05:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look through Malaysia's official press list and FAQ.",
+      "done": "09:05:20"
+    },
+    {
+      "at": "09:05:19",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Waits for the portal, takes a picture and looks for the calculation document.",
+      "done": "09:05:31",
+      "got": "A link named \"Download Air Pollutant Index Calculation\""
+    },
+    {
+      "at": "09:05:37",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Reads the addresses behind the portal's links.",
+      "done": "09:05:41",
+      "got": "The document's address"
+    },
+    {
+      "at": "09:05:41",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for the October statement on the department's site.",
+      "done": "09:05:44",
+      "got": "2 pages opened, with nothing found in either"
+    },
+    {
+      "at": "09:05:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Malaysia's official index calculation document.",
+      "done": "09:05:53",
+      "got": "4 documents, all opened"
+    },
+    {
+      "at": "09:05:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Malaysia's PM2.5 formula.",
+      "done": "09:06:00",
+      "got": "Fine particles over 24 hours, with the formula"
+    },
+    {
+      "at": "09:05:58",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020",
+      "did": "Opens Indonesia's regulation on its index, in the database that had refused the script.",
+      "done": "09:06:02"
+    },
+    {
+      "at": "09:06:02",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far, and states the goal again."
+    },
+    {
+      "at": "09:06:09",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the C1 working files and check the old US bands.",
+      "done": "09:06:10"
+    },
+    {
+      "at": "09:06:14",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the EPA table in full and the C1 notes.",
+      "done": "09:06:15",
+      "got": "Until May 2024, 55.5 to 150.4 micrograms was 151 to 200"
+    },
+    {
+      "at": "09:06:58",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Takes a picture of the page, reads its text and looks for the regulation itself.",
+      "done": "09:07:05"
+    },
+    {
+      "at": "09:06:59",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: ISPU PM2.5 rentang konsentrasi 24 jam \"15,5\" \"55,4\" \"150,4\" \"250,4\" KLHK tabel konversi baik sedang tidak sehat sangat tidak sehat berbahaya",
+      "done": "09:07:12"
+    },
+    {
+      "at": "09:07:03",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch AQICN's own scale page and India's official papers.",
+      "done": "09:07:42",
+      "got": "3 pages of AQICN's and 2 papers of India's press office opened. The site of the Indian board's index did not answer"
+    },
+    {
+      "at": "09:07:47",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://peraturan.bpk.go.id/Read/156214/Permen%20LHK%20Nomor%2014%20Tahun%202020.pdf",
+      "did": "Opens the regulation in the site's own viewer.",
+      "done": "09:08:01"
+    },
+    {
+      "at": "09:07:50",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read AQICN's scale page and the Indian paper.",
+      "done": "09:08:02",
+      "got": "AQICN names its scale: \"US-EPA 2016 standard\""
+    },
+    {
+      "at": "09:08:08",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Looks for text behind the viewer's pages.",
+      "done": "09:08:11",
+      "got": "None that a script can read"
+    },
+    {
+      "at": "09:08:10",
+      "by": "main session",
+      "with": "a script",
+      "did": "Re-read AQICN's explanation of why its figures differ.",
+      "done": "09:08:12"
+    },
+    {
+      "at": "09:08:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read AQICN's note on the remaining difference with NEA.",
+      "done": "09:08:21",
+      "got": "AQICN says it uses \"a 1-hour PM 2.5 reading\""
+    },
+    {
+      "at": "09:08:19",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Scrolls the viewer and takes a picture.",
+      "done": "09:08:37"
+    },
+    {
+      "at": "09:08:46",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Types \"Konversi Nilai Konsentrasi\", the name of the table, into the viewer's search box.",
+      "done": "09:08:56",
+      "got": "A result on page 10"
+    },
+    {
+      "at": "09:09:01",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Opens the result and takes 2 pictures of the table.",
+      "done": "09:09:19",
+      "got": "Fine particles over 24 hours: 55.4 is 100 and 150.4 is 200"
+    },
+    {
+      "at": "09:09:26",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Goes on to pages 11 and 12 and takes 3 pictures.",
+      "done": "09:09:56",
+      "got": "The regulation's worked example: 31.4 is 70"
+    },
+    {
+      "at": "09:09:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look at the titles, statuses and categories of recent exhibits.",
+      "done": "09:09:57"
+    },
+    {
+      "at": "09:10:05",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://cpcb.nic.in/About-National-Air-Quality-Index/",
+      "did": "Opens the address of the Indian board's page about its index.",
+      "done": "09:10:18",
+      "got": "Page not found"
+    },
+    {
+      "at": "09:10:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Re-read NEA's PSI computation document.",
+      "done": "09:10:21"
+    },
+    {
+      "at": "09:10:26",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://cpcb.gov.in/",
+      "did": "Opens the board's home page and lists its links.",
+      "done": "09:10:38"
+    },
+    {
+      "at": "09:10:44",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://cpcb.gov.in/daily-aqi",
+      "did": "Opens the board's page of daily figures, then its questions and answers.",
+      "done": "09:11:01",
+      "got": "No table used from either"
+    },
+    {
+      "at": "09:10:45",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: CPCB National Air Quality Index FAQ \"PM2.5\" \"121-250\" \"Very Poor\" sub-index breakpoints cpcb.gov.in OR cpcb.nic.in official",
+      "done": "09:11:08"
+    },
+    {
+      "at": "09:11:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Try the Indian board's own documents on the index formula.",
+      "done": "09:12:09",
+      "got": "The site of the board's index did not answer. 1 PDF came back, from app.cpcbccr.com"
+    },
+    {
+      "at": "09:11:21",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://airquality.cpcb.gov.in/AQI_India/",
+      "did": "Opens the site of the board's index.",
+      "done": "09:12:15",
+      "got": "It had not finished loading after 54 seconds"
+    },
+    {
+      "at": "09:12:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read India's official calculation sheet and check which site it belongs to.",
+      "done": "09:12:23"
+    },
+    {
+      "at": "09:12:22",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://app.cpcbccr.com/AQI_India/",
+      "did": "Opens the site the PDF came from, to see whose it is.",
+      "done": "09:12:42",
+      "got": "Nothing on it showed it to be the board's site"
+    },
+    {
+      "at": "09:12:53",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "page": "https://cpcb.gov.in/air-pollution",
+      "did": "Opens the board's page on air pollution and lists its links.",
+      "done": "09:13:09",
+      "got": "A link to the board's old site"
+    },
+    {
+      "at": "09:12:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Set the unofficial file aside and look for official Indian sources.",
+      "done": "09:13:36"
+    },
+    {
+      "at": "09:13:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for the index documents on India's old official site.",
+      "done": "09:13:51"
+    },
+    {
+      "at": "09:13:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the board's official index page and fetch its calculator.",
+      "done": "09:14:03"
+    },
+    {
+      "at": "09:14:09",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find the official documents' addresses and look inside the calculator.",
+      "done": "09:14:11",
+      "got": "The names of the documents, without their addresses"
+    },
+    {
+      "at": "09:14:16",
+      "by": "main session",
+      "with": "a script",
+      "did": "Extract the document links and the calculator's text.",
+      "done": "09:14:21",
+      "got": "Neither found the links. The step at 09:13:57 had saved another page over this one"
+    },
+    {
+      "at": "09:14:25",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the board's index page again and show its document links.",
+      "done": "09:14:28",
+      "got": "The links"
+    },
+    {
+      "at": "09:14:34",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch and read the board's official index documents.",
+      "done": "09:14:42",
+      "got": "4 documents, all opened. 121 to 250 micrograms is 301 to 400"
+    },
+    {
+      "at": "09:15:25",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the saved AQICN pages and re-read NEA's FAQ.",
+      "done": "09:15:35",
+      "got": "The Internet Archive was offline (503)"
+    },
+    {
+      "at": "09:15:28",
+      "by": "main session",
+      "with": "a script",
+      "did": "Re-read NEA's letter and the other pollutants at that hour.",
+      "done": "09:15:36",
+      "got": "Fine particles set the index at that hour: 184, against 107 for coarser dust"
+    },
+    {
+      "at": "09:16:08",
+      "by": "main session",
+      "with": "Read tool, on a PDF",
+      "did": "Opens China's standard again, for the names of its categories.",
+      "done": "09:16:08"
+    },
+    {
+      "at": "09:16:10",
+      "by": "main session",
+      "with": "a script",
+      "did": "Re-read the category names and averaging rules of 4 scales.",
+      "done": "09:16:13"
+    },
+    {
+      "at": "09:16:11",
+      "by": "main session",
+      "with": "a script",
+      "did": "Show 035's page, readings and cost file as the model for C1.",
+      "done": "09:16:13"
+    },
+    {
+      "at": "09:16:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check South Korea's bands and the US effective date.",
+      "done": "09:16:44"
+    },
+    {
+      "at": "09:16:43",
+      "by": "main session",
+      "with": "a script",
+      "did": "Show the Chrome readings and check the WHO and MOM pages.",
+      "done": "09:16:45"
+    },
+    {
+      "at": "09:17:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compute every index number from the published tables and list the chart components.",
+      "done": "09:17:08",
+      "got": "135 micrograms is 179, 184, 184, 192, 210, 210, 286 and 312, and 10 in the UK"
+    },
+    {
+      "at": "09:17:07",
+      "by": "main session",
+      "with": "Claude in Chrome",
+      "did": "Closes the tab.",
+      "done": "09:17:10"
+    },
+    {
+      "at": "09:17:17",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the drafter's instructions and 035's brief as a model.",
+      "done": "09:17:18"
+    },
+    {
+      "at": "09:17:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look at 2 chart components for the site's style.",
+      "done": "09:17:18"
+    },
+    {
+      "at": "09:18:03",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find the exact source addresses and recheck 14 October.",
+      "done": "09:18:21"
+    },
+    {
+      "at": "09:18:09",
+      "by": "main session",
+      "with": "a script",
+      "did": "See how often each method reads higher across October.",
+      "done": "09:18:22",
+      "got": "An error: 10 days of the hourly figure were missing"
+    },
+    {
+      "at": "09:18:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare both methods across October's hours.",
+      "done": "09:18:33",
+      "got": "21 days. Where NEA's index was over 100, the last hour on AQICN's scale was higher in 1,247 cases of 1,541"
+    },
+    {
+      "at": "09:18:43",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the 10 missing days of hourly data, 1 request every 11 seconds.",
+      "done": "09:20:39",
+      "got": "All 31 days: higher in 1,692 of 2,009"
+    },
+    {
+      "at": "09:20:51",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the archive's copies of AQICN's Singapore pages and read the data licence.",
+      "done": "09:21:35",
+      "got": "1 copy in the archive. NEA's data may be used by anyone who names the source"
+    },
+    {
+      "at": "09:21:52",
+      "by": "main session",
+      "with": "a script",
+      "did": "Save the month's data and extend the calculation script.",
+      "done": "09:21:57",
+      "got": "3,720 rows: 31 days, 24 hours, 5 regions"
+    },
+    {
+      "at": "09:21:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "Get the exact times of the Chrome readings from the transcript.",
+      "done": "09:22:07"
+    },
+    {
+      "at": "09:22:12",
+      "by": "main session",
+      "with": "a script",
+      "did": "See how the page reads the browser record.",
+      "done": "09:22:13"
+    },
+    {
+      "at": "09:22:13",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the site-builder's and fact-checker's instructions.",
+      "done": "09:22:13"
+    },
+    {
+      "at": "09:22:27",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the browser readings and check them against the session record.",
+      "done": "09:22:39"
+    },
+    {
+      "at": "09:23:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Print the exact wording of the agency's FAQ and AQICN's saved page.",
+      "done": "09:23:21"
+    },
+    {
+      "at": "09:24:05",
+      "by": "main session",
+      "with": "Write tool",
+      "did": "Writes the brief for the drafter.",
+      "done": "09:24:06",
+      "got": "1,913 words"
+    },
+    {
+      "at": "09:24:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check that every address in the brief opens.",
+      "done": "09:25:19",
+      "got": "25 addresses, and all of them open"
+    },
+    {
+      "at": "09:25:41",
+      "by": "exhibit-drafter",
+      "did": "Writes the text from the brief, in 2 versions.",
+      "done": "09:28:28",
+      "model": "claude-opus-5-6",
+      "effort": "medium",
+      "seconds": 165,
+      "toolCalls": 11,
+      "got": "The draft, with 6 points for the main session to check"
+    },
+    {
+      "at": "09:25:43",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check whether Indonesia's site now accepts a script.",
+      "done": "09:25:46",
+      "got": "It does"
+    },
+    {
+      "at": "09:25:53",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fix a reading's wording and look at how 035's cost was counted.",
+      "done": "09:26:01"
+    },
+    {
+      "at": "09:26:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the transcribed source texts for the checkers.",
+      "done": "09:26:34"
+    },
+    {
+      "at": "09:26:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the regulation and look for its category names.",
+      "done": "09:26:46",
+      "got": "The regulation as a file, with text"
+    },
+    {
+      "at": "09:26:50",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the regulation's table, formula and category ranges.",
+      "done": "09:26:51",
+      "got": "The same figures as in the viewer"
+    },
+    {
+      "at": "09:27:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Record the check and gather the PDF texts for the fact-checker.",
+      "done": "09:27:04"
+    },
+    {
+      "at": "09:27:26",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the archive's list over a longer period and other address forms.",
+      "done": "09:28:23"
+    },
+    {
+      "at": "09:28:23",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far, and states the goal again."
+    },
+    {
+      "at": "09:28:30",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look at how 035's cost was counted.",
+      "done": "09:28:32"
+    },
+    {
+      "at": "09:28:31",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find the session and agent transcripts.",
+      "done": "09:28:33"
+    },
+    {
+      "at": "09:28:36",
+      "by": "main session",
+      "with": "a script",
+      "did": "Run the house rules and read the draft.",
+      "done": "09:28:37",
+      "got": "The draft passes"
+    },
+    {
+      "at": "09:29:30",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the letter and the manpower ministry's release.",
+      "done": "09:29:38"
+    },
+    {
+      "at": "09:29:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the archive for AQICN's other Singapore addresses.",
+      "done": "09:30:26",
+      "got": "The archive was offline for some addresses. It has a copy of AQICN's map page"
+    },
+    {
+      "at": "09:30:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the archived map page of 8 October.",
+      "done": "09:30:43",
+      "got": "194 for central Singapore"
+    },
+    {
+      "at": "09:30:53",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare the agency's data for the evening of 8 October.",
+      "done": "09:30:54",
+      "got": "NEA's index was 139 at 10 pm"
+    },
+    {
+      "at": "09:31:17",
+      "by": "main session",
+      "with": "a script",
+      "did": "Confirm the hour on the saved page and search the whole archive for October.",
+      "done": "09:32:47"
+    },
+    {
+      "at": "09:33:05",
+      "by": "main session",
+      "with": "a script",
+      "did": "Pin down both hours and list AQICN map pages saved in October.",
+      "done": "09:37:41",
+      "got": "The 2 saved pages match NEA's data, converted, for 10 pm on 8 October and for 3 am on 18 October"
+    },
+    {
+      "at": "09:38:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Test the conversion against AQICN's own figures and retry the archive's lists.",
+      "done": "09:42:26",
+      "got": "NEA's last hour, converted, gives AQICN's figure in all 5 regions"
+    },
+    {
+      "at": "09:42:52",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for the agency's own haze updates in the saved pages.",
+      "done": "09:42:56"
+    },
+    {
+      "at": "09:42:53",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the compute script before extending it.",
+      "done": "09:42:56"
+    },
+    {
+      "at": "09:43:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the agency's haze updates for the 2 dates.",
+      "done": "09:43:20"
+    },
+    {
+      "at": "09:43:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Extend the compute script with the second pair and the method check.",
+      "done": "09:43:33"
+    },
+    {
+      "at": "09:44:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Rewrite the draft around the 2 published pairs.",
+      "done": "09:44:23",
+      "got": "501 words. The limit is 500",
+      "changed": [
+        {
+          "where": "ledgerTitle",
+          "old": "The numbers: central Singapore, 3 am on 18 October 2026",
+          "new": "The numbers: central Singapore, October 2026"
+        },
+        {
+          "where": "ledger",
+          "old": "Fine particles, average of the last 24 hours: 135 µg/m³",
+          "new": "NEA's index / AQICN's, 10 pm on 8 October: 139 / 194"
+        },
+        {
+          "where": "ledger",
+          "old": "NEA's index, as published: 184",
+          "new": "NEA's index / AQICN's, 3 am on 18 October: 184 / 176"
+        },
+        {
+          "where": "ledger",
+          "old": "AQICN's index, as published, from the last hour's 104 µg/m³: 176",
+          "new": "Fine particles behind the 184, average of 24 hours: 135 µg/m³"
+        },
+        {
+          "where": "ledgerNote",
+          "old": "The 184 was published by NEA and the 176 by AQICN. The other index numbers are this museum's arithmetic: NEA's 24-hour reading put through each government's table, for fine particles only.",
+          "new": "The first 4 index numbers were published by NEA and AQICN. The rest are this museum's arithmetic: NEA's 24-hour reading put through each government's table, for fine particles only."
+        },
+        {
+          "where": "verdictNote",
+          "old": "NEA published 184 and AQICN published 176.",
+          "new": "For the same 2 hours NEA published 139 and 184, and AQICN 194 and 176."
+        },
+        {
+          "where": "sources, Singapore Open Data Licence",
+          "old": "Version 1.0, the terms the 2 datasets above are made available under. https://data.gov.sg/open-data-licence",
+          "new": "Version 1.0, the terms the data above is made available under. https://data.gov.sg/open-data-licence"
+        },
+        {
+          "where": "sources, Internet Archive, list of saved copies",
+          "old": "AQICN's Singapore pages, 25 September to 24 December 2026: 1 copy, the one above. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt",
+          "new": ""
+        },
+        {
+          "where": "sources, Ministry of Ecology and Environment (China)",
+          "old": "HJ 633-2026, in force since 1 March 2026: fine particles of 115 to 150 micrograms are 150 to 200 on the index, always rounded up; the level is 中度污染, moderate pollution. https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml",
+          "new": "HJ 633-2026, in force since 1 March 2026: a daily average of 115 to 150 micrograms of fine particles is 150 to 200 on the index, always rounded up; the level is 中度污染, moderate pollution. The standard's real-time index uses the last hour instead. https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/202602/t20260225_1144441.shtml"
+        },
+        {
+          "where": "sources, Ministry of Environment (Taiwan)",
+          "old": "Air quality index table: for fine particles at this level, the same band as the United States, very unhealthy. https://airtw.moenv.gov.tw/ENG/Information/Standard/AirQualityIndicator.aspx",
+          "new": "Air quality index table: a 24-hour average of 125.5 to 225.4 micrograms of fine particles is 201 to 300 on the index, very unhealthy, the same band as the United States. Its real-time index uses the last 12 hours and the last 4 instead. https://airtw.moenv.gov.tw/ENG/Information/Standard/AirQualityIndicator.aspx"
+        },
+        {
+          "where": "sources, Rounding Errors, this museum's own record",
+          "old": "reports/C1-singapore-haze-index/: compute.mjs, which recomputes every index number; october-2026.csv, NEA's hourly readings for October 2026; and browser/, what Claude read in Chrome on 24 December 2026.",
+          "new": "reports/C1-singapore-haze-index/: compute.mjs, which recomputes every index number and gives AQICN's own figure for all 7 Singapore readings on the 2 saved pages; october-2026.csv, NEA's hourly readings for October 2026; and browser/, what Claude read in Chrome on 24 December 2026."
+        },
+        {
+          "where": "disclosure",
+          "old": "Claude picked the hour, the scales and the figures. The hour is the one on the only copy of AQICN's Singapore pages the Internet Archive saved between 25 September and 24 December 2026, and AQICN's page was read from that copy.",
+          "new": "Claude picked the scales and the figures. The 2 hours are the ones on the 2 copies of AQICN's pages for central Singapore that the Internet Archive saved in October 2026, and those pages were read from the copies."
+        },
+        {
+          "where": "disclosure",
+          "old": "The 184 for Singapore was published by NEA and the 176 by AQICN.",
+          "new": "The 139 and the 184 for Singapore were published by NEA, the 194 and the 176 by AQICN."
+        },
+        {
+          "where": "disclosure",
+          "old": "",
+          "new": "The conversion behind the 1,692 was tested on the 7 Singapore figures on the 2 saved pages and gives all 7."
+        },
+        {
+          "where": "body",
+          "old": "At 3 am on Sunday 18 October 2026, in smoke haze, Singapore's National Environment Agency (NEA) had central Singapore at 184 on its Pollutant Standards Index. AQICN, a website that puts cities around the world on 1 index, had 176. Its page credits the data to NEA. Fine particles (PM2.5) set both numbers. NEA converts the average of the last 24 hours, 135 micrograms per cubic metre. AQICN converts the last hour, 104 micrograms, on a US scale the US has since replaced. The hour was not picked for its numbers. The Internet Archive saved 1 copy of AQICN's Singapore pages between 25 September and 24 December 2026, and it shows this hour. Those 2 numbers were published. The ones below are this museum's arithmetic: the same 24-hour reading, put through other governments' own tables.",
+          "new": "At 10 pm on 8 October 2026, in smoke haze, Singapore's National Environment Agency (NEA) had central Singapore at 139 on its Pollutant Standards Index. AQICN, a website that puts cities around the world on 1 index, had 194. At 3 am on 18 October NEA had 184 and AQICN 176. AQICN's pages credit the data to NEA. Fine particles (PM2.5) set all 4 numbers. NEA converts the average of the last 24 hours. AQICN converts the last hour, on a US scale the US has since replaced. The hours were not picked for their numbers. That month the Internet Archive saved 2 of AQICN's pages for central Singapore, and they show these hours. Those 4 numbers were published. The next ones are this museum's arithmetic: the 24-hour average behind the 184, 135 micrograms per cubic metre, put through other governments' own tables."
+        },
+        {
+          "where": "body",
+          "old": "An index of 200 takes 150 micrograms in Singapore, 125.4 in the United States and 90 in India.",
+          "new": "An index of 200 takes 150 micrograms of fine particles in Singapore, 125.4 in the United States and 90 in India."
+        },
+        {
+          "where": "body",
+          "old": "The answer describes the monitors, the pollutants and the 24-hour average, and says NEA also publishes 1-hour fine particle readings. At 3 am on 18 October NEA's number was the higher of the 2. That was not typical. NEA's index was over 100 in 2,009 of October's 3,720 hourly readings, taken across 5 regions.",
+          "new": "The answer describes the monitors, the pollutants and the 24-hour average, and says NEA also publishes 1-hour readings. On 8 October NEA's number was the lower of the 2. That was usual that month. NEA's index was over 100 in 2,009 of October's 3,720 hourly readings across 5 regions."
+        },
+        {
+          "where": "body",
+          "old": "That is this museum's arithmetic too, not what AQICN's page showed.",
+          "new": "That is this museum's arithmetic too."
+        },
+        {
+          "where": "body",
+          "old": "In a reply to a reader's letter on 25 September 2026, NEA named AQICN and said: \"Readings by such third-party platforms are not directly comparable with NEA's air quality indicators.\"",
+          "new": "In a reply to a reader's letter, dated 25 September 2026, NEA named AQICN and said: \"Readings by such third-party platforms are not directly comparable with NEA's air quality indicators.\""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, 8 October 2026",
+          "old": "",
+          "new": "Central region, 22:00: 24-hour index 139, set by fine particles: 24-hour average 92 micrograms per cubic metre, sub-index 139. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-08"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, 8 October 2026",
+          "old": "",
+          "new": "Central region, 22:00: fine particles, last hour, 139 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-08"
+        },
+        {
+          "where": "sources, AQICN, map, Central, Singapore",
+          "old": "",
+          "new": "\"Central, Singapore overall air quality index is 194\", set by fine particles. The page was generated at 22:14 Singapore time on 8 October 2026 and its 5 figures match NEA's data for 22:00; the map on it still had the figures of an hour before, 201 for central Singapore. It credits NEA for the data. Read from the Internet Archive's copy, saved at 23:01. https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/"
+        },
+        {
+          "where": "sources, Internet Archive, saved copies of AQICN's Singapore city pages",
+          "old": "",
+          "new": "25 September to 24 December 2026: 1 copy, the one of 18 October. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt"
+        },
+        {
+          "where": "sources, Internet Archive, saved copies of AQICN's Singapore map pages",
+          "old": "",
+          "new": "25 September to 24 December 2026: 1 copy, the one of 8 October. https://web.archive.org/cdx/search/cdx?url=aqicn.org/map/singapore*&from=20260925&to=20261224&output=txt"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), haze situation update, 8 October 2026",
+          "old": "",
+          "new": "\"Moderate to dense smoke plumes\" were observed to drift towards Singapore; the index was 98 to 139 at 6 pm. https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-8-october-2026"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), haze situation update, 18 October 2026",
+          "old": "",
+          "new": "\"some smoke haze from Kalimantan continued drifting towards Singapore\". https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-18-october-2026"
+        }
+      ]
+    },
+    {
+      "at": "09:44:21",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check what Taiwan's page says about averages.",
+      "done": "09:44:24"
+    },
+    {
+      "at": "09:44:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the claim over all hours and shorten the body.",
+      "done": "09:44:49",
+      "got": "488 words. Over all 3,720 cases the last hour was higher in 83.2%"
+    },
+    {
+      "at": "09:44:54",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the notes under Taiwan's table.",
+      "done": "09:44:56"
+    },
+    {
+      "at": "09:45:24",
+      "by": "main session",
+      "with": "a script",
+      "did": "Add the averages caveat and prepare local source texts.",
+      "done": "09:45:26"
+    },
+    {
+      "at": "09:45:39",
+      "by": "fact-checker",
+      "did": "Round 1, on the rewritten draft.",
+      "done": "10:06:30",
+      "model": "claude-opus-5-6",
+      "effort": "max",
+      "toolCalls": 181,
+      "got": "53 claims: 47 supported, 5 in part, 1 not. It notices that the page saved on 18 October also holds AQICN's figures for the hours before"
+    },
+    {
+      "at": "09:45:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the last chart component as the model for this one.",
+      "done": "09:45:41"
+    },
+    {
+      "at": "09:45:45",
+      "by": "main session",
+      "with": "a skill",
+      "did": "Loads dataviz, Claude Code's instructions for charts.",
+      "done": "09:45:45"
+    },
+    {
+      "at": "09:46:11",
+      "by": "main session",
+      "with": "a script",
+      "did": "Retry the archive list and open the 2 new source addresses.",
+      "done": "09:49:38",
+      "got": "Both opened"
+    },
+    {
+      "at": "09:49:50",
+      "by": "main session",
+      "with": "a script",
+      "did": "List today's requests with their cost, to see which belong to C1.",
+      "done": "09:49:52"
+    },
+    {
+      "at": "09:49:58",
+      "by": "main session",
+      "with": "a script",
+      "did": "Add the new category to the vocabulary in the rules file.",
+      "done": "09:50:05"
+    },
+    {
+      "at": "09:50:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the chart spec and look for the fact-check report.",
+      "done": "09:52:33"
+    },
+    {
+      "at": "09:52:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read how source texts are kept or replaced.",
+      "done": "09:52:40"
+    },
+    {
+      "at": "09:52:45",
+      "by": "main session",
+      "with": "a script",
+      "did": "See how the sources were fetched last time, and look for the report.",
+      "done": "09:54:29"
+    },
+    {
+      "at": "09:54:51",
+      "by": "main session",
+      "with": "a script",
+      "did": "Prepare the hand-placed source texts and save the archive's raw lists.",
+      "done": "09:55:48"
+    },
+    {
+      "at": "10:05:43",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the claims the checker did not fully support.",
+      "done": "10:06:29",
+      "got": "6 of 53"
+    },
+    {
+      "at": "10:06:41",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find AQICN's hourly history inside the saved page.",
+      "done": "10:06:42"
+    },
+    {
+      "at": "10:07:00",
+      "by": "main session",
+      "with": "a script",
+      "did": "Decode AQICN's hourly history and test the conversions against it.",
+      "done": "10:07:01",
+      "got": "144 hours, from 4 am on 12 October to 3 am on 18 October. 5 ways of converting NEA's last hour were tried. All 5 came within 1 point, and 1 gave AQICN's figure in 144 of 144. AQICN was higher in 100, NEA in 42, and in 2 they agreed"
+    },
+    {
+      "at": "10:08:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Print the 144 hours side by side.",
+      "done": "10:08:03",
+      "got": "The widest gap: 3 pm on 14 October, 268 against 154"
+    },
+    {
+      "at": "10:08:03",
+      "by": "main session",
+      "with": "Read tool, on a PDF",
+      "did": "Opens China's standard a third time, to read the row again.",
+      "done": "10:08:03"
+    },
+    {
+      "at": "10:08:13",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for a second official text of China's bands.",
+      "done": "10:08:16"
+    },
+    {
+      "at": "10:08:22",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch the 2012 standard and look for the fine particle row.",
+      "done": "10:08:24"
+    },
+    {
+      "at": "10:08:23",
+      "by": "main session",
+      "with": "web search",
+      "did": "Searches the web for: HJ 633-2026 环境空气质量指数 技术规定 PM2.5 浓度限值 35 60 115 150 空气质量分指数 100 对应 75 调整为 60",
+      "done": "10:08:31"
+    },
+    {
+      "at": "10:08:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "Cut the page images out of China's PDF.",
+      "done": "10:08:44"
+    },
+    {
+      "at": "10:08:51",
+      "by": "main session",
+      "with": "a script",
+      "did": "Render the page with China's table as a picture.",
+      "done": "10:08:53"
+    },
+    {
+      "at": "10:08:57",
+      "by": "main session",
+      "with": "Read tool, on a PDF",
+      "did": "Opens the page with China's table once more.",
+      "done": "10:08:57",
+      "got": "The same figures as before"
+    },
+    {
+      "at": "10:09:50",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the exact wordings and price the 2 agent runs so far.",
+      "done": "10:09:52"
+    },
+    {
+      "at": "10:10:14",
+      "by": "main session",
+      "with": "a script",
+      "did": "Rebuild the evidence files around the 144 published hours.",
+      "done": "10:10:16"
+    },
+    {
+      "at": "10:10:30",
+      "by": "main session",
+      "with": "a script",
+      "did": "Confirm the misses are rounding and that fine particles set the index.",
+      "done": "10:10:31"
+    },
+    {
+      "at": "10:11:17",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the third draft and run the house rules.",
+      "done": "10:11:20",
+      "got": "485 words. The category becomes \"the air was measured once\"",
+      "changed": [
+        {
+          "where": "status",
+          "old": "unreconciled: NEA and AQICN convert different averages on different scales, and NEA's committee found no international guidelines for an air quality index",
+          "new": "unreconciled: NEA and AQICN convert different averages on different scales, and a committee NEA cites found no international guidelines for an air quality index"
+        },
+        {
+          "where": "category",
+          "old": "the air was the same",
+          "new": "the air was measured once"
+        },
+        {
+          "where": "teaser",
+          "old": "Air quality · 1 reading of Singapore's haze, 9 official scales, 179 to 312 on 8 of them",
+          "new": "Air quality · 1 reading of Singapore's haze, 8 official scales, 179 to 312 on 7 of them"
+        },
+        {
+          "where": "ledger",
+          "old": "NEA's index / AQICN's, 10 pm on 8 October: 139 / 194",
+          "new": "NEA's index / AQICN's, 3 pm on 14 October: 154 / 268"
+        },
+        {
+          "where": "ledger",
+          "old": "",
+          "new": "Hours of 144 with the higher number: AQICN / NEA: 100 / 42"
+        },
+        {
+          "where": "ledger",
+          "old": "The 135 on South Korea's table: 286",
+          "new": ""
+        },
+        {
+          "where": "ledgerNote",
+          "old": "The first 4 index numbers were published by NEA and AQICN. The rest are this museum's arithmetic: NEA's 24-hour reading put through each government's table, for fine particles only. South Korea adds 50 when a 2nd pollutant is also high, as coarse dust was, which would make its index 336.",
+          "new": "The first 3 rows come from figures NEA and AQICN published. The index numbers on other governments' tables are this museum's arithmetic: NEA's 24-hour average put through each table, for fine particles only."
+        },
+        {
+          "where": "verdict, Rules broken",
+          "old": "NEA and AQICN each followed the method they publish.",
+          "new": "There are 8 sets of them."
+        },
+        {
+          "where": "verdictNote",
+          "old": "For the same 2 hours NEA published 139 and 184, and AQICN 194 and 176. The 24-hour reading behind the 184 comes to between 179 and 312 on 8 governments' tables, Singapore's included, and to 10 on the United Kingdom's. China's table calls that level moderate pollution. India's calls it very poor. The reading was 135 micrograms per cubic metre throughout.",
+          "new": "NEA's 184 comes from 135 micrograms of fine particles per cubic metre, averaged over 24 hours. On 7 governments' tables, Singapore's included, that is between 179 and 312. On the United Kingdom's it is 10. AQICN converted the last of those 24 hours, 104 micrograms, and had 176. All of the micrograms are NEA's."
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, via data.gov.sg",
+          "old": "Central region, 03:00 on 18 October 2026: 24-hour index 184; fine particles, 24-hour average 135 micrograms per cubic metre, sub-index 184, the highest of the pollutants; coarse dust, 24-hour average 163 micrograms per cubic metre, sub-index 107. The same dataset gives the index for every hour of October 2026 in 5 regions. Contains information from the Pollutant Standards Index and PM2.5 datasets accessed on 24 December 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18",
+          "new": ""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, via data.gov.sg",
+          "old": "Central region, 03:00 on 18 October 2026: fine particles, last hour, 104 micrograms per cubic metre. The same dataset gives the 1-hour reading for every hour of October 2026 in 5 regions. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18",
+          "new": ""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, 8 October 2026",
+          "old": "Central region, 22:00: 24-hour index 139, set by fine particles: 24-hour average 92 micrograms per cubic metre, sub-index 139. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-08",
+          "new": ""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, 8 October 2026",
+          "old": "Central region, 22:00: fine particles, last hour, 139 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-08",
+          "new": ""
+        },
+        {
+          "where": "sources, AQICN, map, Central, Singapore",
+          "old": "\"Central, Singapore overall air quality index is 194\", set by fine particles. The page was generated at 22:14 Singapore time on 8 October 2026 and its 5 figures match NEA's data for 22:00; the map on it still had the figures of an hour before, 201 for central Singapore. It credits NEA for the data. Read from the Internet Archive's copy, saved at 23:01. https://web.archive.org/web/20261008150145/https://aqicn.org/map/singapore/central/",
+          "new": ""
+        },
+        {
+          "where": "sources, AQICN, Central, Singapore",
+          "old": "",
+          "new": "The data the page draws its chart from holds AQICN's figure for each of the 144 hours up to then, 268 at 3 pm on 14 October among them, and says the values \"are converted from µg/m3 to AQI levels using the EPA standard\"."
+        },
+        {
+          "where": "sources, Internet Archive, saved copies of AQICN's Singapore city pages",
+          "old": "25 September to 24 December 2026: 1 copy, the one of 18 October. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt",
+          "new": "25 September to 24 December 2026: 1 copy, the one above. The archive also holds 1 copy of AQICN's map of central Singapore, from 8 October, not used here. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt"
+        },
+        {
+          "where": "sources, Internet Archive, saved copies of AQICN's Singapore map pages",
+          "old": "25 September to 24 December 2026: 1 copy, the one of 8 October. https://web.archive.org/cdx/search/cdx?url=aqicn.org/map/singapore*&from=20260925&to=20261224&output=txt",
+          "new": ""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), haze situation update, 8 October 2026",
+          "old": "\"Moderate to dense smoke plumes\" were observed to drift towards Singapore; the index was 98 to 139 at 6 pm. https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-8-october-2026",
+          "new": ""
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), haze situation update, 18 October 2026",
+          "old": "\"some smoke haze from Kalimantan continued drifting towards Singapore\". https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-18-october-2026",
+          "new": ""
+        },
+        {
+          "where": "sources, AQICN, beginner's guide to its formula",
+          "old": "The formula is based on the \"Instant AQI\", \"(i.e. no averaging at all)\". https://aqicn.org/faq/2015-03-15/air-quality-nowcast-a-beginners-guide/",
+          "new": ""
+        },
+        {
+          "where": "sources, Ministry of Ecology and Environment (China)",
+          "old": "HJ 633-2026, in force since 1 March 2026: a daily average of 115 to 150 micrograms of fine particles is 150 to 200 on the index, always rounded up; the level is 中度污染, moderate pollution.",
+          "new": "HJ 633-2026, in force since 1 March 2026: a daily average of 115 to 150 micrograms of fine particles is 150 to 200 on the index, always rounded up; 151 to 200 is level 4 of 6, 中度污染, moderate pollution. The PDF has no text a script can read, so its table was read by eye, twice."
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Computation of the Pollutant Standards Index",
+          "old": "Fine particles of 55 to 150 micrograms are 100 to 200 on the index, unhealthy. https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf",
+          "new": "A 24-hour average of 55 to 150 micrograms of fine particles is 100 to 200 on the index, unhealthy, so 200 is reached at 150. https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf"
+        },
+        {
+          "where": "sources, Ministerial Regulation 14 of 2020 (Indonesia)",
+          "old": "Annex I, read in Chrome on 24 December 2026: fine particles of 55.4 to 150.4 micrograms are 100 to 200 on the index, tidak sehat, unhealthy. https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020",
+          "new": "Annex I: a 24-hour average of 55.4 to 150.4 micrograms of fine particles is 100 to 200 on the index. Annex II: 101 to 200 is tidak sehat, unhealthy. https://peraturan.bpk.go.id/Details/163466/permen-lhk-no-14-tahun-2020"
+        },
+        {
+          "where": "sources, Department of Environment (Malaysia), Air Pollutant Index Calculation",
+          "old": "Fine particles of 55.5 to 150.4 micrograms are 151 to 200 on the index, tidak sihat, unhealthy. https://eqms.doe.gov.my/Documents/APIMS/API_Calculation.pdf",
+          "new": "A 24-hour average of 55.5 to 150.4 micrograms of fine particles is 151 to 200 on the index, tidak sihat, unhealthy. https://eqms.doe.gov.my/Documents/APIMS/API_Calculation.pdf"
+        },
+        {
+          "where": "sources, Code of Federal Regulations (United States), 40 CFR part 58, appendix G",
+          "old": "Table 2: fine particles of 125.5 to 225.4 micrograms are 201 to 300 on the index, very unhealthy, so 200 is reached at 125.4. https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058",
+          "new": "Table 2: a 24-hour average of 125.5 to 225.4 micrograms of fine particles is 201 to 300 on the index, very unhealthy, so 200 is reached at 125.4. https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-58/appendix-Appendix%20G%20to%20Part%2058"
+        },
+        {
+          "where": "sources, AirKorea (South Korea), Comprehensive Air-quality Index",
+          "old": "Fine particles of 76 to 500 micrograms are 251 to 500 on the index, very unhealthy; 50 is added when a 2nd pollutant is also in the unhealthy bands or worse. https://www.airkorea.or.kr/eng/khaiInfo?pMENU_NO=166",
+          "new": ""
+        },
+        {
+          "where": "sources, Central Pollution Control Board (India)",
+          "old": "The document \"About National Air Quality Index\", listed on the linked page: fine particles of 121 to 250 micrograms are 301 to 400 on the index, very poor; 200 is reached at 90. https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/",
+          "new": "The document \"About National Air Quality Index\", listed on the linked page: 121 to 250 micrograms of fine particles is 301 to 400 on the index, very poor, the 5th of 6 categories; 200 is reached at 90. \"How AQI is Calculated\", listed there too: the average is of the last 24 hours. https://oldwebsite.cpcb.gov.in/National-Air-Quality-Index/"
+        },
+        {
+          "where": "sources, Defra (United Kingdom), Daily Air Quality Index",
+          "old": "The index runs from 1 to 10; fine particles of 71 micrograms or more are 10, very high. https://uk-air.defra.gov.uk/air-pollution/daqi?view=more-info&pollutant=pm25",
+          "new": "The index runs from 1 to 10; a 24-hour average of 71 micrograms or more of fine particles is 10. https://uk-air.defra.gov.uk/air-pollution/daqi?view=more-info&pollutant=pm25"
+        },
+        {
+          "where": "sources, US Environmental Protection Agency, fact sheet on the 2024 change",
+          "old": "Before, 55.5 to 150.4 micrograms was \"Unhealthy\", 151 to 200 on the index; after, 55.5 to 125.4 is. https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-air-quality-index-fact-sheet.pdf",
+          "new": "Before, 55.5 to 150.4 micrograms was \"Unhealthy\", 151 to 200 on the index; after, 55.5 to 125.4 is. The fact sheet also describes a near-real-time version, the \"NowCast AQI\", which this exhibit does not use. https://www.epa.gov/system/files/documents/2024-02/pm-naaqs-air-quality-index-fact-sheet.pdf"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), FAQ on pollution control",
+          "old": "The question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\" and its answer; the committee formed in July 2010, which reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\". https://www.nea.gov.sg/resources/faqs/pollution-control",
+          "new": "The question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\" and its answer; the advisory committee formed in July 2010, which reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\". https://www.nea.gov.sg/resources/faqs/pollution-control"
+        },
+        {
+          "where": "sources, Ministry of Manpower (Singapore)",
+          "old": "Press release of 20 October 2026: guidance on adjusting outdoor work by the 1-hour fine particle reading, which \"complements the existing guidance based on the PSI forecast\"; the bands are in micrograms: elevated 56 to 150, high 151 to 250, very high 251 and over. https://www.mom.gov.sg/newsroom/press-releases/2026/1020-guidance-for-employers-on-use-of-1-hour-pm25-readings-to-protect-outdoor-workers-during-haze",
+          "new": "Press release of 20 October 2026: guidance on adjusting outdoor work by the 1-hour fine particle reading, which \"complements the existing guidance based on the PSI forecast\"; the bands are in micrograms, and very high is 251 and over. https://www.mom.gov.sg/newsroom/press-releases/2026/1020-guidance-for-employers-on-use-of-1-hour-pm25-readings-to-protect-outdoor-workers-during-haze"
+        },
+        {
+          "where": "sources, Rounding Errors, this museum's own record",
+          "old": "reports/C1-singapore-haze-index/: compute.mjs, which recomputes every index number and gives AQICN's own figure for all 7 Singapore readings on the 2 saved pages; october-2026.csv, NEA's hourly readings for October 2026; and browser/, what Claude read in Chrome on 24 December 2026.",
+          "new": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which recomputes every index number; and browser/, what Claude read in Chrome on 24 December 2026."
+        },
+        {
+          "where": "disclosure",
+          "old": "Claude picked the scales and the figures. The 2 hours are the ones on the 2 copies of AQICN's pages for central Singapore that the Internet Archive saved in October 2026, and those pages were read from the copies.",
+          "new": "Claude picked the hours, the scales and the figures."
+        },
+        {
+          "where": "disclosure",
+          "old": "The 139 and the 184 for Singapore were published by NEA, the 194 and the 176 by AQICN. The 179, the 184 on Indonesia's table, the 192, the 210, the 286, the 312, the 336, the 10, the 133 points, the 1,692 and the 84% are this museum's arithmetic, and the 2,009 is its count of NEA's published readings. The conversion behind the 1,692 was tested on the 7 Singapore figures on the 2 saved pages and gives all 7.",
+          "new": "The 154 and the 184 for Singapore were published by NEA, and the 268 and the 176 by AQICN. The 100, the 42 and the 2 are this museum's count of figures they published. The 179, the 184 on Indonesia's table, the 192, the 210, the 312, the 10 and the 133 points are its arithmetic. The 144 hours are the ones in the only copy of AQICN's page for central Singapore that the Internet Archive saved in October 2026; 3 pm on 14 October has the widest gap of the 144, and 3 am on 18 October is the last. The 8 scales are ones Claude could read in an official document. South Korea's was read too and left out, because its table takes an average weighted to the last 12 hours and the last 4."
+        },
+        {
+          "where": "body",
+          "old": "At 10 pm on 8 October 2026, in smoke haze, Singapore's National Environment Agency (NEA) had central Singapore at 139 on its Pollutant Standards Index. AQICN, a website that puts cities around the world on 1 index, had 194.",
+          "new": "At 3 pm on 14 October 2026, in smoke haze, Singapore's National Environment Agency (NEA) had central Singapore at 154 on its Pollutant Standards Index. AQICN, a website that puts cities around the world on 1 index, had 268."
+        },
+        {
+          "where": "body",
+          "old": "AQICN's pages credit the data to NEA.",
+          "new": "AQICN's page credits the data to NEA."
+        },
+        {
+          "where": "body",
+          "old": "The hours were not picked for their numbers. That month the Internet Archive saved 2 of AQICN's pages for central Singapore, and they show these hours. Those 4 numbers were published.",
+          "new": "The Internet Archive saved AQICN's page for central Singapore once that month, with its figures for the last 144 hours. AQICN had the higher number in 100 of them and NEA in 42. In 2 they agreed. Those numbers were published."
+        },
+        {
+          "where": "body",
+          "old": "China's table gives 179 and calls that level moderate pollution. Indonesia's gives 184, Malaysia's 192, the United States' and Taiwan's 210, and South Korea's 286. India's gives 312 and calls it very poor.",
+          "new": "China's table gives 179 and calls that moderate pollution, its 4th level of 6. Indonesia's gives 184, Malaysia's 192, the United States' and Taiwan's 210. India's gives 312 and calls it very poor, its 5th of 6."
+        },
+        {
+          "where": "body",
+          "old": "With Singapore's, that is 9 official scales.",
+          "new": "With Singapore's, that is 8 official scales."
+        },
+        {
+          "where": "body",
+          "old": "",
+          "new": "The averages differ too. At 3 pm on 14 October the last hour was at 218 micrograms and the last 24 averaged 106. At 3 am on 18 October the 2 were 104 and 135."
+        },
+        {
+          "where": "body",
+          "old": "The answer describes the monitors, the pollutants and the 24-hour average, and says NEA also publishes 1-hour readings. On 8 October NEA's number was the lower of the 2. That was usual that month. NEA's index was over 100 in 2,009 of October's 3,720 hourly readings across 5 regions. In 1,692 of the 2,009, or 84%, the last hour's fine particles come out higher than NEA's index on the scale AQICN uses. That is this museum's arithmetic too.",
+          "new": "The answer describes the monitors, the pollutants and the 24-hour average, and says NEA also publishes the 1-hour readings. AQICN's numbers are those 1-hour readings, converted."
+        },
+        {
+          "where": "body",
+          "old": "135 is 135 on all 9 scales.",
+          "new": "135 is 135 on all 8 scales."
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, 18 October 2026",
+          "old": "",
+          "new": "Central region, 03:00: 24-hour index 184, set by fine particles, whose 24-hour average was 135 micrograms per cubic metre. Contains information from the Pollutant Standards Index and PM2.5 datasets accessed on 24 December 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, 18 October 2026",
+          "old": "",
+          "new": "Central region, 03:00: fine particles, last hour, 104 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, 14 October 2026",
+          "old": "",
+          "new": "Central region, 15:00: 24-hour index 154, set by fine particles, whose 24-hour average was 106 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-14"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, 14 October 2026",
+          "old": "",
+          "new": "Central region, 15:00: fine particles, last hour, 218 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-14"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), haze situation update, 14 October 2026",
+          "old": "",
+          "new": "\"Dense smoke haze from fires in Kalimantan was observed to drift towards Singapore\". https://www.nea.gov.sg/media/news-and-advisory/haze-situation-update-14-october-2026"
+        }
+      ]
+    },
+    {
+      "at": "10:12:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Restore the official words in the sources and generate the chart data.",
+      "done": "10:12:04"
+    },
+    {
+      "at": "10:12:22",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the final chart spec.",
+      "done": "10:12:27"
+    },
+    {
+      "at": "10:12:26",
+      "by": "site-builder",
+      "did": "Makes the page and the chart.",
+      "done": "10:13:50",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "seconds": 83,
+      "toolCalls": 8
+    },
+    {
+      "at": "10:12:44",
+      "by": "main session",
+      "with": "a script",
+      "did": "File round 1 and refresh the source texts for the final check.",
+      "done": "10:12:45"
+    },
+    {
+      "at": "10:12:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "Separate pages read from pages only opened, then wait for the build.",
+      "done": "10:13:46"
+    },
+    {
+      "at": "10:13:51",
+      "by": "main session",
+      "with": "a script",
+      "did": "Take pictures of the built page.",
+      "done": "10:13:56"
+    },
+    {
+      "at": "10:13:59",
+      "by": "main session",
+      "with": "Read tool, on a picture",
+      "did": "Looks at the chart on a desktop and on a phone, and at the top of the page.",
+      "done": "10:14:05"
+    },
+    {
+      "at": "10:14:06",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the component below its data.",
+      "done": "10:14:06"
+    },
+    {
+      "at": "10:14:07",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far, and states the goal again."
+    },
+    {
+      "at": "10:14:48",
+      "by": "main session",
+      "with": "a script",
+      "did": "List every pollutant series on AQICN's saved page.",
+      "done": "10:14:50"
+    },
+    {
+      "at": "10:14:49",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the label fields and the state of the working tree.",
+      "done": "10:14:51"
+    },
+    {
+      "at": "10:15:01",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check that fine particles set AQICN's figure in all 144 hours.",
+      "done": "10:15:03",
+      "got": "They do, in 144 of 144"
+    },
+    {
+      "at": "10:15:23",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fix the chart caption, add the scale proof, and reread the pitch.",
+      "done": "10:15:26",
+      "got": "The US table used until 5 May 2024 is within 1 point of AQICN's figure in 144 of 144 hours. The table used since is not in any"
+    },
+    {
+      "at": "10:15:32",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find the message that chose the subject and the options before it.",
+      "done": "10:15:34"
+    },
+    {
+      "at": "10:15:41",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read my own pitch and the reply to it.",
+      "done": "10:15:43"
+    },
+    {
+      "at": "10:15:51",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read how 035 words its label, cost and reviews.",
+      "done": "10:15:52"
+    },
+    {
+      "at": "10:15:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "See which files the page's record reads and how 035 filled them.",
+      "done": "10:15:57"
+    },
+    {
+      "at": "10:15:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Reread my cost scripts before pricing C1.",
+      "done": "10:15:57"
+    },
+    {
+      "at": "10:16:27",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check which models ran and reread Anthropic's price list.",
+      "done": "10:16:31"
+    },
+    {
+      "at": "10:16:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Add the label and disclosure lines, then rebuild.",
+      "done": "10:16:59",
+      "changed": [
+        {
+          "where": "disclosure",
+          "old": "This entry was drafted with AI (Claude did the research and the draft). The human chose the subject. Claude picked the hours, the scales and the figures.",
+          "new": "This entry was drafted with AI. Claude Code made it with minimal human input: Claude suggested the subject and I picked it, then Claude did the research and wrote, checked and built the page."
+        },
+        {
+          "where": "disclosure",
+          "old": "The 100, the 42 and the 2 are this museum's count of figures they published.",
+          "new": "AQICN's 144 hourly figures were decoded by a script from the data in its saved page, which stores each hour as the change from the one after it. As a check, NEA's 1-hour readings were put on the US table in force until 5 May 2024, and all 144 came within 1 point of AQICN's figure. On the table that replaced it, none did. The 100, the 42 and the 2 are this museum's count of the published figures."
+        },
+        {
+          "where": "madeNote",
+          "old": "",
+          "new": "Claude suggested air quality. I picked it, and set the job with Claude Code's /goal command: how the figures differ between NEA in Singapore, AQICN and other countries. Claude chose the hours, the scales and the numbers, read 3 pages in my Chrome, then wrote, checked and built the exhibit."
+        },
+        {
+          "where": "madeModel",
+          "old": "",
+          "new": "Claude Opus 5.6 for the research, the writing and the checks. Claude Sonnet 5.5 for the page."
+        }
+      ]
+    },
+    {
+      "at": "10:17:10",
+      "by": "main session",
+      "with": "a script",
+      "did": "List what was done for C1, by time and tool.",
+      "done": "10:17:13"
+    },
+    {
+      "at": "10:17:22",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find when the human asked, picked and set the goal.",
+      "done": "10:17:24"
+    },
+    {
+      "at": "10:17:31",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the rest of C1's steps.",
+      "done": "10:17:33"
+    },
+    {
+      "at": "10:17:50",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the step record and complete the list of pages opened.",
+      "done": "10:17:52"
+    },
+    {
+      "at": "10:18:02",
+      "by": "fact-checker",
+      "did": "Round 2, after the rewrite.",
+      "done": "10:46:25",
+      "model": "claude-opus-5-6",
+      "effort": "max",
+      "toolCalls": 224,
+      "got": "93 claims: 90 supported, 3 in part"
+    },
+    {
+      "at": "10:18:07",
+      "by": "main session",
+      "with": "a script",
+      "did": "Reread the script that places source texts by hand.",
+      "done": "10:18:08"
+    },
+    {
+      "at": "10:18:22",
+      "by": "main session",
+      "with": "a script",
+      "did": "Place the hand-read texts and fetch the rest with an honest client name.",
+      "done": "10:18:32",
+      "got": "16 fetched by script, 8 put there by hand"
+    },
+    {
+      "at": "10:18:39",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the mixed requests with their cost.",
+      "done": "10:18:44"
+    },
+    {
+      "at": "10:18:58",
+      "by": "main session",
+      "with": "a script",
+      "did": "See whether the method pages mention the goal command.",
+      "done": "10:19:01"
+    },
+    {
+      "at": "10:19:01",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the label and the page's own record of how it was made.",
+      "done": "10:19:02"
+    },
+    {
+      "at": "10:19:12",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the documentation page on the goal command.",
+      "done": "10:19:14"
+    },
+    {
+      "at": "10:19:35",
+      "by": "main session",
+      "with": "a script",
+      "did": "List /goal among the method's outside parts and price C1 so far.",
+      "done": "10:19:43"
+    },
+    {
+      "at": "10:19:52",
+      "by": "main session",
+      "with": "a script",
+      "did": "Rebuild and photograph the text and the receipts.",
+      "done": "10:20:14"
+    },
+    {
+      "at": "10:20:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Photograph the label, the text and the scoreboard.",
+      "done": "10:20:23"
+    },
+    {
+      "at": "10:20:25",
+      "by": "main session",
+      "with": "Read tool, on a picture",
+      "did": "Looks at the text, the label and the scoreboard.",
+      "done": "10:20:26"
+    },
+    {
+      "at": "10:46:27",
+      "by": "Claude Code",
+      "did": "Pauses the goal: the account has reached a usage limit."
+    },
+    {
+      "at": "10:55:47",
+      "by": "Claude Code",
+      "did": "Checks in on the goal, whose judging had waited 30 minutes for the fact-checker.",
+      "got": "Stopped by the same limit"
+    },
+    {
+      "at": "11:55:47",
+      "by": "Claude Code",
+      "did": "Checks in again, after 60 minutes.",
+      "got": "Stopped by the same limit"
+    },
+    {
+      "at": "13:34:14",
+      "by": "the human",
+      "did": "Tells Claude to continue."
+    },
+    {
+      "at": "13:34:26",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the time, the repo and what the stopped checker did.",
+      "done": "13:34:30",
+      "got": "The checker had written its report 2 seconds before the limit"
+    },
+    {
+      "at": "13:34:37",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the verdicts and every claim short of supported.",
+      "done": "13:34:38",
+      "got": "3 of 93 not fully supported"
+    },
+    {
+      "at": "13:34:49",
+      "by": "main session",
+      "with": "a script",
+      "did": "See how the 2 hooks can be run by hand.",
+      "done": "13:34:50"
+    },
+    {
+      "at": "13:34:55",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find C1's log rows and test the time stamp without writing.",
+      "done": "13:34:56"
+    },
+    {
+      "at": "13:35:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Stamp and archive round 2, then read its remarks.",
+      "done": "13:35:05"
+    },
+    {
+      "at": "13:35:30",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the rest of NEA's answer and find when the goal was set.",
+      "done": "13:35:33"
+    },
+    {
+      "at": "13:36:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Apply the checker's points and make the decoding repeatable.",
+      "done": "13:36:06",
+      "got": "499 words",
+      "changed": [
+        {
+          "where": "sources, Central Pollution Control Board (India)",
+          "old": "The document \"About National Air Quality Index\", listed on the linked page: 121 to 250 micrograms of fine particles is 301 to 400 on the index, very poor, the 5th of 6 categories; 200 is reached at 90.",
+          "new": "The document listed on the linked page as \"About NAQI\": 121 to 250 micrograms of fine particles is 301 to 400 on the index, very poor, the 5th of 6 categories; 200 is reached at 90."
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), FAQ on pollution control",
+          "old": "The question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\" and its answer; the advisory committee formed in July 2010, which reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\". https://www.nea.gov.sg/resources/faqs/pollution-control",
+          "new": "The question \"Does NEA deliberately under-report Singapore's air quality figures so as not to alarm the public?\" and its answer; the advisory committee formed in July 2010, which reviewed the indices used in Europe, Asia and the US and \"found that there were no international guidelines on the computation of an air quality index\"; the committee supported Singapore's index because studies and health findings were based on averages over 24 hours. https://www.nea.gov.sg/resources/faqs/pollution-control"
+        },
+        {
+          "where": "sources, Rounding Errors, this museum's own record",
+          "old": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which recomputes every index number; and browser/, what Claude read in Chrome on 24 December 2026.",
+          "new": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; and steps.json, the order of the work and what the human sent."
+        },
+        {
+          "where": "madeNote",
+          "old": "Claude chose the hours, the scales and the numbers, read 3 pages in my Chrome, then wrote, checked and built the exhibit.",
+          "new": "Claude chose the hours, the scales and the numbers, used 3 pages it read in my Chrome, then wrote, checked and built the exhibit."
+        },
+        {
+          "where": "body",
+          "old": "Those numbers were published.",
+          "new": "NEA and AQICN published those index numbers."
+        },
+        {
+          "where": "body",
+          "old": "",
+          "new": "It supported Singapore's, because health findings were based on 24-hour averages."
+        },
+        {
+          "where": "sources, AirKorea (South Korea), Comprehensive Air-quality Index",
+          "old": "",
+          "new": "Read and left out. For fine particles its table takes a \"24hr prediction moving average\": the last 12 hours and the last 4, half the weight each. https://www.airkorea.or.kr/eng/khaiInfo?pMENU_NO=166"
+        }
+      ]
+    },
+    {
+      "at": "13:36:15",
+      "by": "main session",
+      "with": "a script",
+      "did": "Refresh the source texts and run DeepSeek on all 93 claims.",
+      "done": "13:36:59",
+      "got": "DeepSeek supported 41, 7 in part, and did not support 45"
+    },
+    {
+      "at": "13:37:03",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read DeepSeek's 52 objections beside their claims.",
+      "done": "13:37:03"
+    },
+    {
+      "at": "13:37:30",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for the 2 hours in the text DeepSeek was sent.",
+      "done": "13:37:31"
+    },
+    {
+      "at": "13:37:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "List the other countries' scales collected and what they say.",
+      "done": "13:37:57"
+    },
+    {
+      "at": "13:38:10",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Thailand's, the EU's and Hong Kong's rules in the saved pages.",
+      "done": "13:38:11"
+    },
+    {
+      "at": "13:38:24",
+      "by": "main session",
+      "with": "a script",
+      "did": "Confirm Hong Kong's method and what the other pages returned.",
+      "done": "13:38:27"
+    },
+    {
+      "at": "13:38:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "Find out what the Vietnam file is and what was seen of Thailand's.",
+      "done": "13:38:36"
+    },
+    {
+      "at": "13:38:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read what New South Wales's page says about its categories.",
+      "done": "13:38:43"
+    },
+    {
+      "at": "13:38:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "Price C1 up to now and list the requests spent on 036 instead.",
+      "done": "13:39:02"
+    },
+    {
+      "at": "13:39:31",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read NEA's worked example and the form objections are filed in.",
+      "done": "13:39:32"
+    },
+    {
+      "at": "13:40:08",
+      "by": "main session",
+      "with": "a script",
+      "did": "Apply the fixes and file DeepSeek's review with its objections sorted.",
+      "done": "13:40:10",
+      "changed": [
+        {
+          "where": "sources, National Environment Agency (Singapore), Pollutant Standards Index, 18 October 2026",
+          "old": "Contains information from the Pollutant Standards Index and PM2.5 datasets accessed on 24 December 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18",
+          "new": "Contains information from the Pollutant Standards Index and PM2.5 datasets accessed on 24 December 2026 from data.gov.sg, which is made available under the terms of the Singapore Open Data Licence version 1.0. The same address with other dates, 12 to 17 October, has the index for the rest of the 144 hours. https://api-open.data.gov.sg/v2/real-time/api/psi?date=2026-10-18"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), PM2.5, 18 October 2026",
+          "old": "Central region, 03:00: fine particles, last hour, 104 micrograms per cubic metre. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18",
+          "new": "Central region, 03:00: fine particles, last hour, 104 micrograms per cubic metre. The same address with other dates, 12 to 17 October, has the readings for the rest of the 144 hours. https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2026-10-18"
+        },
+        {
+          "where": "sources, Internet Archive, saved copies of AQICN's Singapore city pages",
+          "old": "25 September to 24 December 2026: 1 copy, the one above. The archive also holds 1 copy of AQICN's map of central Singapore, from 8 October, not used here. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt",
+          "new": "25 September to 24 December 2026: 1 copy, the one above. https://web.archive.org/cdx/search/cdx?url=aqicn.org/city/singapore*&from=20260925&to=20261224&output=txt"
+        },
+        {
+          "where": "sources, National Environment Agency (Singapore), Computation of the Pollutant Standards Index",
+          "old": "A 24-hour average of 55 to 150 micrograms of fine particles is 100 to 200 on the index, unhealthy, so 200 is reached at 150. https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf",
+          "new": "The table prints 56 to 150 micrograms of fine particles, averaged over 24 hours, as 101 to 200 on the index, unhealthy, so 200 is reached at 150. The worked example joins the bands, which puts 100 at 55. https://assets.app.optical.gov.sg/nea/production/published/collections/content_faq/ec543dc8-13a5-475b-abda-5b806f5eabf2/9baa27f0-3b48-4ef0-a76f-8478b8a53d38.pdf"
+        },
+        {
+          "where": "disclosure",
+          "old": "The 8 scales are ones Claude could read in an official document. South Korea's was read too and left out, because its table takes an average weighted to the last 12 hours and the last 4.",
+          "new": "The 8 scales are ones that Claude could read in an official document and that turn a 24-hour average of fine particles into a number. 3 more were read and left out: South Korea's takes an average weighted to the last 12 hours and the last 4, Hong Kong's adds up the risks of 4 pollutants, and New South Wales's gives a word and a colour. Pages tried for Thailand, Vietnam and the European Union gave no table."
+        },
+        {
+          "where": "disclosure",
+          "old": "",
+          "new": "The fact-checker agent ran on 24 December 2026, before publication, and its findings were applied and checked again. The DeepSeek second opinion ran the same day, also before publication. It disagreed on 52 of 93 claims: 39 are this museum's own lines, such as sums, labels and its records, which no outside source states, 8 it got wrong, and 5 changed a sentence or a source line here. No figure changed."
+        },
+        {
+          "where": "sources, Environmental Protection Department (Hong Kong), Air Quality Health Index",
+          "old": "",
+          "new": "Read and left out. The index is \"calculated from the sum of the added health risk\" of 4 pollutants over 3 hours, so 1 pollutant alone has no number on it. https://www.aqhi.gov.hk/en/what-is-aqhi/faqs.html"
+        },
+        {
+          "where": "sources, New South Wales Government (Australia), air quality categories",
+          "old": "",
+          "new": "Read and left out. It puts fine particles in 1 of 5 categories, each a word and a colour, and gives no number. https://www.airquality.nsw.gov.au/health-advice/air-quality-categories"
+        }
+      ]
+    },
+    {
+      "at": "13:40:25",
+      "by": "main session",
+      "with": "a script",
+      "did": "Work out C1's cost without the requests spent on 036.",
+      "done": "13:41:33"
+    },
+    {
+      "at": "13:41:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the cost and label, refresh the sources and rebuild.",
+      "done": "13:43:57",
+      "got": "Refused by a built-in safety check of Claude Code, which could not read the command well enough to rule out a deletion. It had none. Done again in parts, below"
+    },
+    {
+      "at": "13:44:10",
+      "by": "main session",
+      "with": "Write tool",
+      "did": "Writes a script for the label and the disclosure.",
+      "done": "13:44:10"
+    },
+    {
+      "at": "13:44:11",
+      "by": "main session",
+      "with": "a script",
+      "did": "Keep a copy of the draft before the cost goes in.",
+      "done": "13:44:11"
+    },
+    {
+      "at": "13:44:15",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the cost record.",
+      "done": "13:44:20"
+    },
+    {
+      "at": "13:44:16",
+      "by": "main session",
+      "with": "a script",
+      "did": "Put the cost into the label and the disclosure.",
+      "done": "13:44:21",
+      "changed": [
+        {
+          "where": "sources, Rounding Errors, this museum's own record",
+          "old": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; and steps.json, the order of the work and what the human sent.",
+          "new": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; steps.json, the order of the work and what the human sent; and cost.json, the tokens behind the cost."
+        },
+        {
+          "where": "disclosure",
+          "old": "",
+          "new": "The cost is this museum's estimate, not a bill: the tokens counted in the session's transcripts, which are not public, at Anthropic's list prices. cost.json lists what the count leaves out, all of which would add to it, the last fact-check included. The 3 agents' runs come to $15.35, and the main session's work on this exhibit alone to $24.13. Earlier that day the session also worked on other exhibits, and this one's share of those hours comes to $4.10 split by judgement or $6.41 split by how often each request names it."
+        },
+        {
+          "where": "sources, Anthropic, Claude API pricing",
+          "old": "",
+          "new": "Prices per million tokens, read on 24 December 2026. Claude Opus 5.6: input $4, output $20, cache writes $5 for 5 minutes or $8 for 1 hour, cache reads $0.20. Claude Sonnet 5.5: half of each. https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "where": "madeCost",
+          "old": "",
+          "new": "$43 to $46 at Anthropic's API list prices, from the first request to the last change. It is an estimate, not a bill."
+        }
+      ]
+    },
+    {
+      "at": "13:44:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Save the texts of the 4 added sources.",
+      "done": "13:44:31"
+    },
+    {
+      "at": "13:44:37",
+      "by": "main session",
+      "with": "a script",
+      "did": "Build the site and list what has changed.",
+      "done": "13:44:56"
+    },
+    {
+      "at": "13:44:45",
+      "by": "fact-checker",
+      "did": "Round 3, on the changes.",
+      "done": "14:13:28",
+      "model": "claude-opus-5-6",
+      "effort": "max",
+      "toolCalls": 171,
+      "got": "113 claims: 110 supported, 3 in part, all 3 in the disclosure"
+    },
+    {
+      "at": "13:45:01",
+      "by": "main session",
+      "with": "a script",
+      "did": "Confirm the added source texts hold what the page says.",
+      "done": "13:45:06"
+    },
+    {
+      "at": "13:45:05",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the page's DeepSeek record and photograph the label and charts.",
+      "done": "13:45:08"
+    },
+    {
+      "at": "13:45:12",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read Hong Kong's exact sentence.",
+      "done": "13:45:14"
+    },
+    {
+      "at": "13:45:13",
+      "by": "main session",
+      "with": "Read tool, on a picture",
+      "did": "Looks at the chart, and at the label on a phone.",
+      "done": "13:45:13"
+    },
+    {
+      "at": "13:45:14",
+      "by": "Claude Code",
+      "did": "Condenses the conversation so far, and states the goal again."
+    },
+    {
+      "at": "13:45:26",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look for private strings in C1's files and show the small edits elsewhere.",
+      "done": "13:45:27"
+    },
+    {
+      "at": "13:45:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "See whether published archives already contain such paths.",
+      "done": "13:45:33"
+    },
+    {
+      "at": "13:45:43",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the exhibit's ledger, verdict, label, disclosure and body.",
+      "done": "13:45:44"
+    },
+    {
+      "at": "13:45:44",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the exhibit's source list.",
+      "done": "13:45:44"
+    },
+    {
+      "at": "13:46:24",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check that every source link on C1 works.",
+      "done": "13:46:50",
+      "got": "28 links: 25 open, 2 refuse a script (403), and the Internet Archive had had too many requests (429)"
+    },
+    {
+      "at": "14:14:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the fact-checker's points on DeepSeek's sorting against the review.",
+      "done": "14:14:05"
+    },
+    {
+      "at": "14:14:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the third report's counts and its new claims.",
+      "done": "14:14:06"
+    },
+    {
+      "at": "14:14:53",
+      "by": "main session",
+      "with": "a script",
+      "did": "File round 3 and correct the disclosure and the 2 records.",
+      "done": "14:14:54",
+      "changed": [
+        {
+          "where": "disclosure",
+          "old": "Pages tried for Thailand, Vietnam and the European Union gave no table.",
+          "new": "Thailand's page gave a script no table, and Vietnam's page and the European Union's index page didn't open."
+        },
+        {
+          "where": "disclosure",
+          "old": "It disagreed on 52 of 93 claims: 39 are this museum's own lines, such as sums, labels and its records, which no outside source states, 8 it got wrong, and 5 changed a sentence or a source line here.",
+          "new": "It disagreed on 52 of 93 claims: 40 are this museum's own lines, such as sums, labels and its records, which no outside source states, 8 it got wrong, and on 4 it had a point and the text has changed."
+        },
+        {
+          "where": "disclosure",
+          "old": "No figure changed.",
+          "new": "No number in the body, the ledger or the charts changed."
+        }
+      ]
+    },
+    {
+      "at": "14:15:08",
+      "by": "main session",
+      "with": "a script",
+      "did": "Prepare the recount and show what it gives before writing it.",
+      "done": "14:15:13"
+    },
+    {
+      "at": "14:15:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "Break down what each fact-check round cost.",
+      "done": "14:15:34"
+    },
+    {
+      "at": "14:16:02",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the recounted cost and confirm the body and table are untouched.",
+      "done": "14:16:10",
+      "changed": [
+        {
+          "where": "madeCost",
+          "old": "$43 to $46 at Anthropic's API list prices, from the first request to the last change.",
+          "new": "$57 to $59 at Anthropic's API list prices, from the first request up to the fourth fact-check."
+        },
+        {
+          "where": "disclosure",
+          "old": "The cost is this museum's estimate, not a bill: the tokens counted in the session's transcripts, which are not public, at Anthropic's list prices. cost.json lists what the count leaves out, all of which would add to it, the last fact-check included.",
+          "new": "The cost is this museum's estimate, not a bill: the tokens counted in the session's transcripts, which are not public, at Anthropic's list prices. cost.json lists what the count leaves out, all of which would add to it, the fourth fact-check and everything after it included."
+        },
+        {
+          "where": "disclosure",
+          "old": "The 3 agents' runs come to $15.35, and the main session's work on this exhibit alone to $24.13.",
+          "new": "The 3 agents' runs come to $26.15, and the main session's work on this exhibit alone to $26.91."
+        }
+      ]
+    },
+    {
+      "at": "14:16:05",
+      "by": "main session",
+      "with": "a script",
+      "did": "Rebuild and print the cost record.",
+      "done": "14:16:29",
+      "got": "$57.15 to $59.46"
+    },
+    {
+      "at": "14:16:49",
+      "by": "fact-checker",
+      "did": "Round 4, by a fresh checker, limited to the changed lines.",
+      "done": "14:28:24",
+      "model": "claude-opus-5-6",
+      "effort": "max",
+      "seconds": 694,
+      "toolCalls": 45,
+      "got": "113 claims, all supported"
+    },
+    {
+      "at": "14:16:55",
+      "by": "main session",
+      "with": "a script",
+      "did": "Photograph the top, the text and the label of the finished page.",
+      "done": "14:16:59"
+    },
+    {
+      "at": "14:17:01",
+      "by": "main session",
+      "with": "Read tool, on a picture",
+      "did": "Looks at the top and the text of the finished page.",
+      "done": "14:17:02"
+    },
+    {
+      "at": "14:17:13",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the proof script and try its recomputation step.",
+      "done": "14:17:14"
+    },
+    {
+      "at": "14:18:23",
+      "by": "Claude Code",
+      "did": "Checks in on the goal while the fact-checker works."
+    },
+    {
+      "at": "14:28:49",
+      "by": "main session",
+      "with": "a script",
+      "did": "Compare the retyped rows with round 3 word for word.",
+      "done": "14:28:50",
+      "got": "103 rows carried over, all identical"
+    },
+    {
+      "at": "14:28:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "Count what DeepSeek was given for each claim, and how the deploy rule reads the last check.",
+      "done": "14:28:57",
+      "got": "70 claims against full texts, 23 against a quoted passage"
+    },
+    {
+      "at": "14:29:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Correct the line, file the last report, rebuild and print the proof.",
+      "done": "14:29:34",
+      "got": "The build passes, 106 pages. Nothing committed, nothing pushed"
+    },
+    {
+      "at": "14:29:42",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read the page's making-of record, photograph the page, price the last check.",
+      "done": "14:29:46"
+    },
+    {
+      "at": "14:29:49",
+      "by": "main session",
+      "with": "Read tool, on a picture",
+      "did": "Looks at the finished page on a desktop and on a phone.",
+      "done": "14:29:50"
+    },
+    {
+      "at": "14:30:03",
+      "by": "main session",
+      "with": "a message with files",
+      "did": "Sends the human the pictures of the page.",
+      "done": "14:30:05"
+    },
+    {
+      "at": "14:30:23",
+      "by": "main session",
+      "did": "Reports what the exhibit shows and what the checks found, and asks whether to publish it."
+    },
+    {
+      "at": "14:30:28",
+      "by": "the goal's judge",
+      "did": "Checks the goal for the second time.",
+      "got": "Met. The condition was to autonomously create an exhibit of differences between NEA Singapore, AQICN and other countries' air quality figures. The transcript shows this was done: the exhibit src/content/exhibits/C1-singapore-haze-index.md, SingaporeHazeChart.astro and reports/C1-singapore-haze-index/ exist in the working tree. It compares NEA's 154 and 184 with AQICN's 268 and 176, and the same 135 micrograms on 8 official scales (179 to 312, and 10 for the UK). The final fact-check (fact-check-output.json, 113 of 113 SUPPORTED, checkedAt 2026-12-24T14:26:48Z) ran after the last change, and npm run build exited 0 with 106 pages built. The user's 13:34:14 'continue' was the only message they sent after the goal was set, and the transcript shows the work proceeding without questions. The exhibit is deliberately unpublished, pending the user's word, which the goal did not require: it asked for an exhibit to be created, not published."
+    },
+    {
+      "at": "14:40:16",
+      "by": "the human",
+      "did": "Says to publish. The same message asks for the account of 035 and 036."
+    },
+    {
+      "at": "14:40:54",
+      "by": "main session",
+      "with": "a script",
+      "did": "Fetch main, find the highest number and read the committer's rules.",
+      "done": "14:41:00",
+      "got": "036 is the highest, so C1 becomes 037"
+    },
+    {
+      "at": "14:40:56",
+      "by": "main session",
+      "with": "a script",
+      "did": "List every place that still says C1, and how the deploy's strict check is switched on.",
+      "done": "14:41:01"
+    },
+    {
+      "at": "14:41:18",
+      "by": "main session",
+      "with": "a script",
+      "did": "Give C1 its number and list what still says C1.",
+      "done": "14:41:20",
+      "changed": [
+        {
+          "where": "exhibit",
+          "old": "C1",
+          "new": "037"
+        },
+        {
+          "where": "sources, Rounding Errors, this museum's own record",
+          "old": "reports/C1-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; steps.json, the order of the work and what the human sent; and cost.json, the tokens behind the cost.",
+          "new": "reports/037-singapore-haze-index/: central-144-hours.csv, NEA's readings and index and AQICN's figure for each of the 144 hours; compute.mjs, which decodes AQICN's figures from its page's data and recomputes every index number; browser/, what Claude read in Chrome on 24 December 2026; steps.json, the order of the work and what the human sent; and cost.json, the tokens behind the cost."
+        },
+        {
+          "where": "disclosure",
+          "old": "NEA's haze page and AQICN's live page change through the day, so their figures were checked against the record in reports/C1-singapore-haze-index/browser/.",
+          "new": "NEA's haze page and AQICN's live page change through the day, so their figures were checked against the record in reports/037-singapore-haze-index/browser/."
+        },
+        {
+          "where": "draft",
+          "old": "",
+          "new": "C1"
+        }
+      ]
+    },
+    {
+      "at": "14:41:27",
+      "by": "main session",
+      "with": "a script",
+      "did": "Run the deploy's strict check, rebuild and test the links under the new number.",
+      "done": "14:41:48",
+      "got": "The strict check passes. 28 links, as the script counted them: 24 open, 3 refused, 1 to look at"
+    },
+    {
+      "at": "14:41:28",
+      "by": "main session",
+      "with": "a script",
+      "did": "Read how the last 3 commits were worded and signed.",
+      "done": "14:41:49"
+    },
+    {
+      "at": "14:41:57",
+      "by": "main session",
+      "with": "a script",
+      "did": "See the suspect link and the making-of record under the new number.",
+      "done": "14:42:06",
+      "got": "The Internet Archive was down again (503)"
+    },
+    {
+      "at": "14:42:20",
+      "by": "main session",
+      "with": "a script",
+      "did": "Write the commit message and stage only C1's files.",
+      "done": "14:42:21",
+      "got": "24 files"
+    },
+    {
+      "at": "14:42:33",
+      "by": "main session",
+      "with": "a script",
+      "did": "Name 037 on the method page and commit the exhibit locally.",
+      "done": "14:42:37",
+      "got": "Commit 262882f"
+    },
+    {
+      "at": "14:42:46",
+      "by": "main session",
+      "with": "a script",
+      "did": "Add the history entry, commit it, and build once the way the deploy does.",
+      "done": "14:43:01",
+      "got": "The entry was not written: the script did not find the end of the list. The exhibit's build passes"
+    },
+    {
+      "at": "14:43:04",
+      "by": "main session",
+      "with": "a script",
+      "did": "Look at the end of the history list with its line endings.",
+      "done": "14:43:17",
+      "got": "The file's line endings were not the ones the script looked for"
+    },
+    {
+      "at": "14:43:23",
+      "by": "main session",
+      "with": "a script",
+      "did": "Add the history entry with the right line endings and commit it.",
+      "done": "14:43:29",
+      "got": "Commit f376911"
+    },
+    {
+      "at": "14:43:25",
+      "by": "main session",
+      "with": "a script",
+      "did": "Build the way the deploy does and compare with GitHub.",
+      "done": "14:43:44",
+      "got": "106 pages. 2 commits ahead of GitHub"
+    },
+    {
+      "at": "14:43:49",
+      "by": "committer",
+      "did": "Pushes both commits and starts the deploy.",
+      "done": "14:46:02",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "seconds": 129,
+      "toolCalls": 5,
+      "got": "Pushed at 14:44:56"
+    },
+    {
+      "at": "14:45:04",
+      "by": "GitHub",
+      "did": "Runs the deploy.",
+      "done": "14:45:51",
+      "got": "The page is live. Run 51607549187"
+    },
+    {
+      "at": "14:45:40",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the deploy and whether 037's page answers.",
+      "done": "14:45:43",
+      "got": "Not yet (404)"
+    },
+    {
+      "at": "14:46:17",
+      "by": "main session",
+      "with": "a script",
+      "did": "Check the deploy's outcome and read the live pages.",
+      "done": "14:46:22",
+      "got": "Live: the page, the home page, the method page and the page of its tag"
+    }
+  ]
+}

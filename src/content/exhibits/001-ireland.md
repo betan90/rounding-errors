@@ -40,9 +40,13 @@ sources:
     url: "https://x.com/paulkrugman/status/752841032870551552"
     urlLabel: "x.com/paulkrugman"
   - name: "CSO"
-    text: "NIE 2016 Frequently Asked Questions: \"the scale of the relocations in 2015 was substantial and added €300 billion to Ireland's capital stocks,\" attributed to relocated intellectual property. (CSO confidentiality rules bar it from naming the company; the Apple attribution is independently documented in Apple's own 2018 restructuring disclosures.)"
+    text: "NIE 2016 Frequently Asked Questions: \"the scale of the relocations in 2015 was substantial and added €300 billion to Ireland's capital stocks,\" attributed to relocated intellectual property. (CSO confidentiality rules bar it from naming the company.)"
     url: "https://www.cso.ie/en/media/csoie/methods/nationalincomeandexpenditureannualresults/NIE_2016_FAQS.pdf"
     urlLabel: "cso.ie (PDF)"
+  - name: "Irish Times"
+    text: "(13 September 2024): Apple moved its IP to Ireland in 2015 through a purchase inside the group, by a subsidiary resident in Ireland. An estimated $240 billion (€217.4 billion), according to an analysis by Seamus Coffey, an economics lecturer at University College Cork."
+    url: "https://www.irishtimes.com/business/2024/09/13/13bn-apple-case-will-keep-irelands-tax-system-in-the-crosshairs-of-brussels/"
+    urlLabel: "irishtimes.com"
   - name: "Eurostat"
     text: "Irish GDP revision statement (21 July 2016, updated 12 December 2016): called the revision \"plausible\" based on preliminary CSO information and committed to examining the methodology in more detail by September 2016, as part of the standard GNI Regulation review applied to all member states."
     url: "https://www.cso.ie/en/media/csoie/newsevents/documents/EurostatIrishGDPcommunication.pdf"
@@ -87,7 +91,7 @@ sources:
     text: "economics (March 2026): Q4 2025 quarterly decline."
     url: "https://corporate-economy.bankofireland.com/irish-gdp-expands-by-12-in-2025/"
     urlLabel: "bankofireland.com"
-correctionNote: "This exhibit was corrected on 2026-08-03 and 2026-11-14. Details on the corrections page."
+correctionNote: "This exhibit was corrected on 2026-08-03, 2026-11-14 and 2026-12-29. Details on the corrections page."
 disclosure: "This entry was drafted with AI (Claude did the research sweeps, data pulls and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source; the archived check is dated 2026-08-01, after publishing, and what it found is on the corrections page. No leprechauns were consulted."
 ---
 
@@ -97,7 +101,7 @@ In March 2016, Ireland's Central Statistics Office estimated the economy had gro
 
 In July 2016, the CSO revised it to **26.3%**, in a single year, at a pace no advanced economy has ever recorded. No oil was discovered. No war ended. The population did not triple. Paul Krugman coined "leprechaun economics," and it stuck like a court order.
 
-What actually happened: roughly €300 billion of intangible assets, most of it Apple's IP, changed tax address to Ireland. Under the accounting rules every EU country must follow, when the IP moves, the production it generates moves with it, on paper. The factories didn't move. The workers didn't move. The *idea of the iPhone* moved, and it turns out the idea of the iPhone is worth more than most countries.
+What actually happened: roughly €300 billion of intangible assets changed tax address to Ireland. Apple's IP alone was an estimated $240 billion (€217.4 billion), by the analysis of an economist at University College Cork. Under the accounting rules every EU country must follow, when the IP moves, the production it generates moves with it, on paper. The factories didn't move. The workers didn't move. The *idea of the iPhone* moved, and it turns out the idea of the iPhone is worth more than most countries.
 
 ## Who lied
 

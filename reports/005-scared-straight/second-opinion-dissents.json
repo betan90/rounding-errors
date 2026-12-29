@@ -1,0 +1,19 @@
+{
+  "exhibit": "005",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:22.544Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 11,
+  "supported": 9,
+  "notFullySupported": 2,
+  "kinds": {
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 2,
+      "claims": {
+        "2": "The Campbell review says the film indicated success rates \"that varied between 80% and 90%\".",
+        "5": "The same review refers to \"Finckenauer's own concerns about randomization integrity\"."
+      }
+    }
+  }
+}

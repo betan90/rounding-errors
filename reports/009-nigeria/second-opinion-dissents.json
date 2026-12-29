@@ -1,0 +1,47 @@
+{
+  "exhibit": "009",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:44.203Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 17,
+  "supported": 9,
+  "notFullySupported": 8,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 3,
+      "claims": [
+        1,
+        16,
+        17
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 2,
+      "claims": {
+        "10": "Africa Check turns scripts away. The fact-checker read the professor's words in a search engine's copy.",
+        "11": "The same page has the order of the 4 economies. It is the order on the figures for 2024, and since 29 December the line says so."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 3,
+      "claims": {
+        "9": "The 34.4% is a rise in naira, printed beside dollar figures that rose 29%. The bureau's own total in naira is now a source.",
+        "14": "The line had no source and was cut before the page went live. It came back with 1, which is behind a paywall, and says so.",
+        "15": "The day was wrong. The source line now gives the month."
+      },
+      "firstDisputed": {
+        "9": "2026-08-12T03:21:07.413Z",
+        "14": "2026-08-12T03:21:07.413Z",
+        "15": "2026-08-12T03:21:07.413Z"
+      },
+      "changedOn": {
+        "9": "2026-12-29",
+        "14": "2026-08-16",
+        "15": "2026-08-12"
+      }
+    }
+  }
+}

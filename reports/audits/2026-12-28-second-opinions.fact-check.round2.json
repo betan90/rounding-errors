@@ -1,0 +1,671 @@
+{
+  "exhibit": "001 to 010 and 020, corrections of 2026-12-28",
+  "checkedAt": "2026-12-28T11:04:58.885Z",
+  "checkedAtTyped": "2026-12-28T08:00:00Z",
+  "claims": [
+    {
+      "id": 74,
+      "claim": "004 ledger and ledgerNote: \"Polio cases, 1948 (North Carolina State Board of Health)\", 2,516. \"The 1948 count is on page 175 of the State Board of Health's report for 1948 to 1950.\"",
+      "source": "North Carolina State Board of Health, Thirty-Third Biennial Report, page 175 (saved copy; full text at archive.org fetched live)",
+      "passage": "North Carolina Board of Health 175 ... At the start of the biennium, the state was involved in its worst poliomyelitis epidemic on record. There were 2,516 reported cases and 143 deaths.",
+      "verdict": "SUPPORTED",
+      "notes": "The page dates the count to the start of the biennium, July 1948; the saved northcarolinahistory.org page gives the same 2,516 and 143 for 1948."
+    },
+    {
+      "id": 75,
+      "claim": "004 ledger and ledgerNote: \"Polio cases, 1949 (federal count, as quoted in Sandler's book)\", 214. \"Sandler's book gives 214 for 1949 and a fall of 2,402.\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book; transcription at seleneriverpress.com fetched live)",
+      "passage": "The following figures released by the National Office of Vital Statistics of the U. S. Public Health Service are submitted: ... Examples of states showing decreases in 1949:  North Carolina 214 -2,402",
+      "verdict": "SUPPORTED",
+      "notes": "Both numbers and the federal credit match. Optional: the same list has California down 4,150, more than North Carolina, which answers a reader who says only the diet's region was spared."
+    },
+    {
+      "id": 76,
+      "claim": "004, the sums: \"The drop in cases\", 91%; \"From the state's 2,516, the fall is 2,302\"; \"Each pair is a drop of 91% to 92%\"; verdictNote, \"Polio fell 91% to 92% on every count of it\"",
+      "source": "Arithmetic on the State Board of Health's, Sandler's and Miller's figures (saved copies)",
+      "passage": "There were 2,516 reported cases ... there were 2,-517 cases reported ... North Carolina 214 -2,402 ... 2,498 cases of polio in 1948, and 229 cases in 1949",
+      "verdict": "SUPPORTED",
+      "notes": "2,516 to 214 is a fall of 2,302, or 91.49%; 2,517 to 214, 91.50%; 2,616 (214 plus 2,402) to 214, 91.82%; 2,498 to 229, 90.83%. In whole numbers that is 91, 91, 92 and 91."
+    },
+    {
+      "id": 77,
+      "claim": "004 sources, North Carolina State Board of Health: \"Thirty-Third Biennial Report, July 1, 1948 to June 30, 1950 ... The state health officer's report of 11 May 1949, printed in the same volume, says 2,517 and 147.\" And the ledgerNote: \"Another page of that report says 2,517.\"",
+      "source": "North Carolina State Board of Health, Thirty-Third Biennial Report (full text at archive.org, fetched live; saved copy)",
+      "passage": "Thirty-Third Biennial Report ... JULY 1, 1948 ... JUNE 30, 1950 ... ANNUAL REPORT ... NORTH CAROLINA STATE BOARD OF HEALTH ... CONJOINT SESSION STATE MEDICAL SOCIETY ... During this epidemic, there were 2,-517 cases reported to the State Board of Health and 147 deaths. ... J. W. R. NORTON, M.D. ... Secretary and State Health Officer",
+      "verdict": "SUPPORTED",
+      "notes": "The saved copy shows no signature, so I read the volume itself: the state health officer signed it. Optional: the board's minutes in the same volume have a third count, 2,494 cases and 142 deaths to 16 December 1948."
+    },
+    {
+      "id": 78,
+      "claim": "004 ledgerNote: \"Later accounts give 2,498 and 229 and credit the state. ... The 90% for sugar is in the same later accounts, with no measurement cited.\"",
+      "source": "Neil Z. Miller, as reposted by The Liberty Beacon (saved copy)",
+      "passage": "That summer, North Carolinians reduced their intake of sugar by 90 percent– and polio decreased by the same amount! The North Carolina State Health Department reported 2,498 cases of polio in 1948, and 229 cases in 1949 (data taken  from North Carolina State Health Department figures) [26:146;29].",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The figures and the credit are right, and nothing is cited for the 90%: the 2 references follow the case counts. But 'later accounts' rests on the 1 that is linked, and no file in the repo names another. Replace with: \"The later account linked here gives 2,498 and 229 and credits the state. Each pair is a drop of 91% to 92%. The 90% for sugar is in the same account, with no measurement cited.\""
+    },
+    {
+      "id": 79,
+      "claim": "004 ledger label: \"Sugar drop, in later tellings (Sandler's book gives no figure)\", 90%",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book)",
+      "passage": "One southern producer of ice cream shipped one million fewer gallons of ice cream than usual, during the first week following the release of the diet story.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The book does give a figure for sweets, this one. What it does not give is a percentage, which is what the closing line and the source entry say. Replace with: \"Sugar drop, in a later telling (Sandler's book gives no percentage)\""
+    },
+    {
+      "id": 80,
+      "claim": "004, the absence claim: \"It gives no percentage for sugar\" (body and source entry). And the verdictNote: \"The 90% drop in sugar, which this page credited to Sandler until December 2026, is not in Sandler's book.\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book, read whole)",
+      "passage": "Fifty-eight percent of protein and 10% of fat can be converted by the body to glycogen and ultimately to glucose.",
+      "verdict": "SUPPORTED",
+      "notes": "I read the saved book whole and searched it for 'percent' and '%': this is the only sentence with either, and it is about metabolism. The old page's credit to Sandler is in the diff."
+    },
+    {
+      "id": 81,
+      "claim": "004 sources, Sandler: \"in Selene River Press's online transcription\", with the quotes \"sugar, candy, ice cream, cakes, soft drinks, and the like, dropped sharply\", \"There was no diet campaign during 1949\" and \"North Carolina: 214 (-2,402)\"",
+      "source": "Sandler, Diet Prevents Polio, transcription at https://www.seleneriverpress.com/historical/diet-prevents-polio/ (fetched live)",
+      "passage": "Store sales of sugar, candy, ice cream, cakes, soft drinks, and the like, dropped sharply ... There was no diet campaign during 1949. ... North Carolina: ... 214 ... (-2,402)",
+      "verdict": "SUPPORTED",
+      "notes": "The saved PDF prints the last one without the colon and the brackets; the transcription, which is what the exhibit links, prints it as quoted."
+    },
+    {
+      "id": 82,
+      "claim": "004 body: \"in a 1941 paper Sandler had infected rabbits with polio by lowering their blood sugar. He concluded that low blood sugar left the body defenseless, and that cutting sugar and starch could immunize a person within 24 hours. He said so, in the paper, \\\"without reserve.\\\"\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book)",
+      "passage": "Asheville Times, an afternoon paper, carried a detailed article telling about my experience in nutrition research and experiments with rabbits and monkeys. ... The story printed the following two direct statements made by me:  \"I am willing to state without reserve that such a diet, strictly observed, can build up in 24 hours time a resistance in the human body sufficiently strong to combat the disease.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The year is right, but adding it moved the quote. With 'a 1941 paper' just before, 'in the paper' now reads as the medical journal. He said it in the Asheville Times in August 1948. Replace the 2 phrases with: \"and in experiments published in 1941 Sandler had infected rabbits with polio by lowering their blood sugar\" and \"He said so, in the newspaper, \\\"without reserve.\\\"\""
+    },
+    {
+      "id": 83,
+      "claim": "004 body: \"North Carolina listened. Local radio stations ran the diet the same day. Store sales of sugar, candy, ice cream and soft drinks \\\"dropped sharply\\\", by Sandler's account, and stayed low for the rest of the summer.\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book)",
+      "passage": "In the afternoon and evening of August 4 local ... radio stations broadcast the diet suggestions at frequent intervals. ... The people of Asheville co-operated to an unexpected degree. ... Store sales of sugar, candy, ice cream, cakes, soft drinks, and the like, dropped sharply and remained at low level for the rest of the summer.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The radio, the sales and the summer match. The first 3 words are old, but what now follows them is the book's account of Asheville. Replace \"North Carolina listened.\" with: \"Asheville listened.\""
+    },
+    {
+      "id": 84,
+      "claim": "004 body: \"In 1949 every region of the country had severe outbreaks except the South Atlantic states, where 1948 and 1950 were both worse. North Carolina's 91% drop is what a bad polio year followed by a quiet one looks like.\"",
+      "source": "Serfling and Sherman, Public Health Reports, May 1953, page 461 (saved copy)",
+      "passage": "In 1949, all divisions except the South Atlantic experienced severe outbreaks of poliomyelitis. In the latter division, 1948 and 1950 were years of greater severity.",
+      "verdict": "SUPPORTED",
+      "notes": "The article's own table has the South Atlantic at 22.7 cases per 100,000 in 1948, 9.5 in 1949 and 21.8 in 1950."
+    },
+    {
+      "id": 85,
+      "claim": "004 sources, Serfling and Sherman: \"Poliomyelitis Distribution in the United States, Public Health Reports 68(5), May 1953, page 461\", linked to stacks.cdc.gov/view/cdc/71911",
+      "source": "https://stacks.cdc.gov/view/cdc/71911 (fetched live)",
+      "passage": "Poliomyelitis distribution in the United States ... Serfling, Robert E. ... Sherman, Ida L. ... Public Health Rep. ... 68 ... 5 ... May 1953 ... 453-466",
+      "verdict": "SUPPORTED",
+      "notes": "The link is this article, and page 461, where the saved copy has the quote, is inside its range."
+    },
+    {
+      "id": 86,
+      "claim": "004 body: \"In 1 account that circulates there, Sandler warns the state by radio before the 1949 season, its people cut their sugar \\\"by 90 percent\\\", and polio falls \\\"by the same amount\\\".\" And the source entry for Neil Z. Miller.",
+      "source": "Neil Z. Miller, as reposted by The Liberty Beacon (saved copy)",
+      "passage": "In 1949, before the polio season began, he warned the residents of North Carolina, through the newspapers and radio, to decrease their consumption of these products. That summer, North Carolinians reduced their intake of sugar by 90 percent– and polio decreased by the same amount!",
+      "verdict": "SUPPORTED",
+      "notes": "Every quote is word for word, and the entry says the page is cited for what it says, not as evidence."
+    },
+    {
+      "id": 87,
+      "claim": "004 body: \"Sandler's book says there was \\\"no diet campaign during 1949\\\".\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book)",
+      "passage": "There was no diet campaign during 1949 and so the epidemic ran its usual course in most of the country. ... the parents of Asheville remembered the diet suggestions of 1948 and followed them in1949. ... They have also stated that the consumption of soft drinks was less in 1949.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The quote is exact, and the selection is not fair to the book, the same fault as round 1's row 65. The same section says that parents in Asheville followed the diet in 1949 and, from the National Foundation, that people drank fewer soft drinks. Anyone who opens the book to defend Sandler will find it. Replace the last 2 sentences with: \"Sandler's book says there was \\\"no diet campaign during 1949\\\". It also says that parents in Asheville still followed the diet that year. It gives no percentage for sugar.\" By my count the body stays under 480 words."
+    },
+    {
+      "id": 88,
+      "claim": "src/components/IceCreamChart.astro, caption: \"A real 91% drop, credited to sugar. The diet campaign was in August 1948. Sandler's book says there was none in 1949, when the South Atlantic was the 1 region of the country without a severe outbreak.\"",
+      "source": "Sandler, Diet Prevents Polio (saved text); Serfling and Sherman, page 461 (saved copy)",
+      "passage": "There was no diet campaign during 1949. ... the parents of Asheville remembered the diet suggestions of 1948 and followed them in1949. ... In 1949, all divisions except the South Atlantic experienced severe outbreaks of poliomyelitis.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING, for the reason in row 87. The chart also sets a state count beside a federal one and says so nowhere, which the ledger does. Replace with: \"A real 91% drop, credited to sugar. The 1948 count is the state's, the 1949 count federal. The diet campaign was in August 1948. Sandler's book says there was none in 1949, and that parents in Asheville still followed the diet. The South Atlantic was the 1 region of the country without a severe outbreak that year.\""
+    },
+    {
+      "id": 89,
+      "claim": "src/components/IceCreamChart.astro, DATA and aria-label: y1948 = 2516, y1949 = 214, \"a 91 percent drop\"",
+      "source": "North Carolina State Board of Health, page 175; Sandler, Diet Prevents Polio (saved copies)",
+      "passage": "There were 2,516 reported cases and 143 deaths. ... North Carolina 214 -2,402",
+      "verdict": "SUPPORTED",
+      "notes": "Both values and both code comments match the sources, and the new yMax of 2600 holds the taller bar."
+    },
+    {
+      "id": 90,
+      "claim": "004 disclosure: \"The 214 cases of 1949 are a federal figure read in Sandler's book, not in the federal table. And the sales that \\\"dropped sharply\\\" are Sandler's own report, with no control group.\"",
+      "source": "Sandler, Diet Prevents Polio (saved text of the book)",
+      "passage": "The following figures released by the National Office of Vital Statistics of the U. S. Public Health Service are submitted: ... Store sales of sugar, candy, ice cream, cakes, soft drinks, and the like, dropped sharply",
+      "verdict": "SUPPORTED",
+      "notes": "Both labels are right: the federal table is quoted at second hand, and the book names no source for the sales."
+    },
+    {
+      "id": 91,
+      "claim": "004 disclosure: \"Polio was ended by the 1955 vaccine. It was not ended by giving up dessert.\"",
+      "source": "northcarolinahistory.org (saved copy; not in 004's source list)",
+      "passage": "In 1955, more substantial relief came in the form of a poliomyelitis vaccine invented by Jonas Salk. ... In 1962, Albert Sabin introduced an orally administered polio vaccine, which furthered efforts to eradicate the disease. ... this debilitating virus was eradicated from the state and the country. ... continue to fight for polio eradication in the developing world",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The rewrite left a false sentence. Polio has not ended everywhere, 2 vaccines ended it in the United States, and no listed source covers the line. On a page about a false cure, this is the sentence that would be quoted back. Replace with: \"In the United States, polio was ended by vaccines, the first of them in 1955. It was not ended by giving up dessert.\" And list the saved northcarolinahistory.org page as its source."
+    },
+    {
+      "id": 92,
+      "claim": "004 disclosure: \"Every figure was checked against the linked primary source where one is linked; the check ran on 2026-08-01, after publishing, and the figures added on 2026-12-28 were checked that day.\"",
+      "source": "reports/004-icecream-polio/fact-check-output.json; this report, rows 74 to 86",
+      "passage": "\"exhibit\": \"004\", \"checkedAt\": \"2026-08-01T00:00:00Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit is dated 2026-07-13, and the figures added today were read in their sources today."
+    },
+    {
+      "id": 93,
+      "claim": "004 sources, Tina Dupuy: \"Sandler's rabbit paper ... which it dates to 1940. Sandler's own reference list has it in the American Journal of Pathology, Vol. 17, page 69, 1941.\"",
+      "source": "Sandler's reference list (saved text of the book); Dupuy, as quoted in reports/004-icecream-polio/fact-check-output.json, claim 7",
+      "passage": "The Production of Neuronal Injury and Necrosis With the Virus of Poliomyelitis in Rabbits During Insulin Hypoglycemia. American Journal of Pathology, Vol. 17, P. 69, 1941. ... In 1940, Dr. Benjamin Sandler published a paper titled",
+      "verdict": "SUPPORTED",
+      "notes": "Volume, page and year match. The Dupuy page was not opened in this run; its 1940 is in the passage saved on 2026-08-01."
+    },
+    {
+      "id": 94,
+      "claim": "004 correctionNote: \"This exhibit was corrected on 2026-08-03, 2026-11-14 and 2026-12-28. Details on the corrections page.\"",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '004', dateCorrected: new Date('2026-12-28') ... exhibit: '004', dateCorrected: new Date('2026-11-14') ... exhibit: '004', dateCorrected: new Date('2026-08-03')",
+      "verdict": "SUPPORTED",
+      "notes": "The log holds 3 entries on 004, on these 3 dates."
+    },
+    {
+      "id": 95,
+      "claim": "004 corrections entry, whatItSaid: \"'Through the summer of 1949, residents were urged over radio and in print to give up sweets before polio season arrived. Sugar consumption in the state reportedly fell by around 90%. And polio cases fell by roughly the same amount, from 2,498 to 229.' ... 'Sandler's self-report' ... 'The sugar figure has exactly 1 source: Sandler himself.' ... 'as attributed to the NC State Health Department' ... 'is followed by a mild one almost regardless of what anyone does'.\"",
+      "source": "changes-004-010-020.diff, old lines of src/content/exhibits/004-icecream-polio.md",
+      "passage": "Through the summer of 1949, residents were urged over radio and in print to give up sweets before polio season arrived. Sugar consumption in the state reportedly fell by around 90%. And polio cases fell by roughly the same amount, from 2,498 to 229. ... Sugar consumption drop (Sandler's self-report, no independent measurement) ... The sugar figure has exactly 1 source: Sandler himself. ... And a severe epidemic year is followed by a mild one almost regardless of what anyone does",
+      "verdict": "SUPPORTED",
+      "notes": "Every quote matches the old lines word for word."
+    },
+    {
+      "id": 96,
+      "claim": "004 corrections entry, whatWasWrong: \"Sandler's book, this exhibit's own source, says twice that 'There was no diet campaign during 1949', and gives no percentage for sugar. The 1949 radio warning, the 90%, the 2,498 and the 229 are all in later accounts of the story, and 1 of those is now linked. The State Board of Health's report for 1948 to 1950 has 2,516 cases in 1948. The line on mild years had no source. The source list also dated Sandler's rabbit paper to 1940. It is from 1941.\"",
+      "source": "Sandler; Miller; North Carolina State Board of Health (saved copies)",
+      "passage": "There was no diet campaign during 1949. However, a study of the 1949 statistics yields some interesting data. ... There was no diet campaign during 1949 and so the epidemic ran its usual course in most of the country. ... he warned the residents of North Carolina, through the newspapers and radio ... There were 2,516 reported cases ... published in the American Journal of Pathology, January, 1941.",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence is in the book exactly twice, and the 4 things credited to a later account are all in Miller. Optional, as in row 78: \"are all in a later account of the story, which is now linked\"."
+    },
+    {
+      "id": 97,
+      "claim": "004 corrections entry, howItGotHere: \"The exhibit was drafted from later accounts, before the fact-checker existed. The fact-check of 2026-08-01 found that no source gave an exact 90%, then called the figure correctly labelled. DeepSeek marked it not supported the same day, and nobody went back to the book. The correction of 2026-11-14 took a case count from the book's section on 1949 and missed the line on the campaign in the same section.\"",
+      "source": "reports/004-icecream-polio/fact-check-output.json, claim 4, and second-opinion.json; changes-004-010-020.diff, old Sandler entry",
+      "passage": "no independently fetched source gives an exact 90% figure; exhibit correctly labels this as self-reported and unverified. ... Its section on 1949 lists \"North Carolina: 214 (-2,402)\" under figures",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 verdicts, their shared date and the November line all check. The section on 1949 opens with the sentence that was missed."
+    },
+    {
+      "id": 98,
+      "claim": "004 corrections entry, whatItSaysNow: \"The campaign is in August 1948. The ledger and the chart use the state's 2,516 for 1948 and the federal 214 for 1949 that the book quotes, and the drop is still 91%. The 90% is labelled as later tellings, and the closing section sets it beside what the book says. A federal review of 1953, on where the epidemics of 1949 were, replaces the line on mild years.\"",
+      "source": "src/content/exhibits/004-icecream-polio.md; src/components/IceCreamChart.astro",
+      "passage": "Polio cases, 1948 (North Carolina State Board of Health) ... 2,516 ... Polio cases, 1949 (federal count, as quoted in Sandler's book) ... 214 ... In 1949 every region of the country had severe outbreaks except the South Atlantic states",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands. If row 79 is taken, 'later tellings' becomes 'a later telling'."
+    },
+    {
+      "id": 99,
+      "claim": "004 corrections entry, caughtBy: \"The fact-checker and DeepSeek, both on 2026-08-01. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported.\"",
+      "source": "reports/004-icecream-polio/fact-check-output.json, claims 1, 2 and 4; reports/004-icecream-polio/second-opinion.json",
+      "passage": "\"checkedAt\": \"2026-08-01T00:00:00Z\" ... \"claim\": \"Sugar consumption drop ~90% (Sandler's self-report, no independent measurement)\" ... \"verdict\": \"PARTIALLY SUPPORTED\" ... \"reviewedAt\": \"2026-08-01T07:09:04.789Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both reviewers had marked the 90% short of supported that day."
+    },
+    {
+      "id": 100,
+      "claim": "010 title, against the entry published with it: \"9 exhibits, 127 figures, 2 of them wrong\"",
+      "source": "src/data/corrections.ts, the 010 entry of 2026-12-28",
+      "passage": "2 is the number the fact-checker called wrong in August 2026. It is not the number that were wrong.",
+      "verdict": "NOT SUPPORTED",
+      "notes": "BLOCKING. The title did not change, but the exhibit's own new entry says its number is not right, and every list on the site shows the title alone. Replace with: \"9 exhibits, 127 figures, 2 called wrong\" Then add the old title to the entry's whatItSaid."
+    },
+    {
+      "id": 101,
+      "claim": "010 body, ledger label and verdict row: \"The fact-checker found 2 of the 43 wrong on the facts, both in exhibit 003\"; \"Wrong on the facts, as the fact-checker read them\", 2; \"both errors that pass caught were dates rather than amounts\"",
+      "source": "reports/003-china/fact-check-output.json, claims 9 and 10",
+      "passage": "The 40% figure is correct, but the timing is wrong: Inner Mongolia's admission came in January 2018, about a year after Liaoning's, not 'within weeks.' ... The one-third figure is correct, but this admission was made in January 2018, not within weeks of the January 2017 Liaoning confession.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are dates, both are in 003, and the 2 is now credited to the pass that counted it."
+    },
+    {
+      "id": 102,
+      "claim": "010 body: \"The fact-checker found 2 of the 43 wrong on the facts, both in exhibit 003. It said 2 Chinese provincial admissions followed Liaoning's January 2017 confession within weeks\"",
+      "source": "changes-004-010-020.diff, src/content/exhibits/010-self-audit.md",
+      "passage": "2 of the 43 were wrong on the facts, both in exhibit 003. It said 2 Chinese provincial admissions followed Liaoning's January 2017 confession within weeks, when both came in January 2018.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The facts are right. With the fact-checker as the new subject, 'It said' reads as the fact-checker making the mistake it caught. Replace \"It said\" with: \"The exhibit said\""
+    },
+    {
+      "id": 103,
+      "claim": "010 body, against the corrected paragraph: \"The other 41 were not arithmetic.\"",
+      "source": "reports/004-icecream-polio/fact-check-output.json, claim 1",
+      "passage": "Independent state-history source (northcarolinahistory.org) gives 2,516, not 2,498; close but not an exact digit match",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. An old line, but 1 of the 41 was a count, and the last section now says that count was a different one. Replace with: \"The fact-checker did not call the other 41 wrong.\""
+    },
+    {
+      "id": 104,
+      "claim": "010 verdictNote: \"Its arithmetic held, on that pass: 2 errors in 127 claims, both of them dates. A second reading of the other 41, in December 2026, found more.\"",
+      "source": "reports/audits/2026-12-28.md; the second-opinion-dissents.json files of 001 to 009",
+      "passage": "Every open row on 001 to 023 was compared with the live text. ... What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. More were found. But only the audit went over all 41, and it compared them with the page; the reading against sources covered what DeepSeek had not supported, 27 of the 41. 'That pass' also has nothing before it to point at. Replace with: \"Its arithmetic held on the first pass: 2 errors in 127 claims, both of them dates. Going back to the sources in December 2026 found more among the other 41.\""
+    },
+    {
+      "id": 105,
+      "claim": "010 body: \"13 of them were confirmed by search instead of a quoted passage, and 3 were not.\"",
+      "source": "reports/002-argentina, 003-china, 005-scared-straight, 006-dare, 007-10000-steps and 009-nigeria, fact-check-output.json",
+      "passage": "the exact phrase 'extraordinary efforts to rebuild the agency' attributed to the managing director could not be located verbatim ... independent searches only corroborate the general 'zero tolerance' theme, not the specific 15-case/10-person figures ... search snippets did not reproduce that specific line",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 are 002-11, 003-11 and 005-11, each confirmed only in part. The notes on the other 13 all say a search returned the facts: 003-6; 006-13; 007-1, 4 and 9; 009-1, 2, 3, 4, 9, 10, 11 and 13."
+    },
+    {
+      "id": 106,
+      "claim": "010 body: \"Of exhibits 001 to 009, 7 have entries on the corrections page.\" And: \"Exhibits 002 and 008 joined the page on 28 December 2026.\"",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '001' ... exhibit: '002', dateCorrected: new Date('2026-12-28') ... exhibit: '003' ... exhibit: '004' ... exhibit: '006' ... exhibit: '007' ... exhibit: '008', dateCorrected: new Date('2026-12-28')",
+      "verdict": "SUPPORTED",
+      "notes": "005 and 009 have none, and the entries of 2026-12-28 are the first on 002 and 008."
+    },
+    {
+      "id": 107,
+      "claim": "010 body: \"When the state's record was read, in December 2026, its count was a different one.\"",
+      "source": "North Carolina State Board of Health, Thirty-Third Biennial Report, page 175 (saved copy)",
+      "passage": "There were 2,516 reported cases and 143 deaths.",
+      "verdict": "SUPPORTED",
+      "notes": "2,516, where the exhibit had 2,498. Optional: the volume prints 3 counts for 1948 (2,494 to 16 December, 2,516 and 2,517), so 'its counts were different ones' is closer."
+    },
+    {
+      "id": 108,
+      "claim": "010 sources: \"001, 002, 003, 004, 006 and 008 each have 1 dated 2026-12-28.\" And the correctionNote, with its 8 dates.",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '010', dateCorrected: new Date('2026-12-28') ... new Date('2026-12-10') ... new Date('2026-12-07') ... new Date('2026-11-15') ... new Date('2026-11-14') ... new Date('2026-11-05') ... new Date('2026-10-10') ... new Date('2026-10-05')",
+      "verdict": "SUPPORTED",
+      "notes": "The 6 entries are there, and the log holds 8 on 010, on the 8 dates the notice gives."
+    },
+    {
+      "id": 109,
+      "claim": "010 corrections entry, whatItSaid: \"The ledger: 'Wrong on the facts', 2. The closing note: 'Its arithmetic held: 2 errors in 127 claims, both of them dates.' The body: '2 of the 43 were wrong on the facts', and the 16 claims whose source could not be retrieved 'were confirmed by search corroboration instead of a quoted passage.'\"",
+      "source": "changes-004-010-020.diff, old lines of src/content/exhibits/010-self-audit.md",
+      "passage": "Its arithmetic held: 2 errors in 127 claims, both of them dates. ... 2 of the 43 were wrong on the facts, both in exhibit 003. ... and were confirmed by search corroboration instead of a quoted passage.",
+      "verdict": "SUPPORTED",
+      "notes": "Every quote matches the old lines. If row 100 is taken, the old title belongs here too."
+    },
+    {
+      "id": 110,
+      "claim": "010 corrections entry, whatWasWrong: \"2 is the number the fact-checker called wrong in August 2026. It is not the number that were wrong. Of the claims it had marked partially supported, at least 5 turned out to be wrong when the sources were read on 2026-12-28.\"",
+      "source": "IMF 16/497; cable 07BEIJING1760; CrimeSolutions; Global Forest Watch (saved copies), against the August reports",
+      "passage": "the Executive Board determined that Argentina is now providing information to the Fund on CPI and GDP data in a manner consistent with its obligations ... GDP figures are “man-made” and therefore unreliable, Li said. ... rated all three as Class 5–Inconclusive Evidence ... excludes plantations, tree crops and young secondary forests",
+      "verdict": "SUPPORTED",
+      "notes": "002-11, 003-4, 004-4, 006-13 and 008-8 each said something the source does not, and all 5 had been marked partially supported. 003-6 and 003-11 needed a change too. The count holds whatever is done about row 111."
+    },
+    {
+      "id": 111,
+      "claim": "010 corrections entry, whatWasWrong: \"Exhibit 004 credited the state with a polio count the state did not give, and Sandler with a sugar figure Sandler did not give.\"",
+      "source": "North Carolina State Board of Health, Thirty-Third Biennial Report, minutes of 16 December 1948 and page 175 (full text at archive.org, fetched live)",
+      "passage": "Secretary Norton made a report on the poliomyelitis situation in the State ... to-date, December 16th, 2,494 cases had been reported and 142 deaths. ... There were 2,516 reported cases and 143 deaths.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. Nothing read so far shows that the state never gave 2,498. Its own volume has 2,494 by 16 December 1948, 4 fewer with 2 weeks of the year left, so 2,498 may well be a state count too. What was read is 1 report, and it has 2,516. The 90% is likewise missing from Sandler's book, not from everything he said. Replace with: \"Exhibit 004 credited the state with a 1948 polio count that is not the one in the state's own report, and Sandler with a sugar figure that is not in Sandler's book.\""
+    },
+    {
+      "id": 112,
+      "claim": "010 corrections entry, whatWasWrong: \"Exhibit 003 credited a national audit with a local economist's account, and gave Li Keqiang's remark on GDP figures as a remark on 1 province's. Exhibit 002 gave a finding of the IMF's Board to its managing director.\"",
+      "source": "Central News Agency (Taipei), 17 January 2017 (saved copy)",
+      "passage": "報導引述當地經濟研究專家說 ... 瀋陽周邊有一個縣，2013年統計的財政收入是人民幣24億元，審計署審計後，修訂到不到11億元",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The remarks on Li and on the IMF hold. The first clause reads as if there had been no audit. There was: the economist said the National Audit Office's audit cut the figure to under 1.1 billion. Replace it with: \"Exhibit 003 gave a local economist's account of a county's audited revenue as fact, and gave Li Keqiang's remark on GDP figures as a remark on 1 province's.\""
+    },
+    {
+      "id": 113,
+      "claim": "010 corrections entry, whatWasWrong: \"And of the 16, search confirmed 13. The fact-check of this exhibit on 2026-11-05 had said that at least 2 were not confirmed.\"",
+      "source": "reports/010-self-audit/fact-check-output.json, claim 20",
+      "passage": "Most of the 16 were corroborated by search, but at least 2 (003-11, 005-11) explicitly were not.",
+      "verdict": "SUPPORTED",
+      "notes": "The 13 is recounted in row 105, and the November report says what the entry says it did."
+    },
+    {
+      "id": 114,
+      "claim": "010 corrections entry, howItGotHere: \"The exhibit counted the verdicts in the archived reports and took 'partially supported' to mean right but badly sourced. Nobody had read the sources again to see.\"",
+      "source": "changes-004-010-020.diff, old lines of src/content/exhibits/010-self-audit.md",
+      "passage": "Its arithmetic held: 2 errors in 127 claims, both of them dates. 004's polio case counts have since been marked unverified. Its paper trail did not: 16 citations could not be retrieved by its own fact-checker",
+      "verdict": "SUPPORTED",
+      "notes": "It is how the old closing note read the verdicts. It was true in October; 004's and 007's sources were read again in November."
+    },
+    {
+      "id": 115,
+      "claim": "010 corrections entry, whatItSaysNow: \"The 2 are the fact-checker's, on that pass, and the closing note says a second reading found more. 13 of the 16 are described as confirmed by search and 3 as not. 7 of the first 9 exhibits have entries on this page, not 5.\"",
+      "source": "src/content/exhibits/010-self-audit.md",
+      "passage": "The fact-checker found 2 of the 43 wrong on the facts ... 13 of them were confirmed by search instead of a quoted passage, and 3 were not. ... Of exhibits 001 to 009, 7 have entries on the corrections page.",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands. If row 104 is taken, say \"the closing note says that going back to the sources found more\", and if row 100 is, add the title."
+    },
+    {
+      "id": 116,
+      "claim": "010 corrections entry, caughtBy: \"The main session, on 2026-12-28, going back over every claim DeepSeek had not supported.\"",
+      "source": "The second-opinion-dissents.json files of 001 to 009",
+      "passage": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 9 exhibits has such a file."
+    },
+    {
+      "id": 117,
+      "claim": "020 body: \"Exhibits 012 to 019 had 0 entries there until 28 December 2026, when 017 got 1.\"",
+      "source": "src/data/corrections.ts",
+      "passage": "exhibit: '017', dateCorrected: new Date('2026-12-28')",
+      "verdict": "SUPPORTED",
+      "notes": "It is the only entry on 012 to 019, and 'there' follows from 'the corrections page' in the line before."
+    },
+    {
+      "id": 118,
+      "claim": "001 body: \"What actually happened: roughly €300 billion of intangible assets changed tax address to Ireland. Apple's IP alone was an estimated $240 billion (€217.4 billion), by the analysis of an economist at University College Cork.\"",
+      "source": "CSO, NIE 2016 FAQ (reports/001-ireland/sources/04.txt); Irish Times, 13 September 2024 (saved copy)",
+      "passage": "the scale of the relocations in 2015 was substantial and added €300 billion to Ireland’s capital stocks. ... Capital allowances – or deferred tax assets – generated by the estimated $240 billion (€217.4 billion) purchase have been almost entirely used up by then, resulting in Apple’s Irish tax payments soaring in recent years, according to an analysis by Seamus Coffey, an economics lecturer at University College Cork.",
+      "verdict": "SUPPORTED",
+      "notes": "The site's own 'most' is gone, and each amount now has the source that gives it. The next line, on when the IP moves, still follows."
+    },
+    {
+      "id": 119,
+      "claim": "001 corrections entry, whatWasWrong: \"That source had no title and no link. Claude looked for it on 2026-12-28 and found no such document. Of the other sources on the page, Euronews says the wave came from multinationals, 'particularly Apple', and gives no share. Ireland's statistics office may not name the company.\"",
+      "source": "Euronews (reports/001-ireland/sources/12.txt); CSO, NIE 2016 FAQ (reports/001-ireland/sources/04.txt)",
+      "passage": "The trigger back then was a wave of intellectual property assets booked onshore by multinationals, particularly Apple. ... the CSO cannot divulge any information that would lead to the disclosure of information on an individual or company when publishing aggregates",
+      "verdict": "SUPPORTED",
+      "notes": "The lines on Euronews and the CSO match. That Claude looked and found nothing is the session's own word, which I can't check."
+    },
+    {
+      "id": 120,
+      "claim": "001 corrections entry, whatItSaysNow: \"Apple's part is given as 'an estimated $240 billion (€217.4 billion)', by the analysis of an economist at University College Cork, Seamus Coffey. The source is the Irish Times of 13 September 2024.\"",
+      "source": "Irish Times, 13 September 2024 (saved copy); src/content/exhibits/001-ireland.md",
+      "passage": "Fri Sept 13 2024 ... the estimated $240 billion (€217.4 billion) purchase ... according to an analysis by Seamus Coffey, an economics lecturer at University College Cork.",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands."
+    },
+    {
+      "id": 121,
+      "claim": "002 body: \"It lifted in November 2016, after a change of government and an IMF technical mission that went through INDEC's methodology and data.\"",
+      "source": "IMF, Press Releases 16/315 and 16/497 (saved copies)",
+      "passage": "A technical mission from the International Monetary Fund (IMF) mission, led by Mr. Roberto Cardarelli, visited Buenos Aires between June 27 – July 1. ... regarding the methodology and underlying data on the new official CPI and GDP statistics. ... the extraordinary efforts made by the new Argentinean administration",
+      "verdict": "SUPPORTED",
+      "notes": "1 mission and a new administration, both in the 2 releases. Optional: \"The censure lifted\", because the paragraph before is about a judge and 'It' has nothing near to point at."
+    },
+    {
+      "id": 122,
+      "claim": "002 body: \"A Buenos Aires research firm, ACM Consultores, estimated that the gap had saved the government about US$6.8 billion since 2007.\"",
+      "source": "Taipei Times, from Bloomberg, 3 February 2013, https://www.taipeitimes.com/News/biz/archives/2013/02/03/2003554072 (fetched live)",
+      "passage": "the country to save about US$6.8 billion since 2007, according to Buenos Aires-based research firm ACM Consultores.",
+      "verdict": "SUPPORTED",
+      "notes": "Amount, start year, firm and city match. The full sentence, with 'the gap between the official and private inflation rates', is in the report of 2026-08-01, claim 5."
+    },
+    {
+      "id": 123,
+      "claim": "002 disclosure: \"Every figure was checked against the linked primary source; the archived check is dated 2026-08-01, after publishing, and what it found is on the corrections page.\"",
+      "source": "src/content/exhibits/002-argentina.md, sources; Taipei Times, 3 February 2013 (fetched live)",
+      "passage": "(Feb 2013): 10.8% official vs 25.6% private, the unnamed economists and fines, the US$6.8bn saving estimate. ... private forecasters estimate that inflation accelerated last year to 25.6 percent ... the government's national statistics institute said consumer prices rose 10.8 percent.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY, and a gap in my own wording from round 1. The dates are right, but the source of both ledger figures has no link. The page is online. Add to that entry the url https://www.taipeitimes.com/News/biz/archives/2013/02/03/2003554072 with the label taipeitimes.com, and the sentence can stay. Without it, use 004's words: \"against the linked primary source where one is linked\"."
+    },
+    {
+      "id": 124,
+      "claim": "002 corrections entry, whatItSaid, with the 3 quotes added after round 1: 'installed a new INDEC leadership and let the IMF run technical missions'; 'Research estimated the discrepancy saved the government about US$6.8 billion.'; 'Every figure was checked against the linked primary source before publishing.'",
+      "source": "changes.diff, old lines of src/content/exhibits/002-argentina.md",
+      "passage": "after a change of government installed a new INDEC leadership and let the IMF run technical missions to check the methodology directly. ... Research estimated the discrepancy saved the government about US$6.8 billion in reduced payouts since 2007. ... Every figure was checked against the linked primary source before publishing.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 match the old lines; the second stops where the sentence went on."
+    },
+    {
+      "id": 125,
+      "claim": "002 corrections entry, whatWasWrong, with what was added after round 1: \"The new leadership had no source, and the source for the IMF shows 1 mission. The US$6.8 billion is the estimate of 1 research firm in Buenos Aires, as the page's own source said. And the exhibit went live on 2026-07-11, before its archived check of 2026-08-01.\"",
+      "source": "IMF, Press Release 16/315 (saved copy); Taipei Times, 3 February 2013 (fetched live); reports/002-argentina/fact-check-output.json",
+      "passage": "A technical mission from the International Monetary Fund (IMF) mission ... visited Buenos Aires between June 27 – July 1. ... according to Buenos Aires-based research firm ACM Consultores. ... \"checkedAt\": \"2026-08-01T00:00:00Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "1 mission in the release, 1 firm in the article, and the 2 dates are in the exhibit and the report. The rest of the field was round 1's row 19."
+    },
+    {
+      "id": 126,
+      "claim": "002 corrections entry, howItGotHere: \"The first fact-check, on 2026-08-01, marked the first not supported. It marked the second supported in part, because the IMF's site had refused its reader, and the US$6.8 billion in part, because the page did not say whose estimate it was. DeepSeek marked the first not supported that day and again on 2026-10-23. The fixes of 2026-08-03 went to 4 other exhibits, and there is no record of a decision on these lines.\"",
+      "source": "reports/002-argentina/fact-check-output.json, claims 5, 7 and 11; second-opinion.json and second-opinion.fulltext.json, claim 7",
+      "passage": "the exhibit's vague 'Research estimated' does not disclose that this is one firm's unaudited estimate, which is a provenance gap. ... direct fetch of the primary source was blocked (403) so full text was never confirmed. ... \"reviewedAt\": \"2026-10-23T14:00:35.139Z\" ... \"id\": 7 ... \"verdict\": \"NOT SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "Each verdict, reason and date is in the reports."
+    },
+    {
+      "id": 127,
+      "claim": "002 corrections entry, whatItSaysNow: \"12 provinces had price offices of their own, which averaged 27.5% for the 12 months to January 2011, against INDEC's 10.3%. The source is MercoPress, 22 March 2011. Lagarde is quoted, and the finding is the Board's. The IMF's mission has a source, the new leadership is gone, and the US$6.8 billion has the firm's name. The disclosure dates the check to after publishing.\"",
+      "source": "MercoPress, 22 March 2011 (saved copy); src/content/exhibits/002-argentina.md",
+      "passage": "The average consumer prices index of these provinces, based on their own statistics in January reached 27.5% for the last twelve months. This compares with the much discredited Indec which depends directly from the Cristina Fernandez de Kirchner administration and announced to all winds as 10.3%.",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands."
+    },
+    {
+      "id": 128,
+      "claim": "002 corrections entry, caughtBy, against the lines added after round 1: \"The fact-checker, on 2026-08-01, and DeepSeek. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported.\"",
+      "source": "reports/002-argentina/second-opinion.json and second-opinion.fulltext.json, claim 5; reports/audits/2026-12-28.md, findings 1 and 8",
+      "passage": "\"id\": 5, \"verdict\": \"SUPPORTED\" ... 1 more flagged line is untouched there: 002:65 \"Research estimated\" a saving of US$6.8 billion, which the check traced to 1 private consultancy (claim 5).",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. DeepSeek supported the US$6.8 billion both times, so going over its dissents did not turn it up: today's audit did, and the disclosure too. CLAUDE.md wants the audit named as the 'caught by'. Add: \"The audit of 2026-12-28 raised the US$6.8 billion, which DeepSeek had supported, and the disclosure (findings 1 and 8).\""
+    },
+    {
+      "id": 129,
+      "claim": "003 body: \"For his own province, he said, he watched electricity, rail cargo and bank loans instead.\"",
+      "source": "US Embassy Beijing, cable 07BEIJING1760 (saved copy from Scoop)",
+      "passage": "When evaluating Liaoning’s economy, he focuses on three figures: ... electricity consumption ... volume of rail cargo ... amount of loans disbursed ... By looking at these three figures, Li said he can measure with relative accuracy the speed of economic growth.",
+      "verdict": "SUPPORTED",
+      "notes": "It is reported now and not asserted, and the 3 indicators match."
+    },
+    {
+      "id": 130,
+      "claim": "003 body: \"announced the bureau had punished at least 10 people in each of 15 major fraud cases the year before\". And the source line: \"15 major cases in 9 provinces, regions and municipalities the year before, and at least 10 people dealt with in each.\"",
+      "source": "National Bureau of Statistics, Ning Jizhe to reporters, 12 March 2017 (saved copy)",
+      "passage": "去年一年，国家统计局直接查处的案件包括一些重大统计违法案件涉及到 9 个省市自治区、 15 个案件，每案处理的人都在 10 人以上",
+      "verdict": "SUPPORTED",
+      "notes": "10 人以上 is 10 or more, and last year was 2016. 处理 is 'dealt with', as the source line has it, and 'punished' is fair beside 查处."
+    },
+    {
+      "id": 131,
+      "claim": "003 verdictNote: \"a national government that eventually stopped letting any of them use the calculator alone\"",
+      "source": "NBS, China Statistical Yearbook 2021, notes to chapter 3 (saved copy)",
+      "passage": "本年鉴所列地区生产总值数据由国家统计局与各省、自治区、直辖市统计局统一核算得到。",
+      "verdict": "SUPPORTED",
+      "notes": "The figures are worked out by the bureau together with the provincial bureaus, which is what 'alone' now says."
+    },
+    {
+      "id": 132,
+      "claim": "003 disclosure: \"Every figure was checked against the linked primary source; the archived check is dated 2026-08-01, after publishing, and what it found is on the corrections page.\"",
+      "source": "src/content/exhibits/003-china.md, sources; reports/003-china/fact-check-output.json",
+      "passage": "- name: \"South China Morning Post\" text: \"(Oct 30, 2017): the NBS's 2019 plan to take over provincial data collection directly.\" ... \"checkedAt\": \"2026-08-01T00:00:00Z\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY, the same gap in my round 1 wording. The dates are right, and all 6 lines that check left short are in the log. But CNN and the South China Morning Post have no link. Replace the start with: \"Every figure was checked against the linked primary source where one is linked;\""
+    },
+    {
+      "id": 133,
+      "claim": "003 corrections entry, whatItSaid, with what was added after round 1: \"The 15 fraud cases, with 'more than 10 people' punished in each, were credited to China Daily, 25 April 2017. The disclosure: 'Every figure was checked against the linked primary source before publishing.'\"",
+      "source": "reports/003-china/fact-check-output.json, claim 11; changes.diff, old lines of src/content/exhibits/003-china.md",
+      "passage": "announced the bureau had punished more than ten people in each of fifteen major fraud cases the year before ... (Apr 25, 2017): \"zero tolerance,\" 15 major cases, over 10 people punished per case ... Every figure was checked against the linked primary source before publishing.",
+      "verdict": "SUPPORTED",
+      "notes": "The report has the line with its numbers spelled out, as it was before the numerals rule. The other quotes were round 1's row 35."
+    },
+    {
+      "id": 134,
+      "claim": "003 corrections entry, whatWasWrong: \"The third line had no source. The first had none for the cable or the ambassador, and SinoInsider, already in the list, has the remark as being about China's GDP figures. ... The county's figure is under 1.1 billion, from a local economist. And the China Daily article could not be found. The 15 cases are right, and are the bureau's own. Its words for the people are 10 or more in each, not more than 10. And the exhibit went live on 2026-07-12, before its archived check of 2026-08-01.\"",
+      "source": "SinoInsider (reports/003-china/sources/01.txt); Central News Agency; National Bureau of Statistics (saved copies)",
+      "passage": "And when premier Li Keqiang was Liaoning chief in 2007, he famously stated that China’s GDP figures were all “man-made.” ... 修訂到不到11億元 ... 每案处理的人都在 10 人以上",
+      "verdict": "SUPPORTED",
+      "notes": "Every line holds. That the China Daily article could not be found is the session's own word, which I can't check."
+    },
+    {
+      "id": 135,
+      "claim": "003 corrections entry, howItGotHere: \"The lines are as old as the exhibit, 2026-07-12. The first fact-check, on 2026-08-01, marked 4 of these 5 lines supported in part, for want of a source it could open. DeepSeek marked the same 4 not supported that day and on 2026-10-23. Both marked the fifth, 'took the job in-house', supported, on a news report of 2017 about what the bureau planned. The fixes of 2026-08-03 took the lines marked not supported, and left these.\"",
+      "source": "reports/003-china/fact-check-output.json, second-opinion.json and second-opinion.fulltext.json, claims 4, 6, 11, 12 and 14",
+      "passage": "the exhibit's sources list contains no citation for it at all ... Confirmed via an independently located SCMP article matching the exhibit's uncited source description (Oct 30, 2017). ... The passage states that the NBS will take over regional data collection from 2019, replacing the provincial system, which matches the claim.",
+      "verdict": "SUPPORTED",
+      "notes": "Claims 4, 6, 11 and 14 are the 4, and claim 12 is the fifth, in all 3 reports."
+    },
+    {
+      "id": 136,
+      "claim": "003 corrections entry, whatItSaysNow: \"The cable is cited and quoted as it reads. The province's figures are worked out jointly, and the bureau's 2021 yearbook says the provinces add up to slightly less than the whole. The county's figures come from the Central News Agency, relaying the People's Daily. The 15 cases come from the bureau's own page of its head's words on 12 March 2017. The disclosure dates the check to after publishing.\"",
+      "source": "NBS yearbook 2021; Central News Agency; NBS, Ning Jizhe (saved copies); src/content/exhibits/003-china.md",
+      "passage": "由于部分活动仅核算在全国不核算在地区，各地区数据相加之和略小于全国。 ... 人民日報報導 ... 国家统计局局长宁吉喆 3 月 12 日 在“两会”【部长通道】接受记者采访",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands."
+    },
+    {
+      "id": 137,
+      "claim": "003 corrections entry, caughtBy: \"The fact-checker, on 2026-08-01, and DeepSeek, for 4 of the 5 lines. The main session acted on them on 2026-12-28, going back over every claim DeepSeek had not supported, and added the fifth, 'took the job in-house', which neither had questioned.\"",
+      "source": "reports/003-china/fact-check-output.json and second-opinion.fulltext.json; reports/audits/2026-12-28.md, finding 8",
+      "passage": "4 exhibits say every figure was checked \"before publishing\". Their checks came after, and their own pages say so.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. True of the 5 lines. The entry now quotes a sixth, the disclosure, and does not say who caught it: today's audit did. Add: \"The disclosure is finding 8 of the audit of 2026-12-28.\""
+    },
+    {
+      "id": 138,
+      "claim": "006 body: \"The brand survived by changing the lessons and keeping the police officers, which is either a redemption story or a very long-running clerical correction, depending on your mood.\"",
+      "source": "CrimeSolutions; Boston University Law Review, vol. 104, 1479 (saved copies)",
+      "passage": "In 2009, DARE America adopted the keepin’ it REAL (kiR) curriculum for middle school students ... This new DARE still relies on police-officer instruction",
+      "verdict": "SUPPORTED",
+      "notes": "Both halves are sourced, and it follows from 'Police officers still teach it.'"
+    },
+    {
+      "id": 139,
+      "claim": "006 disclosure: \"Every figure was checked against the linked primary source; the archived check is dated 2026-08-01, after publishing, and what it found is on the corrections page.\"",
+      "source": "src/content/exhibits/006-dare.md, sources; reports/006-dare/fact-check-output.json",
+      "passage": "- name: \"Priceonomics\" text: \"DARE: The Anti-Drug Program That Never Actually Worked: the 2000 Department of Education evidence audit ... \"checkedAt\": \"2026-08-01T00:00:00Z\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY, the same gap in my round 1 wording. The dates are right, and both lines that check left short are in the log. But Priceonomics, the source for the audit of 2000, has no link. Replace the start with: \"Every figure was checked against the linked primary source where one is linked;\""
+    },
+    {
+      "id": 140,
+      "claim": "006 disclosure: \"DARE is the rare institution in this museum that eventually replaced the curriculum its evaluations had found did not work. The law review note linked here says lost funding seemed to prompt that more than the research did.\"",
+      "source": "Boston University Law Review, vol. 104, 1479 (saved copy)",
+      "passage": "DARE's loss of funds amid new funding priorities (more than critiques from the scientific community) seemed to spur it into revising its curriculum.",
+      "verdict": "SUPPORTED",
+      "notes": "The motive is now the note's, with its 'seemed'."
+    },
+    {
+      "id": 141,
+      "claim": "006 corrections entry, whatItSaid, with the quote added after round 1: \"The disclosure: 'Every figure was checked against the linked primary source before publishing.'\"",
+      "source": "changes.diff, old lines of src/content/exhibits/006-dare.md",
+      "passage": "Every figure was checked against the linked primary source before publishing. Fairness note kept on purpose",
+      "verdict": "SUPPORTED",
+      "notes": "It matches the old line. The other quote was round 1's row 54."
+    },
+    {
+      "id": 142,
+      "claim": "006 corrections entry, whatWasWrong: \"Police officers still teach the new program. CrimeSolutions, the Justice Department's ratings site, reviewed 3 studies of it and rated the evidence inconclusive in all 3, so 'evidence-based' said too much. And 2007 was not the start: GAO, already among the sources, has the University of Akron revising the lessons for older pupils in 2002. The launch out of the Los Angeles Police Department had no source; the year, 1983, was already in the GAO report. The exhibit went live on 2026-07-25, and its archived check is dated 2026-08-01.\"",
+      "source": "GAO-03-172R; CrimeSolutions (saved copies)",
+      "passage": "Established in 1983, DARE operates in about 80 percent of all school districts across the United States ... The DARE middle and high school program curricula are being revised and will be evaluated, under a Robert Wood Johnson Foundation research grant, by researchers from the University of Akron ... CrimeSolutions reviewed three studies evaluating the kiR program and rated all three as Class 5–Inconclusive Evidence",
+      "verdict": "SUPPORTED",
+      "notes": "Every line holds, the year's source and the 2 dates included."
+    },
+    {
+      "id": 143,
+      "claim": "006 corrections entry, howItGotHere: \"The first fact-check, on 2026-08-01, marked the line on the new curriculum supported in part, because its 1 source, a law review note, reached it as garbled text, and the launch in 1983 in part, because it found no listed source for it. DeepSeek marked the line on the new curriculum not supported that day and on 2026-10-23. There is no record of a decision on it.\"",
+      "source": "reports/006-dare/fact-check-output.json, claims 12 and 13; second-opinion.json and second-opinion.fulltext.json, claim 13",
+      "passage": "The linked BU Law Review PDF fetched as corrupted/garbled binary text and could not be verified directly ... no entry in the exhibit's own sources list backs this specific date and origin ... \"id\": 13, \"verdict\": \"NOT SUPPORTED\"",
+      "verdict": "SUPPORTED",
+      "notes": "Each verdict now has its own reason, and all of them are in the reports."
+    },
+    {
+      "id": 144,
+      "claim": "006 corrections entry, whatItSaysNow: \"The law review note is linked and was read. CrimeSolutions is a new source, and has 1983 too. The disclosure says the exhibit makes no claim that the new program works, gives the note's view that lost funding prompted the change more than the research did, and dates the check to after publishing.\"",
+      "source": "Boston University Law Review; CrimeSolutions (saved copies); src/content/exhibits/006-dare.md",
+      "passage": "DARE was developed in 1983 as a joint effort between the Los Angeles County (Calif.) School District and the Los Angeles Police Department. ... DARE's loss of funds amid new funding priorities (more than critiques from the scientific community) seemed to spur it into revising its curriculum.",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page as it stands. Optional: the note says 'seemed to', so \"seemed to prompt\" is closer than \"prompted\"."
+    },
+    {
+      "id": 145,
+      "claim": "006 corrections entry, caughtBy, against the disclosure added to it after round 1: \"The fact-checker, on 2026-08-01, and DeepSeek. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported.\"",
+      "source": "reports/audits/2026-12-28.md, finding 8",
+      "passage": "4 exhibits say every figure was checked \"before publishing\". Their checks came after, and their own pages say so.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. True of the line on the curriculum. Neither reviewer questioned the disclosure: today's audit did. Add: \"The disclosure is finding 8 of the audit of 2026-12-28.\""
+    },
+    {
+      "id": 146,
+      "claim": "src/components/DeforestationChart.astro, line 8, legend: \"Range across the datasets NMBU compared\"",
+      "source": "NMBU (saved copy)",
+      "passage": "The exact extent of the reduction in deforestation depends on the data set used, and the years or time periods compared, varying between 40% and 90%.",
+      "verdict": "SUPPORTED",
+      "notes": "Legend, ledger, caption and entry now say the same thing."
+    },
+    {
+      "id": 147,
+      "claim": "008 body: \"Nobody. There is no official baseline year, one of the NMBU co-authors told Mongabay, and starting from 2015 gives the largest possible decline. The same co-author said the choice was likely strategic: the government used the same start in its talks with Norway, which has agreed to pay Indonesia for cutting emissions from deforestation. And he called 2015 \\\"not necessarily incorrect\\\": it was the first full year of the Jokowi administration, which is a perfectly ordinary reason for a government to start counting there.\"",
+      "source": "Mongabay, 6 May 2025 (saved copy)",
+      "passage": "Choosing 2015 as the base year was likely a strategic decision, with the government also doing so in its negotiations with Norway for their climate partnership , Ahmad said. That partnership, signed in 2010 and renewed in 2022, commits Norway to paying Indonesia $1 billion if it succeeds in reducing greenhouse gas emissions from deforestation and forest degradation ... Yet that baseline also is “not necessarily incorrect,” Ahmad said, given that it was the first full year of then-president Joko Widodo’s first term in office.",
+      "verdict": "SUPPORTED",
+      "notes": "Both sides of what he said are there, all of it as his. The Mongabay source entry has the added clause on the strategic decision too."
+    },
+    {
+      "id": 148,
+      "claim": "008 body: \"Global Forest Watch measures tree cover loss on a calendar year against a fixed baseline, plantations included. Its figures for primary forest leave out plantations and young secondary forest.\"",
+      "source": "Global Forest Watch, 21 May 2025 (saved copy); Mongabay, April 2026 (reports/008-indonesia/sources/04.txt)",
+      "passage": "This includes mortality or removal of trees in natural forests as well as in wood fiber or tree crop plantations. However, the humid tropical primary forest data we use to filter the loss in the tropics includes mature natural tropical rainforest and excludes plantations, tree crops and young secondary forests ... Global Forest Watch tracks tree cover loss over time using a fixed baseline while excluding young secondary forests in its tropical forest analysis.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 measures are apart now. The blog has the calendar year and the plantations but not the fixed baseline, which the August check could not find: it is in the exhibit's fourth source."
+    },
+    {
+      "id": 149,
+      "claim": "008 sources, Global Forest Watch: \"against UMD/GFW tree cover loss (calendar year, fixed baseline, includes plantations)\"",
+      "source": "Global Forest Watch, 21 May 2025 (saved copy); Mongabay, April 2026 (reports/008-indonesia/sources/04.txt)",
+      "passage": "The tree cover loss data from UMD captures disturbances to woody vegetation at least five meters tall for the calendar years between 2001 and 2024. ... Global Forest Watch tracks tree cover loss over time using a fixed baseline",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. An old line, but the body's new sentence rests on it: the first quote is the blog's and the second is Mongabay's. Replace the bracket with: \"(calendar year, includes plantations), and the primary forest layer, which excludes plantations and young secondary forest.\" And in the entry for Mongabay (April 2026), after \"nickel mining as a driver,\" add: \"Global Forest Watch's fixed baseline,\""
+    },
+    {
+      "id": 150,
+      "claim": "008 disclosure: \"what it means that the gap is produced by definitions and by the years compared rather than by anyone being wrong\"",
+      "source": "NMBU (saved copy)",
+      "passage": "The exact extent of the reduction in deforestation depends on the data set used, and the years or time periods compared, varying between 40% and 90%.",
+      "verdict": "SUPPORTED",
+      "notes": "It gives both causes now, as the caption does."
+    },
+    {
+      "id": 151,
+      "claim": "008 corrections entry, whatItSaid, with the quote added after round 1: \"Of Global Forest Watch: it 'includes plantations, and excludes young secondary forest'.\"",
+      "source": "changes.diff, src/content/exhibits/008-indonesia.md as it then stood",
+      "passage": "Global Forest Watch measures tree cover loss on a calendar year against a fixed baseline, includes plantations, and excludes young secondary forest.",
+      "verdict": "SUPPORTED",
+      "notes": "It matches the old line. The other 4 quotes were round 1's row 68."
+    },
+    {
+      "id": 152,
+      "claim": "008 corrections entry, whatWasWrong, with what was added after round 1: \"And the line on Global Forest Watch joined 2 of its measures. Tree cover loss includes plantations. The primary forest figures leave out plantations and young secondary forest.\"",
+      "source": "Global Forest Watch, 21 May 2025 (saved copy)",
+      "passage": "This includes mortality or removal of trees in natural forests as well as in wood fiber or tree crop plantations. However, the humid tropical primary forest data we use to filter the loss in the tropics includes mature natural tropical rainforest and excludes plantations, tree crops and young secondary forests",
+      "verdict": "SUPPORTED",
+      "notes": "It is what the page says of its 2 measures."
+    },
+    {
+      "id": 153,
+      "claim": "008 corrections entry, howItGotHere: \"The lines are as old as the exhibit, 2026-08-12. The fact-checker marked them supported, and reached 5 by counting the researchers. DeepSeek marked the first not supported about 2 hours before the exhibit went live, and both on 2026-10-23, with the full texts. There is no record of a decision on either.\"",
+      "source": "reports/008-indonesia/fact-check-output.json, claim 8",
+      "passage": "\"claim\": \"Global Forest Watch measures tree cover loss on a calendar year against a fixed baseline, includes plantations, and excludes young secondary forest\" ... \"verdict\": \"PARTIALLY SUPPORTED\" ... the sentence conflates two GFW data products, a real but minor accuracy slip that does not affect any headline number.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING. The entry now covers the line on Global Forest Watch, and the fact-checker did not mark that one supported, as the entry's own caughtBy says 2 fields later. 'Both' and 'either' now point at 2 of 5 lines. Replace with: \"The lines are as old as the exhibit, 2026-08-12. That day the fact-checker marked the first 4 supported, reaching 5 by counting the researchers, and the line on Global Forest Watch supported in part, as 'a real but minor accuracy slip'. DeepSeek marked the first not supported about 2 hours before the exhibit went live, and the first and the count of 5 on 2026-10-23, with the full texts. There is no record of a decision on any of them.\""
+    },
+    {
+      "id": 154,
+      "claim": "008 corrections entry, whatItSaysNow: \"'Nobody' stands as this museum's answer. The page gives what the co-author said on both sides: no official baseline year, the largest possible decline, a choice that was likely strategic, and not necessarily incorrect. The counts say 'several', and the range is across the datasets the researchers compared, in the table and in the chart. Global Forest Watch's 2 measures are apart.\"",
+      "source": "src/content/exhibits/008-indonesia.md; src/components/DeforestationChart.astro; Mongabay, 6 May 2025 (saved copy)",
+      "passage": "“Since there is no official baseline year, selecting 2015 as the benchmark results in the largest possible decline in deforestation,” Ahmad told Mongabay. ... Choosing 2015 as the base year was likely a strategic decision ... Yet that baseline also is “not necessarily incorrect,” Ahmad said",
+      "verdict": "SUPPORTED",
+      "notes": "It describes the page and the chart as they stand."
+    },
+    {
+      "id": 155,
+      "claim": "008 corrections entry, caughtBy: \"DeepSeek, the first line on 2026-08-12 and the count of 5 on 2026-10-23. The fact-checker, the line on Global Forest Watch, on 2026-08-12. The main session acted on them on 2026-12-28, going back over every claim DeepSeek had not supported, and found the table's label then.\"",
+      "source": "reports/008-indonesia/second-opinion.json and second-opinion.fulltext.json, claim 8; reports/audits/2026-12-28.md, finding 3",
+      "passage": "Both reviewers flagged it in their reports of 12 August (claim 8 in each). 008 is open in the working tree today, and this line is not touched there.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The dates are right. But DeepSeek had supported the Global Forest Watch line by 2026-10-23, and it was the audit that brought it back today. Replace with: \"DeepSeek, the first line on 2026-08-12 and the count of 5 on 2026-10-23. The main session acted on both on 2026-12-28, going back over every claim DeepSeek had not supported, and found the table's label then. The line on Global Forest Watch: both reviewers, in part, on 2026-08-12, and the audit of 2026-12-28 (finding 3).\""
+    },
+    {
+      "id": 156,
+      "claim": "001, 002, 003, 004, 006, 008, 010 and 020, the 2 charts and the entries of 2026-12-28, house rules on the changed lines: no em dashes, and numerals",
+      "source": "CLAUDE.md, Voice",
+      "passage": "No em dashes, ever. ... Numbers are numerals, never spelled out: 84 not eighty-four, 43 not forty-three, 3 not three.",
+      "verdict": "SUPPORTED",
+      "notes": "A search found no em dash in the 8 exhibits, the log or the 2 charts; the only spelled-out numbers on changed lines are in MercoPress's title and in pronouns such as 'where one is linked'. Body lengths were not recounted, except 004's by hand, about 456 words."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "exhibit": "002",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T14:00:35.139Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 12,
+  "supported": 8,
+  "notFullySupported": 4,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 1,
+      "claims": [
+        3
+      ]
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 3,
+      "claims": {
+        "7": "The provinces' own price figures had no source. They have 1 now, with the 2 averages.",
+        "10": "The new leadership had no source and was cut. The IMF's mission has 1 now, and it was 1 mission, not several.",
+        "11": "The finding on the data was the Executive Board's, not the managing director's."
+      },
+      "firstDisputed": {
+        "7": "2026-08-01T03:48:32.225Z",
+        "10": "2026-10-23T14:00:35.139Z",
+        "11": "2026-10-23T14:00:35.139Z"
+      },
+      "changedOn": {
+        "7": "2026-12-29",
+        "10": "2026-12-29",
+        "11": "2026-12-29"
+      }
+    }
+  }
+}

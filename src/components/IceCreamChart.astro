@@ -11,21 +11,21 @@
       id="chart"
       viewBox="0 0 760 470"
       role="img"
-      aria-label="Bar chart comparing North Carolina polio cases: 2,498 in 1948 versus 229 in 1949, a 91 percent drop."
+      aria-label="Bar chart comparing North Carolina polio cases: 2,516 in 1948 versus 214 in 1949, a 91 percent drop."
     ></svg>
-    <figcaption class="cap">A real 91% drop, credited to sugar. Polio is seasonal and epidemics regress after a peak year; the same 2 summers would have produced roughly this drop with no one changing their diet at all.</figcaption>
+    <figcaption class="cap">A real 91% drop, credited to sugar. The 1948 count is the state's, the 1949 count federal. The diet campaign was in August 1948. Sandler's book says there was none in 1949, and that parents in Asheville still followed the diet. The South Atlantic was the 1 region of the country without a severe outbreak that year.</figcaption>
   </figure>
 </div>
 
 <script is:inline>
 (function(){
   // ---- DATA (North Carolina, polio cases) ----
-  var y1948 = 2498;
-  var y1949 = 229;
+  var y1948 = 2516; // State Board of Health, Thirty-Third Biennial Report, p. 175
+  var y1949 = 214;  // National Office of Vital Statistics, as quoted in Sandler (1951)
 
   var W=760, H=470, m={t:24,r:20,b:50,l:60};
   var pw=W-m.l-m.r, ph=H-m.t-m.b;
-  var yMax=2500;
+  var yMax=2600;
   function Y(v){return m.t + (1-v/yMax)*ph;}
 
   var svg=document.getElementById('chart');

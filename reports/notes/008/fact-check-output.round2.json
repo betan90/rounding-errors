@@ -1,0 +1,827 @@
+{
+  "exhibit": "note 008",
+  "checkedAt": "2026-12-28T05:37:41.366Z",
+  "checkedAtTyped": "2026-12-28T05:55:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: \"Exhibits 035 and 036, step by step\"",
+      "source": "reports/036-kenya-census/steps.json; reports/035-world-population/steps.json",
+      "passage": "The steps that made exhibit 036, in order, from the pitch to the live page.",
+      "verdict": "SUPPORTED",
+      "notes": "Both records are lists of steps in order, and the note follows each in turn.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 2,
+      "claim": "teaser: \"1 was made in Claude Code on my laptop, 1 in Claude Duet in the cloud: what was done for each, in order\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "The exhibit was made in Claude Duet, by sessions working in the cloud and not by the agents in this repo, so the model log has no runs for it.",
+      "verdict": "SUPPORTED",
+      "notes": "035's record is from the transcripts Claude Code keeps on the machine it ran on.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 4,
+      "claim": "teaser and body: all 154 steps on record; \"59 for 035 and 95 for 036\"",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "\"did\": \"Asks for this file.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Counted: 44 steps and 15 under nextDay for 035, 95 for 036, 154 in all; the passage is the 95th.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 5,
+      "claim": "\"Exhibit 035 is on the 2 dates the world reached 8 billion people. Exhibit 036 is on a Kenyan county with 2 populations for the same year.\"",
+      "source": "src/content/exhibits/035-world-population.md; src/content/exhibits/036-kenya-census.md",
+      "passage": "1 world, 2 dates for reaching 8 billion, 315 days apart ... 1 county, 1 census, 2 published populations",
+      "verdict": "SUPPORTED",
+      "notes": "Both descriptions match the exhibits' own teasers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 6,
+      "claim": "\"The main session did the research and handed the writing, the page, the checking and the push to 4 agents.\"",
+      "source": "reports/035-world-population/steps.json; src/content/notes/007-exhibit-035-method.md",
+      "passage": "Its tools do not include a browser, so the main session did the research itself.",
+      "verdict": "SUPPORTED",
+      "notes": "The record names the exhibit-drafter, the site-builder, the fact-checker and the committer.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 8,
+      "claim": "Model, 035: Opus 5.6, Sonnet 5.5 for the page, Haiku 5.5 for the commit",
+      "source": "src/content/exhibits/035-world-population.md; reports/model-log.jsonl",
+      "passage": "Claude Opus 5.6. Claude Sonnet 5.5 built the page and Claude Haiku 5.5 made the commit.",
+      "verdict": "SUPPORTED",
+      "notes": "The model log has the same model for each of the 4 agent runs.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 9,
+      "claim": "Model, 036: \"Opus 5.6 for the build and the checks, by its own account\"",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/e1965c6; reports/036-kenya-census/steps.json",
+      "passage": "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com> ... Both fact-checks were started with no model or effort of their own named, so by default they ran on the exhibit session's settings.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are Claude Duet's own account, as the cell says. Neither covers the nightly pitch, which claim 78 takes up.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 10,
+      "claim": "Story picked by: Claude / Claude, as the third subject it looked at that night",
+      "source": "reports/036-kenya-census/steps.json; reports/035-world-population/steps.json",
+      "passage": "Subject 3: searches for the results of Kenya's 2009 census that were cancelled in 8 districts. The first trace of this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "The run started at 12:38 UTC, which is 20:38 in Singapore, so that night holds.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 11,
+      "claim": "Outside sources: 9, and the price list behind its cost / 7",
+      "source": "src/content/exhibits/035-world-population.md; src/content/exhibits/036-kenya-census.md",
+      "passage": "Anthropic, Claude API pricing",
+      "verdict": "SUPPORTED",
+      "notes": "035 lists 11: 9 outside sources, this museum's own record and the price list. 036 lists 7.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 13,
+      "claim": "Chart: 1 / None. The page says why",
+      "source": "src/content/exhibits/036-kenya-census.md; src/layouts/ExhibitLayout.astro",
+      "passage": "none. The gap is 2 starting points and the ledger gives both",
+      "verdict": "SUPPORTED",
+      "notes": "035's chart is wired in ExhibitLayout.astro.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 14,
+      "claim": "Fact-check before it went live: 5 rounds / 2 rounds",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "\"factCheckRounds\": 2",
+      "verdict": "SUPPORTED",
+      "notes": "035's rounds 1 to 5 all end before the deploy at 15:32:33.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 16,
+      "claim": "Not fully supported: 8 over the 5 rounds / 5, then 2",
+      "source": "reports/035-world-population/fact-check-output.round1.json to round5.json; reports/036-kenya-census/steps.json",
+      "passage": "39 claims: 34 supported, 4 in part, 1 not (fact-check-output.round1.json).",
+      "verdict": "SUPPORTED",
+      "notes": "035: 5, 1, 0, 2 and 0 make 8.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 17,
+      "claim": "Page looked at before it went live: At desktop and phone width / No. Its first build was the deploy's",
+      "source": "reports/036-kenya-census/steps.json; reports/035-world-population/steps.json",
+      "passage": "A local build of the site, or a look at the built page before it went live.",
+      "verdict": "SUPPORTED",
+      "notes": "That line is in the record's list of what did not run.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 18,
+      "claim": "DeepSeek, after it went live: 55 of 95 claims supported / 17 of 45 claims supported",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/second-opinion.json",
+      "passage": "55 supported, 6 in part, 34 not (second-opinion.json)",
+      "verdict": "SUPPORTED",
+      "notes": "Counted in 036's review: 17 supported, 6 in part, 22 not. On its own the cell reads as if most of 036 were unsupported; claim 56 has the line that says what the other 28 are.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 19,
+      "claim": "Start to live: 14 h 33 min from my request / 16 h 18 min from the pitch, 2 h 6 min from the task I added",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "\"fromPitchToLive\": \"16 h 18 min 5 s\"",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from the steps: 14 h 33 min 11 s, 16 h 18 min from the posted pitch, and 2 h 6 min from the task.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 21,
+      "claim": "My messages before it was live: 7 / 1",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "\"messagesTypedByTheHumanFromPitchToDeploy\": 1",
+      "verdict": "SUPPORTED",
+      "notes": "035's total in its record is 7.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 24,
+      "claim": "035, 01:00:22: asked for the next exhibit, fetched through a web browser and saying so; \"I named no subject, source or figure\"",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "No subject, source or figure is named",
+      "verdict": "SUPPORTED",
+      "notes": "The record says the same of the request.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 25,
+      "claim": "035, 01:04:21: the population clock, \"the first trace of the story\"",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "Opens the US Census Bureau's world population clock: the first trace of this story.",
+      "verdict": "SUPPORTED",
+      "notes": "The only earlier browser step checks that the extension answers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 26,
+      "claim": "035, 01:04 to 01:11: 10 page loads in Chrome, figures off 4 pages, the other sources by script",
+      "source": "reports/035-world-population/steps.json; reports/035-world-population/browser/readings.json",
+      "passage": "\"browserPageLoads\": 10",
+      "verdict": "SUPPORTED",
+      "notes": "10 steps open a page in Chrome, and readings.json has 4 addresses: the clock, 2 UN tables and India's release.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 27,
+      "claim": "035, 01:07:17 and 01:15:07: the reading, its check against the address that feeds the clock, and the sums",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "8,229,985,991, read at 01:07:17",
+      "verdict": "SUPPORTED",
+      "notes": "The address was asked at 01:07:19, and the sums are the step at 01:15:07.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 28,
+      "claim": "035, 01:16:15: the brief has the story, 8 sources with what each says, the sums, and 4 things not to use",
+      "source": "reports/035-world-population/drafting/2026-12-23-a1ba95c7a0f4fa0af/brief.md",
+      "passage": "## CUT, do not use",
+      "verdict": "SUPPORTED",
+      "notes": "The brief numbers 8 sources and has 4 entries under that heading.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 29,
+      "claim": "035, 01:16:35 to 01:20:11: 109 seconds, 3 versions, 3 doubts; 7 changes; the page and chart in 58 seconds",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "A draft and 3 doubts about the brief",
+      "verdict": "SUPPORTED",
+      "notes": "Each figure is in the row it belongs to.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 30,
+      "claim": "035, 01:22:27: looked at the page at desktop and phone width, and made the chart's letters larger",
+      "source": "src/content/notes/007-exhibit-035-method.md",
+      "passage": "The chart's letters came out near 8 pixels on a phone and were made larger.",
+      "verdict": "SUPPORTED",
+      "notes": "The step record has the photographs, and note 007 the change.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 31,
+      "claim": "035, the 5 fact-check rows: 52 claims and 5, 55 and 1, 63 and 0, 72 and 2, 72 and 0",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "72 claims, 0 not fully supported (fact-check-output.round5.json)",
+      "verdict": "SUPPORTED",
+      "notes": "Each time and count is on its own round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 32,
+      "claim": "035, 15:06:39 and 15:14:33: the report and question, then the yes with the label",
+      "source": "reports/035-world-population/steps.json",
+      "passage": "says DeepSeek has not run, and asks whether to publish",
+      "verdict": "SUPPORTED",
+      "notes": "Both rows match the record.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 33,
+      "claim": "035, 15:30:56, 15:32:23 and 15:33:33: committed, pushed, live",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/commits/74faf9e; https://api.github.com/repos/betan90/rounding-errors/activity; reports/035-world-population/steps.json",
+      "passage": "2026-12-23T15:30:56Z ... 2026-12-23T15:32:23Z push refs/heads/main 863eec3 9218b7d ... Deploy from 15:32:33 to 15:33:33: the exhibit is live",
+      "verdict": "SUPPORTED",
+      "notes": "Read on GitHub's public API. The first 2 times are not in steps.json, which claim 83 takes up.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 34,
+      "claim": "\"The model and cost lines, 5 more rounds of the fact-check and DeepSeek's review came after the page was live. Note 007 has all of it.\"",
+      "source": "src/content/notes/007-exhibit-035-method.md",
+      "passage": "5 from before it went live and 5 from after",
+      "verdict": "SUPPORTED",
+      "notes": "Note 007 covers the 3.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 35,
+      "claim": "036, 12:38:29 to 12:40:20: the list of exhibits, subject 1 left after 2 tries, subject 2 with \"no page opened, and no reason on record for leaving it\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "No page of it is opened, and the record gives no reason for leaving it",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 tries at China customs' table are the steps at 12:39:40 and 12:39:43.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 36,
+      "claim": "036, 12:40:36 to 12:44:08: the first trace, 4 requests to a page reader by 12:43:16, version 1 and the pitch",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "The first trace of this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "The passes are at 12:41:06, 12:41:31, 12:42:07 and 12:43:16, and the pitch was posted at 12:44:14.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 37,
+      "claim": "036, 20:11:08 to 02:56:30: the morning brief, the task, 5 jobs, and the sources opened in 7 minutes",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "Number 035 had gone to another exhibit in the meantime, and the ending rested on a court deadline that had passed.",
+      "verdict": "SUPPORTED",
+      "notes": "The 7 sources are 2 judgments, 1 press release and 4 publications, opened between 02:56:30 and 03:03:37.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 38,
+      "claim": "036, 03:04:04 to 03:16:40: versions 2, 3 and 4, 2 rounds, the commit and the question",
+      "source": "reports/036-kenya-census/steps.json; https://api.github.com/repos/betan90/rounding-errors/commits/e1965c6",
+      "passage": "Edits 4 lines before the first fact-check. ... 2026-12-24T03:16:07Z",
+      "verdict": "SUPPORTED",
+      "notes": "19 seconds, 379 and 72, 283 and 59, 39 and 5, 45 and 2 are each in the right row, and the commit's time is git's.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 39,
+      "claim": "036, 04:58:59 to 05:02:20: the yes, the line for pages made there, the push and the deploy",
+      "source": "reports/036-kenya-census/steps.json; https://api.github.com/repos/betan90/rounding-errors/actions/runs/51514015626",
+      "passage": "Commits that line (2abfbb4, at 05:01:25), pushes both commits to main (70c297e to 2abfbb4) and starts the deploy. ... updated_at: 2026-12-24T05:02:20Z",
+      "verdict": "SUPPORTED",
+      "notes": "GitHub has the same commit time, a push at 05:01:27 and the deploy from 05:01:32 to 05:02:20.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 40,
+      "claim": "036, 10:21 to 10:25: 5 of the 7 sources saved, DeepSeek on 45 claims, 1 quote read in Chrome",
+      "source": "reports/036-kenya-census/sources/manifest.json; reports/036-kenya-census/second-opinion-dissents.json",
+      "passage": "The report's pages are pictures, and the text saved from them does not have it. Claude read it on the page, in Chrome, on 24 December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "The review is stamped 10:22:07; the 10:25 is in the laptop's transcript only.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 41,
+      "claim": "\"In 035, the first 5 are from round 1, the sixth from round 2, the last 2 from round 4.\"",
+      "source": "reports/035-world-population/fact-check-output.round1.json, round2.json, round4.json",
+      "passage": "label (madeNote): \"I asked for an exhibit made in the browser\"",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 held back claims 9, 23, 32, 33 and 52, round 2 claim 25, round 4 claims 66 and 68.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 42,
+      "claim": "035 rows 1 and 4: the bureau's 8,196,895,859 had no label and is now an estimate",
+      "source": "reports/035-world-population/fact-check-output.round1.json",
+      "passage": "the row above labels the UN's total a projection and this row has no label, while the bureau's own data marks this figure an estimate",
+      "verdict": "SUPPORTED",
+      "notes": "Claims 9 and 33 give the same reason.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 43,
+      "claim": "035 row 2: \"So\" made the browser sound necessary. A script had the same figure",
+      "source": "reports/035-world-population/fact-check-output.round1.json",
+      "passage": "makes the browser sound necessary, when a script got the same figure from the data address",
+      "verdict": "SUPPORTED",
+      "notes": "This is the first of the 2 problems the checker named; the second was that no copy of the script's download was on record.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 44,
+      "claim": "035 row 3: written in 2023, with a condition, and stood next to the gap for 2026",
+      "source": "reports/035-world-population/fact-check-output.round1.json",
+      "passage": "it wrote that in November 2023 about estimates both offices have since replaced",
+      "verdict": "SUPPORTED",
+      "notes": "The checker's note adds that the quote dropped its condition.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 45,
+      "claim": "035 row 5: the chart's labels were the wrong way round",
+      "source": "reports/035-world-population/fact-check-output.round1.json; src/components/WorldPopulationChart.astro",
+      "passage": "This labels the bureau's figures projected and leaves the UN's bare, the reverse of the body",
+      "verdict": "SUPPORTED",
+      "notes": "The chart now has the UN's as projections and the bureau's world total as an estimate; the bureau's country figures are still called projected.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 46,
+      "claim": "035 row 6: \"It had refused the checker 3 times since\"",
+      "source": "reports/035-world-population/fact-check-output.round2.json",
+      "passage": "a script got the total at 03:43:57 UTC (08.txt), and the address has refused my fetcher 3 times since (HTTP 403). The wording was mine in round 1, given after I had seen 2 of those refusals.",
+      "verdict": "SUPPORTED",
+      "notes": "Optional, since note 007 says it and this one does not: It had refused the checker 3 times since. The line was the checker's own, from round 1",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 47,
+      "claim": "035 rows 7 and 8: more than 4 pages opened, and what I had asked for",
+      "source": "reports/035-world-population/fact-check-output.round4.json",
+      "passage": "The 4 is right for the pages figures were read off, as readings.json shows, and wrong as a count of pages opened",
+      "verdict": "SUPPORTED",
+      "notes": "The label now has both suggested wordings.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 48,
+      "claim": "036 row 1: \"The case is about 15 sub-counties, not the country\"",
+      "source": "reports/036-kenya-census/fact-check-output.round1.json",
+      "passage": "what is before the court is the cancelled 2019 results for 15 sub-counties in 3 counties, not Kenya's 2019 count",
+      "verdict": "SUPPORTED",
+      "notes": "Same reason, claim 9.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 49,
+      "claim": "036 row 2: \"The report says 'could be attributed'\"",
+      "source": "reports/036-kenya-census/fact-check-output.round1.json",
+      "passage": "the report says only that the increase could be attributed to birth rates; put down to drops the hedge",
+      "verdict": "SUPPORTED",
+      "notes": "Same reason, claim 16.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 51,
+      "claim": "036 row 4: \"The 3.6% ends at 375,968. It starts at 262,694\"",
+      "source": "reports/036-kenya-census/fact-check-output.round1.json",
+      "passage": "the 3.6% runs from 262,694 in 1999 and ends at 375,968 in 2009; only the 8.1% starts from 375,968",
+      "verdict": "SUPPORTED",
+      "notes": "Same reason, claim 21.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 53,
+      "claim": "\"8 more passages changed with the first 4, on the checker's advice or because they followed. All 12 are at the foot, under 03:11:04, old and new.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "4 were required, marked blocking. The other 8 follow from those or from the checker's advice.",
+      "verdict": "SUPPORTED",
+      "notes": "The step lists 12 passages with old and new wording, 4 of them marked blocking.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 55,
+      "claim": "\"Neither check found a wrong population figure.\"",
+      "source": "reports/036-kenya-census/steps.json; src/content/notes/007-exhibit-035-method.md",
+      "passage": "Every figure held. ... No round found a wrong population figure.",
+      "verdict": "SUPPORTED",
+      "notes": "The first is from 036's record, the second from note 007.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 58,
+      "claim": "\"1 line was added later.\" The July 2022 report's quote on birth rates, and the table on the page before: 51.7 in 2009 and 31.5 in 2019",
+      "source": "Kenya National Bureau of Statistics, 2019 census, Volume VIII, printed pages 16 and 17",
+      "passage": "The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years. ... Garissa 51.7 7.8 4.4 31.5 6.5 2.5",
+      "verdict": "SUPPORTED",
+      "notes": "Read on the pages: Table 2.2 is on page 16, the sentence on page 17, and the crude birth rate is the first column of each year. Optional, as the exhibit has it: 51.7 per 1,000 people in 2009 and 31.5 in 2019.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 59,
+      "claim": "\"Claude Code saw the table on 24 December, when it read the quote off the page.\"",
+      "source": "reports/036-kenya-census/second-opinion-dissents.json; Claude Code's transcript, not public",
+      "passage": "Claude read it on the page, in Chrome, on 24 December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has it noting the table at 10:25:21 UTC, just before it went to the next page for the quote.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 60,
+      "claim": "\"Claude Duet's record and the 2 fact-checks do not mention it.\"",
+      "source": "reports/036-kenya-census/steps.json; fact-check-output.round1.json; fact-check-output.round2.json",
+      "passage": "Opens Volume VIII again and reads pages 17 and 18.",
+      "verdict": "SUPPORTED",
+      "notes": "The table is on page 16, and a search of the 3 files for 51.7, 31.5 and crude birth finds nothing.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 61,
+      "claim": "\"Claude Code added it to the exhibit on 28 December, after I said yes.\"",
+      "source": "src/content/exhibits/036-kenya-census.md; Claude Code's transcript, not public",
+      "passage": "The 2 birth rates were added after publication, read on the page itself on 28 December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "The yes was to a list of actions with this line on it. The exhibit on GitHub's main did not have the line when this ran, so the exhibit and this note have to go out in the same push.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 63,
+      "claim": "the 3 things: 2012 for 13 May 2016; the 2025 order as the last word; the 2009 count as official by court order, which covers 4 of 7 sub-counties and is under appeal",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "It ends on the 2025 order as the last word, and dates the Court of Appeal ruling to 2012 ... Version 1's last paragraph, which called the 2009 count Garissa's official population by court order, is cut. The order covers 4 of its 7 sub-counties and is under appeal.",
+      "verdict": "SUPPORTED",
+      "notes": "The date of 13 May 2016 is in the step at 02:59:01.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 64,
+      "claim": "\"The pitch had told me that every figure was checked in the judgment.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "says it checked every figure in the judgment. What the record shows is 4 passes of asking a page reader for passages of it, not the page opened and read through.",
+      "verdict": "SUPPORTED",
+      "notes": "Step at 12:44:14.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 65,
+      "claim": "Claude Duet's words, sent with its record: \"Two things I told you were too strong. ... The exhibit has that right.\"",
+      "source": "Claude Duet's message, not public",
+      "passage": "(not quoted: the message is not public)",
+      "verdict": "SUPPORTED",
+      "notes": "Compared word for word with the message that said where the record was, and the 4 sentences are the same.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 67,
+      "claim": "\"its content may not be used as input for AI models, except by 2 search bots\"",
+      "source": "https://kenyalaw.org/robots.txt, live on 28 December 2026 and from the copy saved on 24 December 2026",
+      "passage": "User-agent: * Content-Signal: ai-train=no, search=yes, ai-input=no ... User-agent: OAI-SearchBot Content-Signal: ai-train=no, search=yes, ai-input=yes ... User-agent: Claude-SearchBot Content-Signal: ai-train=no, search=yes, ai-input=yes",
+      "verdict": "SUPPORTED",
+      "notes": "The same on both days. 13 other named bots, ClaudeBot, Claude-Web and anthropic-ai among them, are told to leave the whole site alone.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 72,
+      "claim": "\"For 035, 7 messages before the page was live: 1 asked for it, 4 said to continue, 1 said to publish and label it, and 1 asked for the model and the cost. None names a source or a figure.\"",
+      "source": "src/content/notes/007-exhibit-035-method.md",
+      "passage": "That is all 7 up to the page going live. None of them names a source or a figure, or comments on the draft.",
+      "verdict": "SUPPORTED",
+      "notes": "Same split as note 007.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 73,
+      "claim": "\"For 036, 1 typed message, the yes. I did not type an answer to the pitch. I added the task.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "No typed message goes with it, and the record holds no typed answer to the pitch.",
+      "verdict": "SUPPORTED",
+      "notes": "The record's total from pitch to deploy is 1.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 74,
+      "claim": "\"Its record has counts of tokens and no cost. At the list prices used for 035, the exhibit session and the 2 checks come to between $14.99 and $20.41.\"",
+      "source": "reports/036-kenya-census/steps.json; reports/036-kenya-census/cost.json",
+      "passage": "No cost was worked out.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from the token counts: $14.989 and $20.412, at the same prices as 035's cost file.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 75,
+      "claim": "\"Stored input has 2 prices, for 5 minutes and for 1 hour, and the record does not say which applied.\"",
+      "source": "reports/036-kenya-census/cost.json",
+      "passage": "stored input has 2 prices, $5 for 5 minutes and $8 for 1 hour, and the record does not say which was used.",
+      "verdict": "SUPPORTED",
+      "notes": "The token block has 1 figure for stored input per part.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 79,
+      "claim": "\"For 035, why Claude picked that story. Its transcript has the first page it opened and no reason.\"",
+      "source": "src/content/notes/007-exhibit-035-method.md",
+      "passage": "Claude picked it, for reasons that are not on record",
+      "verdict": "SUPPORTED",
+      "notes": "Note 007 says the same.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 80,
+      "claim": "\"For 036, why the pitch left US payrolls for Kenya. The record lists 6 more things it does not hold, and 4 checks that did not run before the deploy. Both lists are at the foot.\"",
+      "source": "reports/036-kenya-census/steps.json; src/components/StepList.astro",
+      "passage": "Why the pitch left US payrolls for Kenya.",
+      "verdict": "SUPPORTED",
+      "notes": "The first list has 7 entries, this one among them, and the second has 4; the component prints both.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 81,
+      "claim": "The files: what is in each folder, with 10 and 3 fact-check reports, the last of 036's on what changed after publication",
+      "source": "reports/035-world-population/; reports/036-kenya-census/",
+      "passage": "What became of each claim DeepSeek did not support.",
+      "verdict": "SUPPORTED",
+      "notes": "035 has round 1 to 9 and the last. 036 has round 1, round 2 and the last, of 28 December, with 59 claims, the birth rates and the new disclosure lines among them; its verdicts were not checked again here. The new files in reports/036-kenya-census/ and StepList.astro were not in git when this ran, so they have to go in the same commit.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 82,
+      "claim": "disclosure: \"Drafted with AI (Claude, in Claude Code) on 24 December 2026, by the session that made exhibit 035. The paragraph on birth rates was added on 28 December 2026.\"",
+      "source": "Claude Code's transcript, not public; src/content/exhibits/036-kenya-census.md",
+      "passage": "The 2 birth rates were added after publication, read on the page itself on 28 December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "1 transcript has both the work on 035 and the first draft of this note.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 84,
+      "claim": "disclosure: 036's steps were written by Claude Duet at my request, from its own transcripts, after the page was live; \"Neither set of transcripts is public, and Claude Code cannot read Claude Duet's.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "The transcripts are not public.",
+      "verdict": "SUPPORTED",
+      "notes": "The request is the last step, at 14:53:48 on 24 December.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 86,
+      "claim": "disclosure: \"The lists at the foot are printed from the 2 files when the site is built.\"",
+      "source": "src/components/StepList.astro",
+      "passage": "this reads each one at build time",
+      "verdict": "SUPPORTED",
+      "notes": "The component reads the JSON files, holds no step of its own, and prints every field a step has.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 91,
+      "claim": "StepList.astro, the other fixed words: What this is, Where it comes from, Times, Left out, Model and effort, The file, Not in the record, Did not run, had to change, was, now",
+      "source": "src/components/StepList.astro; reports/036-kenya-census/steps.json",
+      "passage": "['Did not run', record.didNotRun],",
+      "verdict": "SUPPORTED",
+      "notes": "Each label fits the field it prints, and had to change is shown only for the 4 passages marked blocking.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 92,
+      "claim": "teaser: \"what was done for each, in order, what the checks changed before each went live, and all 154 steps on record in the record's own words\"",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "52 claims, 5 not fully supported (fact-check-output.round1.json) ... Archives the round 1 report and changes 12 passages.",
+      "verdict": "SUPPORTED",
+      "notes": "The note has what rounds 1, 2 and 4 of 035 and round 1 of 036 changed, all before the deploys, and 59 and 95 steps make 154."
+    },
+    {
+      "id": 93,
+      "claim": "Writing: \"A brief of 1,339 words, 3 versions by an agent, then changes by the main session\" / \"No brief and no separate writer. 4 versions in all, the first by the nightly pitch\"",
+      "source": "reports/035-world-population/steps.json; src/content/notes/007-exhibit-035-method.md; reports/036-kenya-census/steps.json",
+      "passage": "The brief runs to 1,339 words ... Corrects the draft: 7 changes, and 1 in the browser record. ... \"versionsOfTheText\": 4",
+      "verdict": "SUPPORTED",
+      "notes": "The first cell now has the changes made after the agent's 3 versions, and version 1 of 036 is the pitch's, at 12:44:08."
+    },
+    {
+      "id": 94,
+      "claim": "\"Claims in the last of those rounds\": 72 / 45",
+      "source": "reports/035-world-population/steps.json; reports/036-kenya-census/steps.json",
+      "passage": "72 claims, 0 not fully supported (fact-check-output.round5.json) ... 45 claims: 43 supported, 2 not (fact-check-output.json).",
+      "verdict": "SUPPORTED",
+      "notes": "The label now points at the rounds before each page went live, 5 for 035 and 2 for 036."
+    },
+    {
+      "id": 95,
+      "claim": "Of which waiting, 035: \"12 h 22 min on usage limits, and 8 min on my yes\"",
+      "source": "reports/035-world-population/steps.json; src/content/notes/007-exhibit-035-method.md",
+      "passage": "\"stoppedOnUsageLimits\": \"4 times, 12 h 21 min 53 s\" ... 8 minutes in which it had asked whether to publish and I had not answered",
+      "verdict": "SUPPORTED",
+      "notes": "15:06:39 to 15:14:33 is 7 min 54 s, and both cells now count the wait for the yes."
+    },
+    {
+      "id": 96,
+      "claim": "Cost at list prices, 036: \"$14.99 to $20.41, without the pitch or what the checks wrote\"",
+      "source": "reports/036-kenya-census/cost.json",
+      "passage": "\"fromTheTaskToLive\": [ 14.99, 20.41 ] ... The 2 fact-checks' output.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from the token counts: $14.989 and $20.412, and the pitch is only in the file's other total."
+    },
+    {
+      "id": 97,
+      "claim": "Under the table: \"In those hours 035's session also worked on 7 other exhibits and a new check in the deploy. The 2 h 11 min it was not stopped cover all of that.\"",
+      "source": "reports/035-world-population/steps.json; src/content/notes/007-exhibit-035-method.md",
+      "passage": "What the same session did for exhibits 024 to 030 and for the deploy rule ... The other 2 hours and 11 minutes covered all 8 exhibits, the new check, and 8 minutes in which it had asked whether to publish and I had not answered.",
+      "verdict": "SUPPORTED",
+      "notes": "024 to 030 are 7 exhibits, and 14 h 33 min 11 s less 12 h 21 min 53 s is 2 h 11 min 18 s."
+    },
+    {
+      "id": 98,
+      "claim": "036 row 3: \"That takes the count as right. The bureau's director general testified that the region's count was inflated\"",
+      "source": "reports/036-kenya-census/fact-check-output.round1.json; reports/036-kenya-census/fact-check-output.round2.json",
+      "passage": "He stated that during the 2009 census, figures in North-Eastern region were inflated leading to adjustment by smoothening.",
+      "verdict": "SUPPORTED",
+      "notes": "Paragraph 75 of the 2025 judgment as both rounds quote it, and the cell no longer has the bureau disputing that people exist."
+    },
+    {
+      "id": 99,
+      "claim": "036 row 5: \"A search that finds nothing has no source to quote. Both rounds' checkers searched too and found none\"",
+      "source": "reports/036-kenya-census/fact-check-output.round1.json; reports/036-kenya-census/fact-check-output.round2.json",
+      "passage": "the checker's own web searches on 24 December 2026 also found no mini-census held ... this checker's own 3 web searches on 24 December 2026 returned only coverage of the January 2025 order and the bureau's reaction, and no mini-census held.",
+      "verdict": "SUPPORTED",
+      "notes": "Claim 34 of round 1 and claim 37 of round 2, and the cell no longer gives round 2's count of 3 to round 1."
+    },
+    {
+      "id": 100,
+      "claim": "\"Round 2 changed nothing. The 2 claims it did not support are this museum's own searches, which have no source to quote. The page labels both as its own.\"",
+      "source": "reports/036-kenya-census/steps.json; src/content/exhibits/036-kenya-census.md",
+      "passage": "The 2 are this museum's own searches. Nothing had to change, and no line of the exhibit was changed after it. ... This museum looked for the mini-census on 24 December 2026 and did not find one. ... is the result of a web search on 24 December 2026, not a statement by the bureau or the court.",
+      "verdict": "SUPPORTED",
+      "notes": "The body gives the search as this museum's, and the disclosure sets both apart from what the bureau or the court said."
+    },
+    {
+      "id": 101,
+      "claim": "\"DeepSeek's review of 035 changed 1 line after the page was live. The closing note had said that both institutions round to 8 billion. It is the 2 totals that do. Nothing it found in 036 changed the text. Of the 28 claims it did not fully support there, 8 are this museum's own sums, counts, verdicts and searches, 2 it misread, and 18 rest on pages it was not sent.\"",
+      "source": "reports/035-world-population/second-opinion-dissents.json; reports/036-kenya-census/second-opinion-dissents.json",
+      "passage": "Neither institution rounds to 8 billion. This site rounded their 2 totals, and the closing note now says so. ... A sum, a count, a verdict or a search of this museum's. ... A source has it, and DeepSeek got it wrong. ... It rests on a page DeepSeek was not sent.",
+      "verdict": "SUPPORTED",
+      "notes": "036's lists hold 8, 2 and 18 claims, 28 in all, with no kind for a changed line, and 035's line was reworded at 03:35:44 on 24 December, after its deploy."
+    },
+    {
+      "id": 102,
+      "claim": "\"1 checker did all of 035's rounds, sent back in each time. It opened none of the 4 pages Claude read figures off. 036's 2 rounds were 2 separate agents. Each opened all 7 sources.\"",
+      "source": "src/content/notes/007-exhibit-035-method.md; reports/036-kenya-census/steps.json",
+      "passage": "1 checker did all 10 rounds. It was sent back in each time, not replaced ... The checker opened none of the 4 pages Claude read figures off. ... a separate agent the exhibit session started, once per round",
+      "verdict": "SUPPORTED",
+      "notes": "Both lists of opened pages have the 2 judgments, the press release and the 4 publications. Row 121 has what this does to the note's second paragraph."
+    },
+    {
+      "id": 103,
+      "claim": "\"036 is not an edit of version 1, the draft behind the pitch. The exhibit session wrote a new text. 3 things in version 1 did not hold:\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "Writes the exhibit as 036, a new text rather than an edit of version 1.",
+      "verdict": "SUPPORTED",
+      "notes": "The steps at 12:44:08 and 03:04:04 put all 3 in version 1, and the pitch in the chat is now kept apart from it."
+    },
+    {
+      "id": 104,
+      "claim": "\"On 24 December it told every one of them to leave the judgments alone. It also said that its content may not be used as input for AI models, except by 2 search bots. On 28 December it still said both.\"",
+      "source": "https://kenyalaw.org/robots.txt, the copies saved on 24 and 28 December 2026; reports/036-kenya-census/kenyalaw-robots.json",
+      "passage": "User-agent: * Content-Signal: ai-train=no, search=yes, ai-input=no ... Disallow: /akn/ke/judgment/ ... User-agent: OAI-SearchBot Content-Signal: ai-train=no, search=yes, ai-input=yes ... User-agent: Claude-SearchBot Content-Signal: ai-train=no, search=yes, ai-input=yes",
+      "verdict": "SUPPORTED",
+      "notes": "Both copies were read whole: 246 lines each, the same line for line, with the rule at line 50 under User-agent: * on line 25. The 2 search bots are kept out of /akn/ and the 13 other named bots out of the whole site, so every one holds. Round 1 was wrong to report a change."
+    },
+    {
+      "id": 105,
+      "claim": "\"On 23 December Claude Duet's page reader turned back from 2 other sites because of the same kind of file.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "Not fetched: the site's rules for automated access (robots.txt) could not be read ... Refused: the site's robots.txt does not allow it ... Refused: the site's robots.txt does not allow it",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The record has 3 that day: 2 whose file did not allow it, at 12:40:42 and 12:43:07, and China customs at 12:39:40, whose file could not be read. Round 1 passed the 2. Replace with: On 23 December Claude Duet's page reader turned back from 2 other sites because the same kind of file did not allow it, and from a third because it could not read the file.",
+      "accepted": "Fixed after this run, with the wording this row gives."
+    },
+    {
+      "id": 106,
+      "claim": "\"It fetched the 2025 judgment here 4 times. The record does not say what Kenya Law's file said that day, or whether anything read it.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "What the record shows is 4 passes of asking a page reader for passages of it, not the page opened and read through.",
+      "verdict": "SUPPORTED",
+      "notes": "The passes are at 12:41:06, 12:41:31, 12:42:07 and 12:43:16, and no step of either day mentions Kenya Law's robots.txt."
+    },
+    {
+      "id": 107,
+      "claim": "\"On 24 December the page reader got an empty page, and the exhibit session opened both judgments in its cloud browser. It left 38,178 of the 269,554 characters of the 2025 judgment and 33,956 of the 114,244 of the 2016 one unopened. Both fact-checks opened the 2 judgments there too, and a third one.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "\"got\": \"An empty page\" ... 38,178 of its 269,554 characters were not opened by this session. ... 33,956 of its 114,244 characters were not opened by this session. ... https://new.kenyalaw.org/akn/ke/judgment/keca/2025/1847/eng@2025-11-06",
+      "verdict": "SUPPORTED",
+      "notes": "The third judgment was opened at 03:06:34 and at 03:13:52, once in each round."
+    },
+    {
+      "id": 108,
+      "claim": "\"The first also used the site's search page twice. The second reports reading the parts left unopened. In all, the record has Claude Duet asking Kenya Law for a page 16 times.\"",
+      "source": "reports/036-kenya-census/steps.json; https://kenyalaw.org/robots.txt, the copies saved on 24 and 28 December 2026",
+      "passage": "https://kenyalaw.org/search/?q=Kenya National Bureau of Statistics census Mandera Wajir Garissa&court=Court of Appeal ... The second fact-check reports reading it in full ... Disallow: /search/ ... https://new.kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. All 3 sentences hold, and 2 things on record are left out, 1 in each direction. The same file tells every tool to leave /search/ alone (line 46), and 9 of the 16 requests went to new.kenyalaw.org, while the file on record is from kenyalaw.org. Replace with: The first also used the site's search page twice, and the file told every tool to leave that page alone too. The second reports reading the parts left unopened. In all, the record has Claude Duet asking Kenya Law for a page 16 times. 9 of those were at new.kenyalaw.org, and the file on record is from kenyalaw.org. Then add \"line 46\": \"Disallow: /search/\" to forEveryTool in kenyalaw-robots.json. The 16 rightly leaves out 2 tries by script that the session's own network settings stopped; 1 of them has an address, so the list at the foot shows 17.",
+      "accepted": "Fixed after this run, with the wording this row gives except its last sentence: new.kenyalaw.org's robots.txt had been read on 24 December too, and was the same file. It is in kenyalaw-robots.json now."
+    },
+    {
+      "id": 109,
+      "claim": "\"On my laptop Claude's scripts asked for them 5 times and got empty pages. Claude took that as a block on scripts and stopped. It read the file after.\"",
+      "source": "reports/036-kenya-census/sources/manifest.json; reports/036-kenya-census/kenyalaw-robots.json; Claude Code's transcript, not public",
+      "passage": "only 0 characters of text ... \"at\": \"2026-12-24T10:21Z\"",
+      "verdict": "SUPPORTED",
+      "notes": "The 5 and the order are from the private transcript as the main session gave them, accepted without seeing it: the command that first read the file also started DeepSeek without the judgments, so the choice came before the reading. Row 114 has the missing label. Optional: second-opinion-dissents.json still reads as if the file were the reason. In its \"what\", replace \"It did not open the 2 judgments. They are on kenyalaw.org, whose robots.txt, read on 24 December\" with: Its scripts asked for the 2 judgments 5 times, got empty pages and stopped, so it did not read them. They are on kenyalaw.org, whose robots.txt, read after that on 24 December"
+    },
+    {
+      "id": 110,
+      "claim": "\"DeepSeek had only the passages the fact-check had quoted, and 16 of the 28 claims it did not fully support rest on those 2 judgments.\"",
+      "source": "reports/036-kenya-census/second-opinion-dissents.json",
+      "passage": "It rests on the 2016 judgment, of which DeepSeek had 1 passage. ... It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+      "verdict": "SUPPORTED",
+      "notes": "10 claims are on the 2025 judgment and 6 on the 2016 one, and \"fully\" now covers the claims supported in part."
+    },
+    {
+      "id": 111,
+      "claim": "\"What the checks wrote is not on record, so it is not counted. Nor is what the main chat and the morning brief spent on it.\"",
+      "source": "reports/036-kenya-census/cost.json",
+      "passage": "The 2 fact-checks' output. ... What the main chat and the morning brief spent on this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are in the file's list of what is not counted. Optional, since 2 other sessions are now named just before it, make the next sentence: The exhibit session's last 3 minutes also went on the line for the other pages made there."
+    },
+    {
+      "id": 112,
+      "claim": "\"The pitch would add $3.35 to $3.62 at the same prices, for a run that looked at 2 other subjects first. The record does not name the model it ran on.\" And the model line in cost.json",
+      "source": "reports/036-kenya-census/cost.json; reports/036-kenya-census/steps.json",
+      "passage": "No record names the nightly pitch's model, and it is priced the same.",
+      "verdict": "SUPPORTED",
+      "notes": "Recomputed from the token counts: $3.353 and $3.620, and the file now names a model for the exhibit session and the 2 fact-checks only."
+    },
+    {
+      "id": 113,
+      "claim": "disclosure: \"The times of its commit and its push are git's and GitHub's.\"",
+      "source": "src/content/notes/007-exhibit-035-method.md; git's log on this machine; claim 33 of round 1",
+      "passage": "The commit was made at 15:30:56 by Claude Haiku 5.5. ... 1798039856 +0800 commit: Add exhibit 035, read in Chrome, and final fact-checks for 024 to 030",
+      "verdict": "SUPPORTED",
+      "notes": "1798039856 is 15:30:56 UTC. Git here logged the push at 15:32:24, and round 1 read 15:32:23 on GitHub, which is the time the note gives."
+    },
+    {
+      "id": 114,
+      "claim": "disclosure: \"The last row of 036's table and the message from Claude Duet come from Claude Code's transcripts on my laptop.\"",
+      "source": "reports/036-kenya-census/second-opinion-dissents.json; Claude Code's transcript, not public",
+      "passage": "It did not open the 2 judgments.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "BLOCKING, provenance. True of those 2, and the list is short: the 5 requests and their order, and when Claude Code saw the birth rate table, rest on the same transcripts, and no file in reports/036-kenya-census/ has them. The wording was round 1's, from before the 5 requests were told in order. Replace with: What Claude Code did on 036, including the last row of 036's table, and the message from Claude Duet come from Claude Code's transcripts on my laptop.",
+      "accepted": "Fixed after this run, with the wording this row gives."
+    },
+    {
+      "id": 115,
+      "claim": "disclosure: \"It checked that record against the 2 fact-check reports, git's history and GitHub's log of pushes and deploys. The rest of it is Claude Duet's word.\"",
+      "source": "reports/036-kenya-census/steps.json; reports/036-kenya-census/fact-check-output.round1.json; reports/036-kenya-census/fact-check-output.round2.json",
+      "passage": "39 claims: 34 supported, 4 in part, 1 not (fact-check-output.round1.json). ... 45 claims: 43 supported, 2 not (fact-check-output.json).",
+      "verdict": "SUPPORTED",
+      "notes": "Both counts match the 2 reports row by row, and the line no longer says that nothing else could be checked."
+    },
+    {
+      "id": 116,
+      "claim": "disclosure: \"The fact-checker agent ran on this note on 28 December 2026, before publication. Its findings were applied, all but 1: it reported that Kenya Law had changed its robots.txt, and a plain download was the same as on 24 December, byte for byte. Its reports are in reports/notes/008/. The DeepSeek second opinion did not run on this note.\"",
+      "source": "reports/notes/008/fact-check-output.round1.json; reports/036-kenya-census/kenyalaw-robots.json",
+      "passage": "Claude Code, by script. The same as on 24 December, byte for byte",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 is stamped 05:24:27Z on 28 December, all 25 rows it left short have their change, and the 1 thing left out was its mistake. All but 1 has to stay true of this round's 4 rows too."
+    },
+    {
+      "id": 117,
+      "claim": "CLAUDE.md and src/content/config.ts: step records \"whose steps `src/components/StepList.astro` prints in full at the foot of the note, so no step is retyped\"",
+      "source": "CLAUDE.md; src/content/config.ts; src/components/StepList.astro",
+      "passage": "whose steps `src/components/StepList.astro` prints in full at the foot of the note, so no step is retyped",
+      "verdict": "SUPPORTED",
+      "notes": "The component prints every field a step has in the 2 records, and both files now claim that of the steps only."
+    },
+    {
+      "id": 118,
+      "claim": "NoteLayout.astro, the heading over the lists: \"Every step on record, in the record's words\"",
+      "source": "src/layouts/NoteLayout.astro; reports/035-world-population/steps.json",
+      "passage": "the smaller checks and edits between these steps, and the wording of the human's messages",
+      "verdict": "SUPPORTED",
+      "notes": "That is what 035's record says it leaves out, and the heading now claims only what is on record."
+    },
+    {
+      "id": 119,
+      "claim": "StepList.astro, the summary line: \"Exhibit 035 · every step on record\"",
+      "source": "src/components/StepList.astro",
+      "passage": "Exhibit {record.exhibit} · every step on record",
+      "verdict": "SUPPORTED",
+      "notes": "Same reason as the heading."
+    },
+    {
+      "id": 120,
+      "claim": "The files, 036, new since round 1: \"the lines of Kenya Law's robots.txt that count here\"",
+      "source": "reports/036-kenya-census/kenyalaw-robots.json",
+      "passage": "The lines of Kenya Law's robots.txt that matter for the 2 judgments exhibit 036 cites. Only the lines are kept here, not the file.",
+      "verdict": "SUPPORTED",
+      "notes": "Its 7 lines match lines 25, 26, 50, 169, 170, 192 and 193 of both copies. Row 108 asks for an eighth, line 46."
+    },
+    {
+      "id": 121,
+      "claim": "The 2 setups, passed by round 1 as claim 7: \"Another made it on 24 December, and handed only the checking to an agent.\"",
+      "source": "reports/036-kenya-census/steps.json",
+      "passage": "a separate agent the exhibit session started, once per round. It did not write the exhibit",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. The new line in row 102 says 036's 2 rounds were 2 separate agents, and this one still says an agent. Replace with: Another made it on 24 December, and handed only the checking to 2 agents, 1 per round.",
+      "accepted": "Fixed after this run, with the wording this row gives."
+    }
+  ]
+}

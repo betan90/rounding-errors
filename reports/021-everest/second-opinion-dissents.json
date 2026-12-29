@@ -1,0 +1,42 @@
+{
+  "exhibit": "021",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-09T07:28:55.651Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 60,
+  "supported": 49,
+  "notFullySupported": 11,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 9,
+      "claims": [
+        3,
+        7,
+        13,
+        19,
+        20,
+        28,
+        32,
+        38,
+        47
+      ]
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 2,
+      "claims": {
+        "30": "No source listed called Nepal's height official. A BBC report of 8 April 2010 does, and is now listed.",
+        "59": "The same point, in the chart's description."
+      },
+      "firstDisputed": {
+        "30": "2026-12-09T07:28:55.651Z",
+        "59": "2026-12-09T07:28:55.651Z"
+      },
+      "changedOn": {
+        "30": "2026-12-29",
+        "59": "2026-12-29"
+      }
+    }
+  }
+}

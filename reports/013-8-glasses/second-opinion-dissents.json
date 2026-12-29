@@ -1,0 +1,27 @@
+{
+  "exhibit": "013",
+  "review": "second-opinion.excerpts.json",
+  "reviewedAt": "2026-12-10T13:02:49.603Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 29,
+  "supported": 25,
+  "notFullySupported": 4,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 1,
+      "claims": [
+        2
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 3,
+      "claims": {
+        "3": "The author and the year are in the paper's own citation, not in the passage.",
+        "5": "The passage is from the society's magazine, The Physiologist, and does not name itself.",
+        "28": "The words are in Valtin's paper, which was not among the texts sent."
+      }
+    }
+  }
+}

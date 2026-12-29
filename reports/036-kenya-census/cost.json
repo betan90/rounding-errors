@@ -1,0 +1,109 @@
+{
+  "exhibit": "036",
+  "what": "What the tokens on record for exhibit 036 would cost at API list prices. An estimate, not a bill, and a low one: the output of the 2 fact-checks is not on record. Worked out on Claude Code's side from Claude Duet's counts, for note 008.",
+  "tokenCounts": "reports/036-kenya-census/steps.json, \"tokens\". Taken by Claude Duet from its own transcripts, which are not public.",
+  "prices": {
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "readAt": "2026-12-24T10:16Z",
+    "usdPerMillionTokens": {
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2,
+      "cacheWrite5m": 5,
+      "cacheWrite1h": 8
+    },
+    "model": "Claude Opus 5.6 for the exhibit session and the 2 fact-checks, by the exhibit's commit and by what Claude Duet told the human. No record names the nightly pitch's model, and it is priced the same. steps.json leaves the model out on purpose."
+  },
+  "range": "Each cost has 2 figures because stored input has 2 prices, $5 for 5 minutes and $8 for 1 hour, and the record does not say which was used.",
+  "parts": [
+    {
+      "part": "exhibit session, to the question",
+      "covers": "02:56:18 to 03:16:41 on 24 December. Without the 2 fact-checks.",
+      "tokens": {
+        "input": 47,
+        "cacheWrite": 497020,
+        "cacheRead": 11641140,
+        "output": 43705
+      },
+      "usd": [
+        5.69,
+        7.18
+      ]
+    },
+    {
+      "part": "exhibit session, from the yes to live",
+      "covers": "05:00:17 to 05:03:21 on 24 December.",
+      "tokens": {
+        "input": 16,
+        "cacheWrite": 553467,
+        "cacheRead": 5030473,
+        "output": 10863
+      },
+      "usd": [
+        3.99,
+        5.65
+      ]
+    },
+    {
+      "part": "fact-check, round 1",
+      "covers": "The whole run.",
+      "tokens": {
+        "input": 22,
+        "cacheWrite": 435953,
+        "cacheRead": 3547106,
+        "output": "not in the record"
+      },
+      "usd": [
+        2.89,
+        4.2
+      ]
+    },
+    {
+      "part": "fact-check, round 2",
+      "covers": "The whole run.",
+      "tokens": {
+        "input": 28,
+        "cacheWrite": 320981,
+        "cacheRead": 4083226,
+        "output": "not in the record"
+      },
+      "usd": [
+        2.42,
+        3.38
+      ]
+    },
+    {
+      "part": "nightly pitch",
+      "covers": "The whole run, 12:38:19 to 12:44:21 on 23 December, with the 2 subjects it dropped.",
+      "tokens": {
+        "input": 161775,
+        "cacheWrite": 88955,
+        "cacheRead": 6649823,
+        "output": 46565
+      },
+      "usd": [
+        3.35,
+        3.62
+      ]
+    }
+  ],
+  "totalUsd": {
+    "fromTheTaskToLive": [
+      14.99,
+      20.41
+    ],
+    "withTheNightlyPitch": [
+      18.34,
+      24.03
+    ]
+  },
+  "notCounted": [
+    "The 2 fact-checks' output.",
+    "What the main chat and the morning brief spent on this exhibit.",
+    "DeepSeek's review, which is billed by DeepSeek, and the work in Claude Code after the page was live."
+  ],
+  "countedThoughNotOnlyThisExhibit": [
+    "The nightly pitch looked at 2 other subjects first.",
+    "After the yes, the exhibit session also wrote the line saying Claude Duet pushed the page live, for every page made there."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "exhibit": "014",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:22:37.843Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 38,
+  "supported": 32,
+  "notFullySupported": 6,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 2,
+      "claims": [
+        23,
+        36
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 2,
+      "claims": {
+        "34": "The 2 figures are in the health agency's archive of files, not on its page.",
+        "35": "So are the 25 daily figures."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 2,
+      "claims": {
+        "33": "No page gives the files' date. It was cut before the exhibit went live.",
+        "37": "No source says what most people remember. The line was cut before the exhibit went live."
+      },
+      "firstDisputed": {
+        "33": "2026-10-10T02:31:54.695Z",
+        "37": "2026-10-10T02:31:54.695Z"
+      },
+      "changedOn": {
+        "33": "2026-10-10",
+        "37": "2026-10-10"
+      }
+    }
+  }
+}

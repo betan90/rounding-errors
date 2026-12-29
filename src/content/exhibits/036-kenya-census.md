@@ -43,11 +43,11 @@ sources:
     url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Population-Distribution-by-Sex-Number-of-Households-Area-and-Density-by-County-and-District.pdf"
     urlLabel: "knbs.or.ke (PDF)"
   - name: "Kenya National Bureau of Statistics"
-    text: "2009 census, Volume III, Analytical Report on Population Dynamics, March 2012: \"Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible\" (page 20); Garissa 262,694 in 1999 and 623,060 in 2009, growth 8.6% a year (Table 2.2, page 21)."
+    text: "2009 census, Volume III, Analytical Report on Population Dynamics, March 2012: \"Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible\" (page 20); Garissa 262,694 in 1999 and 623,060 in 2009, growth 8.6% a year (Table 2.2, page 21); the national crude birth rate, given \"per 1000 population\" (page 67)."
     url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf"
     urlLabel: "knbs.or.ke (PDF)"
   - name: "Kenya National Bureau of Statistics"
-    text: "2019 census, Volume VIII, Analytical Report on Population Dynamics, July 2022: Garissa 375,968 in 2009 and 841,235 in 2019, growth 3.6% then 8.1% a year; Mandera 618,966 in 2009 (Table 2.3, page 18); \"The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years\" (page 17)."
+    text: "2019 census, Volume VIII, Analytical Report on Population Dynamics, July 2022: Garissa 375,968 in 2009 and 841,235 in 2019, growth 3.6% then 8.1% a year; Mandera 618,966 in 2009 (Table 2.3, page 18); Garissa's crude birth rate 51.7 in 2009 and 31.5 in 2019 (Table 2.2, page 16); \"The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years\" (page 17)."
     url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf"
     urlLabel: "knbs.or.ke (PDF)"
   - name: "Kenya National Bureau of Statistics"
@@ -66,7 +66,7 @@ sources:
     text: "Press release, IEBC adopts phased approach to electoral boundary review, 27 January 2026: the Court of Appeal \"directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC\" (page 2)."
     url: "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf"
     urlLabel: "iebc.or.ke (PDF)"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing, read on the page itself on 24 December 2026. The 218,293 and the 158,299 are subtractions on the published figures. The Court of Appeal's status quo order was not found online, so it is given as the electoral commission describes it. The commission counts 14 affected constituencies; the High Court's order names 15 sub-counties. The 2016 ruling concerned projections for 8 districts and does not mention the 375,968. That no mini-census turned up, and no ruling in the appeal, is the result of a web search on 24 December 2026, not a statement by the bureau or the court. The fact-checker agent ran on 24 December 2026, before publication, and its findings were applied. The DeepSeek second opinion did not run on this exhibit."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing, read on the page itself on 24 December 2026. The 2 birth rates were added after publication, read on the page itself on 28 December 2026. Their table prints no unit; per 1,000 is what the bureau's March 2012 report gives for the same rate. The 218,293 and the 158,299 are subtractions on the published figures. The Court of Appeal's status quo order was not found online, so it is given as the electoral commission describes it. The commission counts 14 affected constituencies; the High Court's order names 15 sub-counties. The 2016 ruling concerned projections for 8 districts and does not mention the 375,968. That no mini-census turned up, and no ruling in the appeal, is the result of a web search on 24 December 2026, not a statement by the bureau or the court. The fact-checker agent ran on 24 December 2026, before publication, and its findings were applied. It ran again on 28 December 2026, on the lines changed since. The DeepSeek second opinion ran on 24 December 2026, after publication. It disagreed on 28 of 45 claims: 8 are sums, counts, searches or verdicts of this museum's, which none of the texts it was sent states, 2 it misread, and 18 rest on pages it was not sent, 16 of them in the 2 court judgments."
 ---
 
 ## The incident
@@ -75,7 +75,7 @@ In 2009 Kenya counted 623,060 people in Garissa County. The figure was then adju
 
 The first came with a complaint. In March 2012 the bureau noted that it made Garissa grow 8.6% a year from 1999. It put Garissa on a list of 4 counties with "abnormal growth rates which are implausible."
 
-The second is in a bureau report from July 2022. With 375,968 as the 2009 figure, Garissa grew 3.6% a year from 1999, then 8.1% a year up to 2019. The report said the increase "could be attributed to an increase in birth rates in the last ten years."
+The second is in a bureau report from July 2022. With 375,968 as the 2009 figure, Garissa grew 3.6% a year from 1999, then 8.1% a year up to 2019. The report said the increase "could be attributed to an increase in birth rates in the last ten years." The page before puts Garissa's crude birth rate at 51.7 per 1,000 people in 2009 and 31.5 in 2019.
 
 ## Who lied
 

@@ -2,7 +2,7 @@
 title: "The program that worked on camera and nowhere else"
 exhibit: "005"
 country: "United States"
-status: "the evidence closed in 2013; the franchise did not"
+status: "the evidence closed in 2013; the TV series began its last season in 2015"
 category: "the evidence was a highlight reel"
 tags: ["outlived-the-evidence", "crime", "north-america"]
 date: 2026-07-17
@@ -23,7 +23,7 @@ verdict:
   - key: "Rules broken"
     value: "no control group, no follow-up, no record of non-replies."
   - key: "Usefulness of the claimed figure"
-    value: "it built a 38-state policy before anyone was allowed to check it."
+    value: "good enough for some 38 states and foreign countries to copy the program."
     long: true
 verdictNote: "Every organisation has one of these: the beloved program whose evidence is a highlight reel, renewed annually, measured never. The exhibits before this one were about numbers that disagreed. This one is about a number that never existed, and how far it traveled anyway."
 sources:
@@ -43,6 +43,10 @@ sources:
     text: "Beyond Scared Straight review, confirmed by direct fetch: A&E, premiered Thursday, Jan. 13, 2011, 10 p.m., 90 minutes; produced by Arnold Shapiro Prods., the original 1978 film's own producer."
     url: "https://variety.com/2011/tv/reviews/beyond-scared-straight-1117944288/"
     urlLabel: "variety.com"
+  - name: "BroadwayWorld"
+    text: "\"A&E's BEYOND SCARED STRAIGHT to Conclude Following Season 9\", 5 June 2015: the \"ninth and final 11-episode season\" to begin on Thursday, June 25."
+    url: "https://www.broadwayworld.com/bwwtv/article/AEs-BEYOND-SCARED-STRAIGHT-to-Conclude-Following-Season-9-20150605"
+    urlLabel: "broadwayworld.com"
   - name: "Hollywood Reporter"
     text: "Hollywood Flashback (2018), confirmed by direct fetch: Scared Straight! \"went on to win an Academy Award for feature documentary,\" unusual since it lacked the theatrical release the Academy then preferred."
     url: "https://www.hollywoodreporter.com/movies/movie-news/hollywood-flashback-a-dire-message-1978s-scared-straight-led-oscar-1054793/"
@@ -53,7 +57,8 @@ sources:
     urlLabel: "baltimoresun.com"
   - name: "US DOJ COPS Office"
     text: "publication on juvenile awareness programs: the film's 9-of-10 claim, congressional hearings, randomization caveats in Finckenauer and Yarborough."
-disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. 1 methodological note kept on purpose: Finckenauer disclosed problems with his own randomization, and the harm finding holds in sensitivity analyses that exclude his study entirely. The man who debunked the program flagged the weakness in his own debunking, which is more than the program ever did for its 90%."
+correctionNote: "This exhibit was corrected on 2026-12-29. Details on the corrections page."
+disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source where one is linked; the archived check is dated 2026-08-01, after publishing. 1 methodological note kept on purpose: Finckenauer disclosed problems with his own randomization, and the harm finding holds in sensitivity analyses that exclude his study entirely. The man who debunked the program flagged the weakness in his own debunking, which is more than the program ever did for its 90%."
 ---
 
 ## The incident
@@ -72,4 +77,4 @@ The full accounting came from the Campbell and Cochrane reviews: 9 randomized tr
 
 ## The bit continues
 
-On January 13, 2011, the same year as that op-ed, A&E launched *Beyond Scared Straight*, a reality franchise built on the same format and produced by Arnold Shapiro, who also produced the original film. It ran for years. The program's television arm has now outlived its evidence base by more than a decade, which may be the purest available measurement of what a good story is worth against 9 controlled trials.
+On January 13, 2011, the same year as that op-ed, A&E launched *Beyond Scared Straight*, a reality franchise built on the same format and produced by Arnold Shapiro, who also produced the original film. It ran for 9 seasons. The last began in 2015, 2 years after the 2013 review and 33 after Finckenauer's book, which may be the purest available measurement of what a good story is worth against 9 controlled trials.

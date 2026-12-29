@@ -113,5 +113,84 @@
     "The web searches and page requests behind the WebSearch and WebFetch tools: the transcripts give no token counts for them.",
     "DeepSeek's review, which is billed by DeepSeek.",
     "Any request Claude Code makes without writing it to the transcript."
-  ]
+  ],
+  "factCheckRounds": {
+    "what": "The 3 rounds in the count above, 1 by 1. They were 1 agent, sent back in twice, so each round read the ones before it again.",
+    "rounds": [
+      {
+        "round": 1,
+        "tokens": {
+          "requests": 28,
+          "input": 56,
+          "output": 163976,
+          "cacheRead": 5625120,
+          "cacheWrite5m": 357882,
+          "cacheWrite1h": 0
+        },
+        "usd": 6.194
+      },
+      {
+        "round": 2,
+        "tokens": {
+          "requests": 47,
+          "input": 96,
+          "output": 166855,
+          "cacheRead": 9253653,
+          "cacheWrite5m": 573893,
+          "cacheWrite1h": 0
+        },
+        "usd": 8.058
+      },
+      {
+        "round": 3,
+        "tokens": {
+          "requests": 47,
+          "input": 100,
+          "output": 211201,
+          "cacheRead": 9004152,
+          "cacheWrite5m": 954964,
+          "cacheWrite1h": 0
+        },
+        "usd": 10.8
+      }
+    ]
+  },
+  "afterTheCount": {
+    "what": "Added on 24 December 2026, after the page was live, for note 009. Not in totalUsd or on the exhibit.",
+    "agents": [
+      {
+        "agent": "fact-checker, round 4, a new agent limited to the changed lines",
+        "model": "claude-opus-5-6",
+        "tokens": {
+          "requests": 11,
+          "input": 22,
+          "output": 98600,
+          "cacheRead": 1132259,
+          "cacheWrite5m": 196016,
+          "cacheWrite1h": 0
+        },
+        "usd": 3.179
+      },
+      {
+        "agent": "committer",
+        "model": "claude-haiku-5-5",
+        "usdPerMillionTokens": {
+          "input": 0.1,
+          "output": 0.5,
+          "cacheRead": 0.01,
+          "cacheWrite5m": 0.125,
+          "cacheWrite1h": 0.2
+        },
+        "tokens": {
+          "requests": 6,
+          "input": 12,
+          "output": 1921,
+          "cacheRead": 91515,
+          "cacheWrite5m": 21620,
+          "cacheWrite1h": 0
+        },
+        "usd": 0.005
+      }
+    ]
+  }
 }

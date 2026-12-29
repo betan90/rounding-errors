@@ -1,0 +1,278 @@
+{
+ "exhibit": "003",
+ "what": "The 31 provincial totals and the national total for 2011 to 2015, all from China Statistical Yearbook 2016, in 100 million yuan at current prices. The yearbook prints both tables as images, so the figures were read off them by the main session on 28 December 2026. The sums and gaps are arithmetic.",
+ "sources": {
+  "national": {
+   "table": "3-1 Gross Domestic Product",
+   "url": "https://www.stats.gov.cn/sj/ndsj/2016/html/0301EN.jpg",
+   "note": "Note b: data of GDP of all years are adjusted for a reform in the accounting of research and development spending; the same applies to the relevant tables following."
+  },
+  "provinces": {
+   "table": "3-9 Gross Regional Product and Indices",
+   "url": "https://www.stats.gov.cn/sj/ndsj/2016/html/0309EN.jpg"
+  },
+  "firstNationalFigure": {
+   "title": "Statement on the economy in 2015, 19 January 2016 (in Chinese)",
+   "url": "https://www.stats.gov.cn/sj/xwfbh/fbhwd/202302/t20230203_1899017.html",
+   "gdp2015": 676708
+  }
+ },
+ "years": [
+  2011,
+  2012,
+  2013,
+  2014,
+  2015
+ ],
+ "national": [
+  489300.6,
+  540367.4,
+  595244.4,
+  643974,
+  685505.8
+ ],
+ "provinces": {
+  "Beijing": [
+   16251.93,
+   17879.4,
+   19800.81,
+   21330.83,
+   23014.59
+  ],
+  "Tianjin": [
+   11307.28,
+   12893.88,
+   14442.01,
+   15726.93,
+   16538.19
+  ],
+  "Hebei": [
+   24515.76,
+   26575.01,
+   28442.95,
+   29421.15,
+   29806.11
+  ],
+  "Shanxi": [
+   11237.55,
+   12112.83,
+   12665.25,
+   12761.49,
+   12766.49
+  ],
+  "Inner Mongolia": [
+   14359.88,
+   15880.58,
+   16916.5,
+   17770.19,
+   17831.51
+  ],
+  "Liaoning": [
+   22226.7,
+   24846.43,
+   27213.22,
+   28626.58,
+   28669.02
+  ],
+  "Jilin": [
+   10568.83,
+   11939.24,
+   13046.4,
+   13803.14,
+   14063.13
+  ],
+  "Heilongjiang": [
+   12582,
+   13691.58,
+   14454.91,
+   15039.38,
+   15083.67
+  ],
+  "Shanghai": [
+   19195.69,
+   20181.72,
+   21818.15,
+   23567.7,
+   25123.45
+  ],
+  "Jiangsu": [
+   49110.27,
+   54058.22,
+   59753.37,
+   65088.32,
+   70116.38
+  ],
+  "Zhejiang": [
+   32318.85,
+   34665.33,
+   37756.58,
+   40173.03,
+   42886.49
+  ],
+  "Anhui": [
+   15300.65,
+   17212.05,
+   19229.34,
+   20848.75,
+   22005.63
+  ],
+  "Fujian": [
+   17560.18,
+   19701.78,
+   21868.49,
+   24055.76,
+   25979.82
+  ],
+  "Jiangxi": [
+   11702.82,
+   12948.88,
+   14410.19,
+   15714.63,
+   16723.78
+  ],
+  "Shandong": [
+   45361.85,
+   50013.24,
+   55230.32,
+   59426.59,
+   63002.33
+  ],
+  "Henan": [
+   26931.03,
+   29599.31,
+   32191.3,
+   34938.24,
+   37002.16
+  ],
+  "Hubei": [
+   19632.26,
+   22250.45,
+   24791.83,
+   27379.22,
+   29550.19
+  ],
+  "Hunan": [
+   19669.56,
+   22154.23,
+   24621.67,
+   27037.32,
+   28902.21
+  ],
+  "Guangdong": [
+   53210.28,
+   57067.92,
+   62474.79,
+   67809.85,
+   72812.55
+  ],
+  "Guangxi": [
+   11720.87,
+   13035.1,
+   14449.9,
+   15672.89,
+   16803.12
+  ],
+  "Hainan": [
+   2522.66,
+   2855.54,
+   3177.56,
+   3500.72,
+   3702.76
+  ],
+  "Chongqing": [
+   10011.37,
+   11409.6,
+   12783.26,
+   14262.6,
+   15717.27
+  ],
+  "Sichuan": [
+   21026.68,
+   23872.8,
+   26392.07,
+   28536.66,
+   30053.1
+  ],
+  "Guizhou": [
+   5701.84,
+   6852.2,
+   8086.86,
+   9266.39,
+   10502.56
+  ],
+  "Yunnan": [
+   8893.12,
+   10309.47,
+   11832.31,
+   12814.59,
+   13619.17
+  ],
+  "Tibet": [
+   605.83,
+   701.03,
+   815.67,
+   920.83,
+   1026.39
+  ],
+  "Shaanxi": [
+   12512.3,
+   14453.68,
+   16205.45,
+   17689.94,
+   18021.86
+  ],
+  "Gansu": [
+   5020.37,
+   5650.2,
+   6330.69,
+   6836.82,
+   6790.32
+  ],
+  "Qinghai": [
+   1670.44,
+   1893.54,
+   2122.06,
+   2303.32,
+   2417.05
+  ],
+  "Ningxia": [
+   2102.21,
+   2341.29,
+   2577.57,
+   2752.1,
+   2911.77
+  ],
+  "Xinjiang": [
+   6610.05,
+   7505.31,
+   8443.84,
+   9273.46,
+   9324.8
+  ]
+ },
+ "sumOfProvinces": [
+  521441.11,
+  576551.84,
+  634345.32,
+  684349.42,
+  722767.87
+ ],
+ "gap": [
+  32140.51,
+  36184.44,
+  39100.92,
+  40375.42,
+  37262.07
+ ],
+ "gap2015AgainstFirstNationalFigure": 46059.87,
+ "growth2015SlowerThanNational69": {
+  "index": "preceding year = 100",
+  "provinces": {
+   "Hebei": 106.8,
+   "Shanxi": 103.1,
+   "Liaoning": 103,
+   "Jilin": 106.3,
+   "Heilongjiang": 105.7
+  }
+ }
+}

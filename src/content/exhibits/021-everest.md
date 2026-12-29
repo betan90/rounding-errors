@@ -56,7 +56,11 @@ sources:
     text: "\"Measurement of Height of Mt. Sagarmatha\", Journal on Geoinformatics, Nepal, No. 20 (the paper is dated 2020), p. 59: the height measurement of Sagarmatha was conducted by Nepal for the first time; Nepal and the world had been adopting the height determined by B. L. Gulatee in 1954 (8848 m); the program answered the question, raised by the 2015 earthquakes, of whether the height had changed; gives China's 2005 snow and rock heights of 8847.93 m and 8844.43 m, citing Chen et al., and names the State Bureau of Surveying and Mapping as the body that determined them; final height 8848.86 m, determined jointly and announced on 8 December 2020."
     url: "https://www.nepjol.info/index.php/NJG/article/download/39479/30219"
     urlLabel: "nepjol.info (PDF)"
-disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. China.org.cn is state media and is cited only for what it quotes or reports China's surveying administration as saying. The Survey of India's 29,028 feet converts to about 8,847.7 m, depending on which foot; this exhibit uses 8,848 m for the figure in use and about 8,847.7 m where it compares measurements."
+  - name: "BBC News"
+    text: "\"Nepal and China agree on Mount Everest's height\", 8 April 2010: the official overall height \"is now designated as 8,848m\", and \"Nepal also recognises China's claim that the rock height of Everest is 8,844m.\""
+    url: "http://news.bbc.co.uk/1/hi/world/south_asia/8608913.stm"
+    urlLabel: "news.bbc.co.uk"
+disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. China.org.cn is state media and is cited only for what it quotes or reports China's surveying administration as saying. The Survey of India's 29,028 feet converts to about 8,847.7 m, depending on which foot; this exhibit uses 8,848 m for the figure in use and about 8,847.7 m where it compares measurements. The line on the agreement of 2010 was added on 29 December 2026, with its source."
 ---
 
 ## The incident
@@ -65,7 +69,7 @@ The Survey of India measured Mount Everest between December and March, the month
 
 In 2005 China's State Bureau of Surveying and Mapping measured the summit. A paper on the survey, in Science in China, gave its heights. The snow surface stood 8,847.93 m above sea level, about 20 cm above the 1954 measurement. The ice and snow on top was 3.50 m thick. The rock under it stood at 8,844.43 m.
 
-China published the rock. The height, its surveying administration later said, was made public with the State Council's authorisation and became the national standard. Until 2020 the mountain had 2 official heights, 3.57 m apart. 3.50 m of the gap is the ice and snow China measured and left out of its official height. The other 7 cm is the difference between China's snow and Nepal's rounded figure.
+China published the rock. The height, its surveying administration later said, was made public with the State Council's authorisation and became the national standard. Until 2020 the mountain had 2 official heights, 3.57 m apart. 3.50 m of the gap is the ice and snow China measured and left out of its official height. The other 7 cm is the difference between China's snow and Nepal's rounded figure. In April 2010, the BBC reported, each country recognised the other's: 8,848 m overall, 8,844 m for the rock.
 
 In February 2018 the National Administration of Surveying, Mapping and Geoinformation said nothing had changed. A China Daily report, carried by the state outlet China.org.cn, said that "China maintains that the world's highest mountain measures 8,844.43 meters." The administration called the figure "a nationally unified standard for the height from the peak's rock base". Its reason, as the article paraphrased it: the depth of the ice changes from time to time, so the ice is excluded from the height of the peak.
 

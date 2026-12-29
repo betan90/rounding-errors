@@ -1,0 +1,49 @@
+{
+  "exhibit": "017",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:23:40.883Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.round4.json.",
+  "claims": 55,
+  "supported": 43,
+  "notFullySupported": 12,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 8,
+      "claims": [
+        4,
+        22,
+        23,
+        37,
+        45,
+        49,
+        50,
+        55
+      ]
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 2,
+      "claims": {
+        "36": "The article has \"probably false\" 4 times, counted by script.",
+        "51": "5,600 less 4,370 is 1,230, as the line says."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 2,
+      "claims": {
+        "13": "The page said the statistics office does not explain its 2 figures for 2010. It does. DeepSeek pointed at the change, a year of 40 weeks and not 52.",
+        "17": "The same line, in the note under the table."
+      },
+      "firstDisputed": {
+        "13": "2026-10-23T12:43:40.921Z",
+        "17": "2026-10-23T12:43:40.921Z"
+      },
+      "changedOn": {
+        "13": "2026-12-29",
+        "17": "2026-12-29"
+      }
+    }
+  }
+}

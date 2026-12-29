@@ -56,7 +56,7 @@ sources:
     text: "Job seekers in Seine-Maritime, third quarter of 2026, method notes: the law for full employment of 18 December 2023; definitions of the categories; the ILO definition; the sanctions decree in force since June 2025, which puts a suspension ahead of any removal \"ce qui entraine une baisse des radiations\"."
     url: "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf"
     urlLabel: "normandie.dreets.gouv.fr (PDF)"
-disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source on 27 December 2026. The 723,400 is a subtraction on the 2 published figures, which do not cover exactly the same territory: France Travail's leaves out Mayotte. The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit."
+disclosure: "This entry was drafted with AI (Claude did the research and the draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source on 27 December 2026. The 723,400 is a subtraction on the 2 published figures, which do not cover exactly the same territory: France Travail's leaves out Mayotte. The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up."
 ---
 
 ## The incident

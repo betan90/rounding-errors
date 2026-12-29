@@ -1,0 +1,67 @@
+{
+  "exhibit": "036",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-24T10:22:07.175Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code on the laptop, read each one on 24 December 2026, redid the sums, and went back to the bureau's reports. Its scripts asked for the 2 judgments 5 times, got empty pages and stopped, so it did not read them. They are on kenyalaw.org, whose robots.txt, read after that on 24 December and the same on 28 December, tells every automated tool to leave its judgments alone, and says its content may not be used as input for AI models, except by 2 search bots. The fact-checker's report says it read both.",
+  "claims": 45,
+  "supported": 17,
+  "notFullySupported": 28,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a count, a verdict or a search of this museum's. None of the texts DeepSeek was sent states it. The sums were done again and came out the same.",
+      "count": 8,
+      "claims": [
+        8,
+        10,
+        14,
+        21,
+        25,
+        36,
+        37,
+        45
+      ],
+      "notes": {
+        "8": "A subtraction. DeepSeek's own comes to 218,293 as well.",
+        "10": "A subtraction. DeepSeek's own comes to 158,299 as well.",
+        "14": "The verdict. DeepSeek found the sentence from the court that it rests on.",
+        "21": "The count of 2: the case decided in 2012 and 2016, and the petitions decided in 2025.",
+        "25": "This museum's reading of the 2 judgments.",
+        "36": "The 1 day is counted from 28 January 2025. DeepSeek found the date, the order and the quote.",
+        "37": "This museum's own search, and the line says so.",
+        "45": "This museum's own search, and the line says so."
+      }
+    },
+    "missed": {
+      "meaning": "A source has it, and DeepSeek got it wrong.",
+      "count": 2,
+      "claims": {
+        "5": "The 3.6 is in Table 2.3 of the July 2022 report, which DeepSeek was sent. It looked in the 2012 report.",
+        "23": "In Table 2.3 Garissa has 375,968 for 2009 and 841,235 for 2019. DeepSeek took the first for its 1999 population, and gave its 3.6 and 8.1 to Lamu."
+      }
+    },
+    "notSent": {
+      "meaning": "It rests on a page DeepSeek was not sent.",
+      "count": 18,
+      "claims": {
+        "2": "The report prints 375,968 as the 2009 population. That it is an adjusted figure is in the 2025 judgment.",
+        "12": "The 15 sub-counties are in the 2025 judgment. DeepSeek had the electoral commission's release, which counts 14 constituencies.",
+        "16": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "17": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "20": "The sentence is on page 17 of the July 2022 report. The report's pages are pictures, and the text saved from them does not have it. Claude read it on the page, in Chrome, on 24 December 2026.",
+        "24": "The sentence is on page 17 of the July 2022 report. The report's pages are pictures, and the text saved from them does not have it. Claude read it on the page, in Chrome, on 24 December 2026.",
+        "27": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "28": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "29": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "30": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "31": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "32": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "33": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "34": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "38": "DeepSeek had the judgment's sentence on the 4 sub-counties and accepted it. The 7 sub-counties are in the 2019 census volume and the appeal is in the electoral commission's release; neither was sent with this claim. The 2 populations are in the bureau's reports and in paragraph 46 of the 2025 judgment.",
+        "39": "It rests on the 2016 judgment, of which DeepSeek had 1 passage.",
+        "40": "It rests on the 2025 judgment, of which DeepSeek had 1 passage.",
+        "42": "The 15 sub-counties are in the 2025 judgment. DeepSeek found the 14 constituencies."
+      }
+    }
+  }
+}

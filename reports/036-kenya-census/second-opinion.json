@@ -1,0 +1,1106 @@
+{
+  "exhibit": "036",
+  "reviewedAt": "2026-12-24T10:22:07.175Z",
+  "model": "deepseek-chat",
+  "servedBy": [
+    "deepseek-flash"
+  ],
+  "sourceCharacters": 349955,
+  "claims": [
+    {
+      "id": 1,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            42521
+          ],
+          [
+            46133,
+            109122
+          ],
+          [
+            112871,
+            139380
+          ],
+          [
+            142488,
+            172107
+          ],
+          [
+            178254,
+            186238
+          ],
+          [
+            194234,
+            201998
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "GARISSA WAJIR MANDERA SIAYA KISUMU HOMA BAY MIGORI KISII NYAMIRA TURKANA WEST POKOT SAMBURU TRANS NZOIA BARINGO UASIN NGISHU ELGEYO MARAKWET NANDI LAIKIPIA NAKURU NAROK KAJIADO KERICHO BOMET KAKAMEGA VIHIGA BUNGOMA BUSIA",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "Both the 2009 census table (Source 01) and the analytical report's Table 2.2 (Source 02) list Garissa's enumerated 2009 population as 623,060, matching the claim's figure.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 2,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            42521
+          ],
+          [
+            46133,
+            139380
+          ],
+          [
+            142488,
+            164513
+          ],
+          [
+            168252,
+            172107
+          ],
+          [
+            178254,
+            186238
+          ],
+          [
+            194234,
+            201998
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "375,968",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The figure 375,968 appears in the 2009 census county table as Garissa's 2009 population, but the sources give no \"adjusted\" figure for Garissa and the claim's \"Title, ledger and body\" framing is not found in any source.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 3,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the population dropped from 623,060 to 375,968, a reduction of 247,092, which directly matches the claim that the adjustment took 247,092 off the count.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 4,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            105472
+          ],
+          [
+            109122,
+            124126
+          ],
+          [
+            128059,
+            131689
+          ],
+          [
+            142488,
+            174413
+          ],
+          [
+            178254,
+            182238
+          ],
+          [
+            186238,
+            190234
+          ],
+          [
+            194234,
+            205999
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "GARISSA WAJIR MANDERA SIAYA ... 623,060 137.2 8.6",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 Census analytical report (published March 2012) Table 2.2 lists Garissa's 1999–2009 annual intercensal growth rate as 8.6 percent, matching the claim.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 5,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            131689
+          ],
+          [
+            142488,
+            174413
+          ],
+          [
+            178254,
+            190234
+          ],
+          [
+            209337,
+            211469
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "623,060 137.2 8.6",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 census analytical report gives Garissa's annual intercensal growth rate for 1999–2009 as 8.6% (percent change 137.2), not 3.6%, and no source gives a 2022 publication date or a 3.6% figure for Garissa.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 6,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "04",
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            67881,
+            90140
+          ],
+          [
+            101494,
+            120138
+          ],
+          [
+            131689,
+            142488
+          ],
+          [
+            157583,
+            168252
+          ],
+          [
+            174413,
+            205999
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "Garis s a……………….. 841,353",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2019 census Volume I lists Garissa's total population as 841,353 in both Table 2.2 (by sex) and Table 2.4 (population, land area and density).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 7,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states Garissa's 2019 population of 841,353 reflects an increase of 465,385 persons from the 2009 adjusted and published results, matching the claim's figures.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 8,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "04",
+        "03",
+        "01",
+        "02"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            22555,
+            57101
+          ],
+          [
+            64286,
+            116813
+          ],
+          [
+            124126,
+            135459
+          ],
+          [
+            142488,
+            182238
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "623,060 137.2 8.6",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 Garissa figure of 623,060 is confirmed, but the 2019 figure in the sources is 841,353 (or 841,235 in the analytical report), giving an increase of about 218,293 only if 841,353 is used — the source 04 table gives 841,353, so 841,353 − 623,060 = 218,293, which does match; however the claim's arithmetic is correct only against source 04's 2019 total, and source 03 lists 841,235, so the sources are inconsistent and the claim's figure is not uniformly supported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 9,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states Mandera's 2019 published population was 867,457, an increase of 248,491 persons from the adjusted 2009 census results, matching the claim exactly.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 10,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            42521
+          ],
+          [
+            46133,
+            93877
+          ],
+          [
+            97500,
+            109122
+          ],
+          [
+            112871,
+            139380
+          ],
+          [
+            142488,
+            174413
+          ],
+          [
+            178254,
+            186238
+          ],
+          [
+            194234,
+            198194
+          ],
+          [
+            201998,
+            205999
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "1,025,756",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 Mandera total is 1,025,756 and the 2019 total is 867,457, a difference of 158,299, but the claim's direction is reversed — Mandera is 158,299 fewer in 2019 than in 2009, not \"158,299 fewer in 2019\" as stated.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 11,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            83220
+          ],
+          [
+            87155,
+            105472
+          ],
+          [
+            109122,
+            112871
+          ],
+          [
+            116813,
+            131689
+          ],
+          [
+            135459,
+            139380
+          ],
+          [
+            142488,
+            182238
+          ],
+          [
+            198194,
+            201998
+          ],
+          [
+            205999,
+            211469
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "841,235 781,228 867,319",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2019 analytical report's county table lists Garissa as 841,235 and Mandera as 867,319, while the 2019 census Volume I lists 841,353 and 867,457, so the claim's figures match the sources (the \"July 2022\" date is not verifiable from the texts).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 12,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Active court cases affected the validity of census data for 14 out of 17 constituencies in the counties of Garissa, Wajir, and Mandera.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source refers to 14 of 17 constituencies in three counties, not 15 sub-counties, and says the Court of Appeal directed status quo pending Civil Appeal No. 236 of 2025 rather than that results are before it.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 13,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            105472
+          ],
+          [
+            109122,
+            139380
+          ],
+          [
+            142488,
+            150280
+          ],
+          [
+            154072,
+            157583
+          ],
+          [
+            161199,
+            186238
+          ],
+          [
+            205999,
+            211469
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "38,610,097 1,605,219",
+      "quoteFound": false,
+      "sourceComplete": true,
+      "reasoning": "The sources are three KNBS publications hosted on knbs.or.ke — the 2009 census distribution table (total 38,610,097), the 2009 analytical report, and the 2019 Volume I (total 47,564,296) — so both 2009 figures and the 2019 total are published by the bureau and available as downloads on its website.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 14,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage supports that the court could not state the correct census result, but it says nothing about fraud being detected or not established.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 15,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the court's finding that no scrutiny was conducted as per the court order and that the respondent deliberately frustrated the process, resulting in non-compliance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 16,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only states that the respondent claimed full compliance with a scrutiny order, and says nothing about a bureau's verdict, broken rules, or an appeal.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 17,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage indicates that census enumerated results (a count) were called for rather than estimates, but it does not mention the Court of Appeal or constituency boundaries.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 18,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states that the requirements do not justify preventing the Government and other bodies from using projected figures in appropriate circumstances, which supports the claim that projections are allowed for other government work.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 19,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            57101
+          ],
+          [
+            64286,
+            83220
+          ],
+          [
+            87155,
+            101494
+          ],
+          [
+            105472,
+            116813
+          ],
+          [
+            142488,
+            186238
+          ],
+          [
+            201998,
+            211469
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "It should be noted that Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 analytical report explicitly describes the 1999–2009 growth rates of Garissa, Wajir, Mandera and Turkana as \"abnormal\" and \"implausible,\" which supports the claim that the bureau itself flagged the 2000s growth figures as implausible.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 20,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            60304
+          ],
+          [
+            64286,
+            87155
+          ],
+          [
+            109122,
+            186238
+          ],
+          [
+            198194,
+            211469
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "The claim is a fragmentary note about a \"second\" jump in the 2010s that the sources do not mention; the sources give intercensal growth rates (e.g. 2.2% for 2009–19) but nothing attributing a 2010s jump to birth rates.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 21,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage mentions only one litigation in 2010, not two rounds of litigation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 22,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            8000,
+            53114
+          ],
+          [
+            64286,
+            93877
+          ],
+          [
+            101494,
+            120138
+          ],
+          [
+            124126,
+            131689
+          ],
+          [
+            135459,
+            139380
+          ],
+          [
+            142488,
+            190234
+          ],
+          [
+            194234,
+            211469
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "It should be noted that Garissa, Wajir, Mandera and Turkana have abnormal growth rates which are implausible.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The March 2012 KNBS report lists Garissa among four counties with \"abnormal growth rates which are implausible\" and its Table 2.2 gives Garissa an annual intercensal growth rate of 8.6 for 1999–2009.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 23,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            34881
+          ],
+          [
+            49155,
+            139380
+          ],
+          [
+            142488,
+            150280
+          ],
+          [
+            154072,
+            174413
+          ],
+          [
+            178254,
+            190234
+          ],
+          [
+            194234,
+            201998
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "375,968 399,432 618,966 291,075 143,211 1,355,359 365,142 515,959 1,012,236 1,097,816 884,258 596,053 693,354 527,880 942,101 1,622,363 854,991 512,572 223,897 818,539 893,609",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The 2009 figure of 375,968 is Garissa's 1999 population (its 2009 figure is 841,235), and the 3.6% and 8.1% annual growth rates belong to Lamu, not Garissa (whose rates are 9.2% and 3.4%).",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 24,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "03",
+        "02",
+        "04",
+        "01"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ],
+          [
+            12000,
+            139380
+          ],
+          [
+            142488,
+            182238
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "No source contains the quoted phrase or attributes the population increase to rising birth rates; the 2009 report instead attributes growth to high birth rates and declining mortality, and the 2019 report gives no such explanation.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 25,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage draws an adverse inference against the 1st respondent for refusing access and hiding the truth, but it does not state that nobody has been found to have lied.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 26,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states that he testified the 2009 census figures for the North-Eastern region were inflated leading to adjustment by smoothening, matching the claim's substance.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 27,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only lists eight districts and does not mention the planning minister, the year 2009, cancellation of results, or Garissa.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 28,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only states that a judgment was delivered on 7 February 2012 and does not mention the High Court quashing anything.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 29,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage says the statement was made on 21st February 2012 and mentions three counties (Garissa, Mandera, Wajir), not two, and gives no indication that it occurred 14 days after any announcement.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 30,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage supports that other bodies could receive projections (the blanket prohibition was wrong), but it says nothing about May 2016, the Court of Appeal, or constituency boundaries having to use the count.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 31,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only states a finding that 2019 results for \"affected areas\" were incorrect and not legitimate, without mentioning the High Court at Garissa, the date 28 January 2025, or 15 sub-counties across Garissa, Wajir and Mandera.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 32,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage says the 1st respondent failed to allow scrutiny, which is close to the claim, but it does not mention a court-ordered check of a server and tablets or identify the bureau.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 33,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only mentions a one-year period from the judgment date and says nothing about cancelling results or ordering a mini-census.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 34,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage supports that the 2nd, 3rd, and 4th respondents must continue applying the 2009 published census results, but it does not mention the Treasury or specify \"2 commissions.\"",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 35,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage states the court is not in a position to say which was the correct census result, which directly matches the claim's assertion.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 36,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source confirms the date, the status quo order and the \"unusable for official purposes\" wording, but says nothing about \"1 day of the year left,\" which is an unsupported addition.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 37,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            4000
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "NONE",
+      "quoteFound": null,
+      "sourceComplete": true,
+      "reasoning": "None of the sources mentions a museum, a \"mini-census,\" or any event on 24 December 2026; the sources cover the 2009 and 2019 censuses and an IEBC press release dated 27 January 2026.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 38,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "PARTIALLY SUPPORTED",
+      "reasoning": "The passage confirms a court quashed 2019 census results for four named sub-counties, but it says nothing about Garissa having two 2009 populations, the total of seven sub-counties, or a pending appeal.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 39,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage only mentions that the two county governments opposed the appeal in paragraph 27, and says nothing about the 8 districts, the 7 February 2012 judgment, counting of results, or the wider ban being set aside.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 40,
+      "mode": "passage",
+      "notFetched": [
+        "06",
+        "05"
+      ],
+      "verdict": "NOT SUPPORTED",
+      "reasoning": "The passage contains only a single sentence about tablets and devices not being available for scrutiny, with no reference to a 2025 judgment or any of the cited paragraphs.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 41,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "02",
+        "03",
+        "01",
+        "04"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            22555
+          ],
+          [
+            24773,
+            34881
+          ],
+          [
+            49155,
+            150280
+          ],
+          [
+            154072,
+            168252
+          ],
+          [
+            174413,
+            194234
+          ],
+          [
+            205999,
+            211469
+          ]
+        ]
+      },
+      "verdict": "SUPPORTED",
+      "quote": "623,060 661,941 1,025,756",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The figures 623,060 and 1,025,756 appear as Garissa's 2009 and 2019 populations in the 2019 Volume I Table 2.2 (page 7) and Table 2.5 (page 12), and the 2009 census publication lists Garissa as 623,060 on page 2, so the cited figures and page references are consistent with the sources.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 42,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "NOT SUPPORTED",
+      "quote": "Active court cases affected the validity of census data for 14 out of 17 constituencies in the counties of Garissa, Wajir, and Mandera.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The source confirms the 14 affected constituencies but says nothing about the High Court's order naming 15 sub-counties, so that part of the claim is unsupported.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 43,
+      "mode": "passage",
+      "notFetched": [
+        "05",
+        "06"
+      ],
+      "verdict": "SUPPORTED",
+      "reasoning": "The passage lists exactly eight districts covered by the ruling and makes no mention of the figure 375,968.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 44,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": null,
+      "verdict": "SUPPORTED",
+      "quote": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The claim only discloses that the status quo order is reported as the Commission itself describes it, and the source is the Commission's own press release stating the Court of Appeal directed the matter be maintained in status quo.",
+      "servedBy": "deepseek-flash"
+    },
+    {
+      "id": 45,
+      "mode": "full-text",
+      "sourcesUsed": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "07"
+      ],
+      "notFetched": [],
+      "excerpts": {
+        "02": [
+          [
+            0,
+            24773
+          ],
+          [
+            34881,
+            57101
+          ],
+          [
+            75564,
+            109122
+          ],
+          [
+            112871,
+            124126
+          ],
+          [
+            128059,
+            157583
+          ],
+          [
+            172107,
+            182238
+          ],
+          [
+            205999,
+            211469
+          ]
+        ]
+      },
+      "verdict": "NOT SUPPORTED",
+      "quote": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
+      "quoteFound": true,
+      "sourceComplete": true,
+      "reasoning": "The sources confirm the Court of Appeal's status quo order and the pending appeal, but none of them reports on a web search conducted on 24 December 2026 or on the absence of a mini-census or ruling, so the claim's search-based assertions are not supported by the given texts.",
+      "servedBy": "deepseek-flash"
+    }
+  ]
+}

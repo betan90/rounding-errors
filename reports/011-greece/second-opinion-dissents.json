@@ -1,0 +1,48 @@
+{
+  "exhibit": "011",
+  "review": "second-opinion.excerpts.json",
+  "reviewedAt": "2026-12-10T13:02:40.562Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json. On 29 December 2026, after a fact-check, 26 got a second date: half of it was still on the page.",
+  "claims": 29,
+  "supported": 22,
+  "notFullySupported": 7,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 2,
+      "claims": [
+        28,
+        29
+      ]
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 1,
+      "claims": {
+        "14": "The report is titled as a revision of the figures, and gives new ones."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 4,
+      "claims": {
+        "20": "No source listed says which year was assessed for the euro. The line was cut.",
+        "21": "The Commission's other causes, the recession and the election year, were added.",
+        "22": "No source listed has the 20 years. The words were cut.",
+        "26": "No source says that no court found the number wrong. That half went on 4 October 2026. No source says that Eurostat never withdrew the figure either, and in 2012 it published 15.6% for the same year. That half stayed until December."
+      },
+      "firstDisputed": {
+        "20": "2026-10-04T10:02:16.571Z",
+        "21": "2026-10-04T10:02:16.571Z",
+        "22": "2026-10-04T10:02:16.571Z",
+        "26": "2026-10-04T10:02:16.571Z"
+      },
+      "changedOn": {
+        "20": "2026-10-04",
+        "21": "2026-10-04",
+        "22": "2026-10-04",
+        "26": "2026-12-29"
+      }
+    }
+  }
+}

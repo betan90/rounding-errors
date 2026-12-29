@@ -1,0 +1,44 @@
+{
+  "exhibit": "015",
+  "review": "second-opinion.excerpts.json",
+  "reviewedAt": "2026-12-10T13:03:06.985Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 53,
+  "supported": 44,
+  "notFullySupported": 9,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 1,
+      "claims": [
+        24
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 7,
+      "claims": {
+        "4": "The 2 counts are in the statistics office's bulletin.",
+        "6": "The 800,000 is in the report's text. The passage sent was the footnote to it.",
+        "16": "The 19% is in another passage of the same report, quoted for claim 4.",
+        "17": "The regulator's removal of the label is in the regulator's own report.",
+        "29": "The month is on the report's cover.",
+        "39": "The report is the inspectorate's own.",
+        "52": "The 4 figures are in a spreadsheet DeepSeek was sent as unreadable text."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 1,
+      "claims": {
+        "34": "The 3 institutions were this site's own count. The number was cut before the exhibit went live."
+      },
+      "firstDisputed": {
+        "34": "2026-10-10T15:51:20.226Z"
+      },
+      "changedOn": {
+        "34": "2026-10-10"
+      }
+    }
+  }
+}

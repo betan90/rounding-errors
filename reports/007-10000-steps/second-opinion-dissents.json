@@ -1,0 +1,38 @@
+{
+  "exhibit": "007",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:31.344Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 13,
+  "supported": 10,
+  "notFullySupported": 3,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 1,
+      "claims": [
+        12
+      ]
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 1,
+      "claims": {
+        "9": "The Lancet turns scripts away. The fact-checker read the 6,000 to 8,000 in a search engine's copy of the paper."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 1,
+      "claims": {
+        "1": "No source listed had a tracker's goal. The row now names Fitbit, with its help page as the source."
+      },
+      "firstDisputed": {
+        "1": "2026-08-01T08:18:36.160Z"
+      },
+      "changedOn": {
+        "1": "2026-12-29"
+      }
+    }
+  }
+}

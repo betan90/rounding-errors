@@ -1,0 +1,71 @@
+{
+  "exhibit": "About text and /methodology/",
+  "checkedAt": "2026-12-29T02:54:49.369Z",
+  "checkedAtTyped": "2026-12-29T12:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "About: \"From August to 24 December, every exhibit made on the laptop also went to DeepSeek for an independent second opinion, a different model with no memory of the first pass.\"",
+      "source": "Rounding Errors, this museum's own record (the second-opinion files of 001 to 023, 035 and 037 in reports/, and scripts/second-opinion.mjs)",
+      "passage": "2026-08-01T00:27:11.949Z | 001-ireland | second-opinion.json | 20 claims ... 2026-11-05T14:40:18.331Z | 010-self-audit | second-opinion.json | 32 claims ... 2026-12-24T13:36:59.112Z | 037-singapore-haze-index | second-opinion.json | 93 claims ... You will be given the full text of one or more SOURCES, then a CLAIM from an article that cites them.",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 25 exhibits not made in Claude Duet that were live by 24 December has a review dated inside that span, and the script sends DeepSeek the claim with a source or a passage, never the fact-checker's verdict."
+    },
+    {
+      "id": 2,
+      "claim": "About: \"From October it read the full text of each cited source, not the fact-checker's chosen passage\"",
+      "source": "Rounding Errors, this museum's own record (scripts/second-opinion.mjs; the latest review of each of 001 to 023, 035 and 037 in reports/; reports/004-icecream-polio/second-opinion.fulltext.json; the sources/manifest.json of 004 and 010)",
+      "passage": "A claim whose sources couldn't be fetched falls back to passage mode:\n//     the claim and the fact-checker's passage, as before. ... \"reviewedAt\": \"2026-10-23T13:21:18.620Z\" ... \"sourceCharacters\": 0 ... \"mode\": \"passage\" ... \"error\": \"HTTP 503\" ... \"error\": \"HTTP 403\" ... \"status\": \"no-url\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "True of 710 of the 931 claims in those reviews; the other 221, every claim on 004, 010 and 020 among them, were judged on the fact-checker's passage alone, because their source's page could not be fetched or the source had no link. Replace this sentence and the one after it (rows 2 to 4) with: \"From October it read the full text of each cited source that could be fetched and had to quote what it relied on, and a script checked that the quote is really in the source. A source too long to send whole went as the parts that best match the claim. For a claim whose source could not be fetched, it had only the fact-checker's chosen passage.\""
+    },
+    {
+      "id": 3,
+      "claim": "About: \"a source too long to send whole went as the parts that best match the claim\"",
+      "source": "Rounding Errors, this museum's own record (scripts/second-opinion.mjs; second-opinion.excerpts.json of 011, 013, 015 and 023 in reports/)",
+      "passage": "each long\n//     one is sent as excerpts: the 4,000-character parts that best match the\n//     claim's own quoted phrases, figures and rarer words, in document order ... Until 2026-12-10 a long source was cut from\n//     the end instead",
+      "verdict": "SUPPORTED",
+      "notes": "True of every review that stands: the 77 claims on 011, 013, 015 and 023 whose source was first cut from the end were all read again on 10 December with the best-matching parts; the wording in row 2 also frees this line from \"From October\"."
+    },
+    {
+      "id": 4,
+      "claim": "About: \"It had to quote what it relied on, and a script checked that the quote is really in the source.\"",
+      "source": "Rounding Errors, this museum's own record (scripts/second-opinion.mjs, FULLTEXT_PROMPT, PASSAGE_PROMPT and viaPassage)",
+      "passage": "QUOTE: the exact sentence or phrase from the sources that most directly supports or contradicts the claim, copied character for character, or NONE ... Respond in exactly this format, two lines, nothing else:\nVERDICT: SUPPORTED\nREASONING: one sentence.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "Right for the 710 claims read against a source text; the prompt for the 221 judged on a passage asks for no quote, so the script had none to check. The wording in row 2 replaces this sentence too."
+    },
+    {
+      "id": 5,
+      "claim": "About: \"The 2 didn't always agree, and diffing exactly where they didn't is its own small audit, written up in notes.\"",
+      "source": "Rounding Errors, note 001 (src/content/notes/001-second-opinion.md)",
+      "passage": "A third script diffs the 2 verdicts. Across the first 7 exhibits, that produced 67 agreements and 27 disagreements.",
+      "verdict": "SUPPORTED",
+      "notes": "Note 001 is that write-up, for exhibits 001 to 007, with a section added on 28 December 2026 on what it had got wrong."
+    },
+    {
+      "id": 6,
+      "claim": "About: \"The account is now out of credit, and author is too cheap to top it up.\"",
+      "source": "What DeepSeek's API answered on 28 and 29 December 2026",
+      "passage": "29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
+      "verdict": "SUPPORTED",
+      "notes": "Every request on both days was refused for lack of balance, and the remark is the author's own about themself, printed at their request."
+    },
+    {
+      "id": 7,
+      "claim": "About: \"The exhibits that went without a second opinion say so.\"",
+      "source": "Rounding Errors, this museum's own record (src/content/exhibits/ against the second-opinion files in reports/)",
+      "passage": "The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up.",
+      "verdict": "SUPPORTED",
+      "notes": "Of the 40 numbered exhibits only 038, 039 and 041 to 044 have no review in reports/, and each says so in its disclosure."
+    },
+    {
+      "id": 8,
+      "claim": "/methodology/, step \"Second opinion\": \"No review has run since 24 December 2026: the account is out of credit, and author is too cheap to top it up.\"",
+      "source": "Rounding Errors, this museum's own record (the second-opinion files in reports/) and what DeepSeek's API answered on 28 and 29 December 2026",
+      "passage": "2026-12-24T13:36:59.112Z | 037-singapore-haze-index | second-opinion.json | 93 claims ... 28 December, 038: {\"ERROR\":40} ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
+      "verdict": "SUPPORTED",
+      "notes": "037's review of 24 December is the last on file, and the tries since, on all 6 of the new exhibits, were refused for lack of credit."
+    }
+  ]
+}

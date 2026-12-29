@@ -19,6 +19,278 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '011',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The status line: 'the 15.4% has stood since 2010; so has the conviction of the man who published it'. The body ended with the conviction of August 2017 and the Supreme Court's decision of June 2018, which made it irreversible. The closing note said the office's president 'came out of that with a conviction for not circulating the figures to a board first', and that 'Every other exhibit here ends with an institution declining to say what went wrong.' It called the 15.4% 'the one nobody has had to revise', and the body ended with 'Eurostat has never withdrawn them'. The body gave 'conspired among themselves, and with international agencies (i.e. Eurostat and the IMF), to artificially inflate the public deficit figures' as the felony charge. The source list had 'the 2016 defamation conviction and 1-year suspended sentence'.",
+    whatWasWrong:
+      "The conviction did not stand. Greece's Supreme Court annulled it on 11 August 2026, 54 days before the exhibit went live, because the court of 2017 had 'wrongly interpreted and applied' the law. In March 2023 the European Court of Human Rights had ruled that the Supreme Court had not given Andreas Georgiou a fair hearing. The 15.4% did not stand either. Eurostat's releases of April and October 2012 have 15.6% for 2009, and its database has 15.4% again today. The quoted words are the source's account of public accusations by former board members and politicians. The charge was falsifying the deficit. The same source says that the Supreme Court annulled the defamation conviction in December 2017. The line on every other exhibit was wrong too: in exhibit 003 a governor says what went wrong.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-10-04. Its only source on the courts was a chronology that stops in November 2019. The fact-check and DeepSeek compared the conviction with that page, and passed it. Neither was asked whether anything had happened since, and the status line was not on the list of claims they checked. Both passed the line on the charge too (claim 23). DeepSeek did object to 'Eurostat has never withdrawn it' (claim 26), 3 times from 2026-10-04, because no source says so. The other half of that sentence was fixed on the first day.",
+    whatItSaysNow:
+      "The status line says that the conviction was annulled in August 2026. The body and the closing note have the Supreme Court's decision, and the body has the European Court's. Both have sources of their own, and the chronology is marked as ending in 2019. The status line and the body give the 15.4% as Eurostat's figure today, and the closing note has the 15.6% of 2012. The accusation and the charge are apart, and the defamation conviction comes with its annulment. The line on every other exhibit is gone.",
+    caughtBy:
+      "The main session, on 2026-12-28, searching for later rulings after finding that exhibit 002 had left one out. The fact-checker, on 2026-12-29, for the 15.6%, the charge and the defamation conviction.",
+  },
+  {
+    exhibit: '017',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of the 2 figures for 2010, £5.6 billion and £4,370m: 'ONS does not attribute the difference.' The disclosure called the comparison with 40 weeks of 52 'this site's arithmetic, not ONS's'. The MNC8 figures were from the release of 31 October 2025, which the exhibit called the last.",
+    whatWasWrong:
+      "ONS does attribute it. Its article of 30 June 2016 on Blue Book 2016 says the assumed weeks worked per year were cut from 52 to 40, 'a reduction of 23.0% to current price levels in all periods'. Its old files show the drop: £5,580m for 2010 in the release of 30 October 2015, £4,336m in the next, of 29 July 2016. And on 30 October 2026, 7 days after the exhibit went live, ONS released the series again. That release goes to 2025 and changes 19 of the 40 years the chart plotted.",
+    howItGotHere:
+      "The brief said ONS 'does not state that this is the whole difference'. The first draft made that 'does not attribute the difference'. The fact-checker marked the line supported in all 4 rounds, because no ONS page it had fetched linked the 2 figures. DeepSeek marked it not supported twice before the exhibit went live, because the passages it was shown did not say so. It disputed it again 20 minutes after, with the full texts, citing Blue Book 2016 (claim 13, reports/017-illegal-gdp/second-opinion.fulltext.json). The line stayed. The MNC8 figures were right on the day. After that the only routine check on a source is that its link still opens.",
+    whatItSaysNow:
+      "The body and the note under the table give ONS's reason, 52 weeks cut to 40, and the body gives ONS's 23.0% and the 2 old files. The chart and the figures are those of the release of 30 October 2026: 2010 at £4,371m, 2019 at £5,929m, 2020 at £4,064m and 2025 at £6,546m. The comparison the exhibit called its own arithmetic is gone.",
+    caughtBy:
+      'The main session, which saw the newer release on 2026-12-24 while trying out a check on whether the sources of published exhibits have moved, and the fact-checker, which found the article of 30 June 2016 on 2026-12-28 while checking the update.',
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The auditor checks 'each exhibit against its own sources and the corrections log'. 21 of the 40 exhibit pages, under 'How this exhibit was made', said it too: 'Every 4 sessions an auditor agent rechecks the whole site against its own sources and reports what no longer holds'.",
+    whatWasWrong:
+      "The auditor is not asked to read the sources again. It checks that each exhibit agrees with what its own source list says, and that every source link still opens. A source that has changed since passes both.",
+    howItGotHere:
+      "The first line is as old as the page, 2026-10-10. The second came on 2026-12-11. Exhibit 017 shows the difference: ONS released its series again on 2026-10-30, and the next 4 audits did not mention it.",
+    whatItSaysNow:
+      "The auditor checks 'each exhibit against what its own source list says and the corrections log'. The exhibit pages that have the line now say: 'an auditor agent checks that the whole site still agrees with itself and that every source link still opens'.",
+    caughtBy: 'The fact-checker, checking the correction to exhibit 017 on 2026-12-28.',
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of DeepSeek, in the entry for scripts/second-opinion.mjs and in the history row 'A second opinion that reads the source': 'through exhibit 017 it never caught an error the fact-checker missed.' The history row went on: 'Rerun on 407 claims, it found 1'.",
+    whatWasWrong:
+      "It had caught 2. On 2026-08-11 it marked not supported a line of exhibit 008, that the researchers who questioned Indonesia's figure had said nobody lied. On 2026-10-23 it did the same with a line of exhibit 017, that ONS does not explain a drop in its own figure. The fact-checker had passed both, and both were wrong. In the rerun it did not fully support 98 of the 407 claims, and 21 of those were corrected in December 2026. The fact-checker had passed 6 of the 21.",
+    howItGotHere:
+      "The lines were written on 2026-10-23, in commits 59f09ad and d596c66, 80 minutes after DeepSeek's first objection to 017. Nothing on file shows that the 98 had been gone through.",
+    whatItSaysNow:
+      "The entry: 'DeepSeek got only the passage the fact-checker chose until 23 October 2026, and even so it marked down 2 wrong lines the fact-checker had passed, in exhibits 008 and 017.' The history row: 'Rerun on 407 claims, 331 of them with source texts, it did not fully support 98. 1 find was fixed that day', and '21 more were corrected in December 2026'.",
+    caughtBy: 'The main session, on 2026-12-28, counting what had become of every claim DeepSeek had not supported.',
+  },
+  {
+    note: '001',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of the 27 disagreements between the fact-checker and DeepSeek on exhibits 001 to 007: '1 disagreement wasn't noise.' That 1 was a line of exhibit 003 that DeepSeek had passed. Of DeepSeek: 'On the one substantive judgment call it made, it was wrong'.",
+    whatWasWrong:
+      "12 more of the 27 are lines corrected in December 2026, in exhibits 002, 003, 004, 006 and 007. DeepSeek had marked 9 of the 12 not supported, and 1 of those was a judgment call it got right. Of exhibit 004 it wrote: 'The passage states 2,516 cases in 1948, not 2,498 as claimed.' The state's own report has 2,516.",
+    howItGotHere:
+      'The note was written on 2026-08-03 from the 2 sets of verdicts. It asked why the readers differed, not whether the lines were right. The fact-checker had marked all 12 supported in part.',
+    whatItSaysNow:
+      "The text of 2026-08-03 stands, with a section at its foot, 'Added on 29 December 2026', that says it was wrong about the noise and gives the 12 and the 9.",
+    caughtBy: 'The main session, on 2026-12-28, counting what had become of every claim DeepSeek had not supported.',
+  },
+  {
+    note: '006',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid: "Of the 3 pitched headline figures that changed before publication: '1 was the museum's own $5 million rounding.'",
+    whatWasWrong:
+      "$5 million is half of that change. The pitch gave Bangladesh's exports as $33.67 billion, the bank's figure is $33.675 billion, and the title says $33.68 billion. From pitch to title that is $10 million.",
+    howItGotHere:
+      'The note took the figure from exhibit 030, whose closing note had the same mistake. 030 was corrected on 2026-12-23. The note was corrected that day for another line, and this one stayed.',
+    whatItSaysNow:
+      "'1 was the museum's own rounding, $5 million too low in the pitch and $5 million too high in the title.' The disclosure says so too.",
+    caughtBy: 'The main session, going back over what the 2026-12-23 fixes had left on 2026-12-28.',
+  },
+  {
+    exhibit: '001',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "On whose assets moved to Ireland, €300 billion of them, 'most of it Apple's IP': 'the Apple attribution is independently documented in Apple's own 2018 restructuring disclosures.'",
+    whatWasWrong:
+      "That source had no title and no link. Claude looked for it on 2026-12-28 and found no such document. Of the other sources on the page, Euronews says the wave came from multinationals, 'particularly Apple', and gives no share. Ireland's statistics office may not name the company.",
+    howItGotHere:
+      "The first fact-check, on 2026-08-01, marked the line not supported, because it listed no source. The fix of 2026-08-03 added this one. DeepSeek marked the line not supported on 2026-10-23, with the full texts, and nothing changed.",
+    whatItSaysNow:
+      "Apple's part is given as 'an estimated $240 billion (€217.4 billion)', by the analysis of an economist at University College Cork, Seamus Coffey. The source is the Irish Times of 13 September 2024.",
+    caughtBy:
+      "The fact-checker, on 2026-08-01. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported.",
+  },
+  {
+    exhibit: '002',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "'Provincial statistical offices, which Buenos Aires didn't control, quietly published their own, higher inflation numbers.' And of the IMF's managing director, when the censure was lifted: she 'called Argentina's CPI and GDP data, for the first time since 2011, consistent with its obligations as a member'. The change of government 'installed a new INDEC leadership and let the IMF run technical missions'. 'Research estimated the discrepancy saved the government about US$6.8 billion.' The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "The first line had no source. The second had the wrong speaker: the finding on the CPI and GDP data was the Executive Board's, in the same press release, 16/497. The managing director, Christine Lagarde, spoke of extraordinary efforts 'to strengthen the national statistics agency', which the page gave as 'to rebuild the agency'. The new leadership had no source, and the source for the IMF shows 1 mission. The US$6.8 billion is the estimate of 1 research firm in Buenos Aires, as the page's own source said. And the exhibit went live on 2026-07-11, before its archived check of 2026-08-01.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-07-11. The first fact-check, on 2026-08-01, marked the first not supported. It marked the second supported in part, because the IMF's site had refused its reader, and the US$6.8 billion in part, because the page did not say whose estimate it was. DeepSeek marked the first not supported that day and again on 2026-10-23. The fixes of 2026-08-03 went to 4 other exhibits, and there is no record of a decision on these lines.",
+    whatItSaysNow:
+      "12 provinces had price offices of their own, which averaged 27.5% for the 12 months to January 2011, against INDEC's 10.3%. The source is MercoPress, 22 March 2011. Lagarde is quoted, and the finding is the Board's. The IMF's mission has a source, the new leadership is gone, and the US$6.8 billion has the firm's name. The disclosure dates the check to after publishing.",
+    caughtBy:
+      "The fact-checker, on 2026-08-01, and DeepSeek. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported. The audit of 2026-12-28 raised the US$6.8 billion, which DeepSeek had supported, and the disclosure (findings 1 and 8).",
+  },
+  {
+    exhibit: '002',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The status: 'resolved (censure lifted 2016)'. Under 'Who lied': 'The IMF's answer is the only one that matters for this exhibit, because it's the only one delivered through a formal process rather than an opinion.' The closing note: 'a single number that a private citizen went to prison-length trial over'. Of a judge's charge in 2013: 'A domestic reckoning arrived before the international one did.' And, as fact: 'Her boss, Commerce Secretary Guillermo Moreno, wanted the numbers reported to his own criteria; she wouldn't, so he found an economist who would.'",
+    whatWasWrong:
+      "A criminal court had answered as well. On 7 August 2024 it convicted Moreno and Beatriz Paglieri, who had replaced Bevacqua, over the price index of 2006 and 2007. An appeals court upheld it in 2025, and in July 2026 ordered a new ruling on whether the case had run out of time. The people on trial were officials. The IMF's censure, of February 2013, came before the judge's charge, of September 2013. And the account of Bevacqua's replacement is the charges'. The prosecution said that Moreno had no direct authority over the statistics office.",
+    howItGotHere:
+      "The lines are from the exhibit's first version, 2026-07-11. The Buenos Aires Times report, which has the sentence in its headline, was added as a source on 2026-07-25 for Bevacqua's replacement, and the page did not mention the verdict. The fact-checker and DeepSeek ask whether a source says what the page says. Neither is asked what a source says that the page leaves out.",
+    whatItSaysNow:
+      "The status says that a criminal case is still open. 'Who lied' has the conviction, the appeal and the order of July 2026, and the verdict has them in short. The replacement of Bevacqua is given as the charges have it. The charge of 2013 has its month, and is no longer said to have come first. The closing note has 2 officials convicted.",
+    caughtBy:
+      "The main session, on 2026-12-28, reading the exhibit's sources again.",
+  },
+  {
+    exhibit: '003',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of Li Keqiang: 'the province's GDP figures were essentially \"man-made\"'. Of the statistics bureau, NBS, in 2019: it 'took the job in-house'. Of the gap: 'It worked, by the metric the site can actually check: the provincial-sum-versus-national-total gap that used to run in the trillions has since narrowed close to zero.' Of 1 county's revenue for 2013: a national audit 'corrected it to 1.1 billion'. The 15 fraud cases, with 'more than 10 people' punished in each, were credited to China Daily, 25 April 2017. The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "The third line had no source. The first had none for the cable or the ambassador, and SinoInsider, already in the list, has the remark as being about China's GDP figures. NBS works out each province's figure together with the provincial bureau. The site had not checked the gap: the note where the chart would be said that no clean series had been verified. The county's figure is under 1.1 billion, from a local economist. And the China Daily article could not be found. The 15 cases are right, and are the bureau's own. Its words for the people are 10 or more in each, not more than 10. And the exhibit went live on 2026-07-12, before its archived check of 2026-08-01.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-07-12. The first fact-check, on 2026-08-01, marked 4 of these 5 lines supported in part, for want of a source it could open. DeepSeek marked the same 4 not supported that day and on 2026-10-23. Both marked the fifth, 'took the job in-house', supported, on a news report of 2017 about what the bureau planned. The fixes of 2026-08-03 took the lines marked not supported, and left these.",
+    whatItSaysNow:
+      "The cable is cited and quoted as it reads. The province's figures are worked out jointly, and the bureau's 2021 yearbook says the provinces add up to slightly less than the whole. The county's figures come from the Central News Agency, relaying the People's Daily. The 15 cases come from the bureau's own page of its head's words on 12 March 2017. The disclosure dates the check to after publishing.",
+    caughtBy:
+      "The fact-checker, on 2026-08-01, and DeepSeek, for 4 of the 5 lines. The main session acted on them on 2026-12-28, going back over every claim DeepSeek had not supported, and added the fifth, 'took the job in-house', which neither had questioned. The disclosure is finding 8 of the audit of 2026-12-28.",
+  },
+  {
+    exhibit: '003',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The table: national GDP of 67.7 trillion yuan in 2015, 72.5 trillion for the 31 provinces, and a gap of '4.8 trillion yuan, or about 1 entire Jiangsu province'. Of Liaoning's false figures: 'The consequences were real and are documented by China's own Communist Party disciplinary process: the province's former party secretary, who held the post while the fabrication occurred, was removed from every public position and expelled from the party.' The verdict: 'punished by China's own party disciplinary body', and the accounts inconsistent 'for at least a decade'. The closing note: '31 local governments independently deciding, in the same direction, that reality could wait until the promotion came through'.",
+    whatWasWrong:
+      "Jiangsu's GDP in 2015 was 7.0 trillion yuan, so the gap was not 1 Jiangsu. The 67.7 and the 72.5 are the totals the press had in early 2016. The statistics bureau's 2016 yearbook has 68.6 for the country and 72.3 for the provinces: a gap of 3.7, which is about 1 Henan. The expulsion was not for the data. The party's notice, of 10 August 2016, gives responsibility for vote-buying in the province's elections, eating and drinking at public expense, and money taken for favours, and says nothing about figures. The decade had no source. Neither did what 31 governments had decided.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-07-12. The table came from 1 secondary source, SinoInsider, which makes the Jiangsu comparison itself, and was never set beside the bureau's own tables. The expulsion came from Caixin's report on the false data, which says that 'The case also directly led' to it. That case is the vote-buying one. The fact-checker and DeepSeek passed both lines (claims 3 and 8).",
+    whatItSaysNow:
+      "The table has the yearbook's 68.6, 72.3 and 3.7 trillion, and Henan. The bureau's first figure, 67.7, is in the note. The body says that the province's party secretary until 2015 had been expelled 5 months before the admission, what the party's notice gives as reasons, and that it does not mention the data. The verdict has the governor's admission, and the 5 years the yearbook covers. The closing note counts the provinces and leaves out what they decided.",
+    caughtBy:
+      "The main session, on 2026-12-28, reading the exhibit's sources again and then the statistics bureau's yearbook.",
+  },
+  {
+    exhibit: '004',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "'Through the summer of 1949, residents were urged over radio and in print to give up sweets before polio season arrived. Sugar consumption in the state reportedly fell by around 90%. And polio cases fell by roughly the same amount, from 2,498 to 229.' The ledger called the 90% 'Sandler's self-report', and its note said 'The sugar figure has exactly 1 source: Sandler himself.' Both case counts were 'as attributed to the NC State Health Department'. The body also said that a severe epidemic year 'is followed by a mild one almost regardless of what anyone does'.",
+    whatWasWrong:
+      "Sandler's book, this exhibit's own source, says twice that 'There was no diet campaign during 1949', and gives no percentage for sugar. The 1949 radio warning, the 90%, the 2,498 and the 229 are all in a later account of the story, which is now linked. The State Board of Health's report for 1948 to 1950 has 2,516 cases in 1948. The line on mild years had no source. The source list also dated Sandler's rabbit paper to 1940. It is from 1941.",
+    howItGotHere:
+      "The exhibit was drafted from later accounts, before the fact-checker existed. The fact-check of 2026-08-01 found that no source gave an exact 90%, then called the figure correctly labelled. DeepSeek marked it not supported the same day, and the line stayed. The correction of 2026-11-14 took a case count from the book's section on 1949 and missed the line on the campaign in the same section.",
+    whatItSaysNow:
+      "The campaign is in August 1948. The ledger and the chart use the state's 2,516 for 1948 and the federal 214 for 1949 that the book quotes, and the drop is still 91%. The 90% is labelled as a later telling, and the closing section sets it beside what the book says. A federal review of 1953, on where the epidemics of 1949 were, replaces the line on mild years.",
+    caughtBy:
+      "The fact-checker and DeepSeek, both on 2026-08-01. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported.",
+  },
+  {
+    exhibit: '005',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of the TV series Beyond Scared Straight: 'It ran for years. The program's television arm has now outlived its evidence base by more than a decade'. The status: 'the evidence closed in 2013; the franchise did not'. The verdict, of the claimed 80 to 90%: 'it built a 38-state policy before anyone was allowed to check it.' The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "The series ended. A report of 5 June 2015 has its ninth season, starting on 25 June, as the last. That is 2 years after the 2013 review, not more than 10. No source says that anyone was kept from checking the figure, and the 38 counts states and foreign countries together. And the exhibit went live on 2026-07-17, before its archived check of 2026-08-01.",
+    howItGotHere:
+      "The lines are as old as the exhibit. Its only source on the series was a review of the first episode, from January 2011. None of these lines was on the list of claims that the fact-checker and DeepSeek checked.",
+    whatItSaysNow:
+      "The series ran for 9 seasons, and the last began in 2015, 2 years after the 2013 review and 33 after Finckenauer's book. The verdict says the figure was good enough for some 38 states and foreign countries to copy the program. The disclosure dates the check to after publishing.",
+    caughtBy:
+      "The main session, on 2026-12-28, looking in every exhibit for lines that had gone out of date. The disclosure is finding 8 of the audit of 2026-12-28.",
+  },
+  {
+    exhibit: '006',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "'From 2007 it went looking for a new curriculum and ultimately replaced its original lecture-a-cop format with an externally developed, evidence-based program. The brand survived by swapping out everything inside the brand.' The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "Police officers still teach the new program. CrimeSolutions, the Justice Department's ratings site, reviewed 3 studies of it and rated the evidence inconclusive in all 3, so 'evidence-based' said too much. And 2007 was not the start: GAO, already among the sources, has the University of Akron revising the lessons for older pupils in 2002. The launch out of the Los Angeles Police Department had no source; the year, 1983, was already in the GAO report. The exhibit went live on 2026-07-25, and its archived check is dated 2026-08-01.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-07-25. The first fact-check, on 2026-08-01, marked the line on the new curriculum supported in part, because its 1 source, a law review note, reached it as garbled text, and the launch in 1983 in part, because it found no listed source for it. DeepSeek marked the line on the new curriculum not supported that day and on 2026-10-23. There is no record of a decision on it.",
+    whatItSaysNow:
+      "The 2002 revision, the search of 2007, the choice of keepin' it REAL in 2009, who built it, who teaches it, and the 3 ratings. The law review note is linked and was read. CrimeSolutions is a new source, and has 1983 too. The disclosure says the exhibit makes no claim that the new program works, gives the note's view that lost funding seemed to prompt the change more than the research did, and dates the check to after publishing.",
+    caughtBy:
+      "The fact-checker, on 2026-08-01, and DeepSeek. The main session acted on it on 2026-12-28, going back over every claim DeepSeek had not supported. The disclosure is finding 8 of the audit of 2026-12-28.",
+  },
+  {
+    exhibit: '007',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The status: 'now enforced daily by several hundred million wrists'. The table: 'The daily goal on your tracker', 10,000 steps, with 'The most repeated number in personal fitness' in the note under it. The chart: 'The other is on your watch.' The body: the figure spread 'onto every fitness tracker sold, none of which cite a source', and '10,000 ships as the default goal on the major fitness trackers'. In 1965 it was picked, among other reasons, 'because it fit the device's dial'. The pedometer 'sold extremely well', and 'A 1965 Japanese sales figure' is now enforced.",
+    whatWasWrong:
+      "None of these had a source. Google's help page gives 10,000 steps as the default goal on a Fitbit, and this site has checked no other tracker. No source listed has the several hundred million, the most repeated, the dial or the sales. And 10,000 was part of a product's name, not a count of its sales.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-08-01. That day the fact-checker marked the table's row supported in part and DeepSeek marked it not supported, as it did again on 2026-10-23. There is no record of a decision on it. The other lines were not on the list of claims they checked.",
+    whatItSaysNow:
+      "The status, the table, the chart and the closing section name Fitbit, with Google's help page as the source. The reasons for 10,000 are the ones a Harvard epidemiologist gives in Popular Science: it sounds good, it is easy to remember, and its character looks a little like a person walking. The rest is gone.",
+    caughtBy:
+      "DeepSeek, the table's row, on 2026-08-01. The main session acted on it on 2026-12-28 and found the rest then.",
+  },
+  {
+    exhibit: '008',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Under 'Who lied': 'Nobody, and the researchers who raised it went out of their way to say so.' The closing note: '5 organisations measuring the same trees, each correct'. The chart: '5 ways of measuring the same forests.' The table: 'Range across all available datasets'. Of Global Forest Watch: it 'includes plantations, and excludes young secondary forest'.",
+    whatWasWrong:
+      "The researchers did not say so. The article the exhibit cites opens with them calling out the government's 90% and 'pointing to cherry-picked data and a skewed baseline'. 1 co-author said 2015 was 'not necessarily incorrect' as a baseline, and also that it gives the largest possible decline. No source counts 5: they say several data sets. And the line on Global Forest Watch joined 2 of its measures. Tree cover loss includes plantations. The primary forest figures leave out plantations and young secondary forest.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-08-12. That day the fact-checker marked the first 4 supported, reaching 5 by counting the researchers, and the line on Global Forest Watch supported in part, as 'a real but minor accuracy slip'. DeepSeek marked the first not supported about 2 hours before the exhibit went live, and the first and the count of 5 on 2026-10-23, with the full texts. There is no record of a decision on any of them.",
+    whatItSaysNow:
+      "'Nobody' stands as this museum's answer. The page gives what the co-author said on both sides: no official baseline year, the largest possible decline, a choice that was likely strategic, and not necessarily incorrect. The counts say 'several', and the range is across the datasets the researchers compared, in the table and in the chart. Global Forest Watch's 2 measures are apart.",
+    caughtBy:
+      "DeepSeek, the first line on 2026-08-11 by UTC and the count of 5 on 2026-10-23. The main session acted on both on 2026-12-28, going back over every claim DeepSeek had not supported, and found the table's label then. The line on Global Forest Watch: both reviewers, in part, in their first checks, and the audit of 2026-12-28 (finding 3).",
+  },
+  {
+    exhibit: '009',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Under $285.6bn and $509.9bn: 'The increase was 89.2%. It happened in a single announcement, on a Friday'. The chart had '+89.2%' between the same 2 dollar figures. The body: 'On 4 April 2014, Nigeria's Statistician General announced' it. Of the second rebasing: 'Nominal GDP for 2024 rose 34.4%, from about $188bn to about $243bn.' And: 'The 2019 base year was chosen, per the NBS, because it was the last stable year before the pandemic.' And: 'Nigeria remains Africa's fourth largest economy, behind South Africa, Egypt and Algeria'. The disclosure: 'Every figure was checked against the linked primary source before publishing.'",
+    whatWasWrong:
+      "Both percentages are rises in naira: N42.4 trillion to N80.2 trillion for 2013, and N277.5 trillion to N372.8 trillion for 2024. The dollar figures they were printed with rose 79% and 29%. The bureau's statement is dated 6 April 2014, a Sunday. And the bureau's reason for 2019, as its document gives it, is 'the relative stability of the domestic economy'. It does not give the pandemic as one. Fourth is Nigeria's rank on the figures for 2024. The IMF's figures of October 2026 have it third for 2025 and 2026, ahead of Algeria. And the archived check could not open the African Development Bank, Africa Check or Daily Trust.",
+    howItGotHere:
+      "The lines are as old as the exhibit, 2026-08-12. The African Development Bank's release prints the 89.2% beside the 2 dollar totals and dates the announcement to Friday 4 April, and the exhibit followed it. The chart's code has said since that day that the 89.2% was worked out in naira and does not match the 2 bars. The page did not say it. Both reviewers were shown the 34.4% with its dollar figures, and neither objected to the sum: the fact-checker marked the line supported in part and DeepSeek not supported, both because Africa Check's page turns scripts away. The rank is Africa Check's too, from August 2025, a year before the exhibit.",
+    whatItSaysNow:
+      "The table's note and the chart say that the 89.2% is in naira, and give the 79% in dollars and the 2 exchange rates. The body says 89%, in naira. The 34.4% is in naira too, with 29% for the dollars. The date is 6 April, a Sunday. The bureau's reason is quoted. The rank has its year, with the IMF's after it. The bureau's statement of 2014, its highlights of 2025 and the IMF's figures are new sources. The disclosure says what was checked when.",
+    caughtBy:
+      "A second Claude agent, for the 34.4%, on 2026-12-28, sorting a sample of DeepSeek's objections again. The main session found the rest the same day, at the bureau's own documents. The fact-checker, on 2026-12-29, for the rank and the disclosure.",
+  },
+  {
+    exhibit: '010',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The title: '9 exhibits, 127 figures, 2 of them wrong'. The ledger: 'Wrong on the facts', 2. The closing note: 'Its arithmetic held: 2 errors in 127 claims, both of them dates', and 'this museum's own scoreboard records fraud twice: Argentina's IMF censure and Liaoning's party disciplinary ruling.' The body: '2 of the 43 were wrong on the facts', and the 16 claims whose source could not be retrieved 'were confirmed by search corroboration instead of a quoted passage.'",
+    whatWasWrong:
+      "2 is the number the fact-checker called wrong in August 2026. It is not the number that were wrong. Of the claims it had marked partially supported, at least 7 turned out to be wrong when the sources were read on 2026-12-28. Exhibit 004 credited the state with a 1948 polio count that is not the one in the state's own report, and Sandler with a sugar figure that is not in Sandler's book. Exhibit 003 gave a local economist's account of a county's audited revenue as fact, and gave Li Keqiang's remark on GDP figures as a remark on 1 province's. Exhibit 002 gave a finding of the IMF's Board to its managing director. Exhibit 009 printed 2 rises in naira beside figures in dollars. Of the claims it had marked fully supported, at least 5 were wrong, in exhibits 003, 008 and 009. 1 of them is behind the line on fraud: Liaoning's party secretary was expelled for vote-buying and bribes, not for the data. And of the 16, search confirmed 13. The fact-check of this exhibit on 2026-11-05 had said that at least 2 were not confirmed.",
+    howItGotHere:
+      "The exhibit counted the verdicts in the archived reports and took 'partially supported' to mean right but badly sourced. The sources were not read again to see.",
+    whatItSaysNow:
+      "The title says '2 called wrong'. The 2 are the fact-checker's, on the first pass, and the closing note says that going back to the sources found more. 13 of the 16 are described as confirmed by search and 3 as not. All of the first 9 exhibits have entries on this page, not 5. The line on fraud names the court's conviction and the governor's admission.",
+    caughtBy: 'The main session, on 2026-12-28, going back over every claim DeepSeek had not supported.',
+  },
+  {
+    exhibit: '020',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The title: '9 exhibits, 340 claim checks, 4 of them wrong'. The ledger: 'Wrong on the facts, all in drafts', 4. The verdict: 'all 4 claims wrong on the facts were fixed before their exhibits went live.'",
+    whatWasWrong:
+      "4 is the number the fact-checker called wrong on its first pass. It is not the number that were wrong. At least 4 claims marked supported on that pass were wrong or out of date, and went live: in exhibit 011 the conspiracy with Eurostat and the IMF as part of the charge, and a conviction that had been annulled (claims 23 and 25), and in exhibit 017 the line that ONS does not attribute the difference, which was in 2 places (claims 11 and 15 of the first round).",
+    howItGotHere:
+      "The exhibit counted the verdicts in the archived reports, as exhibit 010 had. The sources were not read again to see. Exhibit 010's title had the same fault, and is corrected on the same day.",
+    whatItSaysNow:
+      "'4 called wrong', in the title, and the same in the ledger, the verdict and the body. The closing note says that going back to the sources found at least 4 more.",
+    caughtBy: 'The fact-checker, on 2026-12-29, checking the corrections on this page.',
+  },
+  {
+    page: '/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "The About sidebar, on every page, of DeepSeek: 'Since October it reads the full text of each cited source, not the fact-checker's chosen passage; a source too long to send whole goes as the parts that best match the claim. It has to quote what it relied on, and a script checks that the quote is really in the source.' And on /methodology/: 'The sources are fetched in full, and DeepSeek checks every claim against them'. And on 33 exhibit pages, under 'How this exhibit was made': 'A script downloads the full text of each source, then asks DeepSeek to check the same claims'.",
+    whatWasWrong:
+      "Not every source could be fetched. For 221 of the 931 claims in the latest reviews of the exhibits made on the laptop, 001 to 023, 035 and 037, DeepSeek had only the fact-checker's passage, and was asked for no quote. That includes every claim of exhibits 004, 010 and 020. And the reviews have stopped: the account is out of credit, and author is too cheap to top it up.",
+    howItGotHere:
+      "The line on /methodology/ came with the full-text reviews, in commit 59f09ad on 2026-10-23, the sidebar's in c4310ec on 2026-11-05, and the exhibit pages' in 93a4705 on 2026-12-11. All 3 described the usual case. The script's own entry on /methodology/ has said since 2026-10-23 that a claim whose source could not be fetched falls back to the passage.",
+    whatItSaysNow:
+      "The sidebar: 'From October it read the full text of each cited source that could be fetched', and 'For a claim whose source could not be fetched, it had only the fact-checker's chosen passage.' The step and the history row on /methodology/ say the same, and so do the exhibit pages. The sidebar and the step also say that the reviews stopped on 24 December, and why.",
+    caughtBy: 'The fact-checker, on 2026-12-29, checking the new line on DeepSeek.',
+  },
+  {
     exhibit: '035',
     dateCorrected: new Date('2026-12-24'),
     whatItSaid: "The closing note: 'For 1 July 2026 both institutions round to 8 billion.'",

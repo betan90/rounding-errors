@@ -1,0 +1,45 @@
+{
+  "exhibit": "022",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-12-10T07:34:16.204Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 50,
+  "supported": 42,
+  "notFullySupported": 8,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 5,
+      "claims": [
+        8,
+        12,
+        37,
+        40,
+        50
+      ]
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 1,
+      "claims": {
+        "46": "The page numbers are those of the PDF, with the printed ones in brackets, and the line says so."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 2,
+      "claims": {
+        "39": "The words \"even for what it counted\" were this site's inference. They were cut before the exhibit went live.",
+        "48": "The report was called undated, and only its first pages had been read for a date. The line now says \"on any page read\"."
+      },
+      "firstDisputed": {
+        "39": "2026-12-10T07:34:16.204Z",
+        "48": "2026-12-10T07:34:16.204Z"
+      },
+      "changedOn": {
+        "39": "2026-12-10",
+        "48": "2026-12-10"
+      }
+    }
+  }
+}

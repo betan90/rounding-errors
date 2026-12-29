@@ -32,7 +32,9 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1448384"
     urlLabel: "pmc.ncbi.nlm.nih.gov"
   - name: "US General Accounting Office"
-    text: "Youth Illicit Drug Use Prevention: DARE Long-Term Evaluations (GAO-03-172R, 2003): 6 evaluations, no statistically significant differences in illicit drug use."
+    text: "Youth Illicit Drug Use Prevention: DARE Long-Term Evaluations (GAO-03-172R, 2003): 6 evaluations, no statistically significant differences in illicit drug use; the University of Akron's revision of the middle and high school curricula, under way in 2002."
+    url: "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-172R/html/GAOREPORTS-GAO-03-172R.htm"
+    urlLabel: "govinfo.gov"
   - name: "Rosenbaum and Hanson"
     text: "Assessing the Effects of School-Based Drug Education: A Six-Year Multilevel Analysis of Project D.A.R.E., Journal of Research in Crime and Delinquency 35(4) (1998): urban and rural students showed some benefit; suburban DARE graduates showed small but significant increases in drug use versus suburban controls, the so-called boomerang effect."
     url: "https://journals.sagepub.com/doi/10.1177/0022427898035004002"
@@ -44,9 +46,15 @@ sources:
   - name: "Priceonomics"
     text: "DARE: The Anti-Drug Program That Never Actually Worked: the 2000 Department of Education evidence audit; the Surgeon General's observation that DARE's popularity persisted despite evaluations consistently showing little or no deterrent effect."
   - name: "Boston University Law Review"
-    text: "Truth or DARE note: the 2007 decision to seek a new curriculum."
-disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. Fairness note kept on purpose: DARE is the rare institution in this museum that eventually acted on its own null results and replaced its curriculum. The exhibit is about the 20 years before that."
-correctionNote: "This exhibit was corrected on 2026-07-25. Details on the corrections page."
+    text: "Keenan Hunt-Stone, \"Truth or DARE? Rethinking School Drug Education in America\", 104 B.U. L. Rev. 1479 (2024): the 2007 search for a new curriculum, the choice of keepin' it REAL, its origin with university researchers, and its use by police officers."
+    url: "https://www.bu.edu/bulawreview/files/2024/11/HUNT-STONE.pdf"
+    urlLabel: "bu.edu (PDF)"
+  - name: "CrimeSolutions, National Institute of Justice"
+    text: "Program profile, Drug Abuse Resistance Education (DARE) (1983-2009): developed in 1983 by the Los Angeles Police Department with the school district; keepin' it REAL adopted for middle schools in 2009, taught exclusively by law enforcement officers; the 3 studies of it reviewed, all rated \"Inconclusive Evidence\"."
+    url: "https://crimesolutions.ojp.gov/ratedprograms/drug-abuse-resistance-education-dare-1983-2009"
+    urlLabel: "crimesolutions.ojp.gov"
+disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source where one is linked; the archived check is dated 2026-08-01, after publishing, and what it found is on the corrections page. Fairness note kept on purpose: DARE is the rare institution in this museum that eventually replaced the curriculum its evaluations had found did not work. The law review note linked here says lost funding seemed to prompt that more than the research did. The exhibit is about the years before that, and makes no claim that the new one works."
+correctionNote: "This exhibit was corrected on 2026-07-25 and 2026-12-29. Details on the corrections page."
 ---
 
 ## The incident
@@ -63,4 +71,4 @@ The definitive arithmetic arrived in a 2004 meta-analysis in the *American Journ
 
 ## The fix
 
-To its credit, and unlike most programs on this site, DARE eventually did the Ireland move: it stopped defending the broken thing and adopted a different one. From 2007 it went looking for a new curriculum and ultimately replaced its original lecture-a-cop format with an externally developed, evidence-based program. The brand survived by swapping out everything inside the brand, which is either a redemption story or a very long-running clerical correction, depending on your mood.
+To its credit, and unlike most programs on this site, DARE eventually did the Ireland move: it stopped defending the broken thing and adopted a different one. By 2002 the University of Akron was already revising its lessons for middle and high schools. In 2007 it went looking for a new curriculum, and in 2009 it adopted keepin' it REAL, a program built by university researchers. Police officers still teach it. CrimeSolutions, the Justice Department's own ratings site, reviewed 3 studies of it and rated the evidence inconclusive in all 3. The brand survived by changing the lessons and keeping the police officers, which is either a redemption story or a very long-running clerical correction, depending on your mood.

@@ -1,0 +1,82 @@
+---
+---
+
+<div class="chart-block">
+  <div class="legend">
+    <span><i class="swatch" style="background:var(--red-line)"></i> Corrected in December 2026 (21)</span>
+    <span><i class="swatch" style="background:var(--ink)"></i> Changed before that reading (14)</span>
+    <span><i class="swatch" style="background:var(--ink-soft);opacity:0.35"></i> Led to no change (63)</span>
+  </div>
+  <figure>
+    <svg
+      id="chart"
+      viewBox="0 0 760 430"
+      role="img"
+      aria-label="98 bricks in 16 rows, 1 brick for each claim DeepSeek did not fully support on 23 October 2026 and 1 row for each exhibit it reread, 001 to 009 and 011 to 017. 21 bricks are red, for claims corrected in December 2026: 1 on exhibit 001, 3 on 002, 4 on 003, 3 on 004, 2 on 006, 1 on 007, 3 on 008, 1 on 009, 1 on 011 and 2 on 017. 14 are black, for claims changed before that reading: 5 on 001, 1 on 003, 2 on 009, 3 on 011, 2 on 014 and 1 on 015. The other 63 are grey. The longest row is exhibit 017, with 12, and the shortest is 005, with 2."
+    ></svg>
+    <figcaption class="cap">1 brick for each claim DeepSeek did not fully support on 23 October 2026: 68 reread with source texts, 30 from the fact-checker's passage again. It was sent each claim as last fact-checked, so 14 had been changed by then. The method page put that day's finds at 1. That 1 was fixed and reread the same day, so it has no brick.</figcaption>
+  </figure>
+</div>
+
+<script is:inline>
+(function(){
+  // ---- DATA ----
+  // Counted by script (reports/, data.mjs, octoberRerun) from the 16 full-text
+  // reviews of 23 October 2026, reports/NNN-slug/second-opinion.fulltext.json:
+  // every claim not marked SUPPORTED, by what reports/NNN-slug/
+  // second-opinion-dissents.json says became of it.
+  //   [exhibit, corrected in December 2026, changed before 23 October, led to no change]
+  // Totals: 21, 14, 63, which is 98 of 407 claims.
+  var rows = [
+    ['001', 1, 5, 2],
+    ['002', 3, 0, 1],
+    ['003', 4, 1, 1],
+    ['004', 3, 0, 3],
+    ['005', 0, 0, 2],
+    ['006', 2, 0, 3],
+    ['007', 1, 0, 2],
+    ['008', 3, 0, 1],
+    ['009', 1, 2, 5],
+    ['011', 1, 3, 2],
+    ['012', 0, 0, 5],
+    ['013', 0, 0, 6],
+    ['014', 0, 2, 4],
+    ['015', 0, 1, 10],
+    ['016', 0, 0, 6],
+    ['017', 2, 0, 10]
+  ];
+
+  var INK='#17181A', SOFT='#5A5C55', RED='#C22B24';
+  var MONO="'IBM Plex Mono',monospace";
+
+  var m={t:14,l:62};
+  var bw=46, bh=16, gx=5, pitch=24;
+
+  var svg=document.getElementById('chart');
+  var NS='http://www.w3.org/2000/svg';
+  function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function text(x,y,s,o){
+    o=o||{};
+    var e=el('text',{x:x,y:y,'text-anchor':o.anchor||'start','font-family':MONO,'font-size':o.size||11,fill:o.fill||SOFT});
+    if(o.weight) e.setAttribute('font-weight',o.weight);
+    if(o.spacing) e.setAttribute('letter-spacing',o.spacing);
+    e.textContent=s; svg.appendChild(e); return e;
+  }
+
+  // ---- 1 row per exhibit, 1 brick per claim ----
+  for(var r=0;r<rows.length;r++){
+    var y=m.t+r*pitch;
+    text(m.l-14,y+bh/2+4,rows[r][0],{anchor:'end',size:12,weight:700,fill:INK});
+    var shades=[[rows[r][1],RED,1],[rows[r][2],INK,1],[rows[r][3],SOFT,0.26]];
+    var n=0;
+    for(var s=0;s<shades.length;s++){
+      for(var i=0;i<shades[s][0];i++){
+        svg.appendChild(el('rect',{x:m.l+n*(bw+gx),y:y,width:bw,height:bh,fill:shades[s][1],'fill-opacity':shades[s][2]}));
+        n++;
+      }
+    }
+    text(m.l+n*(bw+gx)+6,y+bh/2+4,String(n),{size:11,fill:SOFT});
+  }
+  text(m.l,m.t+rows.length*pitch+20,'CLAIMS NOT FULLY SUPPORTED, BY EXHIBIT',{size:10.5,spacing:'0.06em'});
+})();
+</script>

@@ -1,6 +1,7 @@
 {
   "exhibit": "044",
-  "checkedAt": "2026-12-27T10:13:08Z",
+  "checkedAt": "2026-12-29T02:53:30.165Z",
+  "checkedAtTyped": "2026-12-29T12:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -8,7 +9,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603; https://statistiques.francetravail.org/stmt/publication",
       "passage": "diminue de 47 000 par rapport au trimestre précédent, à 2,6 millions de personnes ... Parmi eux, 3 353 400 sont sans emploi (catégorie A)",
       "verdict": "SUPPORTED",
-      "notes": "Both round correctly. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "Both round correctly. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 2,
@@ -16,7 +18,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Pour mieux appréhender les évolutions conjoncturelles du nombre d’inscrits à France Travail durant la période de transition entre 2025 et 2027, des indicateurs complémentaires excluant les publics touchés par la réforme sont également mis à disposition.",
       "verdict": "SUPPORTED",
-      "notes": "Traces."
+      "notes": "Traces.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 3,
@@ -24,7 +27,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "Elle a entraîné de façon mécanique une hausse importante du nombre d’inscrits à France Travail au premier trimestre 2025 (Dares, 2025).",
       "verdict": "SUPPORTED",
-      "notes": "INSEE says the law raised the number registered mechanically. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "INSEE says the law raised the number registered mechanically. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 4,
@@ -32,7 +36,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603; https://statistiques.francetravail.org/stmt/publication",
       "passage": "Milliers 2026T3: 2 630 ... 3 353 400 sont sans emploi (catégorie A)",
       "verdict": "SUPPORTED",
-      "notes": "3,353,400 minus 2,630,000 is 723,400. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "3,353,400 minus 2,630,000 is 723,400. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 5,
@@ -40,7 +45,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "Le taux de chômage est quasi stable sur le trimestre (-0,1 point) et s’établit à 8,2 % de la population active. ... Milliers 2026T3: 2 630",
       "verdict": "SUPPORTED",
-      "notes": "Both figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "Both figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 6,
@@ -48,7 +54,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Parmi eux, 3 353 400 sont sans emploi (catégorie A) et 2 494 000 exercent une activité réduite (catégories B, C).",
       "verdict": "SUPPORTED",
-      "notes": "Exact match; re-opened in the final pass."
+      "notes": "Exact match; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 7,
@@ -56,7 +63,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603; https://statistiques.francetravail.org/stmt/publication",
       "passage": "diminue de 47 000 par rapport au trimestre précédent ... Le nombre de demandeurs d’emploi en catégorie A croît de 0,9 % (+30 400) ce trimestre et croît de 2,1 % sur un an.",
       "verdict": "SUPPORTED",
-      "notes": "Both signs and both figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "Both signs and both figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 8,
@@ -64,7 +72,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Le nombre de demandeurs d’emploi en catégorie A croît de 0,9 % (+30 400) ce trimestre et croît de 2,1 % sur un an. ... Sur un champ non affecté par l’inscription automatique de nouveaux publics, hors bénéficiaires du revenu de solidarité active (RSA) et jeunes en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea), en contrat d’engagement jeune (CEJ) ou en accompagnement intensif des jeunes (AIJ), le nombre de demandeurs d’emploi en catégorie A augmente de 0,3 % ce trimestre et croît de 0,9 % sur un an (cette évolution n’est pas corrigée des effets du décret sanction).",
       "verdict": "SUPPORTED",
-      "notes": "The label names the 2 groups the series leaves out."
+      "notes": "The label names the 2 groups the series leaves out.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 9,
@@ -72,7 +81,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Le nombre de demandeurs d’emploi en catégorie A croît de 0,9 % (+30 400) ce trimestre et croît de 2,1 % sur un an. ... Sur un champ non affecté par l’inscription automatique de nouveaux publics, hors bénéficiaires du revenu de solidarité active (RSA) et jeunes en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea), en contrat d’engagement jeune (CEJ) ou en accompagnement intensif des jeunes (AIJ), le nombre de demandeurs d’emploi en catégorie A augmente de 0,3 % ce trimestre et croît de 0,9 % sur un an (cette évolution n’est pas corrigée des effets du décret sanction).",
       "verdict": "SUPPORTED",
-      "notes": "Figures and label match."
+      "notes": "Figures and label match.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 10,
@@ -80,7 +90,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "En fin de compte, en 2024, 49 % des inscrits en catégorie A sont au chômage au sens du BIT, soit 1,4 million de personnes.",
       "verdict": "SUPPORTED",
-      "notes": "Page 72, as cited; re-opened in the final pass."
+      "notes": "Page 72, as cited; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 11,
@@ -88,7 +99,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "Inversement, sur les 2,3 millions de chômeurs au sens du BIT en moyenne en 2024, 23 % ne sont pas inscrits à France Travail au moment de l’enquête.",
       "verdict": "SUPPORTED",
-      "notes": "Page 74, as cited; re-opened in the final pass."
+      "notes": "Page 74, as cited; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 12,
@@ -96,7 +108,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603; https://statistiques.francetravail.org/stmt/publication; https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "Champ : France, personnes de 15 ans ou plus vivant en logement ordinaire. ... en France hors Mayotte ... Champ : France hors Mayotte, personnes âgées de 15 à 64 ans (et vivant dans un logement ordinaire pour l’enquête Emploi).",
       "verdict": "SUPPORTED",
-      "notes": "All 4 scopes match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "All 4 scopes match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 13,
@@ -104,7 +117,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "des indicateurs complémentaires excluant les publics touchés par la réforme sont également mis à disposition.",
       "verdict": "SUPPORTED",
-      "notes": "France Travail describes the series that way itself, and no listed source alleges either."
+      "notes": "France Travail describes the series that way itself, and no listed source alleges either.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 14,
@@ -112,7 +126,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "sont systématiquement inscrits à France Travail à compter de janvier 2025.",
       "verdict": "SUPPORTED",
-      "notes": "The law registers 3 groups systematically from that month; the usefulness line is the site's opinion."
+      "notes": "The law registers 3 groups systematically from that month; the usefulness line is the site's opinion.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 15,
@@ -120,7 +135,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "Informations rapides No 270. Paru le : 10/11/2026 ... à 2,6 millions de personnes",
       "verdict": "SUPPORTED",
-      "notes": "Date and figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "Date and figures match. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 16,
@@ -128,7 +144,8 @@
       "source": "https://www.insee.fr/fr/information/2115026; https://statistiques.francetravail.org/stmt/publication",
       "passage": "Direction de l’animation de la recherche, des études et des statistiques (Dares) ... Ministère du travail et des solidarités ... Source : France Travail-Dares, STMT, données CVS-CJO.",
       "verdict": "SUPPORTED",
-      "notes": "INSEE lists Dares as the ministry's statistical service, and the source line credits both offices."
+      "notes": "INSEE lists Dares as the ministry's statistical service, and the source line credits both offices.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 17,
@@ -136,7 +153,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication; https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf",
       "passage": "en attente d’une orientation par le réseau pour l’emploi ... catégorie G, dite d’attente, qui regroupe les bénéficiaires et les demandeurs du RSA en attente d’orientation ... catégorie D : inscrits non immédiatement disponibles, non tenus de rechercher un emploi, sans emploi",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: \"a path\" no longer means only a social one. B, C and E have some work, D and E need not look, F is the social path and G waits; both pages re-opened in the final pass."
+      "notes": "Fixed since round 2: \"a path\" no longer means only a social one. B, C and E have some work, D and E need not look, F is the social path and G waits; both pages re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 18,
@@ -144,7 +162,8 @@
       "source": "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf",
       "passage": "(i) n’a pas travaillé au moins une heure pendant une semaine de référence, (ii) est disponible pour prendre un emploi dans les 15 jours et (iii) a recherché activement un emploi dans le mois précédent ou en a trouvé un qui commence dans les trois mois.",
       "verdict": "SUPPORTED",
-      "notes": "The 3 conditions match, re-opened in the final pass; the alternative of a job starting within 3 months is left out, which misleads nobody."
+      "notes": "The 3 conditions match, re-opened in the final pass; the alternative of a job starting within 3 months is left out, which misleads nobody.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 19,
@@ -152,7 +171,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "Un individu inscrit en catégorie A peut ne pas être chômeur au sens du BIT ... lorsqu’il n’a pas recherché d’emploi au cours d’un mois donné",
       "verdict": "SUPPORTED",
-      "notes": "Page 66 says this, and page 74's 23% is the reverse case."
+      "notes": "Page 66 says this, and page 74's 23% is the reverse case.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 20,
@@ -160,7 +180,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "Pour comprendre cet écart, un appariement de données individuelles issues de l’enquête Emploi de l’Insee et du Fichier historique de France Travail, déjà mené sur la période 2013‑2017, a été renouvelé sur la période 2016‑2024.",
       "verdict": "SUPPORTED",
-      "notes": "Individual records linked, by authors from INSEE, Dares and France Travail (page 78)."
+      "notes": "Individual records linked, by authors from INSEE, Dares and France Travail (page 78).",
+      "carriedFrom": "round 3"
     },
     {
       "id": 21,
@@ -168,7 +189,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication; https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "sont systématiquement inscrits à France Travail à compter de janvier 2025. ... La loi pour le plein emploi a conduit à la création, en janvier 2025, de deux catégories supplémentaires",
       "verdict": "SUPPORTED",
-      "notes": "The law took effect on the list in January 2025."
+      "notes": "The law took effect on the list in January 2025.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 22,
@@ -176,7 +198,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "En 2024, 236 000 inscrits en catégorie A sont en emploi au sens du BIT ; ils représentent 8 % des inscrits en catégorie A.",
       "verdict": "SUPPORTED",
-      "notes": "\"By that definition\" carries \"au sens du BIT\"; re-opened in the final pass."
+      "notes": "\"By that definition\" carries \"au sens du BIT\"; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 23,
@@ -184,7 +207,8 @@
       "source": "https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "l’appariement permet surtout de mieux comprendre les situations susceptibles d’expliquer la divergence entre les deux mesures : celle des inscrits en catégorie A non chômeurs au sens du BIT et celle des chômeurs au sens du BIT non inscrits en catégorie A.",
       "verdict": "SUPPORTED",
-      "notes": "Right in kind; a further 15% of the survey's unemployed are registered in another category (page 74), which the paragraph doesn't mention."
+      "notes": "Right in kind; a further 15% of the survey's unemployed are registered in another category (page 74), which the paragraph doesn't mention.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 24,
@@ -192,7 +216,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "La loi pour le plein emploi, votée en décembre 2023, a prévu une inscription systématique auprès de France Travail, à compter de début 2025, des allocataires du RSA, des jeunes accompagnés par les Missions locales et des personnes en situation de handicap accompagnées par Cap emploi.",
       "verdict": "SUPPORTED",
-      "notes": "States only what the law did. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "States only what the law did. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 25,
@@ -200,7 +225,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication; https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf",
       "passage": "les demandeurs et bénéficiaires du RSA, les jeunes en recherche d’emploi suivis par les missions locales, les personnes en situation de handicap suivies par Cap emploi sont systématiquement inscrits à France Travail à compter de janvier 2025. ... En application de la loi pour le plein emploi du 18 décembre 2023, certains publics sont inscrits systématiquement sur les listes de France Travail",
       "verdict": "SUPPORTED",
-      "notes": "Date and all 3 groups match."
+      "notes": "Date and all 3 groups match.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 26,
@@ -208,7 +234,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "sont systématiquement inscrits à France Travail à compter de janvier 2025.",
       "verdict": "SUPPORTED",
-      "notes": "People join the list because a law says so; no size is claimed."
+      "notes": "People join the list because a law says so; no size is claimed.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 27,
@@ -216,7 +243,8 @@
       "source": "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf",
       "passage": "ces sanctions prennent désormais la forme d’une suspension-remobilisation en amont d’une éventuelle radiation des listes de France Travail, ce qui entraine une baisse des radiations des listes de France Travail.",
       "verdict": "SUPPORTED",
-      "notes": "Faithful translation, and the French in the source line is verbatim."
+      "notes": "Faithful translation, and the French in the source line is verbatim.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 28,
@@ -224,7 +252,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Depuis avril 2026, il est estimé que le décret relatif aux sanctions applicables aux inscrits à France Travail n’a plus d’impact significatif sur les évolutions du nombre d’inscrits au mois le mois mais joue encore pour les évolutions sur un an.",
       "verdict": "SUPPORTED",
-      "notes": "Both halves match."
+      "notes": "Both halves match.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 29,
@@ -232,7 +261,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Le nombre de demandeurs d’emploi en catégorie A croît de 0,9 % (+30 400) ce trimestre et croît de 2,1 % sur un an. ... Sur un champ non affecté par l’inscription automatique de nouveaux publics, hors bénéficiaires du revenu de solidarité active (RSA) et jeunes en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea), en contrat d’engagement jeune (CEJ) ou en accompagnement intensif des jeunes (AIJ), le nombre de demandeurs d’emploi en catégorie A augmente de 0,3 % ce trimestre et croît de 0,9 % sur un an (cette évolution n’est pas corrigée des effets du décret sanction).",
       "verdict": "SUPPORTED",
-      "notes": "All 4 figures match, and the correction the page prefers follows."
+      "notes": "All 4 figures match, and the correction the page prefers follows.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 30,
@@ -240,7 +270,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication",
       "passage": "Dans ces conditions, la progression du nombre d’inscrits hors BRSA corrigée des effets du décret sanction reflète mieux ces évolutions en tendance : sur un an, elle est de +0,6 % pour la catégorie A (+15 000 inscrits)",
       "verdict": "SUPPORTED",
-      "notes": "Exact match; the 0.6% re-opened in the final pass."
+      "notes": "Exact match; the 0.6% re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 31,
@@ -248,7 +279,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "les bénéficiaires du RSA et les jeunes de 15 à 29 ans inscrits à France Travail contribuent pour un peu moins de la moitié de la hausse du taux de chômage ... (+0,35 point sur +0,84 point au total). Ces contributions doivent toutefois être considérées avec prudence",
       "verdict": "SUPPORTED",
-      "notes": "INSEE's own words; 0.35 of 0.84 is 42%. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "INSEE's own words; 0.35 of 0.84 is 42%. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 32,
@@ -256,7 +288,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603",
       "passage": "les deux publics cibles de cette loi contribuent pour moins de la moitié de la hausse du taux de chômage global depuis fin 2024",
       "verdict": "SUPPORTED",
-      "notes": "The narrator's inference, hedged with \"may\". INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "The narrator's inference, hedged with \"may\". INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 33,
@@ -264,7 +297,8 @@
       "source": "https://statistiques.francetravail.org/stmt/publication; https://www.insee.fr/fr/statistiques/9118603",
       "passage": "3 353 400 sont sans emploi (catégorie A) ... Milliers 2026T3: 2 630",
       "verdict": "SUPPORTED",
-      "notes": "True of the row marked as the gap."
+      "notes": "True of the row marked as the gap.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 34,
@@ -272,7 +306,8 @@
       "source": "https://www.insee.fr/fr/statistiques/9118603; https://statistiques.francetravail.org/stmt/publication; https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "Au troisième trimestre 2026, le taux de chômage s’établit à 8,2 %, en hausse de 0,4 point sur un an ... Inscrits à France Travail au 3e trimestre 2026 ... Le nombre de chômeurs au sens du BIT et des inscrits à France Travail en catégorie A : l’écart s’est réduit entre 2021 et 2024 mais demeure élevé ... Jeudi 28 janvier 2027 à 12h",
       "verdict": "SUPPORTED",
-      "notes": "Titles, dates and figures match; the next release is set for 28 January 2027, seen again in the final pass. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch."
+      "notes": "Titles, dates and figures match; the next release is set for 28 January 2027, seen again in the final pass. INSEE's text is from the verbatim browser copy supplied by the main session; the page doesn't load through WebFetch.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 35,
@@ -280,15 +315,32 @@
       "source": "https://normandie.dreets.gouv.fr/sites/normandie.dreets.gouv.fr/IMG/pdf/defm_dep_seine-maritime_2026t3.pdf; https://normandie.dreets.gouv.fr/Les-missions-de-la-DREETS-de-Normandie; not in the exhibit's list: https://solidarites.gouv.fr/index%2Ephp/les-directions-regionales-de-leconomie-de-lemploi-du-travail-et-des-solidarites-dreets",
       "passage": "Direction régionale de l’économie, de l’emploi, du travail et des solidarités (DREETS) ... les services de l’État qui en sont chargés",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: the office is now described by its own name, less \"solidarities\", and the ministry's page has the DREETS bringing together services of the State."
+      "notes": "Fixed since round 2: the office is now described by its own name, less \"solidarities\", and the ministry's page has the DREETS bringing together services of the State.",
+      "carriedFrom": "round 3"
     },
     {
-      "id": 36,
-      "claim": "Disclosure: \"Every figure was checked against the linked primary source on 27 December 2026.\"; Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit.\"",
-      "source": "Rounding Errors, this museum's own record (reports/D3-france-unemployment/fact-check-output.round1.json and fact-check-output.round2.json)",
-      "passage": "\"checkedAt\": \"2026-12-27T10:01:16Z\"",
+      "id": 37,
+      "claim": "Disclosure: \"Every figure was checked against the linked primary source on 27 December 2026.\"",
+      "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/fact-check-output.round3.json, with row 36) and the saved texts of https://www.insee.fr/fr/statistiques/9118603, https://statistiques.francetravail.org/stmt/publication and https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
+      "passage": "\"checkedAt\": \"2026-12-27T10:13:08Z\" ... All 4 listed sources were read that day, INSEE's page in the main session's browser. ... Parmi eux, 3 353 400 sont sans emploi (catégorie A) ... En fin de compte, en 2024, 49 % des inscrits en catégorie A sont au chômage au sens du BIT, soit 1,4 million de personnes.",
       "verdict": "SUPPORTED",
-      "notes": "All 4 listed sources were read that day, INSEE's page in the main session's browser. Round 2's 2 open claims (17 and 35) are fixed in the text, and the folder holds no DeepSeek file."
+      "notes": "Every figure on the page has a row in that day's last report, each with the page it comes from, and 8.2%, 2,630 thousand, 47,000, 0.35 of 0.84, 3,353,400, 30,400, 0.6%, 49%, 236,000 and 23% were found again in the texts saved on 28 December."
+    },
+    {
+      "id": 38,
+      "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
+      "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
+      "passage": "\"checkedAt\": \"2026-12-27T09:57:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 044 8d9c468 2026-12-27 13:35:30 UTC Claude: Add exhibit 044: France's unemployed and its registered job seekers",
+      "verdict": "SUPPORTED",
+      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 7 and 2 claims short, round 3 left none, and each of the 9 was compared with the current text and is settled there."
+    },
+    {
+      "id": 39,
+      "claim": "Disclosure: \"The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up.\"",
+      "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/, which holds no second-opinion file) and what DeepSeek's API answered on 28 and 29 December 2026",
+      "passage": "DeepSeek API 402 Payment Required: {\"error\":{\"message\":\"Insufficient Balance (request_id: bd4e8e42-7a9f-4b7c-ae31-01e181503647)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
+      "verdict": "SUPPORTED",
+      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 36 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request."
     }
   ]
 }

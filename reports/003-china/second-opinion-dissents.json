@@ -1,0 +1,43 @@
+{
+  "exhibit": "003",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:15.862Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 14,
+  "supported": 8,
+  "notFullySupported": 6,
+  "kinds": {
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 1,
+      "claims": {
+        "5": "The passage has the post, as head of the provincial government. The month is in the address of the Caixin report, now linked."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 5,
+      "claims": {
+        "4": "The cable had no source in the list. It is now quoted and linked.",
+        "6": "It is a local economist's account of a national audit, and the lower figure is under 1.1 billion.",
+        "10": "The district's admission came about a year later, not within weeks.",
+        "11": "The article listed could not be found. The source is now the bureau's own page.",
+        "14": "No source listed shows a gap close to zero. The line now gives what the 2021 yearbook says of the sum."
+      },
+      "firstDisputed": {
+        "4": "2026-08-01T05:06:00.986Z",
+        "6": "2026-08-01T05:06:00.986Z",
+        "10": "2026-10-23T13:21:15.862Z",
+        "11": "2026-08-01T05:06:00.986Z",
+        "14": "2026-08-01T05:06:00.986Z"
+      },
+      "changedOn": {
+        "4": "2026-12-29",
+        "6": "2026-12-29",
+        "10": "2026-08-03",
+        "11": "2026-12-29",
+        "14": "2026-12-29"
+      }
+    }
+  }
+}

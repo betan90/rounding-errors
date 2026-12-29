@@ -1,0 +1,47 @@
+{
+  "exhibit": "001",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:06.687Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json. On 29 December 2026, after a fact-check, 3, 9 and 10 were moved to the changed ones.",
+  "claims": 20,
+  "supported": 12,
+  "notFullySupported": 8,
+  "kinds": {
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 2,
+      "claims": {
+        "15": "Euronews calls the -2.0% a preliminary estimate for the first quarter of 2026, which is what a flash estimate is.",
+        "20": "The bank's text says GDP contracted by 3.8% in the last quarter of 2025."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 6,
+      "claims": {
+        "3": "The comparison with Greece had no source. It got Eurostat's figure for Greece, and \"roughly\" became \"close to\". The 241.7 is this site's subtraction, and is right.",
+        "7": "Apple's share had no source that could be found. It is now an economist's estimate, with a link.",
+        "8": "Eurostat had not signed off. It called the revision \"plausible\", and the line now says so.",
+        "9": "No source listed had the IMF's view. Its 2017 report on Ireland was added. It calls GNI* \"a more stable and prudent measure\", and turns scripts away.",
+        "10": "The 30% had no source. The same report has it: GNI* was about 30 percent below GDP in 2015.",
+        "19": "The Euronews address was a 404. It was replaced."
+      },
+      "firstDisputed": {
+        "3": "2026-08-01T00:27:11.949Z",
+        "7": "2026-08-01T00:27:11.949Z",
+        "8": "2026-08-01T00:27:11.949Z",
+        "9": "2026-08-01T00:27:11.949Z",
+        "10": "2026-08-01T00:27:11.949Z",
+        "19": "2026-08-01T00:27:11.949Z"
+      },
+      "changedOn": {
+        "3": "2026-08-03",
+        "7": "2026-12-29",
+        "8": "2026-08-03",
+        "9": "2026-08-03",
+        "10": "2026-08-03",
+        "19": "2026-08-03"
+      }
+    }
+  }
+}

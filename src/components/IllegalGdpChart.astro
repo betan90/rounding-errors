@@ -11,9 +11,9 @@
       id="chart"
       viewBox="0 0 760 450"
       role="img"
-      aria-label="Line chart of ONS series MNC8, household final consumption expenditure on prostitution, United Kingdom, current prices, 1985 to 2024, in millions of pounds, with 40 annual data points. The series rises from 1,078 in 1985 to 4,370 in 2010 and 5,993 in 2019, falls to 4,130 in 2020, then rises to 6,431 in 2024. A dashed marker at 2014 shows the first estimates entering the UK accounts, on 30 September 2014; values before 2014 are back-cast. A separate red point at 5,600 in 2010 shows the figure given in an ONS freedom of information reply of November 2015, which is 1,230 above the series value for 2010."
+      aria-label="Line chart of ONS series MNC8, household final consumption expenditure on prostitution, United Kingdom, current prices, 1985 to 2025, in millions of pounds, with 41 annual data points. The series rises from 1,078 in 1985 to 4,371 in 2010 and 5,929 in 2019, falls to 4,064 in 2020, then rises to 6,546 in 2025. A dashed marker at 2014 shows the first estimates entering the UK accounts, on 30 September 2014; values before 2014 are back-cast. A separate red point at 5,600 in 2010 shows the figure given in an ONS freedom of information reply of November 2015, which is 1,229 above the series value for 2010."
     ></svg>
-    <figcaption class="cap">The series is modelled, not observed. ONS published its method on 29 May 2014, and the first estimates entered the accounts on 30 September 2014. Values before 2014 are back-cast, and the series has been adjusted since, including the Blue Book 2016 holiday factor. The red point is the 2010 figure from an ONS freedom of information reply, £5.6bn, shown as given and not joined to the line. Source: ONS, series MNC8, released 31 October 2025.</figcaption>
+    <figcaption class="cap">The series is modelled, not observed. ONS published its method on 29 May 2014, and the first estimates entered the accounts on 30 September 2014. Values before 2014 are back-cast, and the series has been adjusted since, including the Blue Book 2016 holiday factor. The red point is the 2010 figure from an ONS freedom of information reply of November 2015, before the holiday factor: £5.6bn, shown as given and not joined to the line. Source: ONS, series MNC8, released 30 October 2026.</figcaption>
   </figure>
 </div>
 
@@ -22,16 +22,16 @@
   // ---- DATA ----
   // Source: ONS, time series MNC8, "12.2 Prostitution CP NSA £m", dataset BB,
   //   household final consumption expenditure on prostitution, current prices,
-  //   £ million, annual, 1985 to 2024. Released 31 October 2025.
+  //   £ million, annual, 1985 to 2025. Released 30 October 2026.
   //   https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb
-  // 40 points, as published. Nothing is interpolated, rounded or filled.
+  // 41 points, as published. Nothing is interpolated, rounded or filled.
   var mnc8 = [
     [1985,1078],[1986,1136],[1987,1200],[1988,1290],[1989,1409],[1990,1532],[1991,1665],
     [1992,1740],[1993,1793],[1994,1828],[1995,1894],[1996,1971],[1997,2079],[1998,2193],
-    [1999,2360],[2000,2538],[2001,2733],[2002,2915],[2003,3107],[2004,3302],[2005,3483],
-    [2006,3677],[2007,3901],[2008,4107],[2009,4227],[2010,4370],[2011,4491],[2012,4635],
-    [2013,4761],[2014,4888],[2015,5046],[2016,5329],[2017,5540],[2018,5703],[2019,5993],
-    [2020,4130],[2021,4913],[2022,6142],[2023,6252],[2024,6431]
+    [1999,2360],[2000,2538],[2001,2733],[2002,2915],[2003,3107],[2004,3301],[2005,3483],
+    [2006,3677],[2007,3905],[2008,4115],[2009,4228],[2010,4371],[2011,4509],[2012,4673],
+    [2013,4794],[2014,4902],[2015,5013],[2016,5274],[2017,5479],[2018,5660],[2019,5929],
+    [2020,4064],[2021,4851],[2022,6089],[2023,6194],[2024,6290],[2025,6546]
   ];
   // Separate point, not part of the series. Source: ONS freedom of information
   //   response "Illegal Production (N2)", released 6 November 2015: prostitution
@@ -44,7 +44,7 @@
 
   var W=760, H=450, m={t:64,r:24,b:62,l:60};
   var pw=W-m.l-m.r, ph=H-m.t-m.b;
-  var yMax=7000, x0=1985, x1=2024;
+  var yMax=7000, x0=1985, x1=2025;
   function X(yr){return m.l + ((yr-x0)/(x1-x0))*pw;}
   function Y(v){return m.t + (1 - v/yMax)*ph;}
 
@@ -71,7 +71,7 @@
   text(4,Y(7000)-14,'£ million, current prices',{anchor:'start',size:10.5});
 
   // ---- x labels ----
-  [1985,1990,1995,2000,2005,2010,2015,2020,2024].forEach(function(yr){
+  [1985,1990,1995,2000,2005,2010,2015,2020,2025].forEach(function(yr){
     svg.appendChild(el('line',{x1:X(yr),y1:Y(0),x2:X(yr),y2:Y(0)+5,stroke:SOFT,'stroke-width':1}));
     text(X(yr),Y(0)+20,yr,{anchor:'middle',size:10.5});
   });
@@ -93,7 +93,7 @@
   });
 
   // ---- FOI point, separate from the line ----
-  svg.appendChild(el('line',{x1:X(foi[0]),y1:Y(4370)-4,x2:X(foi[0]),y2:Y(foi[1])+5,stroke:RED,
+  svg.appendChild(el('line',{x1:X(foi[0]),y1:Y(4371)-4,x2:X(foi[0]),y2:Y(foi[1])+5,stroke:RED,
                              'stroke-width':1,'stroke-dasharray':'2 3','stroke-opacity':0.8}));
   svg.appendChild(el('circle',{cx:X(foi[0]),cy:Y(foi[1]),r:4.2,fill:PAPER,stroke:RED,
                                'stroke-width':2,'class':'pt-foi'}));
@@ -101,14 +101,14 @@
             {anchor:'end',size:11,fill:RED,weight:700}));
 
   // ---- value labels ----
-  halo(text(X(2010)+8,Y(4370)+18,'4,370',{anchor:'start',size:11,fill:INK,weight:700}));
-  halo(text(X(2019),Y(5993)-10,'5,993',{anchor:'middle',size:11,fill:INK,weight:700}));
-  halo(text(X(2020),Y(4130)+19,'4,130',{anchor:'middle',size:11,fill:INK,weight:700}));
-  halo(text(X(2024),Y(6431)-10,'6,431',{anchor:'end',size:11,fill:INK,weight:700}));
+  halo(text(X(2010)+8,Y(4371)+18,'4,371',{anchor:'start',size:11,fill:INK,weight:700}));
+  halo(text(X(2019),Y(5929)-10,'5,929',{anchor:'middle',size:11,fill:INK,weight:700}));
+  halo(text(X(2020),Y(4064)+19,'4,064',{anchor:'middle',size:11,fill:INK,weight:700}));
+  halo(text(X(2025),Y(6546)-10,'6,546',{anchor:'end',size:11,fill:INK,weight:700}));
 
   // baseline + title
   svg.appendChild(el('line',{x1:m.l,y1:Y(0),x2:W-m.r,y2:Y(0),stroke:SOFT,'stroke-width':1}));
-  text((m.l+W-m.r)/2,H-26,'UNITED KINGDOM, 1985 TO 2024',
+  text((m.l+W-m.r)/2,H-26,'UNITED KINGDOM, 1985 TO 2025',
        {anchor:'middle',size:10.5,spacing:'0.06em'});
   text((m.l+W-m.r)/2,H-10,'MODELLED, NOT OBSERVED',
        {anchor:'middle',size:10.5,spacing:'0.06em'});

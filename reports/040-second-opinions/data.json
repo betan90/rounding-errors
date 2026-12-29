@@ -1,0 +1,905 @@
+{
+  "what": "Every claim DeepSeek reviewed in its latest review of each exhibit, beside the fact-checker's verdict on the same claim. Counted by data.mjs from reports/NNN-slug/.",
+  "exhibits": 34,
+  "claims": 1340,
+  "factChecker": {
+    "SUPPORTED": 1251,
+    "PARTIALLY SUPPORTED": 58,
+    "NOT SUPPORTED": 31
+  },
+  "deepSeek": {
+    "SUPPORTED": 877,
+    "NOT SUPPORTED": 409,
+    "PARTIALLY SUPPORTED": 54
+  },
+  "bothSupported": 852,
+  "onlyFactChecker": 399,
+  "onlyDeepSeek": 25,
+  "neither": 64,
+  "disputed": 463,
+  "became": {
+    "changed": 62,
+    "missed": 45,
+    "own": 300,
+    "notSent": 56
+  },
+  "becameWhenSupported": {
+    "changed": 1
+  },
+  "onlyFactCheckerBecame": {
+    "missed": 45,
+    "own": 288,
+    "changed": 17,
+    "notSent": 49
+  },
+  "neitherBecame": {
+    "changed": 45,
+    "notSent": 7,
+    "own": 12
+  },
+  "bySettled": {
+    "28 December 2026": 211,
+    "24 December 2026": 252
+  },
+  "first27": {
+    "claims": 94,
+    "agree": 67,
+    "disagree": 27,
+    "emptyPassage": 13,
+    "changedBefore": [
+      "001#3",
+      "003#10"
+    ],
+    "correctedLate": [
+      "002#5",
+      "002#11",
+      "003#4",
+      "003#6",
+      "003#11",
+      "003#14",
+      "004#1",
+      "004#2",
+      "004#4",
+      "006#12",
+      "006#13",
+      "007#1"
+    ],
+    "correctedLateDeepSeekNot": [
+      "003#4",
+      "003#6",
+      "003#11",
+      "003#14",
+      "004#1",
+      "004#2",
+      "004#4",
+      "006#13",
+      "007#1"
+    ],
+    "correctedLateEmpty": [
+      "003#4",
+      "003#6",
+      "003#11",
+      "003#14",
+      "006#13",
+      "007#1"
+    ]
+  },
+  "octoberRerun": {
+    "exhibits": 16,
+    "claims": 407,
+    "withTexts": 331,
+    "cutShort": 42,
+    "passageAgain": 76,
+    "objections": 98,
+    "objectionsWithTexts": 68,
+    "objectionsFromPassage": 30,
+    "fromExcerpts": 148,
+    "wentAway": 75,
+    "stayed": 73,
+    "rereadWithTexts": 125,
+    "wentAwayWithTexts": 74,
+    "stayedWithTexts": 51,
+    "withdrawnSince": [
+      "013#17",
+      "013#19",
+      "015#21",
+      "015#49"
+    ],
+    "stayedAndCorrectedLate": 16,
+    "rows": {
+      "001": [
+        1,
+        5,
+        2
+      ],
+      "002": [
+        3,
+        0,
+        1
+      ],
+      "003": [
+        4,
+        1,
+        1
+      ],
+      "004": [
+        3,
+        0,
+        3
+      ],
+      "005": [
+        0,
+        0,
+        2
+      ],
+      "006": [
+        2,
+        0,
+        3
+      ],
+      "007": [
+        1,
+        0,
+        2
+      ],
+      "008": [
+        3,
+        0,
+        1
+      ],
+      "009": [
+        1,
+        2,
+        5
+      ],
+      "011": [
+        1,
+        3,
+        2
+      ],
+      "012": [
+        0,
+        0,
+        5
+      ],
+      "013": [
+        0,
+        0,
+        6
+      ],
+      "014": [
+        0,
+        2,
+        4
+      ],
+      "015": [
+        0,
+        1,
+        10
+      ],
+      "016": [
+        0,
+        0,
+        6
+      ],
+      "017": [
+        2,
+        0,
+        10
+      ]
+    },
+    "correctedLate": [
+      "001#7",
+      "002#7",
+      "002#10",
+      "002#11",
+      "003#4",
+      "003#6",
+      "003#11",
+      "003#14",
+      "004#1",
+      "004#2",
+      "004#4",
+      "006#12",
+      "006#13",
+      "007#1",
+      "008#5",
+      "008#13",
+      "008#14",
+      "009#9",
+      "011#26",
+      "017#13",
+      "017#17"
+    ],
+    "correctedLatePassedByFactChecker": [
+      "002#10",
+      "008#5",
+      "008#13",
+      "008#14",
+      "017#13",
+      "017#17"
+    ],
+    "correctedLateWhy": {
+      "noSource": [
+        "001#7",
+        "002#7",
+        "002#10",
+        "003#4",
+        "003#11",
+        "003#14",
+        "004#2",
+        "006#12",
+        "007#1",
+        "008#13",
+        "011#26"
+      ],
+      "notWhatTheSourceSays": [
+        "002#11",
+        "003#6",
+        "004#1",
+        "004#4",
+        "006#13",
+        "008#5",
+        "008#14",
+        "009#9",
+        "017#13",
+        "017#17"
+      ]
+    }
+  },
+  "bothPassedAndCorrected": {
+    "003#3": "The gap of 4.8 trillion yuan as 1 Jiangsu. The source says it too. Jiangsu was 7.0 trillion.",
+    "003#8": "An expulsion given as the punishment for false data. The party's notice does not mention the data.",
+    "003#12": "The bureau taking the provinces' figures in-house. It works them out with the provincial bureaus.",
+    "009#12": "The pandemic as the bureau's reason for its base year. Its own document gives another.",
+    "011#23": "A conspiracy with Eurostat and the IMF as part of the charge. In the source it is a public accusation, not the charge.",
+    "011#25": "A conviction made irreversible in 2018. It was annulled on 11 August 2026, before the exhibit went live."
+  },
+  "late": [
+    {
+      "claim": "001#7",
+      "firstDisputed": "2026-08-01T00:27:11.949Z",
+      "days": 150,
+      "factChecker": "NOT SUPPORTED"
+    },
+    {
+      "claim": "002#7",
+      "firstDisputed": "2026-08-01T03:48:32.225Z",
+      "days": 150,
+      "factChecker": "NOT SUPPORTED"
+    },
+    {
+      "claim": "002#10",
+      "firstDisputed": "2026-10-23T14:00:35.139Z",
+      "days": 67,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "002#11",
+      "firstDisputed": "2026-10-23T14:00:35.139Z",
+      "days": 67,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "003#4",
+      "firstDisputed": "2026-08-01T05:06:00.986Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "003#6",
+      "firstDisputed": "2026-08-01T05:06:00.986Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "003#11",
+      "firstDisputed": "2026-08-01T05:06:00.986Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "003#14",
+      "firstDisputed": "2026-08-01T05:06:00.986Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "004#1",
+      "firstDisputed": "2026-08-01T07:09:04.789Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "004#2",
+      "firstDisputed": "2026-08-01T07:09:04.789Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "004#4",
+      "firstDisputed": "2026-08-01T07:09:04.789Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "006#12",
+      "firstDisputed": "2026-10-23T13:21:26.909Z",
+      "days": 67,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "006#13",
+      "firstDisputed": "2026-08-01T08:10:30.430Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "007#1",
+      "firstDisputed": "2026-08-01T08:18:36.160Z",
+      "days": 150,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "008#5",
+      "firstDisputed": "2026-10-23T13:21:37.967Z",
+      "days": 67,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "008#13",
+      "firstDisputed": "2026-10-23T13:21:37.967Z",
+      "days": 67,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "008#14",
+      "firstDisputed": "2026-08-11T23:41:45.816Z",
+      "days": 140,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "009#9",
+      "firstDisputed": "2026-08-12T03:21:07.413Z",
+      "days": 139,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "010#20",
+      "firstDisputed": "2026-11-05T14:40:18.331Z",
+      "days": 54,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "011#26",
+      "firstDisputed": "2026-10-04T10:02:16.571Z",
+      "days": 86,
+      "factChecker": "PARTIALLY SUPPORTED"
+    },
+    {
+      "claim": "017#13",
+      "firstDisputed": "2026-10-23T12:43:40.921Z",
+      "days": 67,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "017#17",
+      "firstDisputed": "2026-10-23T12:43:40.921Z",
+      "days": 67,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "021#30",
+      "firstDisputed": "2026-12-09T07:28:55.651Z",
+      "days": 20,
+      "factChecker": "SUPPORTED"
+    },
+    {
+      "claim": "021#59",
+      "firstDisputed": "2026-12-09T07:28:55.651Z",
+      "days": 20,
+      "factChecker": "SUPPORTED"
+    }
+  ],
+  "line017": {
+    "claims": [
+      13,
+      17
+    ],
+    "factCheckerRoundsThatPassedIt": 4,
+    "deepSeekPassage": "2026-10-23T13:01:56Z",
+    "commit": [
+      "0fa5482",
+      "2026-10-23T13:02:54Z"
+    ],
+    "live": [
+      "run 39958033226",
+      "2026-10-23T13:03:49Z"
+    ],
+    "deepSeekFullText": "2026-10-23T13:23:40Z",
+    "methodPageSaysNeverCaught": [
+      "d596c66",
+      "2026-10-23T14:03:37Z"
+    ],
+    "methodPageLive": [
+      "run 39966458975",
+      "2026-10-23T14:05:32Z"
+    ]
+  },
+  "line008": {
+    "claims": [
+      14
+    ],
+    "deepSeekPassage": "2026-08-11T23:41:45Z",
+    "commit": [
+      "d05881e",
+      "2026-08-12T01:53:36Z"
+    ],
+    "live": [
+      "run 31555141661",
+      "2026-08-12T01:54:54Z"
+    ]
+  },
+  "perExhibit": [
+    {
+      "exhibit": "001",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:06.687Z",
+      "sent": "fact-check-output.json",
+      "claims": 20,
+      "settled": "28 December 2026",
+      "disputed": 8,
+      "became": {
+        "changed": 6,
+        "missed": 2
+      }
+    },
+    {
+      "exhibit": "002",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T14:00:35.139Z",
+      "sent": "fact-check-output.json",
+      "claims": 12,
+      "settled": "28 December 2026",
+      "disputed": 4,
+      "became": {
+        "own": 1,
+        "changed": 3
+      }
+    },
+    {
+      "exhibit": "003",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:15.862Z",
+      "sent": "fact-check-output.json",
+      "claims": 14,
+      "settled": "28 December 2026",
+      "disputed": 6,
+      "became": {
+        "changed": 5,
+        "notSent": 1
+      }
+    },
+    {
+      "exhibit": "004",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:18.620Z",
+      "sent": "fact-check-output.json",
+      "claims": 10,
+      "settled": "28 December 2026",
+      "disputed": 6,
+      "became": {
+        "changed": 3,
+        "own": 2,
+        "notSent": 1
+      }
+    },
+    {
+      "exhibit": "005",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:22.544Z",
+      "sent": "fact-check-output.json",
+      "claims": 11,
+      "settled": "28 December 2026",
+      "disputed": 2,
+      "became": {
+        "notSent": 2
+      }
+    },
+    {
+      "exhibit": "006",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:26.909Z",
+      "sent": "fact-check-output.json",
+      "claims": 14,
+      "settled": "28 December 2026",
+      "disputed": 5,
+      "became": {
+        "notSent": 3,
+        "changed": 2
+      }
+    },
+    {
+      "exhibit": "007",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:31.344Z",
+      "sent": "fact-check-output.json",
+      "claims": 13,
+      "settled": "28 December 2026",
+      "disputed": 3,
+      "became": {
+        "changed": 1,
+        "notSent": 1,
+        "own": 1
+      }
+    },
+    {
+      "exhibit": "008",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:37.967Z",
+      "sent": "fact-check-output.json",
+      "claims": 16,
+      "settled": "28 December 2026",
+      "disputed": 4,
+      "became": {
+        "changed": 3,
+        "own": 1
+      }
+    },
+    {
+      "exhibit": "009",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:21:44.203Z",
+      "sent": "fact-check-output.json",
+      "claims": 17,
+      "settled": "28 December 2026",
+      "disputed": 8,
+      "became": {
+        "own": 3,
+        "changed": 3,
+        "notSent": 2
+      }
+    },
+    {
+      "exhibit": "010",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-11-05T14:40:18.331Z",
+      "sent": "fact-check-output.json",
+      "claims": 32,
+      "settled": "28 December 2026",
+      "disputed": 25,
+      "became": {
+        "changed": 15,
+        "own": 8,
+        "missed": 1,
+        "notSent": 1
+      }
+    },
+    {
+      "exhibit": "011",
+      "review": "second-opinion.excerpts.json",
+      "reviewedAt": "2026-12-10T13:02:40.562Z",
+      "sent": "fact-check-output.json",
+      "claims": 29,
+      "settled": "28 December 2026",
+      "disputed": 7,
+      "became": {
+        "missed": 1,
+        "changed": 4,
+        "own": 2
+      }
+    },
+    {
+      "exhibit": "012",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T14:00:51.780Z",
+      "sent": "fact-check-output.json",
+      "claims": 33,
+      "settled": "28 December 2026",
+      "disputed": 5,
+      "became": {
+        "own": 3,
+        "missed": 2
+      }
+    },
+    {
+      "exhibit": "013",
+      "review": "second-opinion.excerpts.json",
+      "reviewedAt": "2026-12-10T13:02:49.603Z",
+      "sent": "fact-check-output.json",
+      "claims": 29,
+      "settled": "28 December 2026",
+      "disputed": 4,
+      "became": {
+        "own": 1,
+        "notSent": 3
+      }
+    },
+    {
+      "exhibit": "014",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:22:37.843Z",
+      "sent": "fact-check-output.json",
+      "claims": 38,
+      "settled": "28 December 2026",
+      "disputed": 6,
+      "became": {
+        "own": 2,
+        "changed": 2,
+        "notSent": 2
+      }
+    },
+    {
+      "exhibit": "015",
+      "review": "second-opinion.excerpts.json",
+      "reviewedAt": "2026-12-10T13:03:06.985Z",
+      "sent": "fact-check-output.json",
+      "claims": 53,
+      "settled": "28 December 2026",
+      "disputed": 9,
+      "became": {
+        "notSent": 7,
+        "own": 1,
+        "changed": 1
+      }
+    },
+    {
+      "exhibit": "016",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:23:18.953Z",
+      "sent": "fact-check-output.json",
+      "claims": 43,
+      "settled": "28 December 2026",
+      "disputed": 6,
+      "became": {
+        "own": 5,
+        "missed": 1
+      }
+    },
+    {
+      "exhibit": "017",
+      "review": "second-opinion.fulltext.json",
+      "reviewedAt": "2026-10-23T13:23:40.883Z",
+      "sent": "fact-check-output.round4.json",
+      "claims": 55,
+      "settled": "28 December 2026",
+      "disputed": 12,
+      "became": {
+        "own": 8,
+        "changed": 2,
+        "missed": 2
+      }
+    },
+    {
+      "exhibit": "018",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-10-30T13:51:53.281Z",
+      "sent": "fact-check-output.json",
+      "claims": 55,
+      "settled": "28 December 2026",
+      "disputed": 13,
+      "became": {
+        "notSent": 4,
+        "own": 5,
+        "missed": 4
+      }
+    },
+    {
+      "exhibit": "019",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-11-03T15:10:28.561Z",
+      "sent": "fact-check-output.json",
+      "claims": 40,
+      "settled": "28 December 2026",
+      "disputed": 5,
+      "became": {
+        "missed": 3,
+        "own": 2
+      }
+    },
+    {
+      "exhibit": "020",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-03T15:08:09.003Z",
+      "sent": "fact-check-output.json",
+      "claims": 45,
+      "settled": "28 December 2026",
+      "disputed": 34,
+      "became": {
+        "own": 34
+      }
+    },
+    {
+      "exhibit": "021",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-09T07:28:55.651Z",
+      "sent": "fact-check-output.json",
+      "claims": 60,
+      "settled": "28 December 2026",
+      "disputed": 11,
+      "became": {
+        "own": 9,
+        "changed": 2
+      }
+    },
+    {
+      "exhibit": "022",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-10T07:34:16.204Z",
+      "sent": "fact-check-output.json",
+      "claims": 50,
+      "settled": "28 December 2026",
+      "disputed": 8,
+      "became": {
+        "own": 5,
+        "changed": 2,
+        "missed": 1
+      }
+    },
+    {
+      "exhibit": "023",
+      "review": "second-opinion.excerpts.json",
+      "reviewedAt": "2026-12-10T11:15:21.895Z",
+      "sent": "fact-check-output.json",
+      "claims": 54,
+      "settled": "28 December 2026",
+      "disputed": 20,
+      "became": {
+        "own": 18,
+        "notSent": 2
+      }
+    },
+    {
+      "exhibit": "024",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:55:10.524Z",
+      "sent": "fact-check-output.json",
+      "claims": 54,
+      "settled": "24 December 2026",
+      "disputed": 26,
+      "became": {
+        "own": 22,
+        "missed": 2,
+        "changed": 1,
+        "notSent": 1
+      }
+    },
+    {
+      "exhibit": "025",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:55:37.791Z",
+      "sent": "fact-check-output.json",
+      "claims": 46,
+      "settled": "24 December 2026",
+      "disputed": 9,
+      "became": {
+        "own": 3,
+        "missed": 5,
+        "changed": 2
+      }
+    },
+    {
+      "exhibit": "026",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:55:58.756Z",
+      "sent": "fact-check-output.json",
+      "claims": 43,
+      "settled": "24 December 2026",
+      "disputed": 21,
+      "became": {
+        "own": 18,
+        "missed": 3
+      }
+    },
+    {
+      "exhibit": "027",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:56:18.794Z",
+      "sent": "fact-check-output.json",
+      "claims": 44,
+      "settled": "24 December 2026",
+      "disputed": 11,
+      "became": {
+        "missed": 4,
+        "own": 7
+      }
+    },
+    {
+      "exhibit": "028",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:56:43.777Z",
+      "sent": "fact-check-output.json",
+      "claims": 63,
+      "settled": "24 December 2026",
+      "disputed": 31,
+      "became": {
+        "own": 26,
+        "notSent": 4,
+        "changed": 1
+      }
+    },
+    {
+      "exhibit": "029",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:57:01.362Z",
+      "sent": "fact-check-output.json",
+      "claims": 49,
+      "settled": "24 December 2026",
+      "disputed": 13,
+      "became": {
+        "own": 11,
+        "notSent": 1,
+        "missed": 1
+      }
+    },
+    {
+      "exhibit": "030",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:57:11.434Z",
+      "sent": "fact-check-output.json",
+      "claims": 37,
+      "settled": "24 December 2026",
+      "disputed": 16,
+      "became": {
+        "own": 14,
+        "notSent": 1,
+        "missed": 1
+      }
+    },
+    {
+      "exhibit": "034",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T03:32:41.427Z",
+      "sent": "fact-check-output.json",
+      "claims": 28,
+      "settled": "24 December 2026",
+      "disputed": 5,
+      "became": {
+        "own": 3,
+        "notSent": 2
+      }
+    },
+    {
+      "exhibit": "035",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T02:11:19.970Z",
+      "sent": "fact-check-output.round7.json",
+      "claims": 95,
+      "settled": "24 December 2026",
+      "disputed": 40,
+      "became": {
+        "own": 37,
+        "missed": 2,
+        "changed": 1
+      }
+    },
+    {
+      "exhibit": "036",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T10:22:07.175Z",
+      "sent": "fact-check-output.round2.json",
+      "claims": 45,
+      "settled": "24 December 2026",
+      "disputed": 28,
+      "became": {
+        "notSent": 18,
+        "missed": 2,
+        "own": 8
+      }
+    },
+    {
+      "exhibit": "037",
+      "review": "second-opinion.json",
+      "reviewedAt": "2026-12-24T13:36:59.112Z",
+      "sent": "fact-check-output.round2.json",
+      "claims": 93,
+      "settled": "24 December 2026",
+      "disputed": 52,
+      "became": {
+        "own": 40,
+        "missed": 8,
+        "changed": 4
+      }
+    }
+  ]
+}

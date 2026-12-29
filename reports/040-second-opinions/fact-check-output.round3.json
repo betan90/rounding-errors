@@ -1,0 +1,737 @@
+{
+  "exhibit": "040",
+  "checkedAt": "2026-12-29T03:44:43.829Z",
+  "checkedAtTyped": "2026-12-29T04:45:00Z",
+  "claims": [
+    {
+      "id": 2,
+      "claim": "status: \"open; counted once, across the 34 exhibits both models had read by 28 December 2026\"",
+      "source": "Rounding Errors repository, reports/*/second-opinion-dissents.json and reports/C2-second-opinions/",
+      "passage": "\"exhibits\": 34,",
+      "verdict": "SUPPORTED",
+      "notes": "A file search finds 34 second-opinion-dissents.json files, for 001 to 030 and 034 to 037, each beside a fact-check, and no DeepSeek review for 038, 039 or 041 to 044.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 3,
+      "claim": "country: \"This museum\"; category: \"the objections were on file\"; tags: [\"self-audit\"]",
+      "source": ".claude/rules/exhibits.md",
+      "passage": "\"the objections were on file\" (C2) ... Meta tags: self-audit (010, 020 and 030, the exhibits whose subject is this site)",
+      "verdict": "SUPPORTED",
+      "notes": "The category is in the vocabulary, the tag is in the live list, and 010, 020 and 030 use the same country line.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 4,
+      "claim": "teaser: \"what the museum's method page said its second AI checker had found, against that checker's own files\"; ledgerTitle: \"The numbers: DeepSeek's objections to this museum's claims\"",
+      "source": "Rounding Errors, methodology page, as it stood from 23 October to December 2026",
+      "passage": "through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page.",
+      "verdict": "SUPPORTED",
+      "notes": "Both describe the comparison the exhibit makes, and the sentence is still on the live method page.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 6,
+      "claim": "ledger: \"Errors reported on the method page that day\": \"1, fixed that day\"",
+      "source": "Rounding Errors, methodology page, as it stood from 23 October to December 2026; git history",
+      "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. ... a8b9567 2026-10-23 14:02:45 UTC Source 002's 2013 date, link 012 and 015 to the documents",
+      "verdict": "SUPPORTED",
+      "notes": "The page reports 1, and the commit that sourced exhibit 002's date is of the same day, 52 seconds before the page's own.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 7,
+      "claim": "ledger: \"Objections in that day's review files\": 98",
+      "source": "Rounding Errors repository, reports/*/second-opinion.fulltext.json",
+      "passage": "\"objections\": 98,",
+      "verdict": "SUPPORTED",
+      "notes": "Recounted from the 16 files: 81 rows marked NOT SUPPORTED and 17 PARTIALLY SUPPORTED.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 10,
+      "claim": "ledger: \"Objections on file across 34 exhibits and 1,340 claims\": 463",
+      "source": "Rounding Errors repository, reports/*/second-opinion-dissents.json and reports/C2-second-opinions/",
+      "passage": "\"exhibits\": 34, ... \"claims\": 1340, ... \"disputed\": 463,",
+      "verdict": "SUPPORTED",
+      "notes": "Summed over the latest review of each of the 34 exhibits, claims come to 1,340 and rows short of SUPPORTED to 463.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 12,
+      "claim": "ledgerNote: \"The reported 1 counted errors the fact-checker had missed. It was fixed and reread that day, so it is not among the 98.\"",
+      "source": "Rounding Errors, methodology page, as it stood from 23 October to December 2026; reports/002-argentina/second-opinion.fulltext.json",
+      "passage": "it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1 ... Source 07 (dated September 2013) confirms the 2013 charging by Judge Bonadío.",
+      "verdict": "SUPPORTED",
+      "notes": "Exhibit 002's claim 12, which the fact-checker had marked SUPPORTED, was reread at 14:00:35 UTC and marked SUPPORTED, so it is not an objection in that day's files.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 14,
+      "claim": "ledgerNote: \"All of it is the same 407 claims, in exhibits 001 to 009 and 011 to 017. The 463 are the objections in each exhibit's latest review.\"",
+      "source": "Rounding Errors repository, reports/C2-second-opinions/data.json",
+      "passage": "Every claim DeepSeek reviewed in its latest review of each exhibit, beside the fact-checker's verdict on the same claim.",
+      "verdict": "SUPPORTED",
+      "notes": "The 16 fulltext files are those of 001 to 009 and 011 to 017, and each dissents file names the latest review of its exhibit.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 15,
+      "claim": "verdict Fraud detected: \"none.\"; body: \"Nobody. The objections were on file, and so was the explanation for them.\"",
+      "source": "Rounding Errors, methodology page, as it stood from 23 October to December 2026",
+      "passage": "Agreement between 2 reviewers says little. Disagreement says where to look. Most of its dissents turn out to be about the excerpt, not the facts.",
+      "verdict": "SUPPORTED",
+      "notes": "The museum's own verdict on itself: the review files were in the public repository, the explanation was on the method page from 08:21 UTC on 23 October, and nobody is accused.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 17,
+      "claim": "verdict Rules broken: \"No written rule said, until December 2026, that an objection must be answered.\"",
+      "source": "CLAUDE.md at commit d596c66 and on main, github.com/betan90/rounding-errors",
+      "passage": "claims whose source could not be fetched fall back to the fact-checker's passage",
+      "verdict": "SUPPORTED",
+      "notes": "Neither version says what must happen to a claim DeepSeek does not support, though from 10 October to 24 December the method page did say \"A human reads the disagreements and decides what changes\", which a critic will set beside this line.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 18,
+      "claim": "verdict Usefulness of the headline figure: \"1 was the count on the page. On the page's own test, the files held 6 more claims that were later corrected.\"",
+      "source": "src/data/corrections.ts, entry for /methodology/ of 2026-12-28",
+      "passage": "In the rerun it did not support 98 of the 407 claims, and 20 of those were corrected on 2026-12-28. The fact-checker had passed 6 of the 20.",
+      "verdict": "SUPPORTED",
+      "notes": "This row gives the unit, claims, that the ledgerNote and the body leave out.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 23,
+      "claim": "source 1: \"The 16 DeepSeek reviews of 23 October 2026, timed 13:21:06 to 14:01:16 UTC: 407 claims, 98 marked NOT SUPPORTED or PARTIALLY SUPPORTED.\"",
+      "source": "Rounding Errors repository, reports/*/second-opinion.fulltext.json",
+      "passage": "\"reviewedAt\": \"2026-10-23T13:21:06.687Z\", ... \"reviewedAt\": \"2026-10-23T14:01:16.589Z\",",
+      "verdict": "SUPPORTED",
+      "notes": "Exhibit 001's review is the first of the 16 and exhibit 015's the last, and the 2 counts recount.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 24,
+      "claim": "source 1: 148 objections in the earlier reviews of the same 407 claims, the one to 017's line at 13:01:56 UTC, and the one to exhibit 004's count on 1 August 2026",
+      "source": "Rounding Errors repository, reports/*/second-opinion.json",
+      "passage": "\"fromExcerpts\": 148, ... \"reviewedAt\": \"2026-10-23T13:01:56.826Z\", ... \"reviewedAt\": \"2026-08-01T07:09:04.789Z\",",
+      "verdict": "SUPPORTED",
+      "notes": "Recounted as 117 NOT SUPPORTED and 31 PARTIALLY SUPPORTED; DeepSeek had already objected to both places in exhibit 017 at 12:43:40 UTC (second-opinion.round1.json, claims 11 and 15), which the corrections page counts and this source line leaves out.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 27,
+      "claim": "source 3: commit d596c66, 14:03:37 UTC on 23 October 2026, and the 2 quotes from the method page",
+      "source": "https://github.com/betan90/rounding-errors/commit/d596c66",
+      "passage": "through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. ... Most of its dissents turn out to be about the excerpt, not the facts.",
+      "verdict": "SUPPORTED",
+      "notes": "Both are on the live page word for word, but only the first is in the linked commit; the second came in with df00590, 6 hours earlier, and the source line could say so.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 28,
+      "claim": "source 4 and body: note 001, of 3 August 2026, counted 27 disagreements between the 2 models on exhibits 001 to 007 and concluded \"1 disagreement wasn't noise.\"",
+      "source": "https://betan90.github.io/rounding-errors/notes/001-second-opinion/",
+      "passage": "Across the first 7 exhibits, that produced 67 agreements and 27 disagreements. ... 1 disagreement wasn't noise.",
+      "verdict": "SUPPORTED",
+      "notes": "Both sentences and the date are on the live note, and 27 recounts from the 7 pairs of files.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 29,
+      "claim": "source 5: what replaced 017's line, 004's 2,498, 003's 1 Jiangsu and 011's status line, on the corrections page",
+      "source": "https://betan90.github.io/rounding-errors/corrections/ and src/data/corrections.ts",
+      "passage": "Its article of 30 June 2016 on Blue Book 2016 says the assumed weeks worked per year were cut from 52 to 40 ... The State Board of Health's report for 1948 to 1950 has 2,516 cases in 1948. ... Jiangsu's GDP in 2015 was 7.0 trillion yuan, so the gap was not 1 Jiangsu. ... Greece's Supreme Court annulled it on 11 August 2026, 54 days before the exhibit went live",
+      "verdict": "SUPPORTED",
+      "notes": "All 4 are in the entries of 28 December in this repository, but the live corrections page had none of them on 29 December, so the exhibit is true only if they go out in the same push.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 30,
+      "claim": "source 6: run 39958033226, exhibit 017 live at 13:03:49 UTC on 23 October 2026; run 39966458975, the method page's sentence live at 14:05:32 UTC the same day",
+      "source": "https://github.com/betan90/rounding-errors/actions",
+      "passage": "run 39958033226 commit 0fa5482 success created 2026-10-23T13:03:06Z jobs: build finished 2026-10-23T13:03:34Z; deploy finished 2026-10-23T13:03:49Z ... run 39966458975 commit d596c66 success created 2026-10-23T14:03:59Z jobs: build finished 2026-10-23T14:05:19Z; deploy finished 2026-10-23T14:05:32Z",
+      "verdict": "SUPPORTED",
+      "notes": "GitHub's pages for the 2 runs show the same commits, start minutes and durations (44 s and 1m 33s), but the linked page opens on December's runs, so it should link the run pages.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 32,
+      "claim": "source 8 and body: DeepSeek's instructions, \"Do not use outside knowledge. Judge only the text given.\"",
+      "source": "https://github.com/betan90/rounding-errors/blob/main/scripts/second-opinion.mjs",
+      "passage": "Do not use outside knowledge. Judge only the text given.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word in the prompt for source texts, on main and in this repository; the passage prompt adds \"Do not research.\" between the 2 sentences.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 33,
+      "claim": "disclosure: \"This entry was drafted with AI (Claude did the counting, by script, and the first draft). Claude also sorted the objections.\"",
+      "source": "Rounding Errors repository, reports/C2-second-opinions/data.mjs; reports/*/second-opinion-dissents.json",
+      "passage": "The figures for exhibit C2, counted from the files this site keeps ... Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums",
+      "verdict": "SUPPORTED",
+      "notes": "The script, the archived drafting run and the wording of the dissents files all say so.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 35,
+      "claim": "disclosure: \"An objection is a claim DeepSeek marked NOT SUPPORTED or PARTIALLY SUPPORTED.\"",
+      "source": "https://betan90.github.io/rounding-errors/notes/001-second-opinion/",
+      "passage": "for an independent read, SUPPORTED, NOT SUPPORTED, or PARTIALLY SUPPORTED",
+      "verdict": "SUPPORTED",
+      "notes": "Those are the 3 verdicts the script allows, and every count here uses this definition.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 40,
+      "claim": "body: \"A claim DeepSeek does not fully support is an objection. An objection is not an error.\"",
+      "source": "Rounding Errors repository, reports/*/second-opinion-dissents.json",
+      "passage": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "verdict": "SUPPORTED",
+      "notes": "It is the exhibit's own definition, used the same way throughout, and most objections on file are of this kind.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 42,
+      "claim": "body: \"The method page published the result within the hour: \\\"Rerun on 407 claims, it found 1\\\".\"",
+      "source": "https://github.com/betan90/rounding-errors/commit/d596c66; GitHub Actions deploy runs",
+      "passage": "Rerun on 407 claims, it found 1 ... \"reviewedAt\": \"2026-10-23T14:01:16.589Z\", ... deploy finished 2026-10-23T14:05:32Z",
+      "verdict": "SUPPORTED",
+      "notes": "The page was live 44 minutes after the first of the 16 reviews and 4 minutes after the last.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 43,
+      "claim": "body: \"It was counting errors the fact-checker had missed.\"",
+      "source": "https://github.com/betan90/rounding-errors/commit/d596c66",
+      "passage": "it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence before the 1 sets that test, and the fact-checker had passed the claim the 1 refers to (002#12).",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 47,
+      "claim": "body: \"2 of the 6 are 1 line, printed twice in exhibit 017.\"",
+      "source": "Rounding Errors, exhibit 017 as first published (0fa5482)",
+      "passage": "ONS publishes both 2010 figures and does not attribute the difference between them. ... ONS does not attribute the difference.",
+      "verdict": "SUPPORTED",
+      "notes": "Claims 13 and 17 are the body and the ledger note, the same statement in 2 wordings, and both are still on the live page.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 48,
+      "claim": "body: \"The Office for National Statistics (ONS) had published 2 figures for the UK's prostitution market in 2010.\"",
+      "source": "Office for National Statistics, FOI reply N2 and series MNC8, as fetched for exhibit 017",
+      "passage": "Prostitution is accounted for in COICOP 12.2 in HHFCE. The value for 2010 is £5.6bn (current prices), which is 0.4% of GDP. ... \"2010\",\"4370\"",
+      "verdict": "SUPPORTED",
+      "notes": "Both figures are household spending for 2010, published in 2015 and 2025, and the sentence can be read as published in 2010; clearer and 1 word shorter: \"had published 2 figures for UK prostitution spending in 2010\".",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 49,
+      "claim": "body: \"The exhibit said: \\\"ONS does not attribute the difference.\\\"\"",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/017-illegal-gdp/",
+      "passage": "ONS does not attribute the difference.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word on the live page, under The bit continues.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 50,
+      "claim": "body: \"The fact-checker passed it 4 times.\"",
+      "source": "Rounding Errors repository, reports/017-illegal-gdp/fact-check-output.round1.json to round4.json",
+      "passage": "ONS publishes both 2010 figures and does not attribute the difference between them. ... \"verdict\": \"SUPPORTED\",",
+      "verdict": "SUPPORTED",
+      "notes": "Rows 11 and 15 of round 1 and rows 13 and 17 of rounds 2, 3 and 4 are all marked SUPPORTED.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 51,
+      "claim": "body: \"DeepSeek objected at 13:01:56 UTC. The exhibit went live at 13:03:49.\"",
+      "source": "Rounding Errors repository, reports/017-illegal-gdp/second-opinion.json; GitHub Actions deploy runs",
+      "passage": "\"reviewedAt\": \"2026-10-23T13:01:56.826Z\", ... The passage provides the figures £5.6bn and 4370 but does not state that ONS fails to attribute the difference ... deploy finished 2026-10-23T13:03:49Z",
+      "verdict": "SUPPORTED",
+      "notes": "Both times hold, and it was the second objection, after 1 at 12:43:40 UTC, as the corrections page says; if words allow: \"DeepSeek had objected twice by 13:01:56 UTC.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 52,
+      "claim": "body and source 1: \"At 13:23:40, with the full sources, DeepSeek wrote that the claim \\\"contradicts the sources\\\".\"",
+      "source": "Rounding Errors repository, reports/017-illegal-gdp/second-opinion.fulltext.json, claim 13",
+      "passage": "\"reviewedAt\": \"2026-10-23T13:23:40.883Z\", ... so the claim that ONS \"does not attribute the difference\" contradicts the sources",
+      "verdict": "SUPPORTED",
+      "notes": "This row is marked full-text and not truncated, with all 5 sources sent, so \"with the full sources\" is right here.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 54,
+      "claim": "body: \"ONS had explained the difference in 2016.\"",
+      "source": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/changestonationalaccountsbluebook2016improvementstohouseholdexpenditureestimates",
+      "passage": "The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. ... The revisions equate to a reduction of 23.0% to current price levels in all periods.",
+      "verdict": "SUPPORTED",
+      "notes": "The article of 30 June 2016 gives the reason for most of the drop from £5.6bn to £4,370m, which is 22%, without naming the 2 figures; the corrected exhibit 017 says \"the main reason\", so \"ONS had given the main reason in 2016.\" is closer, for 1 word more.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 55,
+      "claim": "body: \"12 of the other 26 were on lines corrected in December.\"",
+      "source": "Rounding Errors, note 001, section added on 28 December 2026; reports/C2-second-opinions/data.json",
+      "passage": "12 more of the 27 disagreements were on lines that needed correcting, in exhibits 002, 003, 004, 006 and 007.",
+      "verdict": "SUPPORTED",
+      "notes": "Recounted: 002#5, 002#11, 003#4, 003#6, 003#11, 003#14, 004#1, 004#2, 004#4, 006#12, 006#13 and 007#1.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 56,
+      "claim": "body: \"The method page said: \\\"Most of its dissents turn out to be about the excerpt, not the facts.\\\"\"",
+      "source": "https://betan90.github.io/rounding-errors/methodology/",
+      "passage": "Most of its dissents turn out to be about the excerpt, not the facts.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word on the live page, under How it got here.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 57,
+      "claim": "body: \"From excerpts, DeepSeek had objected to 148 of the 407 claims.\"",
+      "source": "Rounding Errors repository, reports/*/second-opinion.json",
+      "passage": "\"fromExcerpts\": 148,",
+      "verdict": "SUPPORTED",
+      "notes": "Recounted over the 16 files as 117 NOT SUPPORTED and 31 PARTIALLY SUPPORTED.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 59,
+      "claim": "body: \"Exhibit 004 gave North Carolina 2,498 polio cases in 1948.\"",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/004-icecream-polio/",
+      "passage": "And polio cases fell by roughly the same amount, from 2,498 to 229.",
+      "verdict": "SUPPORTED",
+      "notes": "The live page has 2,498 in the ledger and the body.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 60,
+      "claim": "body: \"On 1 August DeepSeek wrote: \\\"The passage states 2,516 cases in 1948, not 2,498 as claimed.\\\"\"",
+      "source": "Rounding Errors repository, reports/004-icecream-polio/second-opinion.json, claim 1",
+      "passage": "The passage states 2,516 cases in 1948, not 2,498 as claimed.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word, in the review of 07:09:04 UTC on 1 August 2026.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 61,
+      "claim": "body: \"The state's report says 2,516.\"",
+      "source": "https://archive.org/details/biennialreportof33nort (North Carolina State Board of Health, Thirty-Third Biennial Report)",
+      "passage": "There were 2,516 reported cases and 143 deaths.",
+      "verdict": "SUPPORTED",
+      "notes": "Read in the report's own text, in the Acute Communicable Disease Section; the foreword to its 1949 annual report gives 2,517 and 147, as exhibit 004's ledger note says.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 62,
+      "claim": "body: \"The exhibit said 2,498 for about 5 more months.\"",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/004-icecream-polio/",
+      "passage": "Polio cases, 1948 (as attributed to the NC State Health Department) 2,498",
+      "verdict": "SUPPORTED",
+      "notes": "1 August to 28 December is 149 days, and the live page still said it on 29 December; since 14 November the same page has added that other sources give 2,516.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 63,
+      "claim": "body: \"All 463 objections, across 34 exhibits, now have a written answer.\"",
+      "source": "Rounding Errors repository, reports/*/second-opinion-dissents.json",
+      "passage": "What became of each claim DeepSeek did not support.",
+      "verdict": "SUPPORTED",
+      "notes": "Every one is filed in a group that carries a written reason, but most of the 302 share 1 sentence per exhibit and have no line of their own.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 67,
+      "claim": "body: \"Exhibit 003 called a gap of 4.8 trillion yuan \\\"about 1 entire Jiangsu province\\\". So did its source. Jiangsu was 7.0 trillion.\"",
+      "source": "SinoInsider, as copied for exhibit 003; China Statistical Yearbook 2016, table 3-9",
+      "passage": "The 4.8 trillion yuan difference between the two figures is equivalent to Jiangsu Province’s nominal GDP in 2015. ... Jiangsu 49110.27 54058.22 59753.37 65088.32 70116.38",
+      "verdict": "SUPPORTED",
+      "notes": "The table is in units of 100 million yuan, so 70,116.38 is 7.0 trillion for 2015, and the live exhibit still has the quoted words.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 68,
+      "claim": "body: \"DeepSeek's instructions say: \\\"Judge only the text given.\\\"\"",
+      "source": "https://github.com/betan90/rounding-errors/blob/main/scripts/second-opinion.mjs",
+      "passage": "Judge only the text given.",
+      "verdict": "SUPPORTED",
+      "notes": "It is a whole sentence of both prompts.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 69,
+      "claim": "body: \"Exhibit 011's status line had a Greek statistician's conviction still standing.\"",
+      "source": "https://betan90.github.io/rounding-errors/exhibits/011-greece/",
+      "passage": "the 15.4% has stood since 2010; so has the conviction of the man who published it",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word the live status line, and the line as first published on 4 October 2026.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 70,
+      "claim": "body: \"It had been annulled 54 days before the exhibit went live.\"",
+      "source": "International Statistical Institute, 15 September 2026; American Statistical Association, 16 September 2026; git history",
+      "passage": "The Supreme Court of Greece (Areios Pagos) recognised in its decision 922/2026 (11/8/2026) ... In a decision issued August 11, the court annulled Georgiou's 2017 conviction ... b1787ca 2026-10-04 09:38:35 UTC Add exhibit 011",
+      "verdict": "SUPPORTED",
+      "notes": "From 11 August to 4 October 2026 is 54 days.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 71,
+      "claim": "body: \"The source stopped in 2019, and neither model was asked what happened next.\"",
+      "source": "International Statistical Institute, chronology of 9 November 2019; src/data/corrections.ts",
+      "passage": "Summary of Position in November 2019 ... Neither was asked whether anything had happened since",
+      "verdict": "SUPPORTED",
+      "notes": "The chronology's last entry is of November 2019, and neither DeepSeek's prompts nor the fact-checker's list for exhibit 011 asks about later events.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 77,
+      "claim": "chart caption: \"The method page put that day's finds at 1. That 1 was fixed and reread the same day, so it has no brick.\"",
+      "source": "https://github.com/betan90/rounding-errors/commit/d596c66; reports/002-argentina/second-opinion.fulltext.json",
+      "passage": "Rerun on 407 claims, it found 1 ... Source 07 (dated September 2013) confirms the 2013 charging by Judge Bonadío.",
+      "verdict": "SUPPORTED",
+      "notes": "Exhibit 002's claim 12 is SUPPORTED in the review of 14:00:35 UTC, so none of 002's 4 bricks is the 1.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 79,
+      "claim": "ATTRIBUTION: the narrator accuses no person, country or company, and the 1 individual referred to is unnamed and has a court record",
+      "source": "American Statistical Association, 16 September 2026; the exhibit itself",
+      "passage": "In a decision issued August 11, the court annulled Georgiou's 2017 conviction",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit reports what each file or page said and when, blames its own site, and does not rank the 2 models.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 80,
+      "claim": "title: \"407 claims reread, 1 error reported, 21 claims corrected\"",
+      "source": "reports/*/second-opinion.fulltext.json; src/data/methodology.mjs at commit d596c66 (raw.githubusercontent.com); src/data/corrections.ts",
+      "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. / In the rerun it did not fully support 98 of the 407 claims, and 21 of those were corrected in December 2026.",
+      "verdict": "SUPPORTED",
+      "notes": "Grep over the 16 reviews of 23 October gives 331 + 76 = 407 rows, the method page reported 1, and all 21 ids dated 2026-12-28 were opened in the raw review, the fact-check report and the corrections log.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 81,
+      "claim": "ledger: \"Claims DeepSeek reread, 23 October 2026\" 407",
+      "source": "reports/*/second-opinion.fulltext.json; reports/C2-second-opinions/data.json",
+      "passage": "\"exhibits\": 16, / \"claims\": 407, / \"withTexts\": 331, / \"passageAgain\": 76,",
+      "verdict": "SUPPORTED",
+      "notes": "Grep counts \"mode\": \"full-text\" 331 times and \"mode\": \"passage\" 76 times in the 16 files.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 82,
+      "claim": "ledger: \"Of the 98, claims corrected in December 2026\" 21",
+      "source": "reports/*/second-opinion-dissents.json; reports/*/second-opinion.fulltext.json; src/data/corrections.ts",
+      "passage": "\"correctedLate\": [ \"001#7\", \"002#7\", \"002#10\", \"002#11\", \"003#4\", \"003#6\", \"003#11\", \"003#14\", \"004#1\", \"004#2\", \"004#4\", \"006#12\", \"006#13\", \"007#1\", \"008#5\", \"008#13\", \"008#14\", \"009#9\", \"011#26\", \"017#13\", \"017#17\" ]",
+      "verdict": "SUPPORTED",
+      "notes": "changedOn 2026-12-28 in the dissents files gives these 21 and no others among the 98, and DeepSeek is short of SUPPORTED on each in the raw review.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 83,
+      "claim": "ledger: \"Of the 21, claims the fact-checker had passed\" 6",
+      "source": "reports/*/fact-check-output.json; reports/017-illegal-gdp/fact-check-output.round4.json",
+      "passage": "\"correctedLatePassedByFactChecker\": [ \"002#10\", \"008#5\", \"008#13\", \"008#14\", \"017#13\", \"017#17\" ]",
+      "verdict": "SUPPORTED",
+      "notes": "The 21 ids opened in the fact-check reports are SUPPORTED on these 6 (017's in round 4) and short of it on the other 15.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 85,
+      "claim": "ledgerNote: \"331 of the 407 were reread with source texts, 42 of those cut short, and 76 from the fact-checker's passage again.\"",
+      "source": "reports/*/second-opinion.fulltext.json",
+      "passage": "\"withTexts\": 331, / \"cutShort\": 42, / \"passageAgain\": 76,",
+      "verdict": "SUPPORTED",
+      "notes": "Grep gives the same 3 counts, the 42 truncated rows being 6 on exhibit 011, 9 on 013 and 27 on 015.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 86,
+      "claim": "ledgerNote: \"The fact-checker had passed 6 of the 21 and doubted the other 15, so on that test the count is 6 more claims, not 21.\"",
+      "source": "reports/*/fact-check-output.json; reports/002-argentina, 008-indonesia and 017-illegal-gdp/second-opinion.fulltext.json",
+      "passage": "The fact-checker had passed 6 of the 21. / 002#10: it does not mention a change of government, new INDEC leadership, or IMF technical missions, so those parts of the claim are unsupported. / 008#5: calling it the \"official baseline\" is not supported.",
+      "verdict": "SUPPORTED",
+      "notes": "6 and 15 recount from the reports, and on 002#10, 008#5, 008#13 and 017#13 DeepSeek's own reason names the part that was later corrected.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 87,
+      "claim": "verdict, Rules broken: \"1 of this museum's own. Every claim must trace to a source. Of the 21 claims, 11 could not, in whole or in part, and 10 said something their source does not.\"",
+      "source": "reports/C2-second-opinions/data.json; reports/*/second-opinion-dissents.json; CLAUDE.md",
+      "passage": "\"noSource\": [ \"001#7\", \"002#7\", \"002#10\", \"003#4\", \"003#11\", \"003#14\", \"004#2\", \"006#12\", \"007#1\", \"008#13\", \"011#26\" ], \"notWhatTheSourceSays\": [ \"002#11\", \"003#6\", \"004#1\", \"004#4\", \"006#13\", \"008#5\", \"008#14\", \"009#9\", \"017#13\", \"017#17\" ] / If a claim cannot be traced to a primary source, the claim is cut.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 lists hold the 21 once each, 11 + 10, and match the reason written against each claim in the dissents files.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 89,
+      "claim": "verdictNote: \"Until 28 December 2026 the files said which claims DeepSeek had doubted. For at least 150 of them, nothing on file said, claim by claim, what had become of the doubt.\"",
+      "source": "reports/C2-second-opinions/data.json; the public repository at commit 061389b (api.github.com, git tree); src/content/notes/001-second-opinion.md; src/data/corrections.ts",
+      "passage": "\"28 December 2026\": 211, / Nothing on file shows that the 98 had been gone through. / There is no record of a decision on any of them.",
+      "verdict": "SUPPORTED",
+      "notes": "211 objections on 001 to 023, less 30 changed before 28 December and the 20 that 023's disclosure sorts into 2 groups, leaves 161; the public tree at 061389b has no dissents file before exhibit 024, and note 001, the other disclosures and the audits give groups or totals.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 90,
+      "claim": "source 1: \"Each row says what was sent: source texts for 331, cut short for 42 of them, and the fact-checker's passage for 76.\"",
+      "source": "reports/*/second-opinion.fulltext.json",
+      "passage": "\"mode\": \"full-text\", / \"truncated\": true, / \"mode\": \"passage\",",
+      "verdict": "SUPPORTED",
+      "notes": "Every row has a mode, and Grep gives 331, 42 and 76.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 91,
+      "claim": "source 1: \"Of the 148, 125 were reread with source texts, and 74 of those came back supported. An earlier review of 017's draft, at 12:43:40 UTC, had objected to its line too. The reviews of 10 December that withdrew 4 of the 98, on exhibits 013 and 015, are in second-opinion.excerpts.json.\"",
+      "source": "reports/*/second-opinion.json and second-opinion.fulltext.json; reports/017-illegal-gdp/second-opinion.round1.json; reports/013-8-glasses and 015-police-recorded-crime/second-opinion.excerpts.json",
+      "passage": "\"fromExcerpts\": 148, / \"rereadWithTexts\": 125, / \"wentAwayWithTexts\": 74, / \"reviewedAt\": \"2026-10-23T12:43:40.921Z\", / The passage provides the figures £5.6bn and 4370 but does not state that ONS fails to attribute the difference, nor does it present the arithmetic showing 78% and 77%.",
+      "verdict": "SUPPORTED",
+      "notes": "Matched by hand, id by id: 125 of the 148 were reread with source texts, 74 came back SUPPORTED and 51 did not; 013's claims 17 and 19 and 015's 21 and 49 are short of SUPPORTED on 23 October and SUPPORTED in the excerpts files.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 93,
+      "claim": "source 2: \"data.json holds the counts in this exhibit, with the 11 and 10 under Rules broken and the 6 claims both models had passed, and data.mjs is the script that makes them. sample.json and sample-check.json hold the blind second sort of 60: 50 in the same group, and of the other 10, 3 moved and 7 kept. 3 of the 50 were moved later as well.\"",
+      "source": "reports/C2-second-opinions/data.json, data.mjs, sample.json and sample-check.json; reports/*/second-opinion-dissents.json",
+      "passage": "\"bothPassedAndCorrected\": { / \"correctedLateWhy\": { / {\"key\":\"009#9\",\"group\":\"notSent\",\"sure\":false, / 009#9 in the dissents file, under changed: The 34.4% is a rise in naira, printed beside dollar figures that rose 29%.",
+      "verdict": "SUPPORTED",
+      "notes": "The 60 keys were set against the second sort and the dissents files as they stand: 010#25, 023#12 and 021#59 moved, 012#21, 020#35, 026#8, 026#33, 028#47, 037#51 and 037#89 kept, and 001#3, 001#9 and 009#9 moved later.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 94,
+      "claim": "source 3: \"Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page.\"",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/d596c66/src/data/methodology.mjs",
+      "passage": "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word in the history row \"A second opinion that reads the source\" at that commit.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 95,
+      "claim": "source 3: \"In another row of the same history, since commit df00590 that morning: \\\"Most of its dissents turn out to be about the excerpt, not the facts.\\\"\"",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/df00590/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/commits/df00590",
+      "passage": "Most of its dissents turn out to be about the excerpt, not the facts. / 2026-10-23T08:21:27Z",
+      "verdict": "SUPPORTED",
+      "notes": "The sentence is in the row \"A second model\" at df00590 and still there at d596c66, and df00590 is dated 08:21:27 UTC that day.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 96,
+      "claim": "sources 6 and 7: \"GitHub Actions deploy run 39958033226\", \"Exhibit 017 live at 13:03:49 UTC on 23 October 2026.\"; \"GitHub Actions deploy run 39966458975\", \"The method page's sentence live at 14:05:32 UTC on 23 October 2026.\"",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/actions/runs/39958033226 and /jobs; https://api.github.com/repos/betan90/rounding-errors/actions/runs/39966458975 and /jobs",
+      "passage": "2026-10-23T13:03:49Z / 2026-10-23T14:05:32Z",
+      "verdict": "SUPPORTED",
+      "notes": "Those are the times the 2 deploy jobs completed, the runs are for commits 0fa5482 and d596c66, and both html_url values match the exhibit's links.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 97,
+      "claim": "source 8: \"6 of the 21 marked SUPPORTED and 15 not, exhibit 017's line marked SUPPORTED in all 4 rounds, and 852 of the 1,340 claims supported by both models.\"",
+      "source": "reports/*/fact-check-output.json; reports/017-illegal-gdp/fact-check-output.round1.json to round4.json; reports/C2-second-opinions/data.json",
+      "passage": "\"claims\": 1340, / \"bothSupported\": 852, / The fact-checker marked the line supported in all 4 rounds, because no ONS page it had fetched linked the 2 figures.",
+      "verdict": "SUPPORTED",
+      "notes": "017's line is claims 11 and 15 in round 1 and 13 and 17 in rounds 2 to 4, SUPPORTED each time, and 877 supported by DeepSeek less the 25 the fact-checker did not support is 852.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 100,
+      "claim": "disclosure: \"The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up.\"",
+      "source": "reports/C2-second-opinions/ (file listing); CLAUDE.md",
+      "passage": "An exhibit that goes live without it, from either route, says in its disclosure, in the human's words: \"The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up.\"",
+      "verdict": "SUPPORTED",
+      "notes": "The folder holds data, sample and settle files and the first fact-check, and no second-opinion file.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 101,
+      "claim": "body: \"2 AI models have checked 34 of this museum's exhibits against their sources: a fact-checker that runs on Claude, and DeepSeek, from another company.\"",
+      "source": "reports/*/second-opinion.json and fact-check-output.json; reports/C2-second-opinions/data.json",
+      "passage": "Every claim DeepSeek reviewed in its latest review of each exhibit, beside the fact-checker's verdict on the same claim. / \"exhibits\": 34,",
+      "verdict": "SUPPORTED",
+      "notes": "34 report folders hold both a DeepSeek review and a fact-check report.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 102,
+      "claim": "body: \"On 23 October 2026 DeepSeek reread 407 claims, 331 of them with source texts.\"",
+      "source": "reports/*/second-opinion.fulltext.json",
+      "passage": "\"claims\": 407, / \"withTexts\": 331,",
+      "verdict": "SUPPORTED",
+      "notes": "Same Grep counts as rows 81 and 85, in 16 files timed 13:21:06 to 14:01:16 UTC that day.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 103,
+      "claim": "body: \"That day's files hold 98 objections. In December DeepSeek withdrew 4 and Claude went back over the rest. 21 of the 98 were to claims since corrected. The fact-checker had doubted 15 of the 21 and passed 6. On the method page's own test, that is 6 more claims.\"",
+      "source": "reports/*/second-opinion.fulltext.json, second-opinion.excerpts.json and second-opinion-dissents.json; reports/*/fact-check-output.json",
+      "passage": "\"objections\": 98, / \"withdrawnSince\": [ \"013#17\", \"013#19\", \"015#21\", \"015#49\" ], / Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it.",
+      "verdict": "SUPPORTED",
+      "notes": "Counted by exhibit the objections add to 98, the 4 are SUPPORTED in the reviews of 10 December, and 21, 15 and 6 are as in rows 82 and 83.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 104,
+      "claim": "body: \"At 14:05:32 the method page went live saying that, from excerpts, DeepSeek \\\"never caught an error the fact-checker missed\\\".\"",
+      "source": "https://raw.githubusercontent.com/betan90/rounding-errors/d596c66/src/data/methodology.mjs; https://api.github.com/repos/betan90/rounding-errors/actions/runs/39966458975",
+      "passage": "Given only the fact-checker's passage, it could only check that choice, and through exhibit 017 it never caught an error the fact-checker missed. / 2026-10-23T14:05:32Z",
+      "verdict": "SUPPORTED",
+      "notes": "The quoted words are in the page's history row, and the deploy of that commit completed at 14:05:32 UTC.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 105,
+      "claim": "body: \"Of the 125 reread with source texts, 74 went away. The sentence is true, by 74 to 51.\"",
+      "source": "reports/*/second-opinion.json and second-opinion.fulltext.json",
+      "passage": "\"rereadWithTexts\": 125, / \"wentAwayWithTexts\": 74, / \"stayedWithTexts\": 51,",
+      "verdict": "SUPPORTED",
+      "notes": "Matched by hand, id by id, in the 16 exhibits: 125, of which 74 came back SUPPORTED and 51 did not.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 106,
+      "claim": "body: \"300 were to the museum's own sums, labels and wording, which no source states. 56 rested on text DeepSeek had not been sent. 45 were in the source, and DeepSeek missed or misread it. 62 were changed.\"",
+      "source": "the 34 files reports/*/second-opinion-dissents.json",
+      "passage": "\"changed\": 62, \"missed\": 45, \"own\": 300, \"notSent\": 56 / A sum, a label, a verdict or a check this site made. No source states it. / The source has it, and DeepSeek missed or misread it.",
+      "verdict": "SUPPORTED",
+      "notes": "Summed by hand over the 34 files, leaving out 025#34, which DeepSeek had supported: 300 + 56 + 45 + 62 = 463.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 107,
+      "claim": "body: \"Claude wrote the answers. Claude also drafted the exhibits.\"",
+      "source": "reports/*/second-opinion-dissents.json; the disclosures in src/content/exhibits/",
+      "passage": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026 / This entry was drafted with AI (Claude did the research sweeps and first draft).",
+      "verdict": "SUPPORTED",
+      "notes": "Every dissents file names Claude as its author, and the disclosure of each of the 34 exhibits says Claude drafted it.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 108,
+      "claim": "body: \"At least 6 claims that both models had passed were corrected too.\"",
+      "source": "reports/003-china, 009-nigeria and 011-greece, fact-check-output.json and the latest DeepSeek review; src/data/corrections.ts",
+      "passage": "\"003#3\": \"The gap of 4.8 trillion yuan as 1 Jiangsu. The source says it too. Jiangsu was 7.0 trillion.\", / The fact-checker and DeepSeek passed both lines (claims 3 and 8).",
+      "verdict": "SUPPORTED",
+      "notes": "003#3, 003#8, 003#12, 009#12, 011#23 and 011#25 are SUPPORTED in both files, and each is in the corrections log.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 109,
+      "claim": "chart DATA: ['001', 1, 5, 2], ['002', 3, 0, 1], ['003', 4, 1, 1], ['004', 3, 0, 3], ['005', 0, 0, 2], ['006', 2, 0, 3], ['007', 1, 0, 2], ['008', 3, 0, 1], ['009', 1, 2, 5], ['011', 1, 3, 2], ['012', 0, 0, 5], ['013', 0, 0, 6], ['014', 0, 2, 4], ['015', 0, 1, 10], ['016', 0, 0, 6], ['017', 2, 0, 10]; totals 21, 14, 63",
+      "source": "reports/*/second-opinion.fulltext.json; changedOn in reports/*/second-opinion-dissents.json; octoberRerun.rows in data.json",
+      "passage": "\"001\": [ 1, 5, 2 ], / \"003\": [ 4, 1, 1 ], / \"017\": [ 2, 0, 10 ]",
+      "verdict": "SUPPORTED",
+      "notes": "Each row adds to that exhibit's objections in the raw review, the columns add to 21, 14 and 63, and the 14 are 001#3, 8, 9, 10 and 19, 003#10, 009#14 and 15, 011#20, 21 and 22, 014#33 and 37, and 015#34.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 110,
+      "claim": "chart, legend: \"Corrected in December 2026 (21)\" / \"Changed before that reading (14)\" / \"Led to no change (63)\"",
+      "source": "octoberRerun.rows in data.json; reports/*/second-opinion-dissents.json",
+      "passage": "003#5: The month is in the address of the Caixin report, now linked. / 006#9: The 6 evaluations and the grades are elsewhere in the GAO report, now linked. / 009#11: It is the order on the figures for 2024, and since 29 December the line says so.",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 counts hold; of the 63, the 3 lines rewritten for newer data are in the disclosure, and 003#5 and 006#9 only got a link to a source already listed.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 111,
+      "claim": "chart, aria-label: \"21 bricks are red, for claims corrected in December 2026: 1 on exhibit 001, 3 on 002, 4 on 003, 3 on 004, 2 on 006, 1 on 007, 3 on 008, 1 on 009, 1 on 011 and 2 on 017. 14 are black, for claims changed before that reading: 5 on 001, 1 on 003, 2 on 009, 3 on 011, 2 on 014 and 1 on 015. The other 63 are grey.\"",
+      "source": "octoberRerun.rows in data.json; src/components/ObjectionsChart.astro",
+      "passage": "['001', 1, 5, 2], ['002', 3, 0, 1], ['003', 4, 1, 1], ['004', 3, 0, 3], ['005', 0, 0, 2], ['006', 2, 0, 3], ['007', 1, 0, 2], ['008', 3, 0, 1], ['009', 1, 2, 5], ['011', 1, 3, 2]",
+      "verdict": "SUPPORTED",
+      "notes": "The counts read out match the DATA rows and add to 21, 14 and 63.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 112,
+      "claim": "chart, caption: \"1 brick for each claim DeepSeek did not fully support on 23 October 2026: 68 reread with source texts, 30 from the fact-checker's passage again. It was sent each claim as last fact-checked, so 14 had been changed by then.\"",
+      "source": "reports/*/second-opinion.fulltext.json",
+      "passage": "\"objectionsWithTexts\": 68, / \"objectionsFromPassage\": 30,",
+      "verdict": "SUPPORTED",
+      "notes": "Grep gives 68 objections in rows sent source texts, and the 76 passage rows hold 30 more: 2, 3, 6, 2, 4, 1 and 3 on 002 to 007 and 009, 2 on 013 and 7 on 015.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 113,
+      "claim": "chart, label: \"CLAIMS NOT FULLY SUPPORTED, BY EXHIBIT\"",
+      "source": "src/components/ObjectionsChart.astro; reports/*/second-opinion.fulltext.json",
+      "passage": "every claim not marked SUPPORTED, by what reports/NNN-slug/ second-opinion-dissents.json says became of it.",
+      "verdict": "SUPPORTED",
+      "notes": "The bricks are the 98 claims marked NOT SUPPORTED or PARTIALLY SUPPORTED, 1 row per exhibit.",
+      "carriedFrom": "round 2"
+    },
+    {
+      "id": 115,
+      "claim": "ledger: \"Of the 463, claims found faulty and changed\" 62",
+      "source": "reports/C2-second-opinions/data.json; reports/*/second-opinion-dissents.json",
+      "passage": "\"changed\": 62, / \"meaning\": \"The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.\",",
+      "verdict": "SUPPORTED",
+      "notes": "The changed groups in the 34 dissents files add to 63, less 025#34, which DeepSeek had marked SUPPORTED and so is not an objection, and the label now says what the group is whatever reason DeepSeek gave."
+    },
+    {
+      "id": 116,
+      "claim": "verdictNote: \"The 1 was on a page, and counted only what the fact-checker had missed. The 21 were in the review files, each with a verdict and a reason. Of the 463 claims objected to, 62, about 1 in 7, were faulty, and the line or its source was changed. The other 401 led to no change. The fact-checker had passed 17 of the 62.\"",
+      "source": "reports/C2-second-opinions/data.json; reports/*/second-opinion-dissents.json",
+      "passage": "\"disputed\": 463, / \"changed\": 62, / \"onlyFactCheckerBecame\": { \"missed\": 45, \"own\": 288, \"changed\": 17,",
+      "verdict": "SUPPORTED",
+      "notes": "463 - 62 = 401, 463 / 62 = 7.5 and the 17 hold; among the 401, 3 lines were rewritten for newer data and 2 for the fact-checker, as the disclosure says, and 003#5 and 006#9 only gained a link to a source already listed."
+    },
+    {
+      "id": 117,
+      "claim": "source 2: \"What became of each of the 463 objections: 300 to the museum's own sums, labels, verdicts and wording, 56 resting on a passage or document DeepSeek had not been sent, 45 in the source and missed or misread, and 62 to faulty claims, where the text was changed.\"",
+      "source": "reports/C2-second-opinions/data.json; reports/*/second-opinion-dissents.json",
+      "passage": "\"changed\": 62, / \"missed\": 45, / \"own\": 300, / \"notSent\": 56 / The claim was faulty, and the text was changed.",
+      "verdict": "SUPPORTED",
+      "notes": "300 + 56 + 45 + 62 = 463, and the words for the 62 are the ones the files now use for that group."
+    },
+    {
+      "id": 118,
+      "claim": "disclosure: \"\\\"Corrected\\\" means the text was changed in December 2026 because the claim was faulty, and the change is on the corrections page. 3 more of the 98 were to lines rewritten that month for newer data.\"",
+      "source": "src/data/corrections.ts; reports/009-nigeria/second-opinion-dissents.json; reports/audits/2026-12-28-second-opinions.fact-check.round3.json, claim 206",
+      "passage": "In the rerun it did not fully support 98 of the 407 claims, and 21 of those were corrected in December 2026. / And on 30 October 2026, 7 days after the exhibit went live, ONS released the series again. / Fourth is Nigeria's rank on the figures for 2024. The IMF's figures of October 2026 have it third for 2025 and 2026, ahead of Algeria. / It is right for 2024 and out of date now.",
+      "verdict": "SUPPORTED",
+      "notes": "Each of the 21 is on the corrections page for a fault in the line, and the 3 more are 017#4, 017#51 and 009#11, which newer ONS and IMF figures overtook, so the new wording does not make any of them a 22nd."
+    },
+    {
+      "id": 119,
+      "claim": "disclosure: \"The 62 changed claims are not 62 wrong facts: some had no source, some pointed at the wrong one, and some were wording. 2 more, on exhibit 037, had been reworded for the fact-checker before DeepSeek's review ran, and are not in the 62.\"",
+      "source": "reports/037-singapore-haze-index/log.json, second-opinion.json, second-opinion-dissents.json and fact-check-output.round2.json, claims 20 and 78",
+      "passage": "\"at\": \"13:36:04\", / \"did\": \"Apply the checker's points and make the decoding repeatable.\", / \"at\": \"13:36:15\", / \"did\": \"Refresh the source texts and run DeepSeek on all 93 claims.\", / \"reviewedAt\": \"2026-12-24T13:36:59.112Z\", / Already reworded for the fact-checker before this review ran.",
+      "verdict": "SUPPORTED",
+      "notes": "The log has the 2 rewordings, in the words round 2 of 037's fact-check had asked for, 11 seconds before DeepSeek's run began, and data.json counts neither claim among the 62."
+    },
+    {
+      "id": 120,
+      "claim": "verdictNote: \"The 1 and the 21 come from the same day's reading of the same 407 claims, and both were in the same repository.\"; body: \"A second Claude agent sorted 60 of the 463 without seeing the first sort. 50 matched.\"",
+      "source": "src/data/methodology.mjs and reports/017-illegal-gdp/second-opinion.fulltext.json at commit d596c66 (raw.githubusercontent.com); reports/C2-second-opinions/sample.json and sample-check.json; the second agent's final report, run af1ef7ab3e13f0855, not public",
+      "passage": "Rerun on 407 claims, it found 1: exhibit 002 dated a charge on the strength of an undated page. / \"reviewedAt\": \"2026-10-23T13:23:40.883Z\" / corrections.ts names 028#25 as a DeepSeek dissent that changed the text. The changed wording alone would have put it in that group. / Both were changed on 2026-12-24, and corrections.ts names this dissent.",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "The first sentence, the 60 and the 50 hold and the agent opened none of the first sort's files, but its own report lists 1 of the 60 answers, 028#25, as seen by accident; replace the second with \"A second Claude agent sorted 60 of the 463, 59 without seeing the answer. 50 matched.\""
+    },
+    {
+      "id": 121,
+      "claim": "disclosure: \"Every figure was checked against the primary source, which in this exhibit means this site's own files, its git history and its deploy runs rather than an outside institution, linked where it is online.\"",
+      "source": "src/content/exhibits/C2-second-opinions.md, sources",
+      "passage": "url: \"https://github.com/betan90/rounding-errors/tree/main/reports\" / url: \"https://github.com/betan90/rounding-errors/commit/d596c66\" / url: \"https://betan90.github.io/rounding-errors/corrections/\" / url: \"https://github.com/betan90/rounding-errors/blob/main/scripts/second-opinion.mjs\"",
+      "verdict": "SUPPORTED",
+      "notes": "All 9 sources have a link, and the missing ones were round 1's only objection; the December files behind the links to reports/ and to the corrections page are online once they go out in the same push."
+    },
+    {
+      "id": 122,
+      "claim": "hostile reading of the whole page with the new wording, and of the changed group's new definition, apart from the line on the second sort, which is row 120: does any sentence contradict another, overstate, or say that a person failed to read or do something",
+      "source": "src/content/exhibits/C2-second-opinions.md; src/components/ObjectionsChart.astro; reports/*/second-opinion-dissents.json; reports/024, 025, 028, 035 and 037, second-opinion.json",
+      "passage": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave. / DeepSeek had a point, and the text was changed. / so the claim's pairing of these two figures as \"exports for all of 2022-23\" is not supported.",
+      "verdict": "SUPPORTED",
+      "notes": "The contradiction of round 2 is gone, nobody is accused, and no sentence says a person failed to read or do anything; \"DeepSeek had a point\" is true of all 9 claims of 24 December (024#12, 025#22, 025#34, 028#25, 035#15, 037#52, 037#56, 037#67 and 037#90), and the chart's description, with 98 bricks in 16 rows, 12 on 017 and 2 on 005, matches its data."
+    }
+  ]
+}

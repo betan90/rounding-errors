@@ -1,0 +1,21 @@
+Draft exhibit C2 from the verified research brief at:
+C:\Users\betan\AppData\Local\Temp\claude\s\236777615637\scratchpad\C2\exhibit-C2-brief.md
+
+Write it to the repo root as exhibit-C2-second-opinions.md. Read CLAUDE.md and .claude/rules/exhibits.md first and follow them exactly. Match the frontmatter shape of src/content/exhibits/020-second-self-audit.md, the previous exhibit made from this museum's own files, and read src/content/exhibits/010-self-audit.md as the second voice exemplar.
+
+Constraints:
+- exhibit: "C2". date: 2026-12-28. Title: "407 claims reread, 1 error reported, 20 corrected", unless you have a better literal one. Category: "the objections were on file" (new, agreed). Tags: ["self-audit"]. Country: "This museum". C2 is a draft name: never give this exhibit a number, in the file or in your report.
+- Use only the VERIFIED facts in the brief, nothing from CUT. Quote the site's own lines word for word or paraphrase without quotation marks.
+- This exhibit HAS a chart (the brief's CHART section), built separately, so: no chartNote. Do not describe the chart in the body.
+- The body tells it in this order. The incident: the rerun of 23 October with full sources; the 1 the method page reported; the 98 objections in that day's files; the 20 corrected in December; that the fact-checker had passed 6 of the 20, so that the 1 and the 20 are compared fairly; then 017's line by the clock. Who lied: nobody; the objections were on file and so was the explanation for them; note 001's "1 disagreement wasn't noise"; the method page's line about the excerpt, true by 75 to 73; exhibit 004, where the objection held the right number for about 5 months. The fix: all 463 objections now have a written answer, and what became of them. The bit continues: who did the answering (Claude, which wrote the exhibits) and what a blind second sort of 60 found; then the brief's section 9, in 2 or 3 sentences: that at least 4 claims both readers had passed were wrong too, with exhibit 003's as the example, because neither reader is asked whether the source is still right. If there is room, that DeepSeek objected to 34 of the 45 claims of the last exhibit made this way.
+- A reader who has never heard of this site has to follow it. Say in 1 plain sentence near the top that 2 AI models check each exhibit: a fact-checker that runs on Claude, and DeepSeek, from another company. Say what an objection is before counting any.
+- An objection is not an error. The reader must not come away thinking that 463 or 98 claims were wrong, nor that the site hid them. Say what most of them were.
+- Never say or imply that a person failed to read, noticed or ignored something. The narrator says what the files hold and when. Claude did the going back.
+- Exactly 1 ledger row with gap: true: the claims corrected in December among the 98. Keep the ledger to 6 or 7 rows. ledgerNote: that the reported 1 counted errors the fact-checker had missed, that the fact-checker had passed 6 of the 20 and doubted 14, and that both numbers come from the same 407 claims.
+- Verdict's 3 rows: Fraud detected, Rules broken, Usefulness of the headline figure. For Rules broken, don't claim that a written rule was broken: until 28 December 2026 no written rule said that an objection must be answered. If you think another fact in the brief belongs there, say so in your report.
+- Body max 500 words, sections ## The incident, ## Who lied, ## The fix, ## The bit continues.
+- Sources in frontmatter: the 7 in the brief, each saying what it supports, with the URL given there. Where the brief gives no URL, leave url out.
+- The disclosure carries the template's 3 statements, and also: Claude did the counting, by script, and sorted the objections; the figures were checked against this site's own files, git history and deploy runs, not an outside institution; "corrected" means the text was changed in December 2026 and the change is on the corrections page. Follow the brief on dates: "in December 2026" for the corrections, never the day. Leave out anything about this exhibit's own fact-check and DeepSeek review: I add that after they have run.
+- No em dashes. Numerals for every count.
+
+Report the body's word count, the choices you made, and anything in the brief you could not use or think is wrong.

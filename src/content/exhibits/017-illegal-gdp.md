@@ -2,12 +2,12 @@
 title: "c. 58,000 prostitutes, minus 12 weeks' holiday"
 exhibit: "017"
 country: "United Kingdom"
-status: "still published: ONS series MNC8 runs 1985 to 2024, last released 31 October 2025"
+status: "still published: ONS series MNC8, as released on 30 October 2026, runs 1985 to 2025"
 category: "the assumptions were the data"
 tags: ["gdp", "national-accounts", "measurement-definitions", "europe"]
 date: 2026-10-23
 teaser: "National accounts · illegal drugs and prostitution in UK GDP, built on assumptions ONS called \"arbitrary\" and \"probably false\""
-ledgerTitle: "The numbers: illegal activity in the UK national accounts, 2014 to 2025"
+ledgerTitle: "The numbers: illegal activity in the UK national accounts, 2014 to 2026"
 ledger:
   - label: "Illegal activity added to the level of GDP (Patterson, ONS, 2014)"
     value: "up to £10 billion a year"
@@ -19,14 +19,15 @@ ledger:
     value: "£55"
   - label: "Illegal production, 2010: drugs / prostitution / total, % of GDP (ONS FOI reply)"
     value: "0.24% / 0.35% / 0.58%"
-  - label: "Prostitution spending, 2010: ONS FOI reply / series MNC8 today"
-    value: "£5.6bn / £4,370m"
+  - label: "Prostitution spending, 2010: ONS FOI reply of 2015 / series MNC8 of 2026"
+    value: "£5.6bn / £4,371m"
     gap: true
   - label: "Holiday allowed per year, from Statistics Netherlands (ONS, Blue Book 2016)"
     value: "12 weeks"
-  - label: "Prostitution spending, 2019 / 2020 / 2024 (MNC8)"
-    value: "£5,993m / £4,130m / £6,431m"
-ledgerNote: "MNC8 is modelled, not observed. ONS's 2014 method varied a 2004 point estimate by the 16+ male population and the CPI; the series has been adjusted since, including the 12-week holiday in Blue Book 2016. ONS publishes both 2010 figures and does not attribute the difference between them."
+  - label: "Prostitution spending, 2019 / 2020 / 2025 (MNC8 of 2026)"
+    value: "£5,929m / £4,064m / £6,546m"
+ledgerNote: "MNC8 is modelled, not observed. ONS's 2014 method varied a 2004 point estimate by the 16+ male population and the CPI. ONS publishes both 2010 figures and the main reason they differ: for Blue Book 2016 it cut the assumed weeks worked per year from 52 to 40. The page of old files gives 1 reason for all 11 updates: \"Scheduled update/revision\"."
+correctionNote: "This exhibit was corrected on 2026-12-29. Details on the corrections page."
 verdict:
   - key: "Fraud detected"
     value: "none. Every assumption was published, many with a grade from their authors: \"weak\", \"controversial\", \"arbitrary\", \"probably false\"."
@@ -56,10 +57,22 @@ sources:
     url: "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
     urlLabel: "ons.gov.uk, Blue Book 2016 revisions"
   - name: "Office for National Statistics"
-    text: "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, released 31 October 2025: household final consumption expenditure on prostitution, current prices, 1985 to 2024. Supports the chart, the 2010 value of £4,370m, and 2019 £5,993m, 2020 £4,130m, 2024 £6,431m."
+    text: "\"Changes to National Accounts Blue Book 2016: Improvements to household expenditure estimates\", 30 June 2016, section 6: \"The assumed number of weeks worked per year by prostitutes has been reduced from 52 to 40. This matches the assumption made by the Netherlands Central Bureau of Statistics (CBS) which has conducted research into this area. The revisions equate to a reduction of 23.0% to current price levels in all periods.\""
+    url: "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/changestonationalaccountsbluebook2016improvementstohouseholdexpenditureestimates"
+    urlLabel: "ons.gov.uk, household expenditure in Blue Book 2016"
+  - name: "Office for National Statistics"
+    text: "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, released 30 October 2026: household final consumption expenditure on prostitution, current prices, 1985 to 2025. Supports the chart, the 2010 value of £4,371m, and 2019 £5,929m, 2020 £4,064m, 2025 £6,546m."
     url: "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
     urlLabel: "ons.gov.uk, series MNC8"
-disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a mirror on the UN SIAP site because the ONS original URL no longer resolves. The comparison of 78% with 40 weeks of 52 is this site's arithmetic, not ONS's. Wikipedia is not a source here: it appears only as the destination of ONS's own footnote."
+  - name: "Office for National Statistics"
+    text: "Previous versions of series MNC8, 11 superseded files, each with the reason \"Scheduled update/revision\". 2010 is £5,580m in the release of 30 October 2015 and £4,336m in the next, of 29 July 2016. 2019 is £5,993m in the release of 31 October 2025."
+    url: "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb/previous"
+    urlLabel: "ons.gov.uk, previous versions of MNC8"
+  - name: "Office for National Statistics"
+    text: "UK National Accounts, The Blue Book: 2016, released 29 July 2016. Supports that date."
+    url: "https://www.ons.gov.uk/economy/grossdomesticproductgdp/compendium/unitedkingdomnationalaccountsthebluebook/2016edition"
+    urlLabel: "ons.gov.uk, Blue Book 2016"
+disclosure: "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The MNC8 figures were brought up to the release of 30 October 2026 on 29 December 2026. The 2014 ONS article is cited via a mirror on the UN SIAP site because the ONS original URL no longer resolves. Wikipedia is not a source here: it appears only as the destination of ONS's own footnote."
 ---
 
 ## The incident
@@ -82,8 +95,8 @@ In October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, wrote on the
 
 ## The bit continues
 
-Blue Book 2016 reduced the prostitution estimates "to reflect the holiday taken by prostitutes". "Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates."
+Blue Book 2016 reduced the prostitution estimates "to reflect the holiday taken by prostitutes". "Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates." Assumed weeks worked went from 52 to 40, "a reduction of 23.0% to current price levels in all periods".
 
-An ONS freedom of information reply of November 2015 gives prostitution in 2010 as "£5.6bn (current prices)". Series MNC8 now gives 2010 as £4,370m. ONS does not attribute the difference. This site's arithmetic: £4,370m is 78% of £5.6bn, and 40 weeks is 77% of 52.
+An ONS freedom of information reply of November 2015 gives prostitution in 2010 as "£5.6bn (current prices)". Series MNC8 (2026) gives £4,371m. ONS keeps the old files: £5,580m for 2010 in the release of October 2015, £4,336m in the next, out with Blue Book 2016.
 
-MNC8 was last released on 31 October 2025. It shows £5,993m for 2019, £4,130m for 2020 and £6,431m for 2024.
+The release of 30 October 2026 has £5,929m for 2019 (the one before had £5,993m), £4,064m for 2020 and £6,546m for 2025.

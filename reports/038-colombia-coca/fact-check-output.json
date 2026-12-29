@@ -1,6 +1,7 @@
 {
   "exhibit": "038",
-  "checkedAt": "2026-12-27T10:12:09Z",
+  "checkedAt": "2026-12-29T02:53:28.832Z",
+  "checkedAtTyped": "2026-12-29T12:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -8,7 +9,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
       "passage": "reached a record 245,000 hectares and 1,010 metric tons, respectively.",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; also the 2020 column of the table."
+      "notes": "Re-opened in the final pass; also the 2020 column of the table.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 2,
@@ -16,7 +18,8 @@
       "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "El área sembrada con coca alcanzó 143.000 hectáreas a 31 de diciembre del 2020, un 7 % menos que lo reportado en el 2019",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass, in WebFetch's stored copy of the PDF."
+      "notes": "Re-opened in the final pass, in WebFetch's stored copy of the PDF.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 3,
@@ -24,7 +27,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "reached a record 245,000 hectares ... El área sembrada con coca alcanzó 143.000 hectáreas",
       "verdict": "SUPPORTED",
-      "notes": "245,000 less 143,000 is 102,000; 102/143 is 71.3%; the disclosure labels it as arithmetic."
+      "notes": "245,000 less 143,000 is 102,000; 102/143 is 71.3%; the disclosure labels it as arithmetic.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 4,
@@ -32,7 +36,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
       "passage": "188,000 | 209,000 | 208,000 | 212,000 | 245,000",
       "verdict": "SUPPORTED",
-      "notes": "The US half: last 5 columns, 2016 to 2020, of the Colombia cultivation row."
+      "notes": "The US half: last 5 columns, 2016 to 2020, of the Colombia cultivation row.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 5,
@@ -40,7 +45,8 @@
       "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "un 7 % menos que lo reportado en el 2019",
       "verdict": "SUPPORTED",
-      "notes": "The UN half of the same ledger row; re-opened in the final pass."
+      "notes": "The UN half of the same ledger row; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 6,
@@ -48,7 +54,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
       "passage": "reached a record 245,000 hectares",
       "verdict": "SUPPORTED",
-      "notes": "The release's own word."
+      "notes": "The release's own word.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 7,
@@ -56,7 +63,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
       "passage": "Coca cultivation and cocaine production numbers decreased but remained high at 234,000 hectares",
       "verdict": "SUPPORTED",
-      "notes": "Quoted words exact; re-opened in the final pass."
+      "notes": "Quoted words exact; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 8,
@@ -64,7 +72,8 @@
       "source": "https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf",
       "passage": "al pasar de 142.784 hectáreas en 2020 a 204.257 hectáreas en 2021 lo que representa un cambio de 43 %",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; the report is by the UN office's SIMCI, on the ministry's site."
+      "notes": "Re-opened in the final pass; the report is by the UN office's SIMCI, on the ministry's site.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 9,
@@ -72,7 +81,8 @@
       "source": "https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "For the second year in a row, coca cultivation reached a historical maximum in Colombia.",
       "verdict": "SUPPORTED",
-      "notes": "Now read in the full 2022 report; \"second year in a row\" makes 2021 the first."
+      "notes": "Now read in the full 2022 report; \"second year in a row\" makes 2021 the first.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 10,
@@ -80,7 +90,8 @@
       "source": "https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "Net coca cultivation area calculated on 31st December (rounded to the nearest thousand). ... Coca cultivation area 2021 204,000 ha 2022 230,000 ha",
       "verdict": "SUPPORTED",
-      "notes": "New source, opened in the final pass; the cover reads \"Government of Colombia\" and \"November 2023\"; the copyright page names the United Nations Office on Drugs and Crime (UNODC) and says October 2023."
+      "notes": "New source, opened in the final pass; the cover reads \"Government of Colombia\" and \"November 2023\"; the copyright page names the United Nations Office on Drugs and Crime (UNODC) and says October 2023.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 11,
@@ -88,7 +99,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
       "passage": "Note: All production estimates are for potential pure production.",
       "verdict": "SUPPORTED",
-      "notes": "With 1,010 in the text and the 2020 column."
+      "notes": "With 1,010 in the text and the 2020 column.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 12,
@@ -96,7 +108,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
       "passage": "273 | 263 | 279 | 353 | 564 | 775 | 906 | 869 | 913 | 994 | 972",
       "verdict": "SUPPORTED",
-      "notes": "2020 column; the note under the table reads \"2019 and 2020 estimated production potential updated with new information.\""
+      "notes": "2020 column; the note under the table reads \"2019 and 2020 estimated production potential updated with new information.\"",
+      "carriedFrom": "round 3"
     },
     {
       "id": 13,
@@ -104,7 +117,8 @@
       "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "El potencial de producción de clorhidrato de cocaína pura en el 2020 es 1.228 tm",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass."
+      "notes": "Re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 14,
@@ -112,7 +126,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "245,000 hectares and 1,010 metric tons ... 994 ... es 1.228 tm",
       "verdict": "SUPPORTED",
-      "notes": "Fewer tonnes from more hectares; 994 is further from 1,228 than 1,010 is."
+      "notes": "Fewer tonnes from more hectares; 994 is further from 1,228 than 1,010 is.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 15,
@@ -120,7 +135,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "annual United States Government estimates",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: the past tense no longer says the US still publishes. The UN's side is in the 2022 report's yearly table."
+      "notes": "Fixed since round 2: the past tense no longer says the US still publishes. The UN's side is in the 2022 report's yearly table.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 16,
@@ -128,7 +144,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf",
       "passage": "annual United States Government estimates ... El proyecto Sistema Integrado de Monitoreo de Cultivos Ilícitos (SIMCI) de UNODC apoya, desde 1999,",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: all 4 verbs are in the past tense, and both sources give hectares."
+      "notes": "Fixed since round 2: all 4 verbs are in the past tense, and both sources give hectares.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 17,
@@ -136,7 +153,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf",
       "passage": "increased by 25 percent between 2000 and 2001 ... showed a net decrease of 11 percent",
       "verdict": "SUPPORTED",
-      "notes": "Past tense now; all 3 years trace."
+      "notes": "Past tense now; all 3 years trace.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 18,
@@ -144,7 +162,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf ; https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "reached a record 245,000 hectares ... un 7 % menos ... decreased but remained high at 234,000 hectares ... un cambio de 43 %",
       "verdict": "SUPPORTED",
-      "notes": "All 4 directions trace, and the record line is limited to these 2 years."
+      "notes": "All 4 directions trace, and the record line is limited to these 2 years.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 19,
@@ -152,7 +171,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "increased by 25 percent between 2000 and 2001 ... from 136,200 hectares 2 to 169,800 hectares",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; the 2 after 136,200 is a footnote mark."
+      "notes": "Re-opened in the final pass; the 2 after 136,200 is a footnote mark.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 20,
@@ -160,7 +180,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "showed a net decrease of 11 percent. The Colombian government numbers are from the United Nations",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; the UN origin is in the letter's footnote 4."
+      "notes": "Re-opened in the final pass; the UN origin is in the letter's footnote 4.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 21,
@@ -168,7 +189,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "The Honorable Charles H. Taylor",
       "verdict": "SUPPORTED",
-      "notes": "Dated January 8, 2003."
+      "notes": "Dated January 8, 2003.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 22,
@@ -176,7 +198,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "These estimates were prepared by the U. S. Director of Central Intelligence, Crime and Narcotics Center (CNC).",
       "verdict": "SUPPORTED",
-      "notes": "Exact in substance."
+      "notes": "Exact in substance.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 23,
@@ -184,7 +207,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "covering a representative sample of the target country's known or suspected drug-growing areas",
       "verdict": "SUPPORTED",
-      "notes": "\"Worked\" now dates the method to the letter, as round 2 advised; re-opened in the final pass."
+      "notes": "\"Worked\" now dates the method to the letter, as round 2 advised; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 24,
@@ -192,7 +216,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "these images are usually taken, weather permitting, between November and January of each year.",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass."
+      "notes": "Re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 25,
@@ -200,7 +225,8 @@
       "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf",
       "passage": "compared to the previous year's estimate (as of 1 November 2001)",
       "verdict": "SUPPORTED",
-      "notes": "Section 2.1 and Table 1; stored copy of the PDF."
+      "notes": "Section 2.1 and Table 1; stored copy of the PDF.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 26,
@@ -208,15 +234,8 @@
       "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf",
       "passage": "31 August, 2000 163,000 21 41 % ... 1 November, 2001 145,000 22 100 %",
       "verdict": "SUPPORTED",
-      "notes": "Table 1, coverage of national territory; re-opened in the final pass."
-    },
-    {
-      "id": 27,
-      "claim": "Source line: \"Colombia, Coca Survey for December 2002 and Semi-Annual Estimate for July 2003\"",
-      "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf",
-      "passage": "Coca Survey for December 2002 & Semi-Annual Estimate for July 2003",
-      "verdict": "SUPPORTED",
-      "notes": "The fact-checker's own replacement wording from its last pass, applied word for word on 27 December 2026."
+      "notes": "Table 1, coverage of national territory; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 28,
@@ -224,7 +243,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "very wide of the mark and the apparent result of years of chronic underestimation",
       "verdict": "SUPPORTED",
-      "notes": "The embassy \"stated\" it, March 2002; re-opened in the final pass."
+      "notes": "The embassy \"stated\" it, March 2002; re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 29,
@@ -232,7 +252,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
       "passage": "annual United States Government estimates measuring coca cultivation and potential cocaine production",
       "verdict": "SUPPORTED",
-      "notes": "Both pages asked again in the final pass for United Nations, UN and UNODC; none appears."
+      "notes": "Both pages asked again in the final pass for United Nations, UN and UNODC; none appears.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 30,
@@ -240,7 +261,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
       "passage": "very wide of the mark and the apparent result of years of chronic underestimation",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: limited to the listed sources. The hardest words in any of them are the embassy's, about accuracy and not honesty; the 2001 case makes it not new."
+      "notes": "Fixed since round 2: limited to the listed sources. The hardest words in any of them are the embassy's, about accuracy and not honesty; the 2001 case makes it not new.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 31,
@@ -248,7 +270,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf ; https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "very wide of the mark and the apparent result of years of chronic underestimation",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2, in the wording it asked for."
+      "notes": "Fixed since round 2, in the wording it asked for.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 32,
@@ -256,7 +279,8 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "stated that the CNC estimates were very wide of the mark",
       "verdict": "SUPPORTED",
-      "notes": "No listed source alleges a broken rule; the embassy's objection is to the estimate."
+      "notes": "No listed source alleges a broken rule; the embassy's objection is to the estimate.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 33,
@@ -264,7 +288,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "reached a record 245,000 hectares ... un 7 % menos que lo reportado en el 2019",
       "verdict": "SUPPORTED",
-      "notes": "The site's opinion, and it follows from the 2 directions for 2020 and for 2021; the ledger holds both sides of both years."
+      "notes": "The site's opinion, and it follows from the 2 directions for 2020 and for 2021; the ledger holds both sides of both years.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 34,
@@ -272,7 +297,8 @@
       "source": "https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf",
       "passage": "El proyecto Sistema Integrado de Monitoreo de Cultivos Ilícitos (SIMCI) de UNODC apoya, desde 1999,",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass."
+      "notes": "Re-opened in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 35,
@@ -280,7 +306,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/",
       "passage": "This information was initially released on June 25, 2021.",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; the page adds that it was updated on July 16, 2021."
+      "notes": "Re-opened in the final pass; the page adds that it was updated on July 16, 2021.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 36,
@@ -288,7 +315,8 @@
       "source": "https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf ; https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf ; https://www.minjusticia.gov.co/programas-co/ODC/Documents/Publicaciones/Estadisticas%20municipales%202021.pdf ; https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf",
       "passage": "El área sembrada con coca alcanzó 143.000 hectáreas a 31 de diciembre del 2020 ... 1 November, 2001 145,000 22 100 % ... a 204.257 hectáreas en 2021",
       "verdict": "SUPPORTED",
-      "notes": "Fixed since round 2: the stored copies are now disclosed. A page of the UN's main site failed again in this check, and both its PDFs came back marked as stored copies."
+      "notes": "Fixed since round 2: the stored copies are now disclosed. A page of the UN's main site failed again in this check, and both its PDFs came back marked as stored copies.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 37,
@@ -296,7 +324,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2021/07/16/ondcp-releases-data-on-coca-cultivation-and-potential-cocaine-production-in-the-andean-region/ ; https://unodc.org/rocol/uploads/res/biblioteca/bibliotecapmd_html/Resumen_Ejecutivo_2020.pdf",
       "passage": "annual United States Government estimates",
       "verdict": "SUPPORTED",
-      "notes": "The US releases don't mention the UN; the UN summary has no US figure, asked again in the final pass."
+      "notes": "The US releases don't mention the UN; the UN summary has no US figure, asked again in the final pass.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 38,
@@ -304,7 +333,8 @@
       "source": "https://bidenwhitehouse.archives.gov/ondcp/briefing-room/2022/07/14/ondcp-releases-data-on-coca-cultivation-and-production-in-the-andean-region/",
       "passage": "released estimates of coca cultivation and potential cocaine production for the Republic of Colombia, the Republic of Peru",
       "verdict": "SUPPORTED",
-      "notes": "Re-opened in the final pass; the title and the date are those in the page address, 2022/07/14."
+      "notes": "Re-opened in the final pass; the title and the date are those in the page address, 2022/07/14.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 39,
@@ -312,15 +342,32 @@
       "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
       "passage": "CNC analyzes black and white high-resolution photographs taken primarily from satellites",
       "verdict": "SUPPORTED",
-      "notes": ""
+      "notes": "",
+      "carriedFrom": "round 3"
     },
     {
-      "id": 40,
-      "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied. The DeepSeek second opinion did not run on this exhibit.\"",
-      "source": "Rounding Errors, this museum's own record (reports/D5-colombia-coca/fact-check-output.round1.json and fact-check-output.round2.json)",
-      "passage": "\"checkedAt\": \"2026-12-27T10:01:39Z\"",
+      "id": 41,
+      "claim": "Source line: \"Colombia, Coca Survey for December 2002 and Semi-Annual Estimate for July 2003\"",
+      "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf (its saved text, reports/038-colombia-coca/sources/07.txt)",
+      "passage": "COLOMBIA\nCoca Survey for December 2002 & Semi-Annual Estimate for July 2003 ... PART ONE : COCA SURVEY FOR DECEMBER 2002 ... PART TWO : SEMI-ANNUAL ESTIMATE FOR JULY 2003",
       "verdict": "SUPPORTED",
-      "notes": "Round 2's 5 open claims (15, 16, 29, 30 and 34) are all fixed in the text, and the folder holds no DeepSeek file. It stays true once the open source line above is changed."
+      "notes": "The report's own title word for word, with its ampersand printed as \"and\", and its 2 parts carry the same 2 names."
+    },
+    {
+      "id": 42,
+      "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 27 December 2026, before publication, and the findings were applied.\"",
+      "source": "Rounding Errors, this museum's own record (reports/038-colombia-coca/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
+      "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 038 625c41a 2026-12-27 13:35:29 UTC Claude: Add exhibit 038: Colombia's coca, by the US and by the UN",
+      "verdict": "SUPPORTED",
+      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 10 and 5 claims short, round 3 left none, and each of the 15 was compared with the current text and is settled there."
+    },
+    {
+      "id": 43,
+      "claim": "Disclosure: \"The DeepSeek second opinion did not run on this exhibit: the account is out of credit, and author is too cheap to top it up.\"",
+      "source": "Rounding Errors, this museum's own record (reports/038-colombia-coca/, which holds no second-opinion file) and what DeepSeek's API answered on 28 and 29 December 2026",
+      "passage": "28 December, 038: {\"ERROR\":40} first answer: request failed 3 times: DeepSeek API 402 Payment Required: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4fdc6eca-36d6-4365-8478-ec2e77aed07b)\",\"type\":\"insufficient_balance_error\" ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
+      "verdict": "SUPPORTED",
+      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 40 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request."
     }
   ]
 }

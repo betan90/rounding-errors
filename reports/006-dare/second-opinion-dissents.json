@@ -1,0 +1,36 @@
+{
+  "exhibit": "006",
+  "review": "second-opinion.fulltext.json",
+  "reviewedAt": "2026-10-23T13:21:26.909Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 14,
+  "supported": 9,
+  "notFullySupported": 5,
+  "kinds": {
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 3,
+      "claims": {
+        "7": "The title and the section heading are on the report's page, not in the passage.",
+        "9": "The 6 evaluations and the grades are elsewhere in the GAO report, now linked.",
+        "14": "The authors, the 6 years and the 1998 date are in the paper's own citation, not in the passage."
+      }
+    },
+    "changed": {
+      "meaning": "The claim was faulty, and the text was changed. The fault was not always the one DeepSeek gave.",
+      "count": 2,
+      "claims": {
+        "12": "The police department's part in the launch had no source in the list. It has 1 now.",
+        "13": "Police still teach the program, the revision began by 2002, and \"evidence-based\" said too much. The line was rewritten."
+      },
+      "firstDisputed": {
+        "12": "2026-10-23T13:21:26.909Z",
+        "13": "2026-08-01T08:10:30.430Z"
+      },
+      "changedOn": {
+        "12": "2026-12-29",
+        "13": "2026-12-29"
+      }
+    }
+  }
+}

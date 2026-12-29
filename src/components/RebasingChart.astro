@@ -12,26 +12,26 @@
       id="chart"
       viewBox="0 0 760 470"
       role="img"
-      aria-label="Bar chart of Nigeria's 2013 GDP as reported before and after the April 2014 rebasing. The before bar shows 285.6 billion dollars. The after bar shows 509.9 billion dollars, an 89.2 percent increase, bracketed and labeled between the two bars. A dashed horizontal reference line marks South Africa's 2013 GDP of about 354 billion dollars. A note states both bars describe the same already-finished 2013 calendar year, with no change to the underlying economy."
+      aria-label="Bar chart of Nigeria's 2013 GDP as reported before and after the April 2014 rebasing. The before bar shows 285.6 billion dollars. The after bar shows 509.9 billion dollars. A bracket between the two bars is labeled plus 89.2 percent in naira: the rise from 42.4 to 80.2 trillion naira. The two dollar figures are 79 percent apart, because the totals were converted at different exchange rates. A dashed horizontal reference line marks South Africa's 2013 GDP of about 354 billion dollars. A note states both bars describe the same already-finished 2013 calendar year, with no change to the underlying economy."
     ></svg>
-    <figcaption class="cap">Same year, same country, same economy. The one on the right uses a base year from 2010 instead of 1990.</figcaption>
+    <figcaption class="cap">Same year, same country, same economy. The one on the right uses a base year from 2010 instead of 1990. The 89.2% is the rise in naira, from N42.4 trillion to N80.2 trillion. The bars are in dollars and are 79% apart, because the 2 totals were converted at different rates, about 148 and 157 naira to the dollar.</figcaption>
   </figure>
 </div>
 
 <script is:inline>
 (function(){
   // ---- DATA ----
-  // Before/after figures and the 89.2% increase: African Development Bank press
-  //   release, "Nigeria Becomes Largest Economy in Africa, with $509.9 Billion GDP"
-  //   (4 April 2014): 2013 GDP $285.56bn (pre-rebasing) to $509.9bn (post-rebasing).
-  //   The 89.2% figure is the Bank's own, calculated in naira before conversion;
-  //   it does not equal the naive percent change between the two dollar figures
-  //   shown here, because the two dollar conversions used different exchange rates.
+  // Before/after figures: African Development Bank press release, "Nigeria becomes
+  //   largest economy in Africa with $509.9 billion GDP" (8 April 2014): 2013 GDP
+  //   $285.56bn (pre-rebasing) to $509.9bn (post-rebasing), 78.6% apart.
+  // 89.2%: the rise in naira, N42,396,765.71m to N80,222,128.32m, tables 4 to 6 of
+  //   the National Bureau of Statistics' statement of 6 April 2014. Until 29 December
+  //   2026 only this comment said the 89.2% was in naira. The page did not.
   // South Africa comparator: Oxford Business Group, "Questions raised by Nigeria's
   //   recalibrated GDP figures" (2015): South Africa's 2013 GDP, approximately $354bn.
   var before = 285.56;
   var after = 509.9;
-  var increasePct = '+89.2%';
+  var increasePct = '+89.2% IN NAIRA';
   var southAfrica = 354;
 
   var W=760, H=470, m={t:40,r:60,b:80,l:60};
@@ -85,7 +85,8 @@
   // ---- South Africa reference line ----
   var ys=Y(southAfrica);
   svg.appendChild(el('line',{x1:m.l,y1:ys,x2:W-m.r,y2:ys,stroke:'#5A5C55','stroke-width':1.5,'stroke-dasharray':'6,5'}));
-  var sal=el('text',{x:W-m.r,y:ys-8,'text-anchor':'end','font-family':"'IBM Plex Mono',monospace",'font-size':11,'font-weight':700,fill:'#5A5C55'});
+  // between the bars: at the right end it ran across the black one
+  var sal=el('text',{x:c2-barWidth/2-9,y:ys-8,'text-anchor':'end','font-family':"'IBM Plex Mono',monospace",'font-size':11,'font-weight':700,fill:'#5A5C55'});
   sal.textContent='SOUTH AFRICA, 2013: ~$354BN'; svg.appendChild(sal);
 
   // ---- annotation: same year, same economy ----

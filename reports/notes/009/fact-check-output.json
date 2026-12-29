@@ -1,0 +1,1302 @@
+{
+  "exhibit": "note 009",
+  "checkedAt": "2026-12-28T05:48:23.128Z",
+  "checkedAtTyped": "2026-12-28T06:00:00Z",
+  "claims": [
+    {
+      "id": 1,
+      "claim": "title: \"Exhibit 037: the goal, and how it was met\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "\"at\": \"14:30:28\", \"met\": true",
+      "verdict": "SUPPORTED",
+      "notes": "The goal's judge called it met at its second check, and the note tells the steps in order.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 3,
+      "claim": "disclosure: \"Drafted with AI (Claude, in Claude Code) on 24 December 2026, by the session that made the exhibit, from the files in reports/037-singapore-haze-index/, reports/model-log.jsonl and this repository's git history.\"",
+      "source": "reports/037-singapore-haze-index/cost.json; the session's transcript, not public",
+      "passage": "Added on 24 December 2026, after the page was live, for note 009. Not in totalUsd or on the exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript shows the same session drafting the note on 24 December, after the deploy, from these files.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 5,
+      "claim": "disclosure: \"The list at the foot is printed from that file when the site is built.\"",
+      "source": "src/components/StepList.astro",
+      "passage": "this reads each one at build time, so the ... page carries the record's own words and nobody retypes them.",
+      "verdict": "SUPPORTED",
+      "notes": "The component reads the JSON file named in the note's steps field and prints every step in it.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 6,
+      "claim": "At 08:49:15 on 24 December I typed 1 line into Claude Code, on my laptop: \"/goal autonomously create an exhibit of differences in NEA Singapore, AQICN website  and other country ones\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "\"at\": \"08:49:15\", \"text\": \"autonomously create an exhibit of differences in NEA Singapore, AQICN website  and other country ones\"",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has the command at that second with the same words and the same double space.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 7,
+      "claim": "NEA is Singapore's National Environment Agency. AQICN is a website that puts the air of cities around the world on 1 index.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "Singapore's National Environment Agency (NEA) had central Singapore at 154 on its Pollutant Standards Index. AQICN, a website that puts cities around the world on 1 index, had 268.",
+      "verdict": "SUPPORTED",
+      "notes": "The note describes both the way the exhibit does.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 9,
+      "claim": "/goal is a command in Claude Code. It gives the session a condition to meet. When Claude finishes a turn, a second, smaller model reads the conversation and says whether the condition is met. If it isn't, Claude starts another turn without being asked.",
+      "source": "https://code.claude.com/docs/en/goal",
+      "passage": "After each turn, a model checks whether the condition holds. If the model judges it not yet met, Claude starts another turn instead of returning control to you.",
+      "verdict": "SUPPORTED",
+      "notes": "The page also says the condition and the conversation so far go to the configured small fast model, which is the second, smaller model here.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 10,
+      "claim": "The smaller model runs no commands and opens no files. It judges what Claude has shown.",
+      "source": "https://code.claude.com/docs/en/goal",
+      "passage": "It doesn't run commands or read files independently, so write the condition as something Claude's own output can demonstrate.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 sentences are what the page says, in plainer words.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 11,
+      "claim": "It went live at 14:45:51, 5 hours and 57 minutes after the goal.",
+      "source": "https://api.github.com/repos/betan90/rounding-errors/actions/runs/51607549187; reports/037-singapore-haze-index/log.json",
+      "passage": "The page is live. Run 51607549187",
+      "verdict": "SUPPORTED",
+      "notes": "GitHub has the run started by workflow_dispatch at 14:45:04, ended in success and last updated at 14:45:51 UTC, and 08:49:15 to 14:45:51 is 5 hours, 56 minutes and 36 seconds.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 13,
+      "claim": "All 317 steps on record are at the foot, in the record's own words.",
+      "source": "reports/037-singapore-haze-index/log.json; src/components/StepList.astro",
+      "passage": "The steps that made exhibit 037, in order, from the request to the live page: 1 line for a call, or for a few calls that did 1 thing.",
+      "verdict": "SUPPORTED",
+      "notes": "The file has 317 entries, and the component prints them all.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 14,
+      "claim": "“autonomously”: Claude chose the hours, the scales, the figures, the wording and the charts. Between the goal and the verdict I sent 1 request, to continue after a usage limit",
+      "source": "src/content/exhibits/037-singapore-haze-index.md; reports/037-singapore-haze-index/steps.json; the session's transcript, not public",
+      "passage": "Claude chose the hours, the scales and the numbers, used 3 pages it read in my Chrome, then wrote, checked and built the exhibit. ... After this the human sends 1 request, at 13:34:14.",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has 1 request and 1 message of 2 stray characters between 08:49:15 and 14:30:28, and the note gives both.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 15,
+      "claim": "“create an exhibit”: A brief, a text rewritten twice, a page with 2 charts, 4 rounds of fact-check and a DeepSeek review",
+      "source": "reports/037-singapore-haze-index/log.json; src/components/SingaporeHazeChart.astro",
+      "passage": "Rewrite the draft around the 2 published pairs. ... Write the third draft and run the house rules. ... Round 4, by a fresh checker, limited to the changed lines.",
+      "verdict": "SUPPORTED",
+      "notes": "The component draws 2 charts, and the folder holds 4 fact-check reports and 1 DeepSeek review.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 16,
+      "claim": "“NEA Singapore”: NEA's index and its 1-hour readings of fine particles for every hour of October, in 5 regions. The exhibit uses 144 hours of central Singapore",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The index for all 31 days, the hourly figure for 21. ... All 31 days: higher in 1,692 of 2,009",
+      "verdict": "SUPPORTED",
+      "notes": "The 10 days of the hourly figure that were missing in the morning were fetched from 09:18:43 to 09:20:39.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 18,
+      "claim": "“and other country ones”: The tables of 7 other governments, each from an official document. 3 more were read and left out, and 3 gave nothing",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "3 more were read and left out: South Korea's takes an average weighted to the last 12 hours and the last 4, Hong Kong's adds up the risks of 4 pollutants, and New South Wales's gives a word and a colour. Thailand's page gave a script no table, and Vietnam's page and the European Union's index page didn't open.",
+      "verdict": "SUPPORTED",
+      "notes": "The counts hold; optional, so that nobody reads it as a refusal by 3 governments: \"and 3 could not be read\".",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 19,
+      "claim": "“differences”: 2, shown apart. NEA converts the last 24 hours and AQICN the last hour. And each government has its own table: the same 135 micrograms is 179 on China's and 312 on India's",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "NEA converts the average of the last 24 hours. AQICN converts the last hour, on a US scale the US has since replaced. ... China's table gives 179 and calls that moderate pollution, its 4th level of 6. ... India's gives 312 and calls it very poor, its 5th of 6.",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit has both, in separate paragraphs and separate charts.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 20,
+      "claim": "04:06:01, Me: Asked for something for the next exhibit, with Claude pulling the figures from websites by itself, as it had for 035",
+      "source": "reports/037-singapore-haze-index/steps.json; the session's transcript, not public",
+      "passage": "Asks for a suggestion for the next exhibit, made the same way as 035: Claude pulls the figures from websites by itself.",
+      "verdict": "SUPPORTED",
+      "notes": "The message in the transcript asks for that.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 21,
+      "claim": "04:07:43, Main session: Named air quality as its lead candidate. Its 2 backups were the number of islands in Japan and the warmest year on record",
+      "source": "reports/037-singapore-haze-index/steps.json",
+      "passage": "Names air quality as its lead candidate and starts looking up official scales. Its 2 backups were the number of islands in Japan and the warmest year on record.",
+      "verdict": "SUPPORTED",
+      "notes": "The 2 searches sent seconds later, for the backups, are in log.json.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 22,
+      "claim": "04:08:49, Me: Picked air quality, and pointed to Singapore",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Picks air quality and points to Singapore, where the government had explained the same thing.",
+      "verdict": "SUPPORTED",
+      "notes": "The message in the transcript does both and names no hour, table or figure.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 24,
+      "claim": "04:30:47, Claude Code: Stopped on a usage limit. I wrote again at 08:30:32",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Stops the session on a usage limit. ... Gives this piece a draft name, C1, until it is published. The same message sets other work.",
+      "verdict": "SUPPORTED",
+      "notes": "Both times are in the file and in the transcript.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 25,
+      "claim": "08:46:50, Main session: Read NEA's haze page and AQICN's Singapore page in Chrome. AQICN's said it had no data",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "\"readAt\": \"2026-12-24T08:46:50Z\" ... No data on Thursday, 24 December 2026, 17:00. The chart of the past 24 hours was grey throughout",
+      "verdict": "SUPPORTED",
+      "notes": "08:46:50 is when NEA's page was read, and AQICN's was read 16 seconds later.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 26,
+      "claim": "08:54:37, Main session: Looked for AQICN's page as it was during the haze, and found 1 saved copy",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "1 copy of AQICN's page for central Singapore, saved at 03:42 on 18 October, Singapore time, and 10 of haze.gov.sg",
+      "verdict": "SUPPORTED",
+      "notes": "The step started at that second and found that copy.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 27,
+      "claim": "09:01 to 09:16, Main session: Collected other governments' official tables: by script, by web search and in Chrome",
+      "source": "reports/037-singapore-haze-index/steps.json",
+      "passage": "Collects governments' official tables, with scripts, web searches and Chrome.",
+      "verdict": "SUPPORTED",
+      "notes": "All 3 ways are in log.json between 09:01:27 and 09:16:44.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 28,
+      "claim": "09:17:07, Main session: Put 135 micrograms through each table",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "135 micrograms is 179, 184, 184, 192, 210, 210, 286 and 312, and 10 in the UK",
+      "verdict": "SUPPORTED",
+      "notes": "The script run at that second printed these numbers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 29,
+      "claim": "09:24:05, Main session: Wrote the brief, 1,913 words",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/drafting/2026-12-24-afac62cd71d1270f6/brief.md",
+      "passage": "Writes the brief for the drafter. ... 1,913 words",
+      "verdict": "SUPPORTED",
+      "notes": "My own count of the archived brief gives the same number.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 31,
+      "claim": "09:44:20, Main session: Rewrote the text around 2 pairs of published numbers",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Rewrite the draft around the 2 published pairs.",
+      "verdict": "SUPPORTED",
+      "notes": "The pairs are 194 and 139 for 8 October and 176 and 184 for 18 October.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 32,
+      "claim": "09:45:39, Fact-checker agent: Round 1: 53 claims, 6 not fully supported",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "53 claims: 47 supported, 5 in part, 1 not.",
+      "verdict": "SUPPORTED",
+      "notes": "The report has 5 marked PARTIALLY SUPPORTED and 1 marked NOT SUPPORTED.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 33,
+      "claim": "10:07:00, Main session: Decoded 144 hours of AQICN's numbers from the saved page, on a remark in round 1",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "It notices that the page saved on 18 October also holds AQICN's figures for the hours before ... Decode AQICN's hourly history and test the conversions against it.",
+      "verdict": "SUPPORTED",
+      "notes": "Round 1 ended at 10:06:30 and the decoding started 30 seconds later.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 34,
+      "claim": "10:11:17, Main session: Rewrote the text again, on those hours",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Write the third draft and run the house rules.",
+      "verdict": "SUPPORTED",
+      "notes": "The changes listed under that step put the 144 hours in the text.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 35,
+      "claim": "10:12:26, Builder agent: Made the page and its 2 charts in 83 seconds. Claude Sonnet 5.5",
+      "source": "reports/037-singapore-haze-index/log.json; reports/model-log.jsonl; src/components/SingaporeHazeChart.astro",
+      "passage": "Makes the page and the chart.",
+      "verdict": "SUPPORTED",
+      "notes": "Both logs have claude-sonnet-5-5 and 83 seconds, and the 1 component draws 2 charts.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 36,
+      "claim": "10:18:02, Fact-checker agent: Round 2: 93 claims, 3 not fully supported",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/fact-check-output.round2.json",
+      "passage": "93 claims: 90 supported, 3 in part",
+      "verdict": "SUPPORTED",
+      "notes": "The report has 3 marked PARTIALLY SUPPORTED and none marked NOT SUPPORTED.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 37,
+      "claim": "10:46:27, Claude Code: Paused the goal on a usage limit, 2 seconds after round 2's report",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Pauses the goal: the account has reached a usage limit.",
+      "verdict": "SUPPORTED",
+      "notes": "The report was written at 10:46:25, and the same limit then ended the checker's own run.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 38,
+      "claim": "13:34:14, Me: Said to continue",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Tells Claude to continue.",
+      "verdict": "SUPPORTED",
+      "notes": "The message in the transcript asks for that and nothing else.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 39,
+      "claim": "13:36:15, Main session: Ran DeepSeek on the 93 claims. It supported 41",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "DeepSeek supported 41, 7 in part, and did not support 45",
+      "verdict": "SUPPORTED",
+      "notes": "41, 7 and 45 add up to 93.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 40,
+      "claim": "13:44:45, Fact-checker agent: Round 3, on the changes: 113 claims, 3 not fully supported",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/fact-check-output.round3.json",
+      "passage": "113 claims: 110 supported, 3 in part, all 3 in the disclosure",
+      "verdict": "SUPPORTED",
+      "notes": "The report has 3 marked PARTIALLY SUPPORTED, claims 100, 103 and 104.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 42,
+      "claim": "09:00:19, The goal's judge: Not met. 14:30:28, The goal's judge: Met",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "\"at\": \"09:00:19\", \"met\": false ... \"at\": \"14:30:28\", \"met\": true",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has these 2 verdicts and no other.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 43,
+      "claim": "14:40:16, Me: Said to publish",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Says to publish. The same message asks for the account of 035 and 036.",
+      "verdict": "SUPPORTED",
+      "notes": "The message in the transcript says so, before any commit.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 44,
+      "claim": "14:41:18, Main session: Gave the exhibit its number. Until then it was C1",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "036 is the highest, so C1 becomes 037 ... Give C1 its number and list what still says C1.",
+      "verdict": "SUPPORTED",
+      "notes": "The change listed under the step is C1 to 037.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 45,
+      "claim": "14:43:49, Committer agent: Pushed it to GitHub and started the deploy. Claude Haiku 5.5. 14:45:51, GitHub: Finished the deploy. The page was live",
+      "source": "reports/037-singapore-haze-index/log.json; reports/model-log.jsonl; https://api.github.com/repos/betan90/rounding-errors/actions/runs/51607549187",
+      "passage": "Pushes both commits and starts the deploy. ... The page is live. Run 51607549187",
+      "verdict": "SUPPORTED",
+      "notes": "The run's head commit is f376911, the second of the 2 commits, and the committer ran on claude-haiku-5-5.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 47,
+      "claim": "The Internet Archive had saved AQICN's page for central Singapore once that month, at 03:42 on 18 October, Singapore time. It said 176. NEA's index for the same hour was 184.",
+      "source": "reports/037-singapore-haze-index/log.json; src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "1 copy of AQICN's page for central Singapore, saved at 03:42 on 18 October, Singapore time ... At 3 am on 18 October NEA had 184 and AQICN 176.",
+      "verdict": "SUPPORTED",
+      "notes": "The hour, the count and the 2 numbers agree with the exhibit and the record.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 48,
+      "claim": "The drafter's text stood on that 1 hour. ... So the 1 hour in the drafter's text was 1 of the 42.",
+      "source": "reports/037-singapore-haze-index/log.json; src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "The numbers: central Singapore, 3 am on 18 October 2026 ... NEA's index / AQICN's, 3 am on 18 October ... 184 / 176",
+      "verdict": "SUPPORTED",
+      "notes": "The drafter's ledger title names that hour, and NEA's 184 is above AQICN's 176, so it is 1 of the 42.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 49,
+      "claim": "Claude then found a saved copy of AQICN's map, from 8 October, with 194 against NEA's 139. It rewrote the text around the 2 hours.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "194 for central Singapore ... NEA's index was 139 at 10 pm ... Rewrite the draft around the 2 published pairs.",
+      "verdict": "SUPPORTED",
+      "notes": "The order holds: found at 09:29:32, read at 09:30:32, compared at 09:30:53, rewritten at 09:44:20.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 50,
+      "claim": "In round 1 the fact-checker wrote that the page of 18 October “also holds AQICN's hourly figures back to 4 am on 12 October”.",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "and the 18 October page also holds AQICN's hourly figures back to 4 am on 12 October.",
+      "verdict": "SUPPORTED",
+      "notes": "It is in the notes of claim 12, so the find is the fact-checker's and the decoding is the main session's, as the note says.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 51,
+      "claim": "They are in the data the page draws its chart from, where each hour is stored as the change from the one after it. A script decoded all 144.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "AQICN's 144 hourly figures were decoded by a script from the data in its saved page, which stores each hour as the change from the one after it.",
+      "verdict": "SUPPORTED",
+      "notes": "compute.mjs, in the same folder, does the decoding that way.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 52,
+      "claim": "To test the result, it put NEA's own 1-hour readings on the scale AQICN names, and came within 1 point of AQICN's figure in 144 of 144.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "As a check, NEA's 1-hour readings were put on the US table in force until 5 May 2024, and all 144 came within 1 point of AQICN's figure.",
+      "verdict": "SUPPORTED",
+      "notes": "It holds for each of the 5 ways of converting that the script tried.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 53,
+      "claim": "AQICN had the higher number in 100 of the hours and NEA in 42. In 2 they agreed.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "AQICN was higher in 100, NEA in 42, and in 2 they agreed",
+      "verdict": "SUPPORTED",
+      "notes": "100, 42 and 2 add up to 144.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 54,
+      "claim": "135 micrograms per cubic metre is the 24-hour average of fine particles behind NEA's 184. A table was used if Claude could read it in an official document, and if it turns a 24-hour average of fine particles into a number.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "NEA's 184 comes from 135 micrograms of fine particles per cubic metre, averaged over 24 hours. ... The 8 scales are ones that Claude could read in an official document and that turn a 24-hour average of fine particles into a number.",
+      "verdict": "SUPPORTED",
+      "notes": "The note gives the exhibit's own rule.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 55,
+      "claim": "Table row, Singapore: 184, as NEA published it. NEA's own sheet, by script",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "NEA's table: 56 to 150 micrograms is 101 to 200",
+      "verdict": "SUPPORTED",
+      "notes": "The sheet was fetched and read by a script at 04:19:48 and 04:20:39.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 56,
+      "claim": "Table row, China: 179. A PDF of pictures, with no text. Read by eye, twice",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "1,535,294 bytes. Its pages are pictures, with no text ... The table, read by eye: over 24 hours, 115 micrograms is 150 and 150 is 200 ... Opens the page with China's table once more. ... The same figures as before",
+      "verdict": "SUPPORTED",
+      "notes": "The file was opened 4 times, and the row was read in 2 sittings, at 09:02:49 and from 10:08:03, which is the exhibit's own \"twice\".",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 57,
+      "claim": "Table row, Indonesia: 184. In Chrome, after the site refused a script. Later the site let 1 in, and the figures matched",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "The site had turned a script away (HTTP 403), so the regulation was read in the site's own viewer. ... The document itself, fetched by a script later the same day, has the same figures",
+      "verdict": "SUPPORTED",
+      "notes": "log.json has the refusal at 09:01:27, the viewer at 09:07:47 and the script's copy at 09:26:42.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 58,
+      "claim": "Table row, Malaysia: 192. A PDF, found through the department's portal in Chrome",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "To find the address of the department's calculation sheet, which the page draws in a list. The sheet was then fetched by a script.",
+      "verdict": "SUPPORTED",
+      "notes": "The portal was opened at 09:04:45 and the sheet's address read from it at 09:05:19.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 59,
+      "claim": "Table rows, United States: 210, its Code of Federal Regulations, by script. Taiwan: 210, the ministry's page, by script. United Kingdom: 10, where it stops, Defra's page, by script",
+      "source": "src/content/exhibits/037-singapore-haze-index.md; reports/037-singapore-haze-index/log.json",
+      "passage": "Table 2: a 24-hour average of 125.5 to 225.4 micrograms of fine particles is 201 to 300 on the index ... the same band as the United States ... a 24-hour average of 71 micrograms or more of fine particles is 10.",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 pages opened for scripts, and the numbers are the exhibit's.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 60,
+      "claim": "Table row, India: 312. A document on the board's old website, found through a link on its new one",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "To find where the board keeps its index documents. It links to its old site, where they are. No figure was read off the page",
+      "verdict": "SUPPORTED",
+      "notes": "The link was found at 09:12:53, and the exhibit cites the old site.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 61,
+      "claim": "Table rows left out: South Korea, its average is weighted to the last 12 hours and the last 4. Hong Kong, it adds up the risks of 4 pollutants. New South Wales, it gives a word and a colour, and no number",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "South Korea's takes an average weighted to the last 12 hours and the last 4, Hong Kong's adds up the risks of 4 pollutants, and New South Wales's gives a word and a colour.",
+      "verdict": "SUPPORTED",
+      "notes": "Each reason is in the right row.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 62,
+      "claim": "Table rows not read: Thailand, the page gave a script no table. Vietnam, 2 addresses, both missing. European Union, the index page was down",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Vietnam's page and 1 of Malaysia's are missing (404). The European Union's index was down (503). The pages for India's board, Malaysia's other page and Thailand opened with no table ... Vietnam's second address is missing (404)",
+      "verdict": "SUPPORTED",
+      "notes": "The answers in the transcript are 200, 404 twice and 503.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 63,
+      "claim": "12 page loads by address and 1 click, in my browser, through the Claude in Chrome extension.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Opens the regulation in the site's own viewer.",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has 12 loads by address and 1 click that opened a page, but 4 more clicks inside the viewer, so clearer is: \"13 pages, 12 opened by address and 1 by a click, in my browser, through the Claude in Chrome extension.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 64,
+      "claim": "08:46:06, NEA, haze: 2 to 9 micrograms in the last hour, index 28 to 34, at 4 pm in Singapore. 08:46:18, AQICN, Singapore: No data",
+      "source": "reports/037-singapore-haze-index/browser/readings.json; reports/037-singapore-haze-index/log.json",
+      "passage": "At 4:00 PM on 24 December 2026, fine particles over the last hour: north 3, west 2, central 3, east 9, south 5 micrograms per cubic metre, all in Band I (Normal); 24-hour PSI: north 31, west 28, central 33, east 34, south 33",
+      "verdict": "SUPPORTED",
+      "notes": "The lowest and highest are 2 and 9, and 28 and 34, and AQICN's page said no data.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 65,
+      "claim": "09:02:59, India's press office, the release on its index: From the day the index was launched, in 2014. Not used",
+      "source": "reports/037-singapore-haze-index/browser/readings.json; reports/037-singapore-haze-index/log.json",
+      "passage": "Press Information Bureau (India), release of 17 October 2014 on the national air quality index ... Dated 17 October 2014, the day the index was launched ... Not used in the exhibit",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit's sources do not have the release.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 66,
+      "claim": "09:04:45, Malaysia's index portal: The address of its calculation sheet. 09:05:58, Indonesia's database: The regulation on its index. 09:07:47, the viewer: The table on page 10, and a worked example that puts 31.4 at 70",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "Page 10, fine particles over 24 hours: 15.5 is 50, 55.4 is 100, 150.4 is 200, 250.4 is 300. Pages 11 and 12, the regulation's worked example: 31.4 is 70, rounded",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 times are in log.json, each beside the same page.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 67,
+      "claim": "09:10:05, India's pollution board, about its index: Page not found",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Opens the address of the Indian board's page about its index. ... Page not found",
+      "verdict": "SUPPORTED",
+      "notes": "It is an old address of the board's, and the page it gave said so.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 71,
+      "claim": "09:12:53, The board's page on air pollution: A link to its old site, which has the table",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Opens the board's page on air pollution and lists its links. ... A link to the board's old site",
+      "verdict": "SUPPORTED",
+      "notes": "The exhibit's India source is on the old site.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 72,
+      "claim": "The exhibit uses 3 of them: NEA's, AQICN's and Indonesia's.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "Indonesia's regulation, NEA's haze page and AQICN's live page were read in Chrome on 24 December 2026, with the Claude in Chrome extension.",
+      "verdict": "SUPPORTED",
+      "notes": "It agrees with the \"3 pages\" in the exhibit's label.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 73,
+      "claim": "Round 1: “At 10 pm on 8 October 2026”, 139 against 194, became “At 3 pm on 14 October 2026”, 154 against 268. The saved page held 144 hours. This is the widest gap of the 144",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "3 pm on 14 October has the widest gap of the 144, and 3 am on 18 October is the last.",
+      "verdict": "SUPPORTED",
+      "notes": "The remark that led to it is in round 1, claim 12.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 74,
+      "claim": "Round 1: “The hours were not picked for their numbers.” was cut. Now 1 of them was",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "The hours were not picked for their numbers. That month the Internet Archive saved 2 of AQICN's pages for central Singapore, and they show these hours.",
+      "verdict": "SUPPORTED",
+      "notes": "3 pm on 14 October was picked for its gap, and the exhibit says so.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 75,
+      "claim": "Round 1: the 1,692 of the 2,009 became “AQICN had the higher number in 100 of them and NEA in 42.” The first was this museum's conversion, and the checker got 1,687. The second counts numbers the 2 had published",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "1,692 is right for the pre-2024 table as the EPA prints it, but that gives 161 where AQICN shows 160, and the conversion that fits every AQICN figure on the 2 pages gives 1,687.",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 31 of that round, and the reason given is the report's.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 76,
+      "claim": "Round 1: “and South Korea's 286” was cut, and 9 scales became 8. Its table does not take a plain 24-hour average",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "this page defines its 24 hours as a prediction weighted to the last 12 and last 4 hours",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 20 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 77,
+      "claim": "Round 1: “NEA's committee found no international guidelines” became “a committee NEA cites found no international guidelines”. NEA never calls it its own",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "The finding is there, but NEA never calls the committee its own and is not among the 11 bodies it lists as members.",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 34 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 78,
+      "claim": "Round 2: “Those numbers were published.” became “NEA and AQICN published those index numbers.” The line before it has the 100, the 42 and the 2, which are this museum's count",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round2.json",
+      "passage": "The index numbers were published, but the sentence follows the 100, the 42 and the 2, which the disclosure calls this museum's count; suggested wording: \"NEA and AQICN published those index numbers.\"",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 20 of that round, and the new words are the checker's.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 79,
+      "claim": "Round 2: “read 3 pages in my Chrome” became “used 3 pages it read in my Chrome”. It had read more than 3",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round2.json",
+      "passage": "3 is right for the pages the exhibit used, but the transcript shows Claude also reading the whole text of India's press release in Chrome, table included",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 78 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 80,
+      "claim": "Round 2: South Korea's 12 hours and 4, with no source, got AirKorea's page, in the sources. They traced to nothing listed",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round2.json",
+      "passage": "True, but the 12 and the 4 trace to no listed source; add AirKorea's page to the sources, or end the sentence at \"left out\".",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 91 of that round, and AirKorea's page is in the exhibit's sources now.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 81,
+      "claim": "DeepSeek: the band of 55 to 150 micrograms for 100 to 200 became “The table prints 56 to 150 micrograms of fine particles, averaged over 24 hours, as 101 to 200 on the index”. That is what NEA's table prints",
+      "source": "reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "NEA's table prints the band as 56 to 150, for 101 to 200. The source line now says so, and that the worked example joins the bands, which puts 100 at 55.",
+      "verdict": "SUPPORTED",
+      "notes": "It is dissent 56, 1 of the 4 on which DeepSeek had a point.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 82,
+      "claim": "DeepSeek: links to 2 of the 7 days became “The same address with other dates, 12 to 17 October, has the index for the rest of the 144 hours.” The other 5 had no source",
+      "source": "reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "Only 2 of the 7 days were linked. The source lines now say that the same addresses with other dates have the rest.",
+      "verdict": "SUPPORTED",
+      "notes": "It is dissent 67.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 83,
+      "claim": "DeepSeek: the sentence on the archive's copy of AQICN's map page was cut. The linked list does not show it",
+      "source": "reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "The linked list does not show the archive's copy of AQICN's map page. The page is not used, so the sentence was cut.",
+      "verdict": "SUPPORTED",
+      "notes": "It is dissent 52.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 84,
+      "claim": "DeepSeek: 8 scales on the page, 9 in the record. The 3 that were read and left out are named. The 2 did not agree",
+      "source": "reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "The record said 9 governments' tables and the exhibit 8 scales. The record no longer gives a number, and the disclosure names the 3 scales that were read and left out.",
+      "verdict": "SUPPORTED",
+      "notes": "It is dissent 90.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 85,
+      "claim": "Round 3: “Pages tried for Thailand, Vietnam and the European Union gave no table.” became “Thailand's page gave a script no table, and Vietnam's page and the European Union's index page didn't open.” Nobody saw whether the other 2 have one",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round3.json",
+      "passage": "Vietnam's page answered 404 and the European Union's index page 503, for me too in round 3, so nobody saw whether they hold one",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 100 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 87,
+      "claim": "Round 3: “No figure changed.” became “No number in the body, the ledger or the charts changed.” NEA's 55 had become 56 in a source line",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round3.json",
+      "passage": "on DeepSeek's point the source line for NEA's computation sheet went from 55 to 150 being 100 to 200 to 56 to 150 being 101 to 200, so the sentence should read: \"No number in the body, the ledger or the charts changed.\"",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 104 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 89,
+      "claim": "The list at the foot has every sentence that differs between 1 saved version of the text and the next, 106 entries in all, from the drafter's version to the published one.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Where a step has \"changed\", it lists every sentence that differs between 2 saved versions of the text, old and new.",
+      "verdict": "SUPPORTED",
+      "notes": "Counted: 106 entries, the last of them at the step that gave the exhibit its number.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 90,
+      "claim": "It was judged twice. The first time was at 09:00:19, when Claude had finished the work I had given it before the goal.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The finished work so far is DeepSeek's review of 024 to 030, 034 and 035, plus the methodology fixes, which are not this exhibit.",
+      "verdict": "SUPPORTED",
+      "notes": "Claude's report on that work ends 5 seconds before the verdict.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 91,
+      "claim": "The first verdict, in full: “The condition asks for an autonomously created exhibit about differences ... which are not this exhibit.”",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The NEA and AQICN readings are collected in C1's working files, but they are only inputs to the exhibit, not the exhibit itself.",
+      "verdict": "SUPPORTED",
+      "notes": "The note's text, the file's and the transcript's are the same.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 93,
+      "claim": "The goal is not judged while an agent is still working, and a usage limit pauses it. So the second time was 5 and a half hours later, at 14:30:28.",
+      "source": "https://code.claude.com/docs/en/goal",
+      "passage": "If a subagent or a background shell command is still running when a turn ends, Claude Code skips the evaluation for that turn. ... **Pause**: after a failure that a retry would only repeat, such as an API rate limit",
+      "verdict": "SUPPORTED",
+      "notes": "09:00:19 to 14:30:28 is 5 hours, 30 minutes and 9 seconds.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 94,
+      "claim": "The second verdict, in full: “The condition was to autonomously create an exhibit ... it asked for an exhibit to be created, not published.”",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The final fact-check (fact-check-output.json, 113 of 113 SUPPORTED, checkedAt 2026-12-24T14:26:48Z) ran after the last change, and npm run build exited 0 with 106 pages built.",
+      "verdict": "SUPPORTED",
+      "notes": "The note's text, the file's and the transcript's are the same, and the note corrects the judge's \"only message\" in the next line.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 95,
+      "claim": "There was a second message, at 13:41:20. It was 2 stray characters.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "1 message from the human of 2 characters that asked for nothing",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has it at that second, and it holds no request.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 96,
+      "claim": "The judge opened nothing. The 113 and the 106 came from what a script of Claude's had printed for it to read.",
+      "source": "https://code.claude.com/docs/en/goal; reports/037-singapore-haze-index/log.json",
+      "passage": "It does not call tools, so it can only judge what Claude has already surfaced in the conversation. ... Correct the line, file the last report, rebuild and print the proof. ... The build passes, 106 pages.",
+      "verdict": "SUPPORTED",
+      "notes": "The transcript has the script's output with both numbers a minute before the verdict.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 97,
+      "claim": "The documentation advises a goal with 1 end state that can be measured, a stated check, and any limits that matter. Mine had an end state.",
+      "source": "https://code.claude.com/docs/en/goal",
+      "passage": "**One measurable end state**: a test result, a build exit code, a file count, an empty queue ... **A stated check**: how Claude should prove it ... **Constraints that matter**: anything that must not change on the way there",
+      "verdict": "SUPPORTED",
+      "notes": "The 3 parts are the page's; \"limits\" can be read as a limit on turns, which the page advises separately, so closer is: \"and any constraints that matter\".",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 98,
+      "claim": "At 09:00:14 Claude offered a longer one, and asked me to paste it: \"/goal exhibit C1 is built: npm run build exits 0, its last fact-check shows 0 open claims, and nothing is pushed or deployed, or stop after 20 turns\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Reports on other work, corrects the 425 to 338, and offers the human a longer goal to paste.",
+      "verdict": "SUPPORTED",
+      "notes": "The line in the note is the 1 in Claude's message, word for word.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 100,
+      "claim": "This repo's own rules supplied what my goal left out: the deploy refuses an exhibit without a clean last fact-check, and nothing goes live without my yes.",
+      "source": "CLAUDE.md",
+      "passage": "From exhibit 031 on, the deploy refuses an exhibit without a final fact-check, whether it was made on the laptop or in Claude Duet. ... Publishing is always gated by a human.",
+      "verdict": "SUPPORTED",
+      "notes": "Both rules were in the file on 24 December.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 101,
+      "claim": "7 messages about this exhibit before it was live. I asked for something, picked the subject, gave it the draft name C1, asked whether it would be built with /goal, set the goal, said to continue, and said to publish.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Gives this piece a draft name, C1, until it is published. The same message sets other work. ... Asks whether this one will be built with /goal. ... Tells Claude to continue. ... Says to publish.",
+      "verdict": "SUPPORTED",
+      "notes": "The 7 are at 04:06:01, 04:08:49, 08:30:32, 08:45:51, 08:49:15, 13:34:14 and 14:40:16, but Claude had suggested /goal at 04:24:08, before the human asked about it, so add after the list: \"Claude had suggested `/goal` in its proposal, with a line to paste. I set my own.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 102,
+      "claim": "The goal names NEA and AQICN. None of the 7 names an hour, a table or a figure, or comments on the text.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Picks air quality and points to Singapore, where the government had explained the same thing.",
+      "verdict": "SUPPORTED",
+      "notes": "I read all 7 in the transcript, and it holds for each.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 103,
+      "claim": "The session ran in Claude Code's auto mode, in which a second model reviews actions in my place. It refused 1, at 08:46:11, because a browser tab had moved to another site. Claude did the same step again as its own call.",
+      "source": "https://code.claude.com/docs/en/permission-modes; reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "In [auto mode], a classifier model reviews actions instead of you ... Refused by auto mode's check: a tab had moved to another site, so the next step had to be its own call",
+      "verdict": "SUPPORTED",
+      "notes": "It is the only refusal by that check in the exhibit's steps, and the call was sent again at 08:46:18.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 105,
+      "claim": "Cost: Research, brief, rewrites, label, Claude Opus 5.6, $31.01 or $33.32",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "\"usd\": 26.91 ... \"usd\": 4.1 ... \"usd\": 6.41",
+      "verdict": "SUPPORTED",
+      "notes": "26.91 plus 4.10 is 31.01, and 26.91 plus 6.41 is 33.32.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 106,
+      "claim": "Cost: Draft, Claude Opus 5.6, $0.87. Page and charts, Claude Sonnet 5.5, $0.23",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "\"agent\": \"exhibit-drafter\", \"model\": \"claude-opus-5-6\" ... \"usd\": 0.867 ... \"agent\": \"site-builder\", \"model\": \"claude-sonnet-5-5\" ... \"usd\": 0.229",
+      "verdict": "SUPPORTED",
+      "notes": "Both are rounded to the cent.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 107,
+      "claim": "Cost: Fact-check, round 1, $6.19. Round 2, $8.06. Round 3, $10.80. Round 4, $3.18",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "\"usd\": 6.194 ... \"usd\": 8.058 ... \"usd\": 10.8 ... \"usd\": 3.179",
+      "verdict": "SUPPORTED",
+      "notes": "Each is beside the right round, and the first 3 add up to 25.052.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 108,
+      "claim": "Cost: Total up to 14:16:05, which the exhibit gives as $57 to $59, $57.15 or $59.46",
+      "source": "reports/037-singapore-haze-index/cost.json; src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "2026-12-24T14:16:05Z, just before the fourth fact-check ... \"totalUsd\": [ 57.15, 59.46 ] ... $57 to $59 at Anthropic's API list prices, from the first request up to the fourth fact-check.",
+      "verdict": "SUPPORTED",
+      "notes": "The rows add up to 57.16 and 59.47, inside the 1 cent the note allows for.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 109,
+      "claim": "These are API list prices on 24 December, an estimate and not a bill. The rows can differ from the total by 1 cent. That is rounding. The first row has 2 figures because the same session worked on other exhibits that morning, and its shared hours were split 2 ways.",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "What the tokens spent on exhibit 037 would cost at API list prices. An estimate, not a bill. ... By judgement: each request counted by what it worked on. 15 in full, 13 in part, 53 not at all. ... By rule: each request that names this exhibit or its subject, times the share of its exhibit mentions that are this one.",
+      "verdict": "SUPPORTED",
+      "notes": "The figures are labelled as this museum's estimate, which is what they are.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 111,
+      "claim": "Exhibit 035 came to $20.46 or $23.23 up to its deploy. There, checking cost 18 times what the draft did.",
+      "source": "reports/035-world-population/cost.json",
+      "passage": "2026-12-23T15:32:50Z, just after it was pushed and its deploy started ... \"agent\": \"exhibit-drafter\" ... \"usd\": 0.648 ... \"agent\": \"fact-checker, 5 rounds\" ... \"usd\": 11.918 ... \"totalUsd\": [ 20.46, 23.23",
+      "verdict": "SUPPORTED",
+      "notes": "11.918 divided by 0.648 is 18.4.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 112,
+      "claim": "Here rounds 1 to 3 cost 29 times what the draft did.",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "\"usd\": 25.052 ... \"usd\": 0.867",
+      "verdict": "SUPPORTED",
+      "notes": "25.052 divided by 0.867 is 28.9; 035's 18 counts all its rounds, so optional: \"Here rounds 1 to 3 cost 29 times what the draft did, and all 4 rounds 33 times.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 113,
+      "claim": "They were 1 agent, sent back in twice, and each time it read everything it had read before. Round 4 was a new agent, told to check only the lines that had changed.",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "They were 1 agent, sent back in twice, so each round read the ones before it again. ... fact-checker, round 4, a new agent limited to the changed lines",
+      "verdict": "SUPPORTED",
+      "notes": "The transcripts have 1 agent for rounds 1 to 3 and another for round 4.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 115,
+      "claim": "It asked me to set a goal that was set.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "offers the human a longer goal to paste. The goal had been set 10 minutes and 59 seconds earlier.",
+      "verdict": "SUPPORTED",
+      "notes": "The request came at 09:00:14 and the goal at 08:49:15.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 116,
+      "claim": "It downloaded the wrong Chinese standard. The PDF of the morning was HJ 663, on assessment. The index is HJ 633. It was found at 09:02:34, before anything was taken from it.",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The morning's PDF is another standard, HJ 663. The index is HJ 633-2026, in force since 1 March 2026",
+      "verdict": "SUPPORTED",
+      "notes": "The script got no text out of the wrong PDF at 04:20:41, and the proposal has no Chinese figure.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 117,
+      "claim": "It wrote 501 words. The limit is 500.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "501 words. The limit is 500",
+      "verdict": "SUPPORTED",
+      "notes": "It is the count at 09:44:20, and the next version was under the limit.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 118,
+      "claim": "It gave DeepSeek credit for 2 changes made for the fact-checker. Round 3 caught it.",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round3.json",
+      "passage": "claims 20 and 78 were reworded for this fact-checker before DeepSeek ran and it raised neither point",
+      "verdict": "SUPPORTED",
+      "notes": "It is claim 103 of that round.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 121,
+      "claim": "AQICN's side of the exhibit rests on 1 saved copy of 1 page.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "The 144 hours are the ones in the only copy of AQICN's page for central Singapore that the Internet Archive saved in October 2026",
+      "verdict": "SUPPORTED",
+      "notes": "It is true of the numbers, while the scale and the method come from 2 other AQICN pages, so closer is: \"AQICN's numbers rest on 1 saved copy of 1 page.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 123,
+      "claim": "The checker is the same model as the writer, so it may misread a source the same way.",
+      "source": "reports/037-singapore-haze-index/cost.json; reports/037-singapore-haze-index/fact-check-output.json",
+      "passage": "\"agent\": \"fact-checker, 3 rounds\", \"model\": \"claude-opus-5-6\" ... The PDF came back to me as binary in round 1",
+      "verdict": "SUPPORTED",
+      "notes": "Both ran on claude-opus-5-6, and for China the checker had no source to misread, so add: \"China's table was read by eye, from pictures, by the main session alone. The checker could not open the PDF and worked from that reading.\"",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 124,
+      "claim": "The judge judged that there was an exhibit. It did not judge whether it was a good one.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "The transcript shows this was done: the exhibit src/content/exhibits/C1-singapore-haze-index.md, SingaporeHazeChart.astro and reports/C1-singapore-haze-index/ exist in the working tree. ... it asked for an exhibit to be created, not published.",
+      "verdict": "SUPPORTED",
+      "notes": "The verdict lists files, numbers, the fact-check and the build, and gives no opinion on the exhibit.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 125,
+      "claim": "The files: log.json, steps.json, drafting/, central-144-hours.csv and compute.mjs, browser/, fact-check-output.json and 3 earlier rounds, DeepSeek's review with what became of each objection, and cost.json",
+      "source": "reports/037-singapore-haze-index/log.json; the folder itself",
+      "passage": "steps.json, in the same folder, has the 19 main ones.",
+      "verdict": "SUPPORTED",
+      "notes": "Every file named is in the folder and is what the note says it is; log.json is not in git yet, so it has to go in the same commit as the note.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 126,
+      "claim": "The label of exhibit 037 prints: \"Step by step: Exhibit 037: the goal, and how it was met\", linked to this note",
+      "source": "src/layouts/ExhibitLayout.astro",
+      "passage": "{account && <p><b>Step by step:</b> <a href={withBase(`/notes/${account.slug}/`)}>{account.data.title}</a></p>}",
+      "verdict": "SUPPORTED",
+      "notes": "The line is true: the note gives the steps, and it is the only note whose exhibit field is 037.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 127,
+      "claim": "log.json, 04:18:32, got: \"The address tried for NEA's letter does not exist (404). The US rule, the EPA's fact sheet, a page of China's ministry and AQICN's page on Singapore opened\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The address tried for NEA's letter does not exist (404). The US rule, the EPA's fact sheet, a page of China's ministry and AQICN's page on Singapore opened",
+      "verdict": "SUPPORTED",
+      "notes": "The script's output in the transcript has the same 5 answers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 128,
+      "claim": "log.json, 04:20:39, got: \"NEA's table: 56 to 150 micrograms is 101 to 200\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "NEA's table: 56 to 150 micrograms is 101 to 200",
+      "verdict": "SUPPORTED",
+      "notes": "The table is in the output in the transcript with this band.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 129,
+      "claim": "log.json, 04:30:47, got: \"The limit resets at 08:20\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Stops the session on a usage limit. ... The limit resets at 08:20",
+      "verdict": "SUPPORTED",
+      "notes": "The notice in the transcript gives that time.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 130,
+      "claim": "log.json, 08:46:11, got: \"Refused by auto mode's check: a tab had moved to another site, so the next step had to be its own call\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Refused by auto mode's check: a tab had moved to another site, so the next step had to be its own call",
+      "verdict": "SUPPORTED",
+      "notes": "The refusal in the transcript gives that reason.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 131,
+      "claim": "log.json, 09:01:27, got: \"13 addresses. The UK's, South Korea's, Hong Kong's, Taiwan's and the WHO's pages opened. ...\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "India's press office and Indonesia's database of regulations refused the script (403). Vietnam's page and 1 of Malaysia's are missing (404). The European Union's index was down (503).",
+      "verdict": "SUPPORTED",
+      "notes": "The 13 answers in the transcript are the ones listed.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 132,
+      "claim": "log.json, 09:02:34, got: \"The morning's PDF is another standard, HJ 663. The index is HJ 633-2026, in force since 1 March 2026\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The morning's PDF is another standard, HJ 663. The index is HJ 633-2026, in force since 1 March 2026",
+      "verdict": "SUPPORTED",
+      "notes": "The ministry's pages in the transcript have both numbers and the date.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 133,
+      "claim": "log.json, 09:03:04, got: \"10 addresses. 3 of the Indian board's PDFs came back as web pages, and Vietnam's second address is missing (404)\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "10 addresses. 3 of the Indian board's PDFs came back as web pages, and Vietnam's second address is missing (404)",
+      "verdict": "SUPPORTED",
+      "notes": "The output in the transcript lists 10 addresses with these answers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 134,
+      "claim": "log.json, 09:18:32, got: \"21 days. Where NEA's index was over 100, the last hour on AQICN's scale was higher in 1,247 cases of 1,541\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "21 days. Where NEA's index was over 100, the last hour on AQICN's scale was higher in 1,247 cases of 1,541",
+      "verdict": "SUPPORTED",
+      "notes": "The output in the transcript has the 3 numbers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 135,
+      "claim": "log.json, 09:18:43, got: \"All 31 days: higher in 1,692 of 2,009\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Fetch the 10 missing days of hourly data, 1 request every 11 seconds. ... All 31 days: higher in 1,692 of 2,009",
+      "verdict": "SUPPORTED",
+      "notes": "The output in the transcript has both numbers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 136,
+      "claim": "log.json, 09:25:43, got: \"It does\", on whether Indonesia's regulation can be downloaded",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "It does",
+      "verdict": "SUPPORTED",
+      "notes": "The file opened for the script, and its text was read a minute later.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 137,
+      "claim": "log.json, 09:30:32, got: \"194 for central Singapore\"; 09:30:53, got: \"NEA's index was 139 at 10 pm\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "194 for central Singapore ... NEA's index was 139 at 10 pm",
+      "verdict": "SUPPORTED",
+      "notes": "The saved map page and NEA's data in the transcript have these numbers.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 138,
+      "claim": "log.json, 09:38:32, got: \"NEA's last hour, converted, gives AQICN's figure in all 5 regions\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "NEA's last hour, converted, gives AQICN's figure in all 5 regions",
+      "verdict": "SUPPORTED",
+      "notes": "The output in the transcript shows it for the 5 regions of the 8 October page, which is what was tested there.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 139,
+      "claim": "log.json, 14:29:04, got: \"The build passes, 106 pages. Nothing committed, nothing pushed\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "The build passes, 106 pages. Nothing committed, nothing pushed",
+      "verdict": "SUPPORTED",
+      "notes": "The printed proof in the transcript has all of it.",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 143,
+      "claim": "log.json, 14:41:57, got: \"The Internet Archive was down again (503)\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "See the suspect link and the making-of record under the new number. ... The Internet Archive was down again (503)",
+      "verdict": "SUPPORTED",
+      "notes": "It rests on 1 answer from 1 address, so fairer is: \"The Internet Archive answered 503, as it had in the morning\".",
+      "carriedFrom": "round 1"
+    },
+    {
+      "id": 144,
+      "claim": "teaser: \"Method · 1 line set Claude a goal: an exhibit on how the air quality numbers of NEA, AQICN and other countries differ. What was done for each part of it, what the checks changed, and how the goal was judged\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "autonomously create an exhibit of differences in NEA Singapore, AQICN website  and other country ones ... The condition was to autonomously create an exhibit of differences between NEA Singapore, AQICN and other countries' air quality figures.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 2: AQICN is no longer called a government, no other country is said to have numbered this haze, and the note's table does go by part of the goal."
+    },
+    {
+      "id": 145,
+      "claim": "disclosure: \"The steps, their times, every change to the text and the goal's 2 verdicts are in log.json in that folder. The times, the tools, the changes and the verdicts were taken by script from the session's transcripts, which are not public. The line on what came of each step was written by Claude.\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Times, tools and tool calls taken by script on 24 December 2026 from the transcripts Claude Code keeps on the machine it ran on. The transcripts are not public, and Claude Code deletes them after 30 days. ... The other lines, and every \"got\", were written for this file.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 4: it separates what a script took from what Claude wrote, as the file does, and says the transcripts are not public."
+    },
+    {
+      "id": 146,
+      "claim": "In October both had a number for the smoke haze over Singapore, and in 142 of 144 hours it was not the same number.",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "The Internet Archive saved AQICN's page for central Singapore once that month, with its figures for the last 144 hours. AQICN had the higher number in 100 of them and NEA in 42. In 2 they agreed.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 8: 100 and 42 are 142, and the 2 hours in which they agreed are no longer denied."
+    },
+    {
+      "id": 147,
+      "claim": "The model is Claude Opus 5.6 where no other is named. The goal's judge is a smaller one, and the record does not name it.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "the small model /goal asks whether the goal is met. It reads the conversation and nothing else",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 12: the 2 rows for the judge no longer pass as Claude Opus 5.6, and log.json gives that model no name."
+    },
+    {
+      "id": 148,
+      "claim": "“AQICN website”: AQICN's own numbers for the same 144 hours, from the 1 copy of its page for central Singapore that the Internet Archive saved that month",
+      "source": "src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "The 144 hours are the ones in the only copy of AQICN's page for central Singapore that the Internet Archive saved in October 2026",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 17 in the exhibit's own words: the page is named, so it can't be taken for the map saved on 8 October, which the note calls a map."
+    },
+    {
+      "id": 149,
+      "claim": "04:09 to 04:24, Main session: Found NEA's answer to a reader's letter, which names AQICN. Fetched NEA's readings for October from its open data, 1 request every 11 seconds. 10 days of the 1-hour figure were missing until 09:20. Proposed the story, and building it with `/goal`",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "The index for all 31 days, the hourly figure for 21. ... Proposes Singapore's haze, with the 425, and suggests building it with /goal, which this project had not used. ... \"did\": \"Fetch the 10 missing days of hourly data, 1 request every 11 seconds.\", \"done\": \"09:20:39\"",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 23: 21 of 31 days leaves 10, the last came at 09:20:39, and /goal is now Claude's suggestion before it is the human's command."
+    },
+    {
+      "id": 150,
+      "claim": "09:25:41, Drafter agent: Wrote the text from it in 165 seconds, in 2 versions, and handed back 6 points to check",
+      "source": "reports/037-singapore-haze-index/drafting/2026-12-24-afac62cd71d1270f6/report.md; reports/037-singapore-haze-index/log.json",
+      "passage": "**Please check** - **AQICN's method:** ... - **\"Not what AQICN's page showed\":** ... - **\"In smoke haze\":** ... - **Final check before publishing:** ... - **When C1 is renamed at publication:** ... - **New category:** ... \"did\": \"Writes the text from the brief, in 2 versions.\" ... \"seconds\": 165",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 30: the list headed \"Please check\" has 6 points, and no other line of the note says 7."
+    },
+    {
+      "id": 151,
+      "claim": "14:16:49, Fact-checker agent: Round 4, by a new one: 10 claims checked again, all supported. The other 103 were copied from round 3",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/fact-check-output.json",
+      "passage": "Round 4, by a fresh checker, limited to the changed lines. ... Compare the retyped rows with round 3 word for word. ... 103 rows carried over, all identical",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 41: 113 less 103 is 10, round 4's report marks exactly 10 rows as checked or redone in that round, and all 113 verdicts in it are SUPPORTED."
+    },
+    {
+      "id": 152,
+      "claim": "AQICN's live page had no data on 24 December, and the exhibit needed October's.",
+      "source": "reports/037-singapore-haze-index/browser/readings.json",
+      "passage": "No data on Thursday, 24 December 2026, 17:00. The chart of the past 24 hours was grey throughout",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 46: the sentence that could be cut out as a verdict on AQICN is gone, and what is left is what the browser record says."
+    },
+    {
+      "id": 153,
+      "claim": "09:10:26, The board's home page: No table found",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Opens the board's home page and lists its links.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 68 for this page: it says what Claude found and not what the page holds; the log gives no result here, so it rests on the transcripts the disclosure names."
+    },
+    {
+      "id": 154,
+      "claim": "09:10:44, The board's daily figures, then its questions and answers: No table found in either",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Opens the board's page of daily figures, then its questions and answers. ... No table used from either",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 68 for these pages; the log says none was used and the note that none was found, and nothing on record says otherwise."
+    },
+    {
+      "id": 155,
+      "claim": "09:11:21, The site of the board's index: Had not finished loading after 54 seconds",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "\"at\": \"09:11:21\", ... \"did\": \"Opens the site of the board's index.\", \"done\": \"09:12:15\", \"got\": \"It had not finished loading after 54 seconds\"",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 69: 09:11:21 to 09:12:15 is 54 seconds, and \"never\" is gone from the note and the log."
+    },
+    {
+      "id": 156,
+      "claim": "09:12:22, The site a PDF on the index had come from: Nothing on it showed it to be the board's. The PDF calls itself a copy, and was set aside",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Opens the site the PDF came from, to see whose it is. ... Nothing on it showed it to be the board's site ... Set the unofficial file aside and look for official Indian sources.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 70: it no longer says whose site it isn't; that the PDF calls itself a copy comes from the private transcript, as row 70 read it."
+    },
+    {
+      "id": 157,
+      "claim": "Round 3, on DeepSeek, the reason: 2 of the 5 had been changed for the fact-checker, before DeepSeek ran. 1 of the 39 had been changed on DeepSeek's point",
+      "source": "reports/037-singapore-haze-index/fact-check-output.round3.json; reports/037-singapore-haze-index/second-opinion-dissents.json",
+      "passage": "claims 20 and 78 were reworded for this fact-checker before DeepSeek ran and it raised neither point, while on 90 it had a point and the text has changed, so the split is 40, 8 and 4 ... The fact-checker then read all 52 against this list, and 3 of them were moved: 20, 78 and 90.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 86: 39 less claim 90 plus claims 20 and 78 is 40, and 5 less those 2 plus claim 90 is 4, so the reason now accounts for both new numbers."
+    },
+    {
+      "id": 158,
+      "claim": "Round 4 changed nothing on the page. It found 1 loose line in steps.json, and that was corrected.",
+      "source": "reports/037-singapore-haze-index/fact-check-output.json; reports/037-singapore-haze-index/steps.json; reports/037-singapore-haze-index/log.json",
+      "passage": "the 13:36:15 line's \"against the source texts\" is loose, because for 23 of the 93 claims, which rest on this museum's own record, DeepSeek had only the passage the fact-checker quoted. ... Correct the line, file the last report, rebuild and print the proof. ... Reviews the 93 claims, 70 against the source texts and 23 against the passage the fact-checker quoted from the museum's own record, and supports 41.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 88: steps.json has the corrected line, and the log has no change to the text between round 4 and the numbering at 14:41:18."
+    },
+    {
+      "id": 159,
+      "claim": "36 seconds later Claude started on the goal.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "\"at\": \"09:00:19\", \"by\": \"the goal's judge\" ... \"at\": \"09:00:55\", \"by\": \"main session\", \"did\": \"Starts on the goal.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 92: 09:00:19 to 09:00:55 is 36 seconds, and the earlier work on the exhibit is no longer denied."
+    },
+    {
+      "id": 160,
+      "claim": "Mine had been set for 10 minutes and 59 seconds. The record does not show that Claude had been told.",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "Reports on other work, corrects the 425 to 338, and offers the human a longer goal to paste. The goal had been set 10 minutes and 59 seconds earlier.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 99: 08:49:15 to 09:00:14 is 10 minutes and 59 seconds, and no step before the first verdict tells Claude of the goal."
+    },
+    {
+      "id": 161,
+      "claim": "A separate built-in check held 1 command, sent at 13:41:56, because it could not rule out a deletion. Only a person can approve a command it holds. Nobody did, and after 2 minutes it was refused. There was no deletion in it. Claude ran the work again in parts.",
+      "source": "https://code.claude.com/docs/en/permission-modes; reports/037-singapore-haze-index/log.json",
+      "passage": "can answer the prompt. In `auto` mode with no matching ask rule, Claude Code can ignore the hook's `\"allow\"`, and you then answer the prompt yourself. ... If the countdown runs out before you answer, Claude Code denies the command and tells Claude what to do instead, so an unattended session keeps working. ... \"at\": \"13:41:56\" ... \"done\": \"13:43:57\", \"got\": \"Refused by a built-in safety check of Claude Code, which could not read the command well enough to rule out a deletion. It had none. Done again in parts, below\"",
+      "verdict": "PARTIALLY SUPPORTED",
+      "notes": "ADVISORY. Row 104's points are answered, but \"only a person\" is too strong as a rule: the documentation says a PermissionRequest hook can answer this prompt in the modes that ask, and that auto mode can ignore the hook, though this project's settings have none. Replace \"Only a person can approve a command it holds.\" with: \"In auto mode it asks a person to approve such a command.\"",
+      "accepted": "Fixed after this run, with the wording this row gives."
+    },
+    {
+      "id": 162,
+      "claim": "The main session's work after 14:16:05 is not counted. Nor are the web searches, DeepSeek's own bill, the goal's judge and the committer's half a cent.",
+      "source": "reports/037-singapore-haze-index/cost.json",
+      "passage": "\"to\": \"2026-12-24T14:16:05Z, just before the fourth fact-check\" ... The web searches and page requests behind the WebSearch and WebFetch tools: the transcripts give no token counts for them. ... DeepSeek's review, which is billed by DeepSeek. ... Any request Claude Code makes without writing it to the transcript. ... \"agent\": \"committer\" ... \"usd\": 0.005",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 110: none of the 4 things named is in the table or its total, and round 4, which is after 14:16:05, has its own row."
+    },
+    {
+      "id": 163,
+      "claim": "The number that sold the story was not AQICN's. The proposal set 425 beside NEA's 160. The 425 was Claude's own sum, on the US scale of today. AQICN uses the older one, on which it is 338. Claude corrected it at 09:00:14, and neither the 425 nor the 338 is in the exhibit.",
+      "source": "reports/037-singapore-haze-index/log.json; src/content/exhibits/037-singapore-haze-index.md",
+      "passage": "index 160, last hour 288 micrograms, which is 425 on the US scale of today ... The 425 of the proposal would be 338 on it ... \"at\": \"09:00:14\" ... corrects the 425 to 338",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 114: NEA's 160 can no longer be read as the wrong number, 288 micrograms does come to 338 on the older table, and a search finds neither number in the exhibit or its chart."
+    },
+    {
+      "id": 164,
+      "claim": "It reported a clean test that was not. Its text said the conversion had been tried on the 7 Singapore figures on the 2 saved pages and gave all 7. The pages hold at least 11, and it got 1 of them wrong, by 1 point. Round 1 caught it.",
+      "source": "reports/037-singapore-haze-index/log.json; reports/037-singapore-haze-index/fact-check-output.round1.json",
+      "passage": "The conversion behind the 1,692 was tested on the 7 Singapore figures on the 2 saved pages and gives all 7. ... The 2 pages hold at least 11 Singapore figures, not 7: the 18 October page's map also has north 160, south 173, west 192 and east 168 at 03:00, and the conversion turns north's 74 micrograms into 161, not 160.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 120: it is round 1's claim 45, the only one any round marked NOT SUPPORTED, and the list gives no count of mistakes for the added line to break."
+    },
+    {
+      "id": 165,
+      "claim": "DeepSeek read the 93 claims of round 2, 70 against the source texts and 23 against a passage the fact-checker had quoted. The page went live with 113, so at least 20 have been read by Claude alone.",
+      "source": "reports/037-singapore-haze-index/steps.json; reports/037-singapore-haze-index/log.json",
+      "passage": "Reviews the 93 claims, 70 against the source texts and 23 against the passage the fact-checker quoted from the museum's own record, and supports 41. ... 70 claims against full texts, 23 against a quoted passage",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 122: 70 and 23 are 93, and 113 less 93 is 20."
+    },
+    {
+      "id": 166,
+      "claim": "log.json, 09:25:41, got: \"The draft, with 6 points for the main session to check\"",
+      "source": "reports/037-singapore-haze-index/drafting/2026-12-24-afac62cd71d1270f6/report.md",
+      "passage": "**Please check** - **AQICN's method:** ... - **\"Not what AQICN's page showed\":** ... - **\"In smoke haze\":** ... - **Final check before publishing:** ... - **When C1 is renamed at publication:** ... - **New category:**",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 140: the list has 6, and the note's table says 6 too."
+    },
+    {
+      "id": 167,
+      "claim": "log.json, 09:11:21, got: \"It had not finished loading after 54 seconds\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "\"at\": \"09:11:21\", ... \"page\": \"https://airquality.cpcb.gov.in/AQI_India/\", \"did\": \"Opens the site of the board's index.\", \"done\": \"09:12:15\"",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 69 in the log: the step's own 2 times are 54 seconds apart."
+    },
+    {
+      "id": 168,
+      "claim": "log.json, 09:12:22, got: \"Nothing on it showed it to be the board's site\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "The site of the board's index did not answer. 1 PDF came back, from app.cpcbccr.com ... \"page\": \"https://app.cpcbccr.com/AQI_India/\", \"did\": \"Opens the site the PDF came from, to see whose it is.\"",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 70 in the log: it reports what the page did not show and no longer says whose site it isn't."
+    },
+    {
+      "id": 169,
+      "claim": "log.json, 10:07:00, got: \"144 hours, from 4 am on 12 October to 3 am on 18 October. 5 ways of converting NEA's last hour were tried. All 5 came within 1 point, and 1 gave AQICN's figure in 144 of 144. AQICN was higher in 100, NEA in 42, and in 2 they agreed\"",
+      "source": "reports/037-singapore-haze-index/log.json; the session's transcript, not public",
+      "passage": "Decode AQICN's hourly history and test the conversions against it.",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 141; the 5 counts (127, 85, 101, 144 and 4 of 144, none more than 1 point out) are the main session's and accepted as stated, and the note's own line on the test says within 1 point in 144 of 144, which fits all 5."
+    },
+    {
+      "id": 170,
+      "claim": "log.json, 13:46:24, got: \"28 links: 25 open, 2 refuse a script (403), and the Internet Archive had had too many requests (429)\"",
+      "source": "reports/037-singapore-haze-index/log.json; scripts/check-links.mjs; the session's transcript, not public",
+      "passage": "Check that every source link on C1 works. ... if (status === 429) return ['refused', 'HTTP 429, rate-limited'];",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 142: 25, 2 and 1 are 28, and the link checker files a 429 under refused, which is how the old line came to say 3; the 2 codes come from the private transcript, as row 142 read it."
+    },
+    {
+      "id": 171,
+      "claim": "browser/readings.json: \"6 other addresses tried for India's index, 5 on the board's own domains and 1 that nothing on the page showed to be the board's\"",
+      "source": "reports/037-singapore-haze-index/log.json",
+      "passage": "https://cpcb.nic.in/About-National-Air-Quality-Index/ ... https://cpcb.gov.in/ ... https://cpcb.gov.in/daily-aqi ... Opens the board's page of daily figures, then its questions and answers. ... https://airquality.cpcb.gov.in/AQI_India/ ... https://app.cpcbccr.com/AQI_India/",
+      "verdict": "SUPPORTED",
+      "notes": "Answers row 70 in the browser record: 5 are on cpcb.nic.in or cpcb.gov.in, the sixth is on cpcbccr.com, and all 6 fall between 09:10:05 and 09:12:22."
+    },
+    {
+      "id": 172,
+      "claim": "It miscounted its own page loads. The record of what was read in Chrome said that 5 other addresses had been tried for India's index, 4 of them the board's own. It was 6, and 5 of them the board's. This note's own count found it. The exhibit does not print that line, and the record is corrected.",
+      "source": "reports/037-singapore-haze-index/browser/readings.json; src/components/MadeWith.astro",
+      "passage": "6 other addresses tried for India's index, 5 on the board's own domains and 1 that nothing on the page showed to be the board's",
+      "verdict": "SUPPORTED",
+      "notes": "This sentence did not change; the row takes the place of 119, whose passage quotes the line of readings.json as it was before the edit. The page still prints only the record's readings and not the list this line is in."
+    }
+  ]
+}

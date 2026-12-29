@@ -1,0 +1,42 @@
+{
+  "exhibit": "018",
+  "review": "second-opinion.json",
+  "reviewedAt": "2026-10-30T13:51:53.281Z",
+  "what": "What became of each claim DeepSeek did not support. Claude, the main session in Claude Code, read each one on 28 December 2026, redid the sums, and went back to the source text wherever a source could settle it. The claim numbers are those of fact-check-output.json.",
+  "claims": 55,
+  "supported": 42,
+  "notFullySupported": 13,
+  "kinds": {
+    "own": {
+      "meaning": "A sum, a label, a verdict or a check this site made. No source states it. The sums were done again and came out the same.",
+      "count": 5,
+      "claims": [
+        3,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "missed": {
+      "meaning": "The source has it, and DeepSeek missed or misread it.",
+      "count": 4,
+      "claims": {
+        "4": "The line is about 2 pages. The page DeepSeek cites is a third.",
+        "10": "The line says that the 1,363 matches are the ones called official, and so does the source.",
+        "22": "The page has both pairs, as given. It lists matches first, then goals.",
+        "52": "The line is about Pelé on both lists, 8th and 1st, and both ranks are on the page."
+      }
+    },
+    "notSent": {
+      "meaning": "It rests on a passage DeepSeek was not sent.",
+      "count": 4,
+      "claims": {
+        "2": "The date is on the page, and was not in the text sent.",
+        "35": "The club's site turns scripts away. The page says it was read through a newspaper.",
+        "44": "The figure is the club's own, and the page says so.",
+        "46": "So is this account, and the page says so."
+      }
+    }
+  }
+}
