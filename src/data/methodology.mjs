@@ -498,6 +498,12 @@ export const eras = [
     why: 'On 28 December 2026 Claude went back over the 211 objections to exhibits 001 to 023. For at least 150 of them nothing on file said, claim by claim, what had become of the doubt, and 21 of the 98 raised on 23 October were to claims that then had to be corrected. Exhibits made in Claude Duet start no session on the laptop, so the first 7 had brought an audit no closer, and on 22 December the laptop\'s copy was 17 commits behind with nothing to say so.',
     commits: ['8eae918'],
   },
+  {
+    name: 'What happened since, and what a site asks',
+    changed: 'The fact-checker now searches for what happened after each source was written, wherever an exhibit says that something still stands, and the status line is always on its list. The link checker and the source downloader read each site\'s robots.txt first. They leave alone a page it closes to tools, and keep the pause it asks for.',
+    why: 'Exhibit 011 said a conviction stood that had been annulled 54 days before the exhibit went live. Every check had compared the line with a source that stopped in 2019. The link checker had also asked Kenya Law for 2 judgments that its robots.txt tells tools to leave alone.',
+    commits: ['11c27a6'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
