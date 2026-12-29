@@ -502,7 +502,7 @@ export const eras = [
     name: 'What happened since, and what a site asks',
     changed: 'The fact-checker now searches for what happened after each source was written, wherever an exhibit says that something still stands, and the status line is always on its list. The link checker, the source downloader and the PDF server read each site\'s robots.txt first. They leave alone a page it closes to tools, and keep the pause it asks for.',
     why: 'Exhibit 011 said a conviction stood that had been annulled 54 days before the exhibit went live. Every check had compared the line with a source that stopped in 2019. The link checker had also asked Kenya Law for 2 judgments that its robots.txt tells tools to leave alone.',
-    commits: ['11c27a6'],
+    commits: ['11c27a6', '271debd'],
   },
 ];
 
