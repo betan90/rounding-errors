@@ -492,6 +492,12 @@ export const eras = [
     why: 'The human asked what else Claude Code can do by itself, and for this exhibit to be made with /goal.',
     commits: ['262882f'],
   },
+  {
+    name: 'Every objection gets an answer',
+    changed: 'Every claim DeepSeek does not support now gets a written answer in a file beside its review, settled at the source: the museum\'s own sum or wording, a text DeepSeek was not sent, something it missed, or a line that was changed. A last fact-check limited to the lines that changed can take over the rows that still stand, by script. The session-start hook looks at GitHub first. It says when the laptop\'s copy is behind, and it counts exhibits toward the next audit whichever route made them. The reviews themselves have stopped: the account is out of credit, and author is too cheap to top it up. An exhibit published without one says so in those words.',
+    why: 'On 28 December 2026 Claude went back over the 211 objections to exhibits 001 to 023. For at least 150 of them nothing on file said, claim by claim, what had become of the doubt, and 21 of the 98 raised on 23 October were to claims that then had to be corrected. Exhibits made in Claude Duet start no session on the laptop, so the first 7 had brought an audit no closer, and on 22 December the laptop\'s copy was 17 commits behind with nothing to say so.',
+    commits: ['8eae918'],
+  },
 ];
 
 // Shown for a kind of tooling the repo doesn't use yet. When the first one
