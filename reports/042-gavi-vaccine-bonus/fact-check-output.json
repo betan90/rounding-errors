@@ -1,7 +1,7 @@
 {
   "exhibit": "042",
-  "checkedAt": "2026-12-29T02:53:29.607Z",
-  "checkedAtTyped": "2026-12-29T12:00:00Z",
+  "checkedAt": "2026-12-29T05:34:20.199Z",
+  "checkedAtTyped": "2026-12-29T14:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -73,15 +73,6 @@
       "passage": "officially-reported estimates showed a 9% increase in DTP3 coverage, from 81% to 90%, while survey-based estimates only showed a 4.9% increase in global coverage, from 69% to 74%",
       "verdict": "SUPPORTED",
       "notes": "Re-opened in the final pass; exact.",
-      "carriedFrom": "round 3"
-    },
-    {
-      "id": 9,
-      "claim": "Ledger note: \"The third dose is of the vaccine against diphtheria, tetanus and whooping cough. The first 5 rows and the last are the study's; the sixth is GAVI's own analysis, made with WHO, which compares the reports with WHO and UNICEF's estimates instead of surveys.\"",
-      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update",
-      "passage": "GAVI's country support team has worked with colleagues from the World Health Organization [...] to assess and compare country-reported administrative data and WHO/UNICEF coverage estimates in the ISS programme",
-      "verdict": "SUPPORTED",
-      "notes": "All 7 rows have an owner; re-opened in the final pass.",
       "carriedFrom": "round 3"
     },
     {
@@ -378,7 +369,8 @@
       "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global (its saved text, reports/042-gavi-vaccine-bonus/sources/01.txt); not in the exhibit's list, because the listed technet-21.org page answered this check with a 403: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:19070738%20src:med&resultType=core&format=json (the abstract, PubMed 19070738); reports/042-gavi-vaccine-bonus/fact-check-output.round2.json, row 41",
       "passage": "7.4 million (5.7 million to 9.2 million) additional children were immunised ... compared with officially reported estimates of 13.9 million. ... GAVI ISS payments are estimated at $150 million (115 million to 184 million) ... compared with actual disbursements of $290 million. ... Overall, in the countries receiving ISS funding from GAVI, countries reported immunizing 13.9 million additional children, while independent surveys showed only 7.4 million additional children were immunized. ... the TechNet-21 page links an uploaded PDF named after the paper, which was not opened",
       "verdict": "SUPPORTED",
-      "notes": "Both ranges are in the abstract, the study's other figures are on the page of its authors' institute, and no round's record shows the paper itself being opened."
+      "notes": "Both ranges are in the abstract, the study's other figures are on the page of its authors' institute, and no round's record shows the paper itself being opened.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 45,
@@ -386,7 +378,8 @@
       "source": "Rounding Errors, this museum's own record (reports/042-gavi-vaccine-bonus/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
       "passage": "\"checkedAt\": \"2026-12-27T09:45:42Z\" ... \"checkedAt\": \"2026-12-27T10:02:32Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 042 170be7a 2026-12-27 13:35:30 UTC Claude: Add exhibit 042: vaccinated children, reported to GAVI and found by surveys",
       "verdict": "SUPPORTED",
-      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 13 and 3 claims short, round 3 left none, and each of the 16 was compared with the current text and is settled there, 1 of them because round 2 passed it as it stood."
+      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 13 and 3 claims short, round 3 left none, and each of the 16 was compared with the current text and is settled there, 1 of them because round 2 passed it as it stood.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 46,
@@ -394,7 +387,24 @@
       "source": "Rounding Errors, this museum's own record (reports/042-gavi-vaccine-bonus/, which holds no second-opinion file) and what DeepSeek's API answered on 28 and 29 December 2026",
       "passage": "DeepSeek API 402 Payment Required: {\"error\":{\"message\":\"Insufficient Balance (request_id: eb982dfc-2db7-464c-bef4-3d92ff8372d7)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
       "verdict": "SUPPORTED",
-      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 43 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request."
+      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 43 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request.",
+      "carriedFrom": "round 4"
+    },
+    {
+      "id": 47,
+      "claim": "Ledger note: \"The study's figures are in rows 1, 2, 4, 5 and 7. The third row is this museum's subtraction.\"",
+      "source": "https://www.healthdata.org/research-article/tracking-progress-towards-universal-childhood-immunisation-and-impact-global (its saved text, reports/042-gavi-vaccine-bonus/sources/01.txt)",
+      "passage": "countries reported immunizing 13.9 million additional children, while independent surveys showed only 7.4 million additional children were immunized. At a rate of US $20 per additional child immunized, GAVI disbursed performance-based payments of $290 million, while the analysis showed survey-based estimated payments should have been $150 million, a difference of $140 million.",
+      "verdict": "SUPPORTED",
+      "notes": "Read in the saved text, because the page answered this run with a 403. Counted down the ledger, rows 1, 2, 4 and 5 are 13.9 million, 7.4 million, $290 million and $150 million; row 7, the coverage rates, is the study's too (round 4, row 8), as are the 2 ranges (round 4, rows 3 and 6). Row 3 is 13.9 minus 7.4, which is 6.5, and the study's page states no such figure in this passage."
+    },
+    {
+      "id": 48,
+      "claim": "Ledger note: \"The sixth is GAVI's own analysis, made with WHO, which compares the reports with WHO and UNICEF's estimates instead of surveys.\"",
+      "source": "https://www.gavi.org/news/media-room/immunisation-services-support-iss-update (its saved text, reports/042-gavi-vaccine-bonus/sources/05.txt)",
+      "passage": "GAVI's country support team has worked with colleagues from the World Health Organization to assess and compare country-reported administrative data and WHO/UNICEF coverage estimates in the ISS programme",
+      "verdict": "SUPPORTED",
+      "notes": "Read in the saved text, not on the live page; the sixth row is the $30 to $40 million, which the same page gives as the result of that comparison."
     }
   ]
 }

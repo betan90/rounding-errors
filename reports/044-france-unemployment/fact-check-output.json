@@ -1,7 +1,7 @@
 {
   "exhibit": "044",
-  "checkedAt": "2026-12-29T02:53:30.165Z",
-  "checkedAtTyped": "2026-12-29T12:00:00Z",
+  "checkedAt": "2026-12-29T05:34:20.446Z",
+  "checkedAtTyped": "2026-12-29T14:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -324,7 +324,8 @@
       "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/fact-check-output.round3.json, with row 36) and the saved texts of https://www.insee.fr/fr/statistiques/9118603, https://statistiques.francetravail.org/stmt/publication and https://www.insee.fr/fr/statistiques/fichier/8733119/ECRT2026-D1.pdf",
       "passage": "\"checkedAt\": \"2026-12-27T10:13:08Z\" ... All 4 listed sources were read that day, INSEE's page in the main session's browser. ... Parmi eux, 3 353 400 sont sans emploi (catégorie A) ... En fin de compte, en 2024, 49 % des inscrits en catégorie A sont au chômage au sens du BIT, soit 1,4 million de personnes.",
       "verdict": "SUPPORTED",
-      "notes": "Every figure on the page has a row in that day's last report, each with the page it comes from, and 8.2%, 2,630 thousand, 47,000, 0.35 of 0.84, 3,353,400, 30,400, 0.6%, 49%, 236,000 and 23% were found again in the texts saved on 28 December."
+      "notes": "Every figure on the page has a row in that day's last report, each with the page it comes from, and 8.2%, 2,630 thousand, 47,000, 0.35 of 0.84, 3,353,400, 30,400, 0.6%, 49%, 236,000 and 23% were found again in the texts saved on 28 December.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 38,
@@ -332,7 +333,8 @@
       "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
       "passage": "\"checkedAt\": \"2026-12-27T09:57:00Z\" ... \"checkedAt\": \"2026-12-27T10:01:16Z\" ... \"checkedAt\": \"2026-12-27T10:13:08Z\" ... 044 8d9c468 2026-12-27 13:35:30 UTC Claude: Add exhibit 044: France's unemployed and its registered job seekers",
       "verdict": "SUPPORTED",
-      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 7 and 2 claims short, round 3 left none, and each of the 9 was compared with the current text and is settled there."
+      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 7 and 2 claims short, round 3 left none, and each of the 9 was compared with the current text and is settled there.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 39,
@@ -340,7 +342,40 @@
       "source": "Rounding Errors, this museum's own record (reports/044-france-unemployment/, which holds no second-opinion file) and what DeepSeek's API answered on 28 and 29 December 2026",
       "passage": "DeepSeek API 402 Payment Required: {\"error\":{\"message\":\"Insufficient Balance (request_id: bd4e8e42-7a9f-4b7c-ae31-01e181503647)\",\"type\":\"insufficient_balance_error\",\"param\":null,\"code\":\"insufficient_balance_error\"}} ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
       "verdict": "SUPPORTED",
-      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 36 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request."
+      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 36 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request.",
+      "carriedFrom": "round 4"
+    },
+    {
+      "id": 40,
+      "claim": "Source line, INSEE: \"2.6 million unemployed, 2,630,000 in the table, down 47,000 on the quarter\"",
+      "source": "https://www.insee.fr/fr/statistiques/9118603",
+      "passage": "diminue de 47 000 par rapport au trimestre précédent, à 2,6 millions de personnes",
+      "verdict": "SUPPORTED",
+      "notes": "The page opened in this run; its table's row \"Personnes au chômage\" prints \"2 630\" under \"Milliers\", which is 2,630,000."
+    },
+    {
+      "id": 41,
+      "claim": "Source line, France Travail: 3,353,400 in category A, up 0.9% (30,400) on the quarter and 2.1% on the year; up 0.3% and 0.9% without RSA recipients and young people in support programmes, not corrected for the sanctions decree",
+      "source": "https://web.archive.org/web/20261204135923/https://statistiques.francetravail.org/stmt/publication",
+      "passage": "Le nombre de demandeurs d’emploi en catégorie A croît de 0,9 % (+30 400) ce trimestre et croît de 2,1 % sur un an.",
+      "verdict": "SUPPORTED",
+      "notes": "WebFetch cannot open web.archive.org, so this was read in the main session's download of that archived copy. The same text has \"Parmi eux, 3 353 400 sont sans emploi (catégorie A)\" and \"augmente de 0,3 % ce trimestre et croît de 0,9 % sur un an (cette évolution n’est pas corrigée des effets du décret sanction)\", and the live page, opened in this run, gives the same figures."
+    },
+    {
+      "id": 42,
+      "claim": "Source line, France Travail: up 0.6% on the year without RSA recipients and corrected for it; categories F and G created in January 2025; France without Mayotte",
+      "source": "https://web.archive.org/web/20261204135923/https://statistiques.francetravail.org/stmt/publication",
+      "passage": "la progression du nombre d’inscrits hors BRSA corrigée des effets du décret sanction reflète mieux ces évolutions en tendance : sur un an, elle est de +0,6 % pour la catégorie A (+15 000 inscrits)",
+      "verdict": "SUPPORTED",
+      "notes": "Read in the main session's download of the archived copy, which also has \"en France hors Mayotte\" and \"des deux catégories créées en janvier 2025\", F and G. The other lines the exhibit credits to France Travail, the transition between 2025 and 2027 and the decree's effect since April 2026, are in it too."
+    },
+    {
+      "id": 43,
+      "claim": "Source line, France Travail: \"The link is a copy of 4 December 2026, because the page itself moves on to a new quarter on 28 January 2027.\"",
+      "source": "https://web.archive.org/web/20261204135923/https://statistiques.francetravail.org/stmt/publication",
+      "passage": "Prochaine publication : Jeudi 28 janvier 2027 &#224; 12h",
+      "verdict": "SUPPORTED",
+      "notes": "Read in the main session's download, whose footer says \"FILE ARCHIVED ON 13:59:23 Dec 04, 2026\", the time in the link's address; the live page gives the same next date."
     }
   ]
 }

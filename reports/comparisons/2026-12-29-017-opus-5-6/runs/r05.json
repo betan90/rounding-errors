@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 102493,
+  "stop_reason": "end_turn",
+  "session_id": "5e0ee92c-0e22-4714-89bf-a0c16bb4538a",
+  "total_cost_usd": 0.6231486,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 41020,
+    "cache_read_input_tokens": 105743,
+    "output_tokens": 13690,
+    "output_tokens_details": {
+      "thinking_tokens": 4766
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 41020,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 943,
+        "cache_read_input_tokens": 39622,
+        "cache_creation_input_tokens": 4993,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4993
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-6": {
+      "inputTokens": 10,
+      "outputTokens": 13690,
+      "cacheReadInputTokens": 105743,
+      "cacheCreationInputTokens": 41020,
+      "webSearchRequests": 0,
+      "costUSD": 0.6231486,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 4766,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 41020,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 12,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Exhibit 017 is drafted, but **I couldn't run the house-rules script** because I have no shell tool here. I read `check-house-rules.mjs` and checked its rules by hand instead. I found no em dashes, no spelled-out numbers, exactly 1 gap row, the 3 verdict keys in order, the required disclosure statements and valid tags.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r05\\exhibit-017-illegal-gdp.md`\n- **Title:** \"Prostitution in UK GDP, less 12 weeks' holiday\"\n- **Body:** about 468 words, counted by hand without headings. The limit is 500.\n\n**The script will skip most checks at this path.** It only applies the word limit and frontmatter rules to files in an `exhibits` folder or `exhibit-NNN-*.md` files at the repo root. An \"ok\" on the `drafts\\r05` copy covers only em dashes and number words, and the chart warning won't appear. Run it again once the file is in `src/content/exhibits/`.\n\n**Summary of choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the rules, but it still needs adding to the list in `CLAUDE.md`.\n2. **Tags:** gdp, national-accounts, measurement-definitions, europe. All are already in use.\n3. **Chart:** no `chartNote`, as you asked. The ledger note says the series is modelled, not observed; the chart caption needs to say so too.\n4. **Gap row:** the 2 published figures for 2010, £5.6bn and £4,370m. The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday explains the difference.\n5. **Left out:** everything in the CUT section, the clothing and condom costs (currency unconfirmed), the R&D and £50bn figures (length), and any comment on the 2020 fall.\n\n**Judgment calls to check**\n- **FOI date:** the brief marks 6 November 2015 as unconfirmed, so I left the reply undated. Add the date if the page confirms it.\n- **\"Every assumption\":** I wrote that ONS published \"its assumptions with its opinion of them\". The brief doesn't show that every one was flagged as weak, and ONS calls one \"reasonable\".\n- **Clients per week:** the text gives 20, 25 and 30 without saying which was used, because the brief doesn't know.\n- **\"Please note the italics\":** this Patterson quote appears without italics, because the brief doesn't show which word had them. Check the blog and restore them.\n- **Disclosure:** it says every figure was checked against its source. That relies on the brief, as I didn't open the sources myself.",
+  "ttft_ms": 1629,
+  "type": "result",
+  "duration_ms": 103056,
+  "uuid": "00029594-081b-48e6-82e1-708e168498f0",
+  "ttft_stream_ms": 1080,
+  "time_to_request_ms": 406,
+  "first_content_frame_ms": 1080,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-01T05:12:36.463Z"
+}

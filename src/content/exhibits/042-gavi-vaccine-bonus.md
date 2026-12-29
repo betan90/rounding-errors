@@ -25,7 +25,7 @@ ledger:
     value: "$30 to $40 million"
   - label: "Worldwide coverage of the third dose since GAVI's launch, official / surveys"
     value: "81% to 90% / 69% to 74%"
-ledgerNote: "The third dose is of the vaccine against diphtheria, tetanus and whooping cough. The first 5 rows and the last are the study's; the sixth is GAVI's own analysis, made with WHO, which compares the reports with WHO and UNICEF's estimates instead of surveys."
+ledgerNote: "The third dose is of the vaccine against diphtheria, tetanus and whooping cough. The study's figures are in rows 1, 2, 4, 5 and 7. The third row is this museum's subtraction. The sixth is GAVI's own analysis, made with WHO, which compares the reports with WHO and UNICEF's estimates instead of surveys."
 verdict:
   - key: "Fraud detected"
     value: "none established in the counting. In 2012 GAVI said findings suggested up to $2.5 million of the scheme's money had been misused in Niger."

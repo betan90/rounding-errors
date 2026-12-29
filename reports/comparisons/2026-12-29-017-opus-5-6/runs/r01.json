@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 124788,
+  "stop_reason": "end_turn",
+  "session_id": "8c50c674-d8f0-4203-8808-7a3241ac2fe2",
+  "total_cost_usd": 0.7277682,
+  "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 46457,
+    "cache_read_input_tokens": 146221,
+    "output_tokens": 16341,
+    "output_tokens_details": {
+      "thinking_tokens": 6884
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 46457,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 908,
+        "cache_read_input_tokens": 44313,
+        "cache_creation_input_tokens": 2144,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2144
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-6": {
+      "inputTokens": 12,
+      "outputTokens": 16341,
+      "cacheReadInputTokens": 146221,
+      "cacheCreationInputTokens": 46457,
+      "webSearchRequests": 0,
+      "costUSD": 0.7277682,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 6884,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 46457,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 13,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "Draft 017 is written and the body is 497 words, 3 under the limit. **I couldn't run the house-rules script**, because I have no shell tool here. I read the script and checked the draft against its rules by hand instead: no em dashes, 3 verdict rows, 1 gap row, valid tags, and the exhibit number matches the file name.\n\nRunning it on this path won't tell you much either. It only applies the word limit and frontmatter checks to files under `exhibits/` or at the repo root, so an \"ok\" on `drafts/r01/` covers only em dashes and spelled-out numbers. Rerun it once the file is in place.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r01\\exhibit-017-illegal-gdp.md`. This is the path you gave, not the repo root.\n- **Title:** \"Up to £10 billion a year, by desk research\"\n\n**Choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the rules, but it still has to be added to the list in `CLAUDE.md`.\n2. **Tags:** gdp, national-accounts, measurement-definitions, europe. All are already in the vocabulary.\n3. **Chart:** no `chartNote`. The ledger note and disclosure say MNC8 is modelled, not observed, and the chart caption should say so too.\n4. **Gap row:** 2010 prostitution spending, £5.6bn in the FOI reply against £4,370m in the current series. The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday is the whole difference.\n5. **Left out:** everything in the CUT section, the clothes and condoms costs (currency symbol uncertain), Patterson's R&D and £50 billion figures (length), and his \"legally mandated through\" ESA 2010 line (it could imply ESA 2010 introduced the rule).\n\n**To check before publishing**\n- **FOI date:** the brief says to confirm 6 November 2015 on the page, so I left the date out.\n- **FOI percentages:** the reply's 0.24% and 0.35% are published with a total of 0.58%. The ledger note reports all 3 without comment.\n- **2020 fall:** the body gives the figures only and doesn't mention that no cause was found.\n- **Publish date:** I used 2026-10-23 as instructed, but `CLAUDE.md` requires the actual publish day.\n- **Disclosure:** it says every figure was checked against the linked source. I worked only from the brief, so that depends on your earlier read and the fact-check pass.",
+  "ttft_ms": 1547,
+  "type": "result",
+  "duration_ms": 125112,
+  "uuid": "45e51e19-b6a9-4091-91cf-48486f4a1964",
+  "ttft_stream_ms": 987,
+  "time_to_request_ms": 91,
+  "first_content_frame_ms": 987,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-01T05:12:36.463Z"
+}

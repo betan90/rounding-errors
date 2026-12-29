@@ -19,6 +19,42 @@ export interface Correction {
 
 export const corrections: Correction[] = [
   {
+    exhibit: '003',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid: "The title: '31 provinces, each doing slightly better than the whole'.",
+    whatWasWrong:
+      "Not each. The national economy grew 6.9% in 2015, and 5 of the 31 provinces reported less: Liaoning 3.0%, Shanxi 3.1%, Heilongjiang 5.7%, Jilin 6.3% and Hebei 6.8%. What exceeded the whole was the sum of the 31.",
+    howItGotHere:
+      "The title is as old as the exhibit, 2026-07-12. The fact-check of 2026-08-01 has no row for it, so DeepSeek, which gets its claims from that report, never saw it.",
+    whatItSaysNow: "'31 provinces, adding up to more than the whole'.",
+    caughtBy:
+      "The main session, on 2026-12-28, reading the provinces' growth rates in the statistics bureau's 2016 yearbook.",
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "'From exhibit 031 on, the deploy refuses an exhibit from either route until it has had a fact-check made after its last fix.' The pipeline's Check step, the entry for scripts/check-house-rules.mjs and the history row 'A last check the deploy asks for' said the same.",
+    whatWasWrong:
+      "The deploy can't tell when the check was made. The script tests that a last report exists, names the exhibit, and leaves no claim open without a reason. It never compares the report with the text. Exhibits 038 and 042 went live on 2026-12-27 with 1 line each changed after the last run and marked as checked. Both lines were checked on 2026-12-29 and held up.",
+    howItGotHere: 'The lines were written on 2026-12-23, with the script. They describe the rule the human agreed to, and the script enforces part of it.',
+    whatItSaysNow:
+      "The page says that the deploy refuses an exhibit without a last report that leaves no claim open and unexplained, and that it can't tell whether the report came after the last fix.",
+    caughtBy: 'The auditor, in the audit of 2026-12-28 (finding 6).',
+  },
+  {
+    page: '/methodology/',
+    dateCorrected: new Date('2026-12-29'),
+    whatItSaid:
+      "Of Claude Code's transcripts: '2 scripts copy parts of them into the repo', then what log-models.mjs and archive-drafts.mjs copy, then 'Nothing else is copied out.'",
+    whatWasWrong:
+      "More is. scripts/stamp-checked-at.mjs copies the time each fact-check report was written. The steps and token counts published for exhibits 035 and 037 were taken from the transcripts too, by scripts that are not in the repo.",
+    howItGotHere:
+      'The line was written on 2026-11-05 and was not updated when the third script arrived on 2026-12-03, or when the 2 exhibits were made on 2026-12-23 and 2026-12-24.',
+    whatItSaysNow: 'The entry names all 3 scripts and what each copies, and says what was taken for 035 and 037.',
+    caughtBy: 'The auditor, in the audit of 2026-12-28 (finding 12).',
+  },
+  {
     exhibit: '011',
     dateCorrected: new Date('2026-12-29'),
     whatItSaid:

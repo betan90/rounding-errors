@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 113830,
+  "stop_reason": "end_turn",
+  "session_id": "8ffdf613-3c26-4b37-bf4d-0eacbd576614",
+  "total_cost_usd": 0.7261684,
+  "usage": {
+    "input_tokens": 10,
+    "cache_creation_input_tokens": 49571,
+    "cache_read_input_tokens": 109702,
+    "output_tokens": 15381,
+    "output_tokens_details": {
+      "thinking_tokens": 5964
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 49571,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 935,
+        "cache_read_input_tokens": 43848,
+        "cache_creation_input_tokens": 5723,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5723
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-6": {
+      "inputTokens": 10,
+      "outputTokens": 15381,
+      "cacheReadInputTokens": 109702,
+      "cacheCreationInputTokens": 49571,
+      "webSearchRequests": 0,
+      "costUSD": 0.7261684,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 5964,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 49571,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 12,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I've drafted exhibit 017, but **I couldn't run `check-house-rules.mjs`** because I have no shell here, only file tools. I read the script and checked the draft against its rules by hand, and expect no blocking failures. Please run it before building. It should print `ok`: the chart warning only fires for files in `src/content/exhibits/`, so it won't appear for a draft in `drafts/r02/`.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r02\\exhibit-017-illegal-gdp.md`\n- **Body length:** about 487 words, counted by hand with the script's method (headings excluded)\n- **Title:** \"The part of GDP that takes 12 weeks' holiday\"\n\n**Choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the vocabulary rules. It still has to be added to the list in `CLAUDE.md` at build time.\n2. **Tags:** gdp, national-accounts, measurement-definitions and europe, all already in use.\n3. **Chart:** no `chartNote`, since the MNC8 chart is built separately. The body and the source entry both say the series is modelled, not observed. The chart caption needs to say so too.\n4. **Gap row:** £5.6bn (FOI reply) against £4,370m (MNC8), both for 2010. The 78% and 77% comparison appears only in `ledgerNote`, labelled as this site's arithmetic.\n5. **Left out:** everything in the CUT section, the clothes and condoms costs (currency uncertain), the self-employment assumption and the £50 billion total. The 2020 fall appears as numbers only, with no cause.\n\n**For the fact-checker**\n- **FOI date:** the brief says 6 November 2015 but asks for it to be confirmed on the page, so the draft leaves the reply undated.\n- **\"ONS desk research\" quote:** Patterson's text refers to its own italics. The brief doesn't show which words were italic, so the draft has none. Check the blog and restore them.\n- **Disclosure:** it says every figure was checked against the linked primary source. I worked only from the brief, so that depends on your research pass and the fact-check.\n- **My own arithmetic:** \"29 years before the method was published\" (1985 to 2014) and \"40 annual values\" (1985 to 2024).\n\n**Instruction conflict:** my standing instructions put drafts at the repo root, but I used your `drafts/r02` path. The automatic house-rules hook won't check the file there, so the manual run is the only check it gets.",
+  "ttft_ms": 1428,
+  "type": "result",
+  "duration_ms": 114061,
+  "uuid": "8c9687e7-331c-4f96-b672-dd6296afd177",
+  "ttft_stream_ms": 888,
+  "time_to_request_ms": 45,
+  "first_content_frame_ms": 888,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-01T05:12:36.463Z"
+}

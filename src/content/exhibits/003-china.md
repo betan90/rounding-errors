@@ -1,5 +1,5 @@
 ---
-title: "31 provinces, each doing slightly better than the whole"
+title: "31 provinces, adding up to more than the whole"
 exhibit: "003"
 country: "China"
 status: "officially fixed in 2019, informally an open question"

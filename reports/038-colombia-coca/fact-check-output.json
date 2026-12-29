@@ -1,7 +1,7 @@
 {
   "exhibit": "038",
-  "checkedAt": "2026-12-29T02:53:28.832Z",
-  "checkedAtTyped": "2026-12-29T12:00:00Z",
+  "checkedAt": "2026-12-29T07:53:24.000Z",
+  "checkedAtTyped": "2026-12-29T15:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -351,7 +351,8 @@
       "source": "https://unodc.org/documents/publications/colombia_coca_report_2003-09-25_www.pdf (its saved text, reports/038-colombia-coca/sources/07.txt)",
       "passage": "COLOMBIA\nCoca Survey for December 2002 & Semi-Annual Estimate for July 2003 ... PART ONE : COCA SURVEY FOR DECEMBER 2002 ... PART TWO : SEMI-ANNUAL ESTIMATE FOR JULY 2003",
       "verdict": "SUPPORTED",
-      "notes": "The report's own title word for word, with its ampersand printed as \"and\", and its 2 parts carry the same 2 names."
+      "notes": "The report's own title word for word, with its ampersand printed as \"and\", and its 2 parts carry the same 2 names.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 42,
@@ -359,7 +360,8 @@
       "source": "Rounding Errors, this museum's own record (reports/038-colombia-coca/fact-check-output.round1.json, round2.json and round3.json, and the commit that added the exhibit)",
       "passage": "\"checkedAt\": \"2026-12-27T09:46:10Z\" ... \"checkedAt\": \"2026-12-27T10:01:39Z\" ... \"checkedAt\": \"2026-12-27T10:12:09Z\" ... 038 625c41a 2026-12-27 13:35:29 UTC Claude: Add exhibit 038: Colombia's coca, by the US and by the UN",
       "verdict": "SUPPORTED",
-      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 10 and 5 claims short, round 3 left none, and each of the 15 was compared with the current text and is settled there."
+      "notes": "3 rounds that day, all before the first commit; rounds 1 and 2 left 10 and 5 claims short, round 3 left none, and each of the 15 was compared with the current text and is settled there.",
+      "carriedFrom": "round 4"
     },
     {
       "id": 43,
@@ -367,7 +369,24 @@
       "source": "Rounding Errors, this museum's own record (reports/038-colombia-coca/, which holds no second-opinion file) and what DeepSeek's API answered on 28 and 29 December 2026",
       "passage": "28 December, 038: {\"ERROR\":40} first answer: request failed 3 times: DeepSeek API 402 Payment Required: {\"error\":{\"message\":\"Insufficient Balance (request_id: 4fdc6eca-36d6-4365-8478-ec2e77aed07b)\",\"type\":\"insufficient_balance_error\" ... 29 December, 041: 40 answers of 402 Payment Required, Insufficient Balance",
       "verdict": "SUPPORTED",
-      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 40 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request."
+      "notes": "No review is on file, the 28 December try on this exhibit was refused for lack of credit on all 40 claims, the account answered the same a day later, and the remark is the author's own about themself, printed at their request.",
+      "carriedFrom": "round 4"
+    },
+    {
+      "id": 44,
+      "claim": "Body: \"Slightly more than 33% of the increase was a growing area it had not counted before. In the usual areas, the increase was 16%.\"",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "According to CNC, slightly more than 33 percent of the increase was the addition of a growing area not previously included.",
+      "verdict": "SUPPORTED",
+      "notes": "Footnote 5, whose next sentence gives 16 percent for the 'traditional' growing areas; \"it\" is the US estimate, as in the source, and the sums agree: 33% of the 33,600 hectares added leaves about 22,500, which is 16.5% of 136,200."
+    },
+    {
+      "id": 45,
+      "claim": "Source line: \"slightly more than 33 percent of the increase was the addition of a growing area not previously included. The increase in the 'traditional' growing areas was 16 percent\" (footnote 5)",
+      "source": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm",
+      "passage": "slightly more than 33 percent of the increase was the addition of a growing area not previously included. The increase in the *traditional* growing areas was 16 percent.",
+      "verdict": "SUPPORTED",
+      "notes": "Word for word and in footnote 5; the page's text prints the GAO's quotation marks around \"traditional\" as asterisks, and the source line now has them as single quotes inside the quote."
     }
   ]
 }

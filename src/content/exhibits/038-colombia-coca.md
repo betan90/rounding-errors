@@ -59,7 +59,7 @@ sources:
     url: "https://www.biesimci.org/fileadmin/2023/documentos/monitoring_of_territories_with_presence_of_coca_cultivation_2022.pdf"
     urlLabel: "biesimci.org (PDF)"
   - name: "US General Accounting Office"
-    text: "\"Drug Control: Coca Cultivation and Eradication Estimates in Colombia\", GAO-03-319R, a letter to Representative Charles H. Taylor, 8 January 2003: up 25% to 169,800 hectares, an estimate prepared by the Director of Central Intelligence's Crime and Narcotics Center; the Colombian government's estimate, from the UN report, \"showed a net decrease of 11 percent\"; high-resolution photographs of a representative sample, usually taken between November and January, weather permitting; the US Embassy in Bogotá, March 2002, \"very wide of the mark\", the apparent result of years of underestimation."
+    text: "\"Drug Control: Coca Cultivation and Eradication Estimates in Colombia\", GAO-03-319R, a letter to Representative Charles H. Taylor, 8 January 2003: up 25% to 169,800 hectares, an estimate prepared by the Director of Central Intelligence's Crime and Narcotics Center; \"slightly more than 33 percent of the increase was the addition of a growing area not previously included. The increase in the 'traditional' growing areas was 16 percent\" (footnote 5); the Colombian government's estimate, from the UN report, \"showed a net decrease of 11 percent\"; high-resolution photographs of a representative sample, usually taken between November and January, weather permitting; the US Embassy in Bogotá, March 2002, \"very wide of the mark\", the apparent result of years of underestimation."
     url: "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-03-319R/html/GAOREPORTS-GAO-03-319R.htm"
     urlLabel: "govinfo.gov"
   - name: "UN Office on Drugs and Crime"
@@ -81,7 +81,7 @@ Then came 2021, and the 2 swapped sides. The UN found 204,000 hectares, up 43%, 
 
 ## Who lied
 
-No source here accuses anyone of it. This is also not a new arrangement. In January 2003, the US General Accounting Office wrote to a congressman about the 2001 numbers. The US estimate had risen 25%, to 169,800 hectares. The Colombian government's estimate, from the UN report, showed a net decrease of 11%.
+No source here accuses anyone of it. This is also not a new arrangement. In January 2003, the US General Accounting Office wrote to a congressman about the 2001 numbers. The US estimate had risen 25%, to 169,800 hectares. Slightly more than 33% of the increase was a growing area it had not counted before. In the usual areas, the increase was 16%. The Colombian government's estimate, from the UN report, showed a net decrease of 11%.
 
 The GAO noted that the US count worked from high-resolution photos of a representative sample of growing areas, usually taken between November and January, weather permitting. The UN's 2001 count was of the coca standing on 1 November, and it covered the whole country. The 2000 count had covered 41% of it. The US Embassy in Bogotá, the GAO added, considered the American estimates "very wide of the mark", the apparent result of years of underestimating the crop.
 

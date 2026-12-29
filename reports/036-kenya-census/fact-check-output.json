@@ -1,7 +1,7 @@
 {
   "exhibit": "036",
-  "checkedAt": "2026-12-28T02:08:29.866Z",
-  "checkedAtTyped": "2026-12-28T02:30:00Z",
+  "checkedAt": "2026-12-29T07:53:23.822Z",
+  "checkedAtTyped": "2026-12-29T15:00:00Z",
   "claims": [
     {
       "id": 1,
@@ -100,15 +100,6 @@
       "passage": "Mandera 246,063 618,966 867,319 151.5 40.1 9.2 3.4",
       "verdict": "SUPPORTED",
       "notes": "Both 2022 report figures read in Table 2.3, page 18, and both census volume figures in Volume I, Table 2.2.",
-      "carriedFrom": "round 2"
-    },
-    {
-      "id": 12,
-      "claim": "status: the 2019 results for 15 sub-counties are before the Court of Appeal",
-      "source": "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf",
-      "passage": "The Court of Appeal subsequently directed that the matter be maintained in status quo pending the determination of Civil Appeal No. 236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC.",
-      "verdict": "SUPPORTED",
-      "notes": "The appeal was pending on 27 January 2026 and searches on 24 December 2026 showed no ruling; the 15 names are in paragraph 185 of the High Court judgment.",
       "carriedFrom": "round 2"
     },
     {
@@ -220,15 +211,6 @@
       "carriedFrom": "round 2"
     },
     {
-      "id": 25,
-      "claim": "Who lied: Nobody has been found to.",
-      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
-      "passage": "the inevitable consequence is to make an adverse inference against the 1st respondent for refusing the petitioners access to the server and enumeration devices thereby hiding the truth hence must suffer the consequences of their own disobedience.",
-      "verdict": "SUPPORTED",
-      "notes": "Both judgments were read and neither finds that anyone lied, but paragraph 160 says hiding the truth and paragraph 156 says deliberately, which the body states more mildly; an advisory, not an error.",
-      "carriedFrom": "round 2"
-    },
-    {
       "id": 26,
       "claim": "The bureau's director general testified that the 2009 figures for the region were, in the High Court's summary, \"inflated leading to adjustment by smoothening.\"",
       "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
@@ -280,15 +262,6 @@
       "passage": "I am left with no choice but to find that 2019 enumerated results for affected areas was incorrect and therefore not legitimate hence not suitable for use by any government department",
       "verdict": "SUPPORTED",
       "notes": "Paragraph 171, quote exact; paragraph 185 names 6 sub-counties in Mandera, 5 in Wajir and 4 in Garissa, 15 in all.",
-      "carriedFrom": "round 2"
-    },
-    {
-      "id": 32,
-      "claim": "Part of its reasoning was that the bureau had not allowed a court-ordered check of its server and tablets.",
-      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
-      "passage": "and further taking into account that the 1st respondent failed to allow scrutiny take place, I am left with no choice but to find that 2019 enumerated results for affected areas was incorrect",
-      "verdict": "SUPPORTED",
-      "notes": "Paragraph 171 gives it as 1 of the grounds beside the fall in population; paragraph 144 sets out the order for access to the central servers and tablets, and paragraphs 156 and 160 find it was not complied with.",
       "carriedFrom": "round 2"
     },
     {
@@ -416,7 +389,8 @@
       "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
       "passage": "Garissa 51.7 7.8 4.4 31.5 6.5 2.5",
       "verdict": "SUPPORTED",
-      "notes": "Table 2.2 is on the page numbered 16 and the quote before this sentence is on the page numbered 17; the table prints no unit, but its national 38.4 is \"per 1000 population\" in the March 2012 report (row 58), and its natural increase of 4.4 and 2.5 only follows from rates per 1,000. Wajir, the other county in the quoted sentence, falls too (52.2 to 44.2), and the report's table of fertility by county (page 40, read in this run) covers 2019 only, with Garissa at 4.00 to 4.99, so nothing read here shows a rise that the sentence leaves out."
+      "notes": "Table 2.2 is on the page numbered 16 and the quote before this sentence is on the page numbered 17; the table prints no unit, but its national 38.4 is \"per 1000 population\" in the March 2012 report (row 58), and its natural increase of 4.4 and 2.5 only follows from rates per 1,000. Wajir, the other county in the quoted sentence, falls too (52.2 to 44.2), and the report's table of fertility by county (page 40, read in this run) covers 2019 only, with Garissa at 4.00 to 4.99, so nothing read here shows a rise that the sentence leaves out.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 47,
@@ -424,7 +398,8 @@
       "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
       "passage": "Table 2.2: Natural Growth Rate, 2009 and 2019",
       "verdict": "SUPPORTED",
-      "notes": "The heading, the 2 columns named Crude Birth Rate (1 under 2009, 1 under 2019), Garissa's row and the printed page number 16 were all read on the page."
+      "notes": "The heading, the 2 columns named Crude Birth Rate (1 under 2009, 1 under 2019), Garissa's row and the printed page number 16 were all read on the page.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 48,
@@ -432,7 +407,8 @@
       "source": "reports/036-kenya-census/sources/manifest.json, which holds the exhibit's source entries as they stood on 24 December 2026",
       "passage": "growth 3.6% then 8.1% a year; Mandera 618,966 in 2009 (Table 2.3, page 18); \"The increase in Garissa and Wajir counties could be attributed to an increase in birth rates in the last ten years\" (page 17).",
       "verdict": "SUPPORTED",
-      "notes": "This copy of the entry was saved at 10:21:23 UTC on 24 December, after the exhibit went live at 05:02:20, and has no birth rates in it; round 2 quotes none from the body either."
+      "notes": "This copy of the entry was saved at 10:21:23 UTC on 24 December, after the exhibit went live at 05:02:20, and has no birth rates in it; round 2 quotes none from the body either.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 49,
@@ -440,15 +416,8 @@
       "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
       "passage": "Garissa 51.7 7.8 4.4 31.5 6.5 2.5",
       "verdict": "SUPPORTED",
-      "notes": "This run read both rates on the page on 28 December 2026, from a 2-page cut of the bureau's file supplied by the main session; the file itself was not downloaded again."
-    },
-    {
-      "id": 50,
-      "claim": "disclosure: It ran again on 28 December 2026, on the lines changed since.",
-      "source": "reports/036-kenya-census/fact-check-output.round2.json, and this file",
-      "passage": "\"checkedAt\": \"2026-12-24T03:15:30Z\"",
-      "verdict": "SUPPORTED",
-      "notes": "Round 2 was on 24 December and this is the later run, on the changed lines; every other sentence round 2 quotes, and every source entry in the manifest of 24 December except the 2 that were changed (rows 47 and 58), reads the same today."
+      "notes": "This run read both rates on the page on 28 December 2026, from a 2-page cut of the bureau's file supplied by the main session; the file itself was not downloaded again.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 51,
@@ -456,7 +425,8 @@
       "source": "reports/036-kenya-census/second-opinion.json, with the time the exhibit went live from reports/036-kenya-census/steps.json",
       "passage": "\"reviewedAt\": \"2026-12-24T10:22:07.175Z\"",
       "verdict": "SUPPORTED",
-      "notes": "The deploy that put the exhibit live ended at 05:02:20 UTC the same day, 5 h 19 min 47 s earlier, and the source texts DeepSeek read were fetched at 10:21:23 UTC, so the whole run came after publication."
+      "notes": "The deploy that put the exhibit live ended at 05:02:20 UTC the same day, 5 h 19 min 47 s earlier, and the source texts DeepSeek read were fetched at 10:21:23 UTC, so the whole run came after publication.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 52,
@@ -464,7 +434,8 @@
       "source": "reports/036-kenya-census/second-opinion.json and reports/036-kenya-census/second-opinion-dissents.json",
       "passage": "\"notFullySupported\": 28",
       "verdict": "SUPPORTED",
-      "notes": "Counted in second-opinion.json: 17 SUPPORTED, 22 NOT SUPPORTED and 6 PARTIALLY SUPPORTED, which is 45 in all and 28 not fully supported; the ids in the 3 lists of the dissents file (8, 2 and 18 of them) are exactly those 28, each in 1 list."
+      "notes": "Counted in second-opinion.json: 17 SUPPORTED, 22 NOT SUPPORTED and 6 PARTIALLY SUPPORTED, which is 45 in all and 28 not fully supported; the ids in the 3 lists of the dissents file (8, 2 and 18 of them) are exactly those 28, each in 1 list.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 53,
@@ -472,7 +443,8 @@
       "source": "reports/036-kenya-census/second-opinion.json and reports/036-kenya-census/second-opinion-dissents.json",
       "passage": "The 2009 Mandera total is 1,025,756 and the 2019 total is 867,457, a difference of 158,299",
       "verdict": "SUPPORTED",
-      "notes": "Sums 8 and 10, counts 21 and 36, searches 37 and 45, verdicts 14 and 25, all in the right list; on 10, quoted here, DeepSeek reaches the same figure and the same direction as the claim it rejects."
+      "notes": "Sums 8 and 10, counts 21 and 36, searches 37 and 45, verdicts 14 and 25, all in the right list; on 10, quoted here, DeepSeek reaches the same figure and the same direction as the claim it rejects.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 54,
@@ -480,7 +452,8 @@
       "source": "reports/036-kenya-census/second-opinion.json, against the 5 saved texts in reports/036-kenya-census/sources",
       "passage": "The source confirms the date, the status quo order and the \"unusable for official purposes\" wording, but says nothing about \"1 day of the year left,\" which is an unsupported addition.",
       "verdict": "SUPPORTED",
-      "notes": "Neither 218,293 nor 158,299 is in the 5 saved texts; the passages sent for 14, 21 and 25 give no verdict on fraud, no count of 2 and no finding on who lied; the commission's release dates the judgment but gives no deadline, so not the 1 day in 36, quoted here; and 37 and 45 are this museum's own searches."
+      "notes": "Neither 218,293 nor 158,299 is in the 5 saved texts; the passages sent for 14, 21 and 25 give no verdict on fraud, no count of 2 and no finding on who lied; the commission's release dates the judgment but gives no deadline, so not the 1 day in 36, quoted here; and 37 and 45 are this museum's own searches.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 55,
@@ -488,7 +461,8 @@
       "source": "reports/036-kenya-census/second-opinion.json, against Table 2.3 in the saved text of the July 2022 report (reports/036-kenya-census/sources/03.txt)",
       "passage": "The 2009 figure of 375,968 is Garissa's 1999 population (its 2009 figure is 841,235), and the 3.6% and 8.1% annual growth rates belong to Lamu, not Garissa (whose rates are 9.2% and 3.4%).",
       "verdict": "SUPPORTED",
-      "notes": "Garissa is the 7th county in every column of the saved table: 262,694, 375,968, 841,235, then 3.6 and 8.1, while Lamu, the 5th, has 3.5 and 3.5 and Mandera, the 9th, has 9.2 and 3.4; so 23, quoted here, is misread and 5 denies a 3.6 that is there, though on 5 DeepSeek is right that the text gives no 2022."
+      "notes": "Garissa is the 7th county in every column of the saved table: 262,694, 375,968, 841,235, then 3.6 and 8.1, while Lamu, the 5th, has 3.5 and 3.5 and Mandera, the 9th, has 9.2 and 3.4; so 23, quoted here, is misread and 5 denies a 3.6 that is there, though on 5 DeepSeek is right that the text gives no 2022.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 56,
@@ -496,7 +470,8 @@
       "source": "reports/036-kenya-census/second-opinion-dissents.json, against reports/036-kenya-census/second-opinion.json and the saved texts",
       "passage": "The sentence is on page 17 of the July 2022 report. The report's pages are pictures, and the text saved from them does not have it.",
       "verdict": "SUPPORTED",
-      "notes": "20 and 24 need the words on page 17, which the saved text lacks (a search for \"birth rate\" and for \"attributed\" finds neither), and the other 16 each need something in a judgment that could not be fetched; all 18 are in the right list."
+      "notes": "20 and 24 need the words on page 17, which the saved text lacks (a search for \"birth rate\" and for \"attributed\" finds neither), and the other 16 each need something in a judgment that could not be fetched; all 18 are in the right list.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 57,
@@ -504,7 +479,8 @@
       "source": "reports/036-kenya-census/second-opinion-dissents.json, against reports/036-kenya-census/second-opinion.json",
       "passage": "The passage confirms a court quashed 2019 census results for four named sub-counties, but it says nothing about Garissa having two 2009 populations, the total of seven sub-counties, or a pending appeal.",
       "verdict": "SUPPORTED",
-      "notes": "The notes count to 16: 10 on the 2025 judgment (2, 12, 16, 31, 32, 33, 34, 38, 40, 42) and 6 on the 2016 one (17, 27, 28, 29, 30, 39). 38, quoted here, counts for its 2 populations, which are also in paragraph 46 of the 2025 judgment; the note on it now says that DeepSeek accepted the judgment's sentence and where the 7 sub-counties and the appeal are."
+      "notes": "The notes count to 16: 10 on the 2025 judgment (2, 12, 16, 31, 32, 33, 34, 38, 40, 42) and 6 on the 2016 one (17, 27, 28, 29, 30, 39). 38, quoted here, counts for its 2 populations, which are also in paragraph 46 of the 2025 judgment; the note on it now says that DeepSeek accepted the judgment's sentence and where the 7 sub-counties and the appeal are.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 58,
@@ -512,7 +488,8 @@
       "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2009-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf",
       "passage": "The estimated crude birth rate is about 38.4 per 1000 population while the crude death rate is 10.4 per 1000 population.",
       "verdict": "SUPPORTED",
-      "notes": "In the saved text this sentence, in section 8.2.7, comes after the number 66 at the foot of one page and before the number 67 at the foot of the next, and the report's list of figures puts Figure 8.3, printed right under it, on page 67; the rate is Kenya's and the quoted words are exact."
+      "notes": "In the saved text this sentence, in section 8.2.7, comes after the number 66 at the foot of one page and before the number 67 at the foot of the next, and the report's list of figures puts Figure 8.3, printed right under it, on page 67; the rate is Kenya's and the quoted words are exact.",
+      "carriedFrom": "round 3"
     },
     {
       "id": 59,
@@ -520,7 +497,59 @@
       "source": "https://www.knbs.or.ke/wp-content/uploads/2023/09/2019-Kenya-population-and-Housing-Census-Analytical-Report-on-Population-Dynamics.pdf, against page 67 of the March 2012 report (row 58)",
       "passage": "Kenya 38.4 10.4 2.8 27.9 10.5 1.7",
       "verdict": "SUPPORTED",
-      "notes": "Read on the page: Table 2.2 has no unit in its heading, its column names or its only footnote (\"..Data Missing\"), and its national figures for 2009, 38.4 and 10.4, are the 2 the March 2012 report gives per 1000 population. The match is on the national rate, as the source entry says; the March 2012 report's saved text has no 51.7 for Garissa."
+      "notes": "Read on the page: Table 2.2 has no unit in its heading, its column names or its only footnote (\"..Data Missing\"), and its national figures for 2009, 38.4 and 10.4, are the 2 the March 2012 report gives per 1000 population. The match is on the national rate, as the source entry says; the March 2012 report's saved text has no 51.7 for Garissa.",
+      "carriedFrom": "round 3"
+    },
+    {
+      "id": 60,
+      "claim": "Who lied: \"Nobody has been found to. In January 2025 the High Court drew an \"adverse inference\" against the bureau for refusing a court-ordered check of its server and tablets, \"thereby hiding the truth\".\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The source was not opened, because the site asks tools to leave its judgments alone. The text matches the passages on file: both quoted phrases are word for word in round 3, row 25 (\"an adverse inference against the 1st respondent for refusing the petitioners access to the server and enumeration devices thereby hiding the truth\"), and row 15 has the finding that the check the court ordered was not done. The sentence was reworded on 29 December 2026 after this check found that the earlier wording misstated what the court inferred.",
+      "accepted": "Kenya Law's robots.txt asks tools to leave its judgments alone, so the judgment was not opened again. The words match, letter for letter, the passages copied from it on 24 December 2026 (rows 15 and 25 of round 3, and paragraph 67 for the bureau's claim that it complied); the disclosure says so."
+    },
+    {
+      "id": 61,
+      "claim": "Who lied: \"The bureau says it complied. The case is on appeal.\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28 ; https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf (its saved text, reports/036-kenya-census/sources/07.txt)",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The judgment was not opened. The text matches the passage on file for paragraph 67 (round 3, row 16: \"The 1st respondent did maintain that they fully complied with the order for scrutiny.\"), and the electoral commission's saved text names the pending appeal, Civil Appeal No. 236 of 2025.",
+      "accepted": "Kenya Law's robots.txt asks tools to leave its judgments alone, so the judgment was not opened again. The words match, letter for letter, the passages copied from it on 24 December 2026 (rows 15 and 25 of round 3, and paragraph 67 for the bureau's claim that it complied); the disclosure says so."
+    },
+    {
+      "id": 62,
+      "claim": "Source line, 2025 judgment: \"an \"adverse inference\" against the bureau for refusing access to its server and devices, \"thereby hiding the truth\" (paragraph 160)\"",
+      "source": "https://kenyalaw.org/akn/ke/judgment/kehc/2025/3212/eng@2025-01-28",
+      "passage": "",
+      "verdict": "NOT SUPPORTED",
+      "notes": "The source was not opened. Both quoted phrases match the passage on file word for word (round 3, row 25), and that row's note gives the paragraph as 160.",
+      "accepted": "Kenya Law's robots.txt asks tools to leave its judgments alone, so the judgment was not opened again. The words match, letter for letter, the passages copied from it on 24 December 2026 (rows 15 and 25 of round 3, and paragraph 67 for the bureau's claim that it complied); the disclosure says so."
+    },
+    {
+      "id": 63,
+      "claim": "Disclosure: \"The fact-checker's instructions were run in Claude Duet on 24 December 2026, before publication, and the findings were applied. This repo's fact-checker agent ran on 28 December 2026, and again on 29 December 2026, on the lines changed since.\"",
+      "source": "Rounding Errors, this museum's own record (reports/036-kenya-census/fact-check-output.round1.json, round2.json and round3.json; reports/model-log.jsonl; this file)",
+      "passage": "\"checkedAt\": \"2026-12-24T03:10:24Z\" ... \"checkedAt\": \"2026-12-24T03:15:30Z\" ... \"checkedAt\": \"2026-12-28T02:08:29.866Z\" ... {\"date\":\"2026-12-28\",\"agent\":\"fact-checker\",\"task\":\"Fact-check exhibit 036, changed lines\",\"exhibit\":\"036\"",
+      "verdict": "SUPPORTED",
+      "notes": "Rounds 1 and 2 are dated before the deploy that ended at 05:02:20 UTC on 24 December (round 3, row 51), round 3 is the agent's run of 28 December, and this file is the run of 29 December. The log also has an agent run on 24 December that a rate limit ended with no report written; the disclosure does not need it."
+    },
+    {
+      "id": 64,
+      "claim": "Disclosure: \"The court's words about hiding the truth are as copied from the judgment on 24 December 2026, and were not read again.\"",
+      "source": "Rounding Errors, this museum's own record (reports/036-kenya-census/fact-check-output.round2.json, row 25)",
+      "passage": "the inevitable consequence is to make an adverse inference against the 1st respondent for refusing the petitioners access to the server and enumeration devices thereby hiding the truth hence must suffer the consequences of their own disobedience.",
+      "verdict": "SUPPORTED",
+      "notes": "The passage is in the report dated 24 December, round 3 carries it unchanged and marked \"round 2\", and this run did not open the judgment."
+    },
+    {
+      "id": 65,
+      "claim": "Status: \"live: the 2019 results for 15 sub-counties are before the Court of Appeal\"",
+      "source": "https://www.iebc.or.ke/uploads/resources/jmFjJrsim3.pdf (its saved text, reports/036-kenya-census/sources/07.txt)",
+      "passage": "236 of 2025, rendering the affected census data unusable for official purposes by government agencies including IEBC",
+      "verdict": "SUPPORTED",
+      "notes": "SINCE THEN: 4 web searches on 29 December 2026, for a ruling in Civil Appeal No. 236 of 2025, for a Court of Appeal judgment on the 2019 census in 2026 and for a mini-census in Garissa, Wajir and Mandera, found neither a ruling nor a mini-census. The newest item found on the subject is a Star report of 13 February 2026 on a minister's remarks about the cancelled results, which names no ruling. That is a search with no result, not proof. The second half of the status line, on the bureau's website, did not change and was not rechecked (row 13)."
     }
   ]
 }

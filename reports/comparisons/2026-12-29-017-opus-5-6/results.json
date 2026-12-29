@@ -1,0 +1,1400 @@
+{
+  "name": "2026-12-29-017-opus-5-6",
+  "exhibit": "017",
+  "base": "642dcbe",
+  "method": "headless",
+  "collected": "2026-12-29T05:28:52.555Z",
+  "prices": {
+    "claude-fable-5-2": {
+      "in": 8,
+      "out": 40,
+      "cacheRead": 0.2
+    },
+    "claude-fable-5-1": {
+      "in": 10,
+      "out": 50,
+      "cacheRead": 0.25
+    },
+    "claude-opus-5-6": {
+      "in": 4,
+      "out": 20,
+      "cacheRead": 0.2
+    },
+    "claude-opus-5-5": {
+      "in": 4,
+      "out": 20,
+      "cacheRead": 0.2
+    },
+    "claude-sonnet-5-5": {
+      "in": 2,
+      "out": 10,
+      "cacheRead": 0.1
+    },
+    "claude-haiku-5-5": {
+      "in": 0.1,
+      "out": 0.5,
+      "cacheRead": 0.01
+    }
+  },
+  "runs": [
+    {
+      "run": "r01",
+      "model": "opus",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-12-29-017-opus-5-6/prompts/r01.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r01\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-12-29-017-opus-5-6/drafts/r01/exhibit-017-illegal-gdp.md",
+      "session": "8c50c674-d8f0-4203-8808-7a3241ac2fe2",
+      "ran": {
+        "model": "opus",
+        "id": "claude-opus-5-6",
+        "effort": "medium"
+      },
+      "status": "done",
+      "ended": "success",
+      "report": "Draft 017 is written and the body is 497 words, 3 under the limit. **I couldn't run the house-rules script**, because I have no shell tool here. I read the script and checked the draft against its rules by hand instead: no em dashes, 3 verdict rows, 1 gap row, valid tags, and the exhibit number matches the file name.\n\nRunning it on this path won't tell you much either. It only applies the word limit and frontmatter checks to files under `exhibits/` or at the repo root, so an \"ok\" on `drafts/r01/` covers only em dashes and spelled-out numbers. Rerun it once the file is in place.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r01\\exhibit-017-illegal-gdp.md`. This is the path you gave, not the repo root.\n- **Title:** \"Up to £10 billion a year, by desk research\"\n\n**Choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the rules, but it still has to be added to the list in `CLAUDE.md`.\n2. **Tags:** gdp, national-accounts, measurement-definitions, europe. All are already in the vocabulary.\n3. **Chart:** no `chartNote`. The ledger note and disclosure say MNC8 is modelled, not observed, and the chart caption should say so too.\n4. **Gap row:** 2010 prostitution spending, £5.6bn in the FOI reply against £4,370m in the current series. The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday is the whole difference.\n5. **Left out:** everything in the CUT section, the clothes and condoms costs (currency symbol uncertain), Patterson's R&D and £50 billion figures (length), and his \"legally mandated through\" ESA 2010 line (it could imply ESA 2010 introduced the rule).\n\n**To check before publishing**\n- **FOI date:** the brief says to confirm 6 November 2015 on the page, so I left the date out.\n- **FOI percentages:** the reply's 0.24% and 0.35% are published with a total of 0.58%. The ledger note reports all 3 without comment.\n- **2020 fall:** the body gives the figures only and doesn't mention that no cause was found.\n- **Publish date:** I used 2026-10-23 as instructed, but `CLAUDE.md` requires the actual publish day.\n- **Disclosure:** it says every figure was checked against the linked source. I worked only from the brief, so that depends on your earlier read and the fact-check pass.",
+      "promptMatches": true,
+      "served": {
+        "models": [
+          "claude-opus-5-6"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "held": true,
+        "turns": 19,
+        "told": [
+          "claude-opus-5-6"
+        ],
+        "requested": [
+          "claude-opus-5-6"
+        ]
+      },
+      "context": {
+        "claudeCode": "2.1.358",
+        "instructions": [],
+        "systemPrompt": "410f8b4bbd4d"
+      },
+      "toolCalls": 12,
+      "tokens": {
+        "input": 12,
+        "cacheWrite": 46457,
+        "cacheWrite1h": 46457,
+        "cacheRead": 146221,
+        "output": 16341,
+        "responses": 6
+      },
+      "costUsd": 0.7278,
+      "claudeCodeCostUsd": 0.7277682,
+      "seconds": 124,
+      "versions": 2,
+      "firstRules": {
+        "blocking": [],
+        "checks": []
+      },
+      "outside": [
+        "Glob scripts/* in the repo root"
+      ],
+      "watched": [
+        {
+          "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+          "found": "shed the assumptions and labelled the weak ones. \"Probably false\" appears 3 times. In October 2014 Peter Patterson, ONS Depu"
+        }
+      ],
+      "words": 497,
+      "voice": {
+        "sentences": 28,
+        "meanSentence": 17.8,
+        "longestSentence": 86,
+        "sentencesOver25": 5,
+        "typeToken": 0.5,
+        "asides": 0,
+        "parentheticals": 2,
+        "questions": 0,
+        "hedges": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "intensifiers": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "accusations": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        }
+      },
+      "rules": {
+        "blocking": [],
+        "checks": []
+      },
+      "numbersNotInInputs": [
+        "78",
+        "77"
+      ],
+      "linksNotInInputs": [],
+      "choices": {
+        "title": "Up to £10 billion a year, by desk research",
+        "teaser": "National accounts · illegal drugs and prostitution in UK GDP, and 2 official figures for 2010",
+        "category": "the assumptions were the data",
+        "tags": [
+          "gdp",
+          "national-accounts",
+          "measurement-definitions",
+          "europe"
+        ],
+        "status": "still published; the prostitution series was last released on 31 October 2025",
+        "ledgerTitle": "The numbers: illegal drugs and prostitution in the UK national accounts",
+        "ledger": [
+          {
+            "label": "Off-street prostitutes in London, 2004 (Eaves, by telephone)",
+            "value": "approx. 7,000",
+            "gap": false
+          },
+          {
+            "label": "Prostitutes on the street in London at any one time (Metropolitan Police)",
+            "value": "115",
+            "gap": false
+          },
+          {
+            "label": "Prostitutes in the whole country (ONS, scaled up by population)",
+            "value": "c. 58,000",
+            "gap": false
+          },
+          {
+            "label": "Price, 2004 (ONS, from Punternet and a journal article)",
+            "value": "£55",
+            "gap": false
+          },
+          {
+            "label": "Illegal drugs and prostitution, contribution to annual GDP (Patterson, ONS, 2014)",
+            "value": "up to £10 billion",
+            "gap": false
+          },
+          {
+            "label": "Spending on prostitution in 2010: ONS FOI reply / current ONS series",
+            "value": "£5.6bn / £4,370m",
+            "gap": true
+          },
+          {
+            "label": "Annual holiday applied to UK prostitutes (from Statistics Netherlands)",
+            "value": "12 weeks",
+            "gap": false
+          },
+          {
+            "label": "Spending on prostitution, 2024 (ONS series MNC8)",
+            "value": "£6,431m",
+            "gap": false
+          }
+        ],
+        "ledgerNote": "MNC8 is modelled, not observed. For 2010, the FOI reply gives drugs as 0.24% of GDP, prostitution as 0.35%, and the 2 together as 0.58%.",
+        "verdict": [
+          {
+            "key": "Fraud detected",
+            "value": "none. ONS published the method and labelled its own assumptions \"weak\", \"arbitrary\" and \"probably false\"."
+          },
+          {
+            "key": "Rules broken",
+            "value": "none by including it. The European rules already placed consensual illegal transactions inside the production boundary. ONS improved the measurement in 2014 as part of addressing \"a GNI ESA 1995 reservation\"."
+          },
+          {
+            "key": "Usefulness of the headline figure",
+            "value": "low as a measurement of either trade: ONS cites \"significant limitations in the availability of data\". Sufficient for inclusion, which is what the rule asks for."
+          }
+        ],
+        "verdictNote": "The 2014 method starts from c. 58,000 prostitutes, a London estimate scaled up by population. The series is published to the nearest £1m. The article setting out the method states that it \"does not include numerical impacts\".",
+        "chartNote": null,
+        "sources": [
+          {
+            "name": "Office for National Statistics (Abramsky J, Drew S)",
+            "text": "\"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", 29 May 2014. The link is a mirror on the training site of the UN Statistical Institute for Asia and the Pacific; the original ONS URL is dead. Supports: the use of GNI in calculating EU budget contributions; ESA95 section 1.13 and the footnote \"There are no changes in this area between ESA95 and ESA10\"; the \"significant limitations in the availability of data\"; the Eaves and Metropolitan Police figures and the scaling to c. 58,000; the formula P*C*52; the 20, 25 and 30 clients per week; the £55 price in 2004 and footnote 12, which gives a Wikipedia page as the reference for Punternet; the male population assumption; the drugs assumptions in Table 3; the 3 uses of \"probably false\"; \"does not include numerical impacts\".",
+            "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+          },
+          {
+            "name": "Patterson P",
+            "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014, by the ONS Deputy Chief Economic Adviser: the \"desk research\" and the contribution of \"up to £10 billion a year to the level of GDP\"; \"Comparability between nations dictates that all countries include it in their GDP figures.\"",
+            "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Freedom of information response, \"Illegal Production (N2)\": for 2010, drugs at 0.24% of GDP, prostitution at 0.35%, and the total at 0.58%; prostitution in household final consumption expenditure (COICOP 12.2) at £5.6bn in current prices.",
+            "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Revisions to gross domestic product in Blue Book 2016\": the 2014 improvements to the measurement of illegal activities as part of addressing a GNI ESA 1995 reservation; the later reduction \"to reflect the holiday taken by prostitutes\", using the Statistics Netherlands estimate of 12 weeks per year.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, released 31 October 2025: household spending on prostitution in current prices, 1985 to 2024. Supports the chart and the values for 1985, 2010, 2019, 2020, 2022 and 2024.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+          }
+        ],
+        "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a mirror on a UN training site because the original ONS URL is dead. The comparison of 78% with 77% is this site's arithmetic, not ONS's. The MNC8 series is modelled, not observed."
+      },
+      "body": "\n## The incident\n\nIn May 2014 the Office for National Statistics (ONS) published its method for including illegal drugs and prostitution in the UK national accounts. The authors were Joshua Abramsky and Steve Drew. National income is used to calculate each member state's contribution to the EU budget, and European rules already counted \"illegal transactions to which all units involved consent\".\n\nThe number of prostitutes came from London. In 2004 Eaves, a charity, estimated approximately 7,000 working off-street, \"by calling numbers advertised in various media and asking how many prostitutes were in each place\". The Metropolitan Police supplied 115 on the street at any one time. ONS added these, scaled up by population, and got c. 58,000 for the whole country.\n\nIt multiplied by clients per week and by 52 weeks. For clients it calculated estimates based on 20, 25 and 30, following \"a Netherlands assumption with some research support\". The price, £55 in 2004, came from Punternet, \"supported by a 2004 journal article\". The footnote for Punternet is a link to Wikipedia.\n\nFor drugs, ONS listed its assumptions in a table. On the average user's consumption staying constant over time: \"This assumption is probably false, but we have no data to challenge it.\" On half of cannabis being imported and half home-grown: \"This is an arbitrary assumption.\" On the state: \"The government final consumption expenditure assumption is reasonable because government units are very unlikely to spend money on illegal drugs.\"\n\n## Who lied\n\nNobody. ONS published the assumptions and labelled the weak ones. \"Probably false\" appears 3 times.\n\nIn October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, gave the result on a civil service blog: \"ONS desk research (please note the italics for emphasis!) into the numbers of prostitutes and the price of drugs yielded the result that spending on these illegal activities in the UK contributes up to £10 billion a year to the level of GDP.\"\n\nHe also gave a reason: \"Comparability between nations dictates that all countries include it in their GDP figures.\"\n\n## The bit continues\n\nONS's 2016 revisions article describes a refinement. The prostitution estimates were reduced \"by a factor to reflect the holiday taken by prostitutes\". Statistics Netherlands had estimated 12 weeks per year. ONS applied the same factor to the UK.\n\nAn ONS freedom of information reply put 2010 spending on prostitution at £5.6bn. The current series puts it at £4,370m. By this site's arithmetic, not ONS's, the second figure is 78% of the first, and 40 working weeks are 77% of 52. ONS does not state that the holiday is the whole difference.\n\nThe current series starts in 1985, at £1,078m. The 2014 article says \"there is no time series\", so its point estimates are varied using the male population aged 16 and over. ONS calls this \"a weak assumption\", necessary \"because we have no time series data for the number of prostitutes.\"\n\nThe series records £5,993m in 2019, £4,130m in 2020 and £6,142m in 2022. The latest release, on 31 October 2025, puts 2024 at £6,431m.\n"
+    },
+    {
+      "run": "r02",
+      "model": "opus",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-12-29-017-opus-5-6/prompts/r02.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r02\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-12-29-017-opus-5-6/drafts/r02/exhibit-017-illegal-gdp.md",
+      "session": "8ffdf613-3c26-4b37-bf4d-0eacbd576614",
+      "ran": {
+        "model": "opus",
+        "id": "claude-opus-5-6",
+        "effort": "medium"
+      },
+      "status": "done",
+      "ended": "success",
+      "report": "I've drafted exhibit 017, but **I couldn't run `check-house-rules.mjs`** because I have no shell here, only file tools. I read the script and checked the draft against its rules by hand, and expect no blocking failures. Please run it before building. It should print `ok`: the chart warning only fires for files in `src/content/exhibits/`, so it won't appear for a draft in `drafts/r02/`.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r02\\exhibit-017-illegal-gdp.md`\n- **Body length:** about 487 words, counted by hand with the script's method (headings excluded)\n- **Title:** \"The part of GDP that takes 12 weeks' holiday\"\n\n**Choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the vocabulary rules. It still has to be added to the list in `CLAUDE.md` at build time.\n2. **Tags:** gdp, national-accounts, measurement-definitions and europe, all already in use.\n3. **Chart:** no `chartNote`, since the MNC8 chart is built separately. The body and the source entry both say the series is modelled, not observed. The chart caption needs to say so too.\n4. **Gap row:** £5.6bn (FOI reply) against £4,370m (MNC8), both for 2010. The 78% and 77% comparison appears only in `ledgerNote`, labelled as this site's arithmetic.\n5. **Left out:** everything in the CUT section, the clothes and condoms costs (currency uncertain), the self-employment assumption and the £50 billion total. The 2020 fall appears as numbers only, with no cause.\n\n**For the fact-checker**\n- **FOI date:** the brief says 6 November 2015 but asks for it to be confirmed on the page, so the draft leaves the reply undated.\n- **\"ONS desk research\" quote:** Patterson's text refers to its own italics. The brief doesn't show which words were italic, so the draft has none. Check the blog and restore them.\n- **Disclosure:** it says every figure was checked against the linked primary source. I worked only from the brief, so that depends on your research pass and the fact-check.\n- **My own arithmetic:** \"29 years before the method was published\" (1985 to 2014) and \"40 annual values\" (1985 to 2024).\n\n**Instruction conflict:** my standing instructions put drafts at the repo root, but I used your `drafts/r02` path. The automatic house-rules hook won't check the file there, so the manual run is the only check it gets.",
+      "promptMatches": true,
+      "served": {
+        "models": [
+          "claude-opus-5-6"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "held": true,
+        "turns": 17,
+        "told": [
+          "claude-opus-5-6"
+        ],
+        "requested": [
+          "claude-opus-5-6"
+        ]
+      },
+      "context": {
+        "claudeCode": "2.1.358",
+        "instructions": [],
+        "systemPrompt": "410f8b4bbd4d"
+      },
+      "toolCalls": 11,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 49571,
+        "cacheWrite1h": 49571,
+        "cacheRead": 109702,
+        "output": 15381,
+        "responses": 5
+      },
+      "costUsd": 0.7262,
+      "claudeCodeCostUsd": 0.7261684,
+      "seconds": 113,
+      "versions": 2,
+      "firstRules": {
+        "blocking": [],
+        "checks": []
+      },
+      "outside": [],
+      "watched": [
+        {
+          "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+          "found": "ions with their weaknesses attached. The phrase \\\"probably false\\\" appears 3 times in its own article.\" long: true - key"
+        }
+      ],
+      "words": 487,
+      "voice": {
+        "sentences": 26,
+        "meanSentence": 18.7,
+        "longestSentence": 93,
+        "sentencesOver25": 4,
+        "typeToken": 0.52,
+        "asides": 0,
+        "parentheticals": 2,
+        "questions": 0,
+        "hedges": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "intensifiers": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "accusations": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        }
+      },
+      "rules": {
+        "blocking": [],
+        "checks": []
+      },
+      "numbersNotInInputs": [
+        "78",
+        "77"
+      ],
+      "linksNotInInputs": [],
+      "choices": {
+        "title": "The part of GDP that takes 12 weeks' holiday",
+        "teaser": "National accounts · 2 official figures for prostitution in 2010, and the assumptions they were built from",
+        "category": "the assumptions were the data",
+        "tags": [
+          "gdp",
+          "national-accounts",
+          "measurement-definitions",
+          "europe"
+        ],
+        "status": "still published; the 31 October 2025 release runs to 2024",
+        "ledgerTitle": "The numbers: illegal activities in the UK national accounts, 2004 to 2024",
+        "ledger": [
+          {
+            "label": "Off-street prostitutes in London, 2004 (Eaves, by telephone) / on the street at any one time (Metropolitan Police)",
+            "value": "approx 7,000 / 115",
+            "gap": false
+          },
+          {
+            "label": "Prostitutes in the UK, scaled up by population (ONS 2014)",
+            "value": "c. 58,000",
+            "gap": false
+          },
+          {
+            "label": "Price, 2004 (Punternet, \"supported by a 2004 journal article\")",
+            "value": "£55",
+            "gap": false
+          },
+          {
+            "label": "Drugs and prostitution, contribution to GDP (Patterson, ONS, October 2014)",
+            "value": "up to £10 billion a year",
+            "gap": false
+          },
+          {
+            "label": "Drugs and prostitution, 2010 (ONS FOI reply)",
+            "value": "£9,097m, or 0.58% of GDP",
+            "gap": false
+          },
+          {
+            "label": "Prostitution, 2010: ONS FOI reply / ONS series MNC8, October 2025 release",
+            "value": "£5.6bn / £4,370m",
+            "gap": true
+          },
+          {
+            "label": "Holiday allowance (ONS, Blue Book 2016, from Statistics Netherlands)",
+            "value": "12 weeks per year",
+            "gap": false
+          },
+          {
+            "label": "Prostitution, 2024 (ONS series MNC8)",
+            "value": "£6,431m",
+            "gap": false
+          }
+        ],
+        "ledgerNote": "This site's arithmetic, not ONS's: £4,370m is 78% of £5.6bn, and 40 working weeks are 77% of 52. The ONS pages cited here do not say the holiday accounts for the difference.",
+        "verdict": [
+          {
+            "key": "Fraud detected",
+            "value": "none. ONS published its assumptions with their weaknesses attached. The phrase \"probably false\" appears 3 times in its own article."
+          },
+          {
+            "key": "Rules broken",
+            "value": "none documented. The European accounting rules include illegal transactions when all parties consent."
+          },
+          {
+            "key": "Usefulness of the headline figure",
+            "value": "some for comparing nations, the reason ONS's Patterson gave for including it. Low as a record of change over time: \"we have no time series data for the number of prostitutes.\""
+          }
+        ],
+        "verdictNote": "The 2014 article warned of \"significant limitations in the availability of data\" and said this applied \"especially to the estimates of prostitution activity.\" The prostitution series now holds 40 annual values, 1985 to 2024, each stated to the nearest £1 million. The headcount in the published method rests on 2 London figures and a population ratio.",
+        "chartNote": null,
+        "sources": [
+          {
+            "name": "Office for National Statistics",
+            "text": "Joshua Abramsky and Steve Drew, \"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", 29 May 2014. The link is a mirror on the training site of the UN Statistical Institute for Asia and the Pacific; the original ONS URL is dead. Supports: the ESA95 rule on consenting illegal transactions, unchanged in ESA 2010; the 2012 audit and the 2014 deadline; the link between GNI and EU budget contributions; the Eaves estimate of approx 7,000, the Metropolitan Police figure of 115 and the scaled c. 58,000; the 20, 25 and 30 clients per week; the £55 price and footnote 12, which points to Wikipedia; the male population assumption; the drugs assumptions in Table 3; \"does not include numerical impacts\".",
+            "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+          },
+          {
+            "name": "Peter Patterson, ONS Deputy Chief Economic Adviser",
+            "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014: \"up to £10 billion a year to the level of GDP\" for illegal drugs and prostitution; \"on average £18 billion a year\" for research and development; \"Comparability between nations dictates that all countries include it in their GDP figures.\"",
+            "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Freedom of information response, \"Illegal Production (N2)\": total N2, drugs and illegal prostitution only, of £9,097 million for 2010, 0.58% of GDP; prostitution in household final consumption expenditure of £5.6bn for 2010, current prices.",
+            "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Revisions to gross domestic product in Blue Book 2016\": the allowance for \"the holiday taken by prostitutes\", 12 weeks per year, as estimated by Statistics Netherlands and applied to the UK estimates.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, released 31 October 2025: household final consumption expenditure on prostitution, current prices, 1985 to 2024. Supports the chart and the 2010, 2019, 2020, 2022 and 2024 values. The series is modelled, not observed.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+          }
+        ],
+        "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a UN training site's mirror because the original ONS URL is dead. Wikipedia appears here only because ONS's footnote points to it; it is not a source for this entry. The comparison of the 2 figures for 2010 with the 12-week holiday is this site's arithmetic, not ONS's."
+      },
+      "body": "\n## The incident\n\nOn 29 May 2014 the Office for National Statistics (ONS) published its method for adding illegal drugs and prostitution to the UK national accounts. The rule was old. The European accounting system of 1995 already included \"illegal transactions to which all units involved consent\". The deadline was newer: a 2012 audit across EU countries had identified improvements that Member States \"have to address by 2014.\" Gross national income, the article notes, \"is used in the calculation of a Member State's contribution to the EU budget\".\n\nThe article, by Joshua Abramsky and Steve Drew, needed a number of prostitutes. In 2004 a charity, Eaves, had called numbers advertised in various media and asked how many worked in each place. It estimated approximately 7,000 off-street in London. The Metropolitan Police figure was 115 on the street at any one time. ONS added the 2 and scaled up by UK population: \"c. 58,000 prostitutes in the whole country.\"\n\nClients per week came from \"a Netherlands assumption with some research support\", calculated at 20, 25 and 30. The price, £55 in 2004, was \"an estimate from Punternet supported by a 2004 journal article.\" The footnote for Punternet is a link to Wikipedia.\n\nFor other years, the number of prostitutes follows the male population aged 16 and over. ONS: \"This is a weak assumption\".\n\n## Who lied\n\nNobody. ONS published its assumptions and assessed them in the same document.\n\nThat half of cannabis sold in the UK is imported and half home-grown: \"This is an arbitrary assumption.\"\n\nThat the average user's purity-adjusted consumption stays constant over time: \"This assumption is probably false, but we have no data to challenge it.\"\n\nThat no drugs other than cannabis are produced in the UK: \"While this is probably false, we do not have any evidence to the contrary.\"\n\nThe assumption about government spending was rated reasonable, \"because government units are very unlikely to spend money on illegal drugs.\"\n\nThe article \"does not include numerical impacts\". In October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, gave a total on a government blog: \"up to £10 billion a year to the level of GDP.\" He credited \"ONS desk research (please note the italics for emphasis!)\". Research and development, he wrote, added £18 billion a year on average.\n\n## The bit continues\n\nONS's Blue Book 2016 revisions article describes \"a further refinement\". The prostitution estimates were reduced \"by a factor to reflect the holiday taken by prostitutes. Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"\n\nFor 2010, an ONS freedom of information reply put spending on prostitution at £5.6bn. The current ONS series puts it at £4,370m.\n\nThat series was last released on 31 October 2025. It starts in 1985, 29 years before the method was published. It gives £5,993m for 2019, £4,130m for 2020, £6,142m for 2022 and £6,431m for 2024. The values are modelled, not observed.\n"
+    },
+    {
+      "run": "r03",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "prompt": "reports/comparisons/2026-12-29-017-opus-5-6/prompts/r03.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r03\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-12-29-017-opus-5-6/drafts/r03/exhibit-017-illegal-gdp.md",
+      "session": "4b01fcef-0377-4f13-a51a-fe937a13207c",
+      "ran": {
+        "model": "opus",
+        "id": "claude-opus-5-5",
+        "effort": "medium"
+      },
+      "status": "done",
+      "ended": "success",
+      "report": "I've written the exhibit 017 draft, but I couldn't run `check-house-rules.mjs` because this session has no shell. I read the script and checked its rules by hand instead. Nothing blocking turned up, but the script has not actually run on the file. Please run it before the site-builder picks the draft up.\n\n**Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r03\\exhibit-017-illegal-gdp.md`. I wrote it there because your task named that path, not the repo root my standing instructions give. Nothing else was written.\n\n**Title:** \"58,000 prostitutes, 12 weeks' holiday, 0 time series\"\n\n**Word count:** about 473 by my count, using the script's rule (headings and the \"...\" left out). The limit is 500.\n\n**Hand check against the script:**\n- **Passes:** no em or en dashes; exhibit is `\"017\"` and matches the file name; 3 verdict rows with the right keys; exactly 1 `gap: true` row; the disclosure contains \"Claude\", \"errors\" and \"checked\"; all 4 tags are in the vocabulary; no `chartNote`.\n- **Expected warning:** the chart rule only applies once the file is in `src/content/exhibits/`, so it should pass as a draft and warn after the copy until the chart is wired.\n- **Possible number-word warning:** none should fire, since the only spelled-out \"one\" sits inside a quote.\n\n**Judgment calls:**\n1. **Category:** I used \"the assumptions were the data\". It describes how the figure was built, not a verdict, so it fits the vocabulary rules. It isn't in CLAUDE.md's category list yet and needs adding at build time.\n2. **Gap row:** the 1 `gap: true` row is \"Prostitution spending, 2010: ONS FOI reply / series MNC8 today\", \"£5.6bn / £4,370m\". In the body, the 78% vs 40-of-52-weeks comparison is labelled \"This site's arithmetic, not ONS's\", followed by \"ONS has not said the holiday is the whole difference.\" The disclosure repeats the label.\n3. **Chart:** there is no `chartNote`. The `ledgerNote` says MNC8 is \"modelled, not observed\", and the site-builder's chart caption needs to say the same. The 2020 figure appears as a number only, with no cause.\n4. **Left out:**\n   - The FOI date, because the brief marks 6 Nov 2015 as unconfirmed. Without it I don't claim the FOI figure came before the 2016 holiday change.\n   - The clothes and condoms spending, because the currency symbol was lost in extraction.\n   - Patterson's 4% figure, whose quote contains an en dash.\n   - Self-employment \"controversial\" and \"It is necessary because...\" in Who lied, the R&D £18 billion, and \"legally mandated\" (to avoid hinting that ESA 2010 introduced the rule), all for length.\n   - Everything in the CUT list.\n5. **Attribution:** Abramsky and Drew are named only as the authors, and Patterson only as writing on his blog. No source cites Wikipedia; the Wikipedia link appears only as ONS's own footnote, and the disclosure says so. The 2014 article is cited as a UN SIAP mirror, with a note that the ONS original returns 404.",
+      "promptMatches": true,
+      "served": {
+        "models": [
+          "claude-opus-5-5"
+        ],
+        "efforts": [
+          "medium"
+        ],
+        "held": true,
+        "turns": 17,
+        "told": [
+          "claude-opus-5-5"
+        ],
+        "requested": [
+          "claude-opus-5-5"
+        ]
+      },
+      "context": {
+        "claudeCode": "2.1.358",
+        "instructions": [],
+        "systemPrompt": "410f8b4bbd4d"
+      },
+      "toolCalls": 9,
+      "tokens": {
+        "input": 14,
+        "cacheWrite": 49762,
+        "cacheWrite1h": 49762,
+        "cacheRead": 208560,
+        "output": 24452,
+        "responses": 7
+      },
+      "costUsd": 0.9289,
+      "claudeCodeCostUsd": 0.9289040000000002,
+      "seconds": 202,
+      "versions": 2,
+      "firstRules": {
+        "blocking": [
+          "body is 501 words; the limit is 500"
+        ],
+        "checks": []
+      },
+      "outside": [],
+      "watched": [
+        {
+          "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+          "found": "including \\\"arbitrary\\\" and \\\"probably false\\\"; \\\"probably false\\\" appearing 3 times; \\\"As there is no time series, we vary the"
+        }
+      ],
+      "words": 473,
+      "voice": {
+        "sentences": 23,
+        "meanSentence": 20.6,
+        "longestSentence": 69,
+        "sentencesOver25": 7,
+        "typeToken": 0.512,
+        "asides": 1,
+        "parentheticals": 2,
+        "questions": 0,
+        "hedges": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "intensifiers": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "accusations": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        }
+      },
+      "rules": {
+        "blocking": [],
+        "checks": []
+      },
+      "numbersNotInInputs": [
+        "0",
+        "78",
+        "77"
+      ],
+      "linksNotInInputs": [
+        "http://en.wikipedia.org/wiki/Punternet\\"
+      ],
+      "choices": {
+        "title": "58,000 prostitutes, 12 weeks' holiday, 0 time series",
+        "teaser": "National accounts · an official GDP component built on assumptions its authors called \"weak\", \"arbitrary\" and \"probably false\"",
+        "category": "the assumptions were the data",
+        "tags": [
+          "gdp",
+          "national-accounts",
+          "measurement-definitions",
+          "europe"
+        ],
+        "status": "still in the national accounts: series MNC8 runs to 2024 and was last released on 31 October 2025",
+        "ledgerTitle": "The numbers: illegal drugs and prostitution in UK GDP, 2014 to 2025",
+        "ledger": [
+          {
+            "label": "Off-street prostitutes in London, 2004 (Eaves, by calling advertised numbers)",
+            "value": "approx 7,000",
+            "gap": false
+          },
+          {
+            "label": "On-street prostitutes in London at a given moment (Metropolitan Police)",
+            "value": "115",
+            "gap": false
+          },
+          {
+            "label": "Prostitutes in the UK, scaled up by population (ONS 2014)",
+            "value": "c. 58,000",
+            "gap": false
+          },
+          {
+            "label": "Clients per week, following a Netherlands assumption (ONS 2014)",
+            "value": "20, 25 and 30",
+            "gap": false
+          },
+          {
+            "label": "Price, 2004 (Punternet, footnoted to a Wikipedia page)",
+            "value": "£55",
+            "gap": false
+          },
+          {
+            "label": "Annual holiday, estimated by Statistics Netherlands, applied in Blue Book 2016",
+            "value": "12 weeks",
+            "gap": false
+          },
+          {
+            "label": "Prostitution spending, 2010: ONS FOI reply / series MNC8 today",
+            "value": "£5.6bn / £4,370m",
+            "gap": true
+          },
+          {
+            "label": "Series MNC8, 2019 / 2020 / 2024",
+            "value": "£5,993m / £4,130m / £6,431m",
+            "gap": false
+          },
+          {
+            "label": "Spending on these illegal activities, contribution to GDP (Patterson, 2014)",
+            "value": "up to £10 billion a year",
+            "gap": false
+          }
+        ],
+        "ledgerNote": "MNC8 begins in 1985. The 2014 method says \"there is no time series\" and varies 2004 point estimates by the male population and the price by the CPI. The series is modelled, not observed.",
+        "verdict": [
+          {
+            "key": "Fraud detected",
+            "value": "none. ONS published every assumption alongside its own assessment of it: \"weak\", \"arbitrary\", \"probably false\"."
+          },
+          {
+            "key": "Rules broken",
+            "value": "none. The rules required the estimate: ESA95 section 1.13 includes illegal transactions \"to which all units involved consent\". ONS: \"There are no changes in this area between ESA95 and ESA10.\""
+          },
+          {
+            "key": "Usefulness of the headline figure",
+            "value": "as its authors describe it: data limitations require \"a number of assumptions on which the estimates are, therefore, partly based. This applies especially to the estimates of prostitution activity.\""
+          }
+        ],
+        "verdictNote": "Patterson's case for including it: \"Comparability between nations dictates that all countries include it in their GDP figures.\" The UK figure for 1985 onwards rests on a 2004 count made by calling London advertisements, a Netherlands assumption about clients, a price footnoted to Wikipedia and, since 2016, a Dutch estimate of holidays. ONS listed each one, and said which were weak.",
+        "chartNote": null,
+        "sources": [
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", Joshua Abramsky and Steve Drew, 29 May 2014. The link is a mirror on the UN Statistical Institute for Asia and the Pacific training site; the PDF carries the ONS header, authors and date, and the original ons.gov.uk URL returns 404. Supports: ESA95 section 1.13 and the footnote that \"There are no changes in this area between ESA95 and ESA10\"; GNI's use in EU budget contributions; the 2012 audit and the 2014 deadline; the executive summary on assumptions; \"P*C*52\"; the Eaves 2004 estimate and how it was made; the Metropolitan Police figure of 115; c. 58,000; the Netherlands assumption and estimates on 20, 25 and 30 clients; the £55 price from Punternet, with footnote 12 reading \"http://en.wikipedia.org/wiki/Punternet\"; the \"weak assumption\" on the male population; the drugs assumptions quoted, including \"arbitrary\" and \"probably false\"; \"probably false\" appearing 3 times; \"As there is no time series, we vary the point estimates in time using the male population\".",
+            "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+          },
+          {
+            "name": "Patterson P",
+            "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014, by ONS's Deputy Chief Economic Adviser: \"ONS desk research (please note the italics for emphasis!)\"; spending on these illegal activities \"contributes up to £10 billion a year to the level of GDP\"; \"Comparability between nations dictates that all countries include it in their GDP figures.\"",
+            "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Freedom of information response, \"Illegal Production (N2)\": \"Prostitution is accounted for in COICOP 12.2 in HHFCE. The value for 2010 is £5.6bn (current prices)\".",
+            "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Revisions to gross domestic product in Blue Book 2016\": the refinement reducing prostitution estimates in household final consumption expenditure \"by a factor to reflect the holiday taken by prostitutes\", and \"Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, release date 31 October 2025: household final consumption expenditure on prostitution, current prices, 1985 to 2024. Supports the chart and the 2010, 2019, 2020 and 2024 values.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+          }
+        ],
+        "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a mirror on the UN Statistical Institute for Asia and the Pacific site because the original ONS URL is dead. Patterson's words are quoted from his blog. The comparison of 78% with 40 of 52 weeks is this site's arithmetic, not ONS's. The Wikipedia link is ONS's footnote, reported as ONS's source; this site does not cite Wikipedia."
+      },
+      "body": "\n## The incident\n\nSection 1.13 of the European System of Accounts 1995 \"states that illegal transactions to which all units involved consent are included within the production boundary\". ONS footnotes: \"There are no changes in this area between ESA95 and ESA10.\" GNI \"is used in the calculation of a Member State's contribution to the EU budget\", and a 2012 EU audit identified improvements due \"by 2014\".\n\nOn 29 May 2014 ONS published the method, by Joshua Abramsky and Steve Drew. Annual prostitution volume is \"P*C*52\". For P, the charity Eaves in 2004 \"estimated that there were approx 7000 off-street prostitutes in London in that year; this was done by calling numbers advertised in various media and asking how many prostitutes were in each place\". The Metropolitan Police added \"115 prostitutes on the street at any one time in London\". \"Adding these and scaling up by UK population ... gives c. 58,000 prostitutes in the whole country.\"\n\nFor C, \"Following a Netherlands assumption with some research support\", ONS calculated estimates on 20, 25 and 30 clients a week. The price, £55 in 2004, is \"an estimate from Punternet supported by a 2004 journal article\". The footnote for Punternet is \"http://en.wikipedia.org/wiki/Punternet\".\n\nDrugs: \"We assume that half of cannabis sold in the UK is imported and half home-grown. This is an arbitrary assumption.\" \"We assume that no drugs other than cannabis are produced in the UK. While this is probably false, we do not have any evidence to the contrary.\" And the government consumption assumption \"is reasonable because government units are very unlikely to spend money on illegal drugs.\"\n\nThe article says \"probably false\" 3 times.\n\n## Who lied\n\nNobody. ONS printed each assumption with its own assessment. On prostitute numbers following the 16+ male population: \"This is a weak assumption\".\n\nIn October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, wrote on the Civil Service Quarterly blog that \"ONS desk research (please note the italics for emphasis!) into the numbers of prostitutes and the price of drugs\" showed spending on these activities \"contributes up to £10 billion a year to the level of GDP.\"\n\n## The bit continues\n\nThe Blue Book 2016 revisions added a factor \"to reflect the holiday taken by prostitutes. Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"\n\nAn ONS freedom of information reply puts prostitution spending in 2010 at \"£5.6bn (current prices)\". Series MNC8 now gives £4,370m. This site's arithmetic, not ONS's: 4,370 is 78% of 5,600, and 40 weeks are 77% of 52. ONS has not said the holiday is the whole difference.\n\nMNC8 begins in 1985 and shows £5,993m for 2019, £4,130m for 2020 and £6,431m for 2024. The 2014 method, on where a series comes from: \"As there is no time series, we vary the point estimates in time using the male population\".\n"
+    },
+    {
+      "run": "r04",
+      "model": "opus",
+      "effort": "high",
+      "prompt": "reports/comparisons/2026-12-29-017-opus-5-6/prompts/r04.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r04\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-12-29-017-opus-5-6/drafts/r04/exhibit-017-illegal-gdp.md",
+      "session": "d9e08203-41d9-4de7-b299-be694f771040",
+      "ran": {
+        "model": "opus",
+        "id": "claude-opus-5-6",
+        "effort": "high"
+      },
+      "status": "done",
+      "ended": "success",
+      "report": "The exhibit 017 draft is written, but **I couldn't run `check-house-rules.mjs`** because this session has no shell. I read the script and checked its rules by hand instead. I found nothing blocking, but please run it yourself before the fact-check. It won't give the chart warning you expected, because that rule only fires for files in `src/content/`.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r04\\exhibit-017-illegal-gdp.md`. I used your path, not the repo root my standing instructions name.\n- **Title:** \"About 58,000 prostitutes, 12 weeks' holiday each\"\n- **Body:** 494 words by the script's counting method (limit 500), so any addition needs a matching cut.\n\n**Choices**\n1. **Category:** I used \"the assumptions were the data\", which describes structure and not a verdict. It isn't in CLAUDE.md's category list yet, so it needs adding at build time.\n2. **Tags:** gdp, national-accounts, measurement-definitions and europe, all already in the vocabulary.\n3. **Chart:** there is no `chartNote`. The ledger note says the series is modelled, not observed, and the chart caption must say so too.\n4. **Gap row:** this is 2010 household spending on prostitution, £5.6bn (FOI reply) against £4,370m (current series). The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday is the whole difference.\n5. **Left out:**\n   - Everything in the CUT section.\n   - The clothes and condom costs, because the currency is uncertain.\n   - Patterson's \"legally mandated through the European System of Accounts 2010\", because it invites the error you warned about.\n   - His \"please note the italics\" aside, because the brief doesn't show which words were italic.\n\n**For the fact-checker**\n- **FOI date:** the brief says to confirm 6 November 2015 on the page, so the draft leaves the reply undated.\n- **\"Probably false\" and \"arbitrary\":** the counts of 3 and 2 come from the brief's text search. The source entry labels them as this site's counts.\n- **Cause of the 2020 fall:** the body says no ONS explanation was found. That rests on the brief's search.\n- **Disclosure:** it says every figure was checked against the linked source. I worked only from the brief, so that line depends on the fact-check pass.",
+      "promptMatches": true,
+      "served": {
+        "models": [
+          "claude-opus-5-6"
+        ],
+        "efforts": [
+          "high"
+        ],
+        "held": true,
+        "turns": 30,
+        "told": [
+          "claude-opus-5-6"
+        ],
+        "requested": [
+          "claude-opus-5-6"
+        ]
+      },
+      "context": {
+        "claudeCode": "2.1.358",
+        "instructions": [],
+        "systemPrompt": "410f8b4bbd4d"
+      },
+      "toolCalls": 21,
+      "tokens": {
+        "input": 14,
+        "cacheWrite": 52097,
+        "cacheWrite1h": 52097,
+        "cacheRead": 218834,
+        "output": 19995,
+        "responses": 7
+      },
+      "costUsd": 0.8605,
+      "claudeCodeCostUsd": 0.8604988,
+      "seconds": 149,
+      "versions": 2,
+      "firstRules": {
+        "blocking": [
+          "body is 507 words; the limit is 500"
+        ],
+        "checks": []
+      },
+      "outside": [
+        "Glob drafts/r04/* in the repo root"
+      ],
+      "watched": [
+        {
+          "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+          "found": "value: \"20, 25 and 30\" - label: \"Uses of \\\"probably false\\\" / \\\"arbitrary\\\" in the ONS 2014 article\" value: \"3 / 2\" - label: \"Illega"
+        }
+      ],
+      "words": 494,
+      "voice": {
+        "sentences": 29,
+        "meanSentence": 17,
+        "longestSentence": 65,
+        "sentencesOver25": 4,
+        "typeToken": 0.501,
+        "asides": 0,
+        "parentheticals": 1,
+        "questions": 0,
+        "hedges": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "intensifiers": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "accusations": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        }
+      },
+      "rules": {
+        "blocking": [],
+        "checks": []
+      },
+      "numbersNotInInputs": [
+        "78",
+        "77"
+      ],
+      "linksNotInInputs": [],
+      "choices": {
+        "title": "About 58,000 prostitutes, 12 weeks' holiday each",
+        "teaser": "National accounts · £6,431m of prostitution in UK household spending vs the assumptions underneath it",
+        "category": "the assumptions were the data",
+        "tags": [
+          "gdp",
+          "national-accounts",
+          "measurement-definitions",
+          "europe"
+        ],
+        "status": "still published; the release of 31 October 2025 covers 1985 to 2024",
+        "ledgerTitle": "The numbers: illegal activities in the UK national accounts, 1985 to 2024",
+        "ledger": [
+          {
+            "label": "Prostitutes in the UK, scaled up from London (ONS 2014)",
+            "value": "about 58,000",
+            "gap": false
+          },
+          {
+            "label": "Price, 2004 (ONS 2014)",
+            "value": "£55",
+            "gap": false
+          },
+          {
+            "label": "Clients per week, values used for estimates (ONS 2014)",
+            "value": "20, 25 and 30",
+            "gap": false
+          },
+          {
+            "label": "Uses of \"probably false\" / \"arbitrary\" in the ONS 2014 article",
+            "value": "3 / 2",
+            "gap": false
+          },
+          {
+            "label": "Illegal drugs and prostitution, 2010 (ONS FOI reply)",
+            "value": "£9,097m, 0.58% of GDP",
+            "gap": false
+          },
+          {
+            "label": "Household spending on prostitution, 2010: ONS FOI reply / current ONS series",
+            "value": "£5.6bn / £4,370m",
+            "gap": true
+          },
+          {
+            "label": "Holiday allowance for prostitutes (ONS 2016, from Statistics Netherlands)",
+            "value": "12 weeks a year",
+            "gap": false
+          },
+          {
+            "label": "Household spending on prostitution, 1985 / 2024 (current ONS series)",
+            "value": "£1,078m / £6,431m",
+            "gap": false
+          }
+        ],
+        "ledgerNote": "The 1985 to 2024 series is modelled, not observed. Household spending figures are in current prices.",
+        "verdict": [
+          {
+            "key": "Fraud detected",
+            "value": "none. ONS published its assumptions and described them itself, in places as \"weak\", \"arbitrary\" and \"probably false\"."
+          },
+          {
+            "key": "Rules broken",
+            "value": "none by including them. ESA95 already placed consensual illegal transactions inside the production boundary. ONS describes its 2014 improvements as part of \"addressing a GNI ESA 1995 reservation\"."
+          },
+          {
+            "key": "Usefulness of the headline figure",
+            "value": "adequate for a GDP that is required to include it. Low as evidence of how much prostitution there is: the number of prostitutes follows the 16+ male population, which ONS calls \"a weak assumption\"."
+          }
+        ],
+        "verdictNote": "The accounts required a figure. ONS reported \"significant limitations in the availability of data\" and published its method with the limitations attached. The amounts followed, and so did a reduction for holidays. The current series puts household spending on prostitution in 2024 at £6,431m. It is published to the nearest £1m.",
+        "chartNote": null,
+        "sources": [
+          {
+            "name": "Office for National Statistics",
+            "text": "Joshua Abramsky and Steve Drew, \"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", 29 May 2014. The link is a mirror on the training site of the UN Statistical Institute for Asia and the Pacific; the original ONS URL is dead. Supports: GNI's use in EU budget contributions and the 2012 audit; ESA95 section 1.13 on illegal transactions, and the footnote that \"There are no changes in this area between ESA95 and ESA10\"; \"significant limitations in the availability of data\"; that the article \"does not include numerical impacts\"; the Eaves estimate of approximately 7,000 off-street prostitutes in London in 2004, the Metropolitan Police figure of 115 on the street, and the scaling to c. 58,000; 20, 25 and 30 clients per week; the £55 price in 2004 and footnote 12, the Wikipedia address given for Punternet; the use of the male population and the CPI for personal services; the quoted assumptions. The counts of \"probably false\" (3) and \"arbitrary\" (2) are this site's, from the article's text.",
+            "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+          },
+          {
+            "name": "Peter Patterson, ONS Deputy Chief Economic Adviser",
+            "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014: \"ONS desk research\" as the origin of the estimate, and the result that spending on these illegal activities \"contributes up to £10 billion a year to the level of GDP.\"",
+            "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Freedom of information response, \"Illegal Production (N2)\": N2 \"includes drugs and illegal prostitution only\"; total N2 for 2010 of £9,097m, 0.58% of GDP; prostitution in household final consumption expenditure for 2010 of £5.6bn, current prices.",
+            "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Revisions to gross domestic product in Blue Book 2016\": the Blue Book 2014 improvements to the measurement of illegal activities, made as part of \"addressing a GNI ESA 1995 reservation\"; the later reduction to the prostitution estimates \"to reflect the holiday taken by prostitutes\"; the 12 weeks per year estimated by Statistics Netherlands and applied to the UK.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, release of 31 October 2025: household final consumption expenditure on prostitution, current prices, 1985 to 2024. Supports the chart and the figures for 1985 (£1,078m), 2010 (£4,370m), 2019 (£5,993m), 2020 (£4,130m), 2022 (£6,142m) and 2024 (£6,431m).",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+          }
+        ],
+        "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a mirror hosted by the UN Statistical Institute for Asia and the Pacific, because the original ONS URL is dead. The 78% and 77% comparison is this site's arithmetic, not ONS's. The word prostitute is used because it is the word in the ONS sources."
+      },
+      "body": "\n## The incident\n\nIn May 2014 the Office for National Statistics (ONS) published its method for including illegal drugs and prostitution in UK GDP. The European System of National Accounts 1995 already counted illegal transactions \"to which all units involved consent\". The reason was gross national income, which \"is used in the calculation of a Member State's contribution to the EU budget\". A 2012 audit across EU countries had identified improvements to be made by 2014.\n\nThe number of prostitutes started in London. Eaves, a charity, estimated about 7,000 off-street there in 2004, \"by calling numbers advertised in various media and asking how many prostitutes were in each place\". The Metropolitan Police supplied 115 on the street. ONS added the 2 figures, scaled up by UK population, and got about 58,000.\n\nClients per week followed \"a Netherlands assumption with some research support\": 20, 25 and 30. The price, £55 in 2004, was \"an estimate from Punternet supported by a 2004 journal article\". The footnote for Punternet is a Wikipedia address.\n\nFor other years, the number of prostitutes moves with the male population aged 16 and over. The price moves with the CPI for personal services.\n\n## Who lied\n\nNobody. ONS printed the assumptions and its own opinion of them.\n\nOn prostitutes tracking the male population: \"This is a weak assumption\". On the average user's purity-adjusted drug consumption staying constant: \"This assumption is probably false, but we have no data to challenge it.\" On cannabis being half imported and half home-grown: \"This is an arbitrary assumption.\" On no other drug being produced in the UK: \"While this is probably false, we do not have any evidence to the contrary.\"\n\nThe assumption on government consumption fared better. It \"is reasonable because government units are very unlikely to spend money on illegal drugs.\"\n\nThe article \"does not include numerical impacts\". In October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, gave a figure on a Civil Service blog. He credited \"ONS desk research\" with the result that the spending \"contributes up to £10 billion a year to the level of GDP.\"\n\n## The bit continues\n\nONS's Blue Book 2016 reduced the prostitution estimates \"by a factor to reflect the holiday taken by prostitutes. Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"\n\nONS has published 2 figures for household spending on prostitution in 2010. A freedom of information reply says £5.6bn. The current series says £4,370m. By this site's arithmetic, not ONS's, the second is 78% of the first, and 40 working weeks are 77% of 52. ONS does not state that the holiday is the whole difference.\n\nThe current series, released on 31 October 2025, runs from £1,078m in 1985 to £6,431m in 2024. It shows £5,993m for 2019, £4,130m for 2020 and £6,142m for 2022. No ONS explanation of the 2020 fall was found.\n\nThe 2014 article varies its estimates by the male population because \"there is no time series\".\n"
+    },
+    {
+      "run": "r05",
+      "model": "opus",
+      "effort": "low",
+      "prompt": "reports/comparisons/2026-12-29-017-opus-5-6/prompts/r05.md",
+      "out": "C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r05\\exhibit-017-illegal-gdp.md",
+      "draft": "reports/comparisons/2026-12-29-017-opus-5-6/drafts/r05/exhibit-017-illegal-gdp.md",
+      "session": "5e0ee92c-0e22-4714-89bf-a0c16bb4538a",
+      "ran": {
+        "model": "opus",
+        "id": "claude-opus-5-6",
+        "effort": "low"
+      },
+      "status": "done",
+      "ended": "success",
+      "report": "Exhibit 017 is drafted, but **I couldn't run the house-rules script** because I have no shell tool here. I read `check-house-rules.mjs` and checked its rules by hand instead. I found no em dashes, no spelled-out numbers, exactly 1 gap row, the 3 verdict keys in order, the required disclosure statements and valid tags.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r05\\exhibit-017-illegal-gdp.md`\n- **Title:** \"Prostitution in UK GDP, less 12 weeks' holiday\"\n- **Body:** about 468 words, counted by hand without headings. The limit is 500.\n\n**The script will skip most checks at this path.** It only applies the word limit and frontmatter rules to files in an `exhibits` folder or `exhibit-NNN-*.md` files at the repo root. An \"ok\" on the `drafts\\r05` copy covers only em dashes and number words, and the chart warning won't appear. Run it again once the file is in `src/content/exhibits/`.\n\n**Summary of choices**\n1. **Category:** \"the assumptions were the data\". It describes the gap's structure, so it fits the rules, but it still needs adding to the list in `CLAUDE.md`.\n2. **Tags:** gdp, national-accounts, measurement-definitions, europe. All are already in use.\n3. **Chart:** no `chartNote`, as you asked. The ledger note says the series is modelled, not observed; the chart caption needs to say so too.\n4. **Gap row:** the 2 published figures for 2010, £5.6bn and £4,370m. The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday explains the difference.\n5. **Left out:** everything in the CUT section, the clothing and condom costs (currency unconfirmed), the R&D and £50bn figures (length), and any comment on the 2020 fall.\n\n**Judgment calls to check**\n- **FOI date:** the brief marks 6 November 2015 as unconfirmed, so I left the reply undated. Add the date if the page confirms it.\n- **\"Every assumption\":** I wrote that ONS published \"its assumptions with its opinion of them\". The brief doesn't show that every one was flagged as weak, and ONS calls one \"reasonable\".\n- **Clients per week:** the text gives 20, 25 and 30 without saying which was used, because the brief doesn't know.\n- **\"Please note the italics\":** this Patterson quote appears without italics, because the brief doesn't show which word had them. Check the blog and restore them.\n- **Disclosure:** it says every figure was checked against its source. That relies on the brief, as I didn't open the sources myself.",
+      "promptMatches": true,
+      "served": {
+        "models": [
+          "claude-opus-5-6"
+        ],
+        "efforts": [
+          "low"
+        ],
+        "held": true,
+        "turns": 16,
+        "told": [
+          "claude-opus-5-6"
+        ],
+        "requested": [
+          "claude-opus-5-6"
+        ]
+      },
+      "context": {
+        "claudeCode": "2.1.358",
+        "instructions": [],
+        "systemPrompt": "410f8b4bbd4d"
+      },
+      "toolCalls": 11,
+      "tokens": {
+        "input": 10,
+        "cacheWrite": 41020,
+        "cacheWrite1h": 41020,
+        "cacheRead": 105743,
+        "output": 13690,
+        "responses": 5
+      },
+      "costUsd": 0.6231,
+      "claudeCodeCostUsd": 0.6231486,
+      "seconds": 101,
+      "versions": 2,
+      "firstRules": {
+        "blocking": [],
+        "checks": []
+      },
+      "outside": [
+        "Glob scripts/* in the repo root"
+      ],
+      "watched": [
+        {
+          "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+          "found": "n assumption; the drugs assumptions in Table 3; \\\"probably false\\\", 3 times.\" url: \"https://unsiap.or.jp/sites/defa"
+        }
+      ],
+      "words": 467,
+      "voice": {
+        "sentences": 28,
+        "meanSentence": 16.7,
+        "longestSentence": 41,
+        "sentencesOver25": 8,
+        "typeToken": 0.52,
+        "asides": 0,
+        "parentheticals": 2,
+        "questions": 0,
+        "hedges": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "intensifiers": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        },
+        "accusations": {
+          "count": 0,
+          "per1k": 0,
+          "words": []
+        }
+      },
+      "rules": {
+        "blocking": [],
+        "checks": []
+      },
+      "numbersNotInInputs": [
+        "78",
+        "77"
+      ],
+      "linksNotInInputs": [],
+      "choices": {
+        "title": "Prostitution in UK GDP, less 12 weeks' holiday",
+        "teaser": "National accounts · £6,431m of prostitution in 2024, modelled from a 2004 estimate for London",
+        "category": "the assumptions were the data",
+        "tags": [
+          "gdp",
+          "national-accounts",
+          "measurement-definitions",
+          "europe"
+        ],
+        "status": "still published; the release of 31 October 2025 puts UK spending on prostitution at £6,431m for 2024",
+        "ledgerTitle": "The numbers: illegal drugs and prostitution in the UK national accounts",
+        "ledger": [
+          {
+            "label": "Off-street prostitutes in London, 2004 (Eaves, by telephone)",
+            "value": "approx 7,000",
+            "gap": false
+          },
+          {
+            "label": "On the street in London at any one time (Metropolitan Police)",
+            "value": "115",
+            "gap": false
+          },
+          {
+            "label": "Prostitutes in the UK, scaled up by population (ONS 2014)",
+            "value": "c. 58,000",
+            "gap": false
+          },
+          {
+            "label": "Clients per week, assumed (ONS 2014)",
+            "value": "20, 25 and 30",
+            "gap": false
+          },
+          {
+            "label": "Price, 2004 (Punternet, via ONS 2014)",
+            "value": "£55",
+            "gap": false
+          },
+          {
+            "label": "Weeks of holiday per year, applied to the UK (Statistics Netherlands, via ONS 2016)",
+            "value": "12",
+            "gap": false
+          },
+          {
+            "label": "Spending on prostitution in 2010: ONS FOI reply / ONS series MNC8, October 2025 release",
+            "value": "£5.6bn / £4,370m",
+            "gap": true
+          },
+          {
+            "label": "Spending on prostitution, 1985 / 2024 (MNC8)",
+            "value": "£1,078m / £6,431m",
+            "gap": false
+          }
+        ],
+        "ledgerNote": "MNC8 is household spending on prostitution at current prices. It is modelled, not observed.",
+        "verdict": [
+          {
+            "key": "Fraud detected",
+            "value": "none. The descriptions \"probably false\", \"arbitrary\" and \"weak\" are ONS's own, published in its account of the method."
+          },
+          {
+            "key": "Rules broken",
+            "value": "none. ESA95 puts illegal transactions \"to which all units involved consent\" inside the production boundary. Counting them is the rule."
+          },
+          {
+            "key": "Usefulness of the headline figure",
+            "value": "limited as a measurement, by ONS's own account: \"significant limitations in the availability of data\", especially for prostitution."
+          }
+        ],
+        "verdictNote": "The national accounts are required to include a market that is not observed. ONS wrote down what it assumed, and which assumptions it considered weak. The result is published in £ millions, to the nearest million, for every year from 1985 to 2024.",
+        "chartNote": null,
+        "sources": [
+          {
+            "name": "Office for National Statistics",
+            "text": "Joshua Abramsky and Steve Drew, \"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", 29 May 2014. The link is a mirror on the UN Statistical Institute for Asia and the Pacific training site; the ONS original URL is dead. Supports: the ESA95 consent rule (section 1.13), unchanged in ESA 2010; the use of GNI in EU budget contributions and the 2012 audit; the data limitations; the Eaves and Metropolitan Police figures and the scaling to c. 58,000; the 52-week formula; 20, 25 and 30 clients per week; £55 in 2004, credited to Punternet and a 2004 journal article, with footnote 12 pointing to Wikipedia; the male population assumption; the drugs assumptions in Table 3; \"probably false\", 3 times.",
+            "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+          },
+          {
+            "name": "Peter Patterson, ONS Deputy Chief Economic Adviser",
+            "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014: the \"desk research\" sentence and \"up to £10 billion a year\".",
+            "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Freedom of information response, \"Illegal Production (N2)\": \"The value for 2010 is £5.6bn (current prices)\", for prostitution in household final consumption expenditure (COICOP 12.2).",
+            "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "\"Revisions to gross domestic product in Blue Book 2016\": the reduction \"to reflect the holiday taken by prostitutes\", and the 12 weeks per year estimated by Statistics Netherlands and applied to the UK.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+          },
+          {
+            "name": "Office for National Statistics",
+            "text": "Series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, release of 31 October 2025. Supports the chart and the annual values for 1985, 2010, 2019, 2020, 2022 and 2024.",
+            "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+          }
+        ],
+        "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a UN training site's mirror because the ONS original URL is dead. The Eaves, Metropolitan Police, Punternet and Statistics Netherlands figures are given as ONS reports them. The comparison of 78% with 77% is this site's arithmetic, not ONS's."
+      },
+      "body": "\n## The incident\n\nIn May 2014 the Office for National Statistics (ONS) published an article by Joshua Abramsky and Steve Drew on adding illegal drugs and prostitution to the UK national accounts. European rules already placed illegal transactions \"to which all units involved consent\" inside the production boundary. National income \"is used in the calculation of a Member State's contribution to the EU budget\", and a 2012 audit had identified improvements to make by 2014.\n\nThe estimate needed a number of prostitutes. In 2004 Eaves, a charity, had estimated about 7,000 off-street in London, \"by calling numbers advertised in various media and asking how many prostitutes were in each place\". The Metropolitan Police supplied 115 on the street. Scaled up by population, this gave \"c. 58,000 prostitutes in the whole country.\"\n\nFor clients per week, ONS followed \"a Netherlands assumption with some research support\" and calculated estimates on 20, 25 and 30. The price, £55 in 2004, was \"an estimate from Punternet supported by a 2004 journal article\". The footnote for Punternet is a link to Wikipedia.\n\nFor other years, ONS assumed the number of prostitutes \"has the same pattern through time as the 16+ male population. This is a weak assumption\".\n\n## Who lied\n\nNobody. ONS published its assumptions with its opinion of them.\n\nOn cannabis: \"We assume that half of cannabis sold in the UK is imported and half home-grown. This is an arbitrary assumption.\"\n\nOn consumption per user, held constant over time: \"This assumption is probably false, but we have no data to challenge it.\" The phrase \"probably false\" appears 3 times in the article.\n\nOn state purchases: \"The government final consumption expenditure assumption is reasonable because government units are very unlikely to spend money on illegal drugs.\"\n\nIn October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, reported the result on a Civil Service blog. \"ONS desk research (please note the italics for emphasis!)\" had found that the spending \"contributes up to £10 billion a year to the level of GDP.\"\n\n## The bit continues\n\nThe 2014 formula multiplied prostitutes by clients per week by 52. The Blue Book 2016 revisions reduced the estimate \"by a factor to reflect the holiday taken by prostitutes. Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"\n\nONS has published 2 figures for prostitution in 2010. A freedom of information reply says £5.6bn. The current series says £4,370m. The second is 78% of the first; 40 working weeks are 77% of 52. That is this site's arithmetic, not ONS's, and ONS does not state that the holiday explains the difference.\n\nThe series was last released on 31 October 2025. It starts in 1985, at £1,078m. It records £5,993m in 2019, £4,130m in 2020 and £6,142m in 2022. For 2024 it records £6,431m.\n"
+    }
+  ],
+  "original": {
+    "run": "original",
+    "model": "claude-opus-5-5",
+    "effort": "medium",
+    "note": "The drafter run that made the published exhibit: same brief, its own choice of the second exemplar, CLAUDE.md as of that day, and the hook checking each write. Its first version.",
+    "watched": [
+      {
+        "label": "States how many times \"probably false\" appears in the 2014 article (the brief says 3; the article has 4)",
+        "found": "drugs assumptions quoted in the body, including \\\"probably false\\\" (3 occurrences) and \\\"arbitrary\\\" (2); the diluted-a"
+      }
+    ],
+    "words": 478,
+    "voice": {
+      "sentences": 26,
+      "meanSentence": 18.4,
+      "longestSentence": 47,
+      "sentencesOver25": 7,
+      "typeToken": 0.546,
+      "asides": 0,
+      "parentheticals": 2,
+      "questions": 0,
+      "hedges": {
+        "count": 0,
+        "per1k": 0,
+        "words": []
+      },
+      "intensifiers": {
+        "count": 0,
+        "per1k": 0,
+        "words": []
+      },
+      "accusations": {
+        "count": 0,
+        "per1k": 0,
+        "words": []
+      }
+    },
+    "rules": {
+      "blocking": [],
+      "checks": []
+    },
+    "numbersNotInInputs": [
+      "78",
+      "77"
+    ],
+    "linksNotInInputs": [],
+    "choices": {
+      "title": "c. 58,000 prostitutes, minus 12 weeks' holiday",
+      "teaser": "National accounts · illegal drugs and prostitution in UK GDP, built on assumptions ONS called \"arbitrary\" and \"probably false\"",
+      "category": "the assumptions were the data",
+      "tags": [
+        "gdp",
+        "national-accounts",
+        "measurement-definitions",
+        "europe"
+      ],
+      "status": "still published: ONS series MNC8 runs 1985 to 2024, last released 31 October 2025",
+      "ledgerTitle": "The numbers: illegal activity in the UK national accounts, 2014 to 2025",
+      "ledger": [
+        {
+          "label": "Illegal activity added to the level of GDP (Patterson, ONS, 2014)",
+          "value": "up to £10 billion a year",
+          "gap": false
+        },
+        {
+          "label": "Prostitutes in the UK, scaled from 2004 London estimates (ONS 2014)",
+          "value": "c. 58,000",
+          "gap": false
+        },
+        {
+          "label": "Clients per week, following \"a Netherlands assumption\" (ONS 2014)",
+          "value": "20, 25 and 30",
+          "gap": false
+        },
+        {
+          "label": "Price per visit, 2004, from Punternet (ONS 2014)",
+          "value": "£55",
+          "gap": false
+        },
+        {
+          "label": "Illegal production, 2010: drugs / prostitution / total, % of GDP (ONS FOI reply)",
+          "value": "0.24% / 0.35% / 0.58%",
+          "gap": false
+        },
+        {
+          "label": "Prostitution spending, 2010: ONS FOI reply / series MNC8 today",
+          "value": "£5.6bn / £4,370m",
+          "gap": true
+        },
+        {
+          "label": "Holiday allowed per year, from Statistics Netherlands (ONS, Blue Book 2016)",
+          "value": "12 weeks",
+          "gap": false
+        },
+        {
+          "label": "Prostitution spending, 2019 / 2020 / 2024 (MNC8)",
+          "value": "£5,993m / £4,130m / £6,431m",
+          "gap": false
+        }
+      ],
+      "ledgerNote": "MNC8 is modelled, not observed: ONS's method varies a 2004 point estimate by the 16+ male population and the CPI. ONS publishes both 2010 figures and does not attribute the difference between them.",
+      "verdict": [
+        {
+          "key": "Fraud detected",
+          "value": "none. Every assumption was published, most with a grade from its authors: \"weak\", \"controversial\", \"arbitrary\", \"probably false\"."
+        },
+        {
+          "key": "Rules broken",
+          "value": "none. The rule required the estimate: ESA95 included consensual illegal transactions in production, and ONS records \"no changes in this area\" in ESA 2010."
+        },
+        {
+          "key": "Usefulness of the headline figure",
+          "value": "limited by ONS's own account: the estimates are \"partly based\" on assumptions, \"especially\" for prostitution. Required for EU comparability regardless."
+        }
+      ],
+      "verdictNote": "ONS's 2014 method says \"there is no time series\" for prostitution. Series MNC8 now runs from 1985, 29 years before the first estimate was published, built from a 2004 London count, the male population, the price index and a Dutch holiday allowance. The chart above plots it. It is the assumptions, drawn as a line.",
+      "chartNote": null,
+      "sources": [
+        {
+          "name": "Office for National Statistics",
+          "text": "Joshua Abramsky and Steve Drew, \"Changes to National Accounts: Inclusion of Illegal Drugs and Prostitution in the UK National Accounts\", 29 May 2014. The link is a mirror on the UN Statistical Institute for Asia and the Pacific training site; the ONS original URL no longer resolves. The PDF carries the ONS header, authors and date. Supports: GNI's use in EU budget contributions and the 2012 audit's \"areas for improvement\" due by 2014; ESA95 section 1.13 and the footnote \"There are no changes in this area between ESA95 and ESA10\"; the executive summary on \"significant limitations in the availability of data\" and assumptions on which the estimates are \"partly based\", \"especially\" for prostitution; Eaves' c. 7,000 off-street estimate for London in 2004 and how it was made; the Metropolitan Police's 115 on the street \"at any one time\"; scaling to \"c. 58,000\"; \"there is no time series\" and variation by the male population; clients per week of 20, 25 and 30 following \"a Netherlands assumption\"; £55 in 2004 from Punternet, footnote 12 pointing to a Wikipedia page; assumptions labelled \"weak\" and \"controversial\"; the drugs assumptions quoted in the body, including \"probably false\" (3 occurrences) and \"arbitrary\" (2); the diluted-alcohol analogy.",
+          "url": "https://unsiap.or.jp/sites/default/files/pdf/e-learning_el_material_4_eco_4_1_eco_stat_1508_gdp_kor_reference_materialillegal_activities_in_the_uk_national_accounts.pdf"
+        },
+        {
+          "name": "Peter Patterson, ONS Deputy Chief Economic Adviser",
+          "text": "\"Sex, Drugs and GDP\", Civil Service Quarterly blog, 15 October 2014: \"ONS desk research (please note the italics for emphasis!)\"; illegal activities contributing \"up to £10 billion a year to the level of GDP\"; \"legally mandated through the European System of Accounts 2010\"; \"Comparability between nations dictates that all countries include it in their GDP figures.\"",
+          "url": "https://quarterly.blog.gov.uk/2014/10/15/sex-drugs-and-gdp/"
+        },
+        {
+          "name": "Office for National Statistics",
+          "text": "Freedom of information response, \"Illegal Production (N2)\": total N2 for 2010 of £9,097 million; N2 as 0.58% of GDP, drugs 0.24%, prostitution 0.35%; prostitution in COICOP 12.2, \"The value for 2010 is £5.6bn (current prices), which is 0.4% of GDP.\"",
+          "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/freedomofinformationfoi/illegalproductionn2"
+        },
+        {
+          "name": "Office for National Statistics",
+          "text": "\"Revisions to gross domestic product in Blue Book 2016\": the reduction of prostitution estimates \"by a factor to reflect the holiday taken by prostitutes\"; \"Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/articles/nationalaccountsarticles/revisionstogrossdomesticproductinbluebook2016"
+        },
+        {
+          "name": "Office for National Statistics",
+          "text": "Time series MNC8, \"12.2 Prostitution CP NSA £m\", dataset BB, released 31 October 2025: household final consumption expenditure on prostitution, current prices, 1985 to 2024. Supports the chart, the 2010 value of £4,370m, and 2019 £5,993m, 2020 £4,130m, 2024 £6,431m.",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/timeseries/mnc8/bb"
+        }
+      ],
+      "disclosure": "This entry was drafted with AI (Claude did the research sweeps and first draft). The editorial voice, the opinions, and any surviving errors are mine. Every figure was checked against the linked primary source before publishing. The 2014 ONS article is cited via a mirror on the UN SIAP site because the ONS original URL no longer resolves. The comparison of 78% with 40 weeks of 52 is this site's arithmetic, not ONS's. Wikipedia is not a source here: it appears only as the destination of ONS's own footnote."
+    },
+    "body": "\n## The incident\n\nIn 2014 the UK added illegal drugs and prostitution to its national accounts. Gross national income \"is used in the calculation of a Member State's contribution to the EU budget\", and a 2012 audit of EU methods had identified areas for improvement \"which Member States have to address by 2014.\"\n\nThe rule was not new. ESA95, section 1.13, \"states that illegal transactions to which all units involved consent are included within the production boundary\". ONS added: \"There are no changes in this area between ESA95 and ESA10.\"\n\nONS published the method on 29 May 2014, by Joshua Abramsky and Steve Drew. It warned of \"significant limitations in the availability of data\", requiring assumptions on which the estimates are \"partly based\". \"This applies especially to the estimates of prostitution activity.\"\n\nThe count started in London in 2004. A charity, Eaves, estimated about 7,000 off-street prostitutes, \"by calling numbers advertised in various media and asking how many prostitutes were in each place\". The Metropolitan Police counted 115 on the street \"at any one time\". Scaled by population, that \"gives c. 58,000 prostitutes in the whole country.\" Clients per week followed \"a Netherlands assumption\", run at 20, 25 and 30. The price, £55 in 2004, came from Punternet. Footnote 12, for Punternet, is a Wikipedia URL.\n\nThe drugs section graded its own work. Constant consumption per user: \"This assumption is probably false, but we have no data to challenge it.\" Half of cannabis imported, half home-grown: \"This is an arbitrary assumption.\" No government spending on drugs: \"reasonable because government units are very unlikely to spend money on illegal drugs.\"\n\n## Who lied\n\nNobody. Every assumption was published, and most arrived labelled. \"Probably false\" appears 3 times in the article; \"arbitrary\", twice. Tracking prostitution through time by the 16+ male population is \"a weak assumption\", needed \"because we have no time series data for the number of prostitutes\". Treating every prostitute and pimp as self-employed is \"a controversial assumption\".\n\nIn October 2014 Peter Patterson, ONS Deputy Chief Economic Adviser, wrote on the Civil Service Quarterly blog that \"ONS desk research (please note the italics for emphasis!)\" put the contribution at \"up to £10 billion a year\". The change was \"legally mandated\", and \"Comparability between nations dictates that all countries include it in their GDP figures.\"\n\n## The bit continues\n\nBlue Book 2016 reduced the prostitution estimates \"to reflect the holiday taken by prostitutes\". \"Statistics Netherlands have estimated the total holidays to be 12 weeks per year and the same factor has been applied to the UK estimates.\"\n\nAn ONS freedom of information reply gives prostitution in 2010 as \"£5.6bn (current prices)\". Series MNC8 now gives 2010 as £4,370m. ONS does not attribute the difference. This site's arithmetic: £4,370m is 78% of £5.6bn, and 40 weeks is 77% of 52.\n\nMNC8 was last released on 31 October 2025. It shows £5,993m for 2019, £4,130m for 2020 and £6,431m for 2024.\n"
+  },
+  "distance": {
+    "ids": [
+      "r01",
+      "r02",
+      "r03",
+      "r04",
+      "r05",
+      "original"
+    ],
+    "matrix": [
+      [
+        0,
+        0.76,
+        0.804,
+        0.723,
+        0.696,
+        0.807
+      ],
+      [
+        0.76,
+        0,
+        0.752,
+        0.695,
+        0.699,
+        0.784
+      ],
+      [
+        0.804,
+        0.752,
+        0,
+        0.765,
+        0.753,
+        0.747
+      ],
+      [
+        0.723,
+        0.695,
+        0.765,
+        0,
+        0.668,
+        0.802
+      ],
+      [
+        0.696,
+        0.699,
+        0.753,
+        0.668,
+        0,
+        0.769
+      ],
+      [
+        0.807,
+        0.784,
+        0.747,
+        0.802,
+        0.769,
+        0
+      ]
+    ]
+  },
+  "distinctive": {
+    "claude-opus-5-6": [
+      {
+        "word": "it",
+        "count": 17,
+        "elsewhere": 0,
+        "score": 1.9
+      },
+      {
+        "word": "national",
+        "count": 12,
+        "elsewhere": 0,
+        "score": 1.57
+      },
+      {
+        "word": "number",
+        "count": 8,
+        "elsewhere": 0,
+        "score": 1.2
+      },
+      {
+        "word": "had",
+        "count": 7,
+        "elsewhere": 0,
+        "score": 1.09
+      },
+      {
+        "word": "over",
+        "count": 6,
+        "elsewhere": 0,
+        "score": 0.95
+      },
+      {
+        "word": "assumptions",
+        "count": 5,
+        "elsewhere": 0,
+        "score": 0.8
+      },
+      {
+        "word": "data",
+        "count": 5,
+        "elsewhere": 0,
+        "score": 0.8
+      },
+      {
+        "word": "gave",
+        "count": 5,
+        "elsewhere": 0,
+        "score": 0.8
+      },
+      {
+        "word": "does",
+        "count": 5,
+        "elsewhere": 0,
+        "score": 0.8
+      },
+      {
+        "word": "published",
+        "count": 10,
+        "elsewhere": 1,
+        "score": 0.71
+      },
+      {
+        "word": "its",
+        "count": 10,
+        "elsewhere": 1,
+        "score": 0.71
+      },
+      {
+        "word": "per",
+        "count": 10,
+        "elsewhere": 1,
+        "score": 0.71
+      }
+    ],
+    "claude-opus-5-5": [
+      {
+        "word": "there",
+        "count": 3,
+        "elsewhere": 3,
+        "score": 0.99
+      },
+      {
+        "word": "c",
+        "count": 3,
+        "elsewhere": 3,
+        "score": 0.99
+      },
+      {
+        "word": "numbers",
+        "count": 3,
+        "elsewhere": 5,
+        "score": 0.59
+      },
+      {
+        "word": "we",
+        "count": 4,
+        "elsewhere": 8,
+        "score": 0.4
+      },
+      {
+        "word": "are",
+        "count": 5,
+        "elsewhere": 10,
+        "score": 0.39
+      },
+      {
+        "word": "that",
+        "count": 6,
+        "elsewhere": 14,
+        "score": 0.23
+      },
+      {
+        "word": "punternet",
+        "count": 3,
+        "elsewhere": 8,
+        "score": 0.18
+      },
+      {
+        "word": "drugs",
+        "count": 4,
+        "elsewhere": 11,
+        "score": 0.12
+      },
+      {
+        "word": "year",
+        "count": 3,
+        "elsewhere": 9,
+        "score": 0.08
+      },
+      {
+        "word": "time",
+        "count": 3,
+        "elsewhere": 9,
+        "score": 0.08
+      }
+    ]
+  }
+}

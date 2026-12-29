@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 204221,
+  "stop_reason": "end_turn",
+  "session_id": "4b01fcef-0377-4f13-a51a-fe937a13207c",
+  "total_cost_usd": 0.9289040000000002,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 49762,
+    "cache_read_input_tokens": 208560,
+    "output_tokens": 24452,
+    "output_tokens_details": {
+      "thinking_tokens": 14455
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 49762,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2636,
+        "cache_read_input_tokens": 47362,
+        "cache_creation_input_tokens": 2400,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2400
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-5": {
+      "inputTokens": 14,
+      "outputTokens": 24452,
+      "cacheReadInputTokens": 208560,
+      "cacheCreationInputTokens": 49762,
+      "webSearchRequests": 0,
+      "costUSD": 0.9289040000000002,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 14455,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 49762,
+      "canonicalModel": "claude-opus-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 10,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I've written the exhibit 017 draft, but I couldn't run `check-house-rules.mjs` because this session has no shell. I read the script and checked its rules by hand instead. Nothing blocking turned up, but the script has not actually run on the file. Please run it before the site-builder picks the draft up.\n\n**Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r03\\exhibit-017-illegal-gdp.md`. I wrote it there because your task named that path, not the repo root my standing instructions give. Nothing else was written.\n\n**Title:** \"58,000 prostitutes, 12 weeks' holiday, 0 time series\"\n\n**Word count:** about 473 by my count, using the script's rule (headings and the \"...\" left out). The limit is 500.\n\n**Hand check against the script:**\n- **Passes:** no em or en dashes; exhibit is `\"017\"` and matches the file name; 3 verdict rows with the right keys; exactly 1 `gap: true` row; the disclosure contains \"Claude\", \"errors\" and \"checked\"; all 4 tags are in the vocabulary; no `chartNote`.\n- **Expected warning:** the chart rule only applies once the file is in `src/content/exhibits/`, so it should pass as a draft and warn after the copy until the chart is wired.\n- **Possible number-word warning:** none should fire, since the only spelled-out \"one\" sits inside a quote.\n\n**Judgment calls:**\n1. **Category:** I used \"the assumptions were the data\". It describes how the figure was built, not a verdict, so it fits the vocabulary rules. It isn't in CLAUDE.md's category list yet and needs adding at build time.\n2. **Gap row:** the 1 `gap: true` row is \"Prostitution spending, 2010: ONS FOI reply / series MNC8 today\", \"£5.6bn / £4,370m\". In the body, the 78% vs 40-of-52-weeks comparison is labelled \"This site's arithmetic, not ONS's\", followed by \"ONS has not said the holiday is the whole difference.\" The disclosure repeats the label.\n3. **Chart:** there is no `chartNote`. The `ledgerNote` says MNC8 is \"modelled, not observed\", and the site-builder's chart caption needs to say the same. The 2020 figure appears as a number only, with no cause.\n4. **Left out:**\n   - The FOI date, because the brief marks 6 Nov 2015 as unconfirmed. Without it I don't claim the FOI figure came before the 2016 holiday change.\n   - The clothes and condoms spending, because the currency symbol was lost in extraction.\n   - Patterson's 4% figure, whose quote contains an en dash.\n   - Self-employment \"controversial\" and \"It is necessary because...\" in Who lied, the R&D £18 billion, and \"legally mandated\" (to avoid hinting that ESA 2010 introduced the rule), all for length.\n   - Everything in the CUT list.\n5. **Attribution:** Abramsky and Drew are named only as the authors, and Patterson only as writing on his blog. No source cites Wikipedia; the Wikipedia link appears only as ONS's own footnote, and the disclosure says so. The 2014 article is cited as a UN SIAP mirror, with a note that the ONS original returns 404.",
+  "ttft_ms": 2550,
+  "type": "result",
+  "duration_ms": 204479,
+  "uuid": "fc026ff0-e3f0-45e6-b31e-026dc378f61c",
+  "ttft_stream_ms": 1835,
+  "time_to_request_ms": 92,
+  "first_content_frame_ms": 1835,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-01T05:12:36.463Z"
+}

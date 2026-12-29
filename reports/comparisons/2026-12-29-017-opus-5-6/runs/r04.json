@@ -1,0 +1,102 @@
+{
+  "duration_api_ms": 150524,
+  "stop_reason": "end_turn",
+  "session_id": "d9e08203-41d9-4de7-b299-be694f771040",
+  "total_cost_usd": 0.8604988,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 52097,
+    "cache_read_input_tokens": 218834,
+    "output_tokens": 19995,
+    "output_tokens_details": {
+      "thinking_tokens": 8548
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 52097,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 886,
+        "cache_read_input_tokens": 54601,
+        "cache_creation_input_tokens": 1091,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1091
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "modelUsage": {
+    "claude-opus-5-6": {
+      "inputTokens": 14,
+      "outputTokens": 19995,
+      "cacheReadInputTokens": 218834,
+      "cacheCreationInputTokens": 52097,
+      "webSearchRequests": 0,
+      "costUSD": 0.8604988,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 8548,
+      "cacheCreationEphemeral5mInputTokens": 0,
+      "cacheCreationEphemeral1hInputTokens": 52097,
+      "canonicalModel": "claude-opus-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 22,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "The exhibit 017 draft is written, but **I couldn't run `check-house-rules.mjs`** because this session has no shell. I read the script and checked its rules by hand instead. I found nothing blocking, but please run it yourself before the fact-check. It won't give the chart warning you expected, because that rule only fires for files in `src/content/`.\n\n- **Path:** `C:\\Users\\betan\\AppData\\Local\\Temp\\rounding-errors-bench\\2026-12-29-017-opus-5-6\\drafts\\r04\\exhibit-017-illegal-gdp.md`. I used your path, not the repo root my standing instructions name.\n- **Title:** \"About 58,000 prostitutes, 12 weeks' holiday each\"\n- **Body:** 494 words by the script's counting method (limit 500), so any addition needs a matching cut.\n\n**Choices**\n1. **Category:** I used \"the assumptions were the data\", which describes structure and not a verdict. It isn't in CLAUDE.md's category list yet, so it needs adding at build time.\n2. **Tags:** gdp, national-accounts, measurement-definitions and europe, all already in the vocabulary.\n3. **Chart:** there is no `chartNote`. The ledger note says the series is modelled, not observed, and the chart caption must say so too.\n4. **Gap row:** this is 2010 household spending on prostitution, £5.6bn (FOI reply) against £4,370m (current series). The 78% and 77% comparison is labelled as this site's arithmetic, and the text says ONS does not state that the holiday is the whole difference.\n5. **Left out:**\n   - Everything in the CUT section.\n   - The clothes and condom costs, because the currency is uncertain.\n   - Patterson's \"legally mandated through the European System of Accounts 2010\", because it invites the error you warned about.\n   - His \"please note the italics\" aside, because the brief doesn't show which words were italic.\n\n**For the fact-checker**\n- **FOI date:** the brief says to confirm 6 November 2015 on the page, so the draft leaves the reply undated.\n- **\"Probably false\" and \"arbitrary\":** the counts of 3 and 2 come from the brief's text search. The source entry labels them as this site's counts.\n- **Cause of the 2020 fall:** the body says no ONS explanation was found. That rests on the brief's search.\n- **Disclosure:** it says every figure was checked against the linked source. I worked only from the brief, so that line depends on the fact-check pass.",
+  "ttft_ms": 2066,
+  "type": "result",
+  "duration_ms": 151536,
+  "uuid": "874c0e3e-d873-40c7-97c8-74c51eb82846",
+  "ttft_stream_ms": 1512,
+  "time_to_request_ms": 776,
+  "first_content_frame_ms": 1512,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "credential_expires_at": "2027-01-01T05:12:36.463Z"
+}
